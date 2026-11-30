@@ -39,13 +39,14 @@ test('associa a pauta ao relatório e exige aprovação humana da revisão exata
   });
   const draft = renderDraft(brief, body, target);
   const digest = reviewDigest(brief, draft, Buffer.from('capa'), original);
+  const publicationDate = target?.atualizacao ?? dates;
   const approval = approvalSchema.parse({ id: brief.id, digest, reviewer: 'Revisor do teste',
-    date: dates, status: 'aprovada', coverChecked: true, sourcesChecked: true });
-  assert.equal(authorizePublication(approval, brief, digest, dates, target), dates);
-  assert.throws(() => authorizePublication(approval, brief, reviewDigest(brief, draft, Buffer.from('outra'), original), dates, target),
+    date: publicationDate, status: 'aprovada', coverChecked: true, sourcesChecked: true });
+  assert.equal(authorizePublication(approval, brief, digest, publicationDate, target), publicationDate);
+  assert.throws(() => authorizePublication(approval, brief, reviewDigest(brief, draft, Buffer.from('outra'), original), publicationDate, target),
     /corresponder/);
-  assert.throws(() => authorizePublication(approval, brief, digest, '2026-11-27', target), /data efetiva/);
-  const published = renderDraft(brief, body, target, dates);
+  assert.throws(() => authorizePublication(approval, brief, digest, '2027-01-01', target), /data efetiva/);
+  const published = renderDraft(brief, body, target, publicationDate);
   assert.match(published, /status: publicado/);
   assert.match(published, /revisado: true/);
 });

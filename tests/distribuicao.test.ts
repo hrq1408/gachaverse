@@ -32,15 +32,17 @@ test('a auditoria sinaliza somente prévias recentes de versão nova', () => {
   const video = { game, id: 'abcdefghijk', title: 'Version 3.4 Special Program', description: '', publishedAt: '2026-11-20T15:00Z' } as const;
   const recap = { ...video, id: '-g94CfWB-gI', title: 'Version 3.4 Special Program Recap 2' };
   const phase = { ...video, id: 'bbbbbbbbbbb', title: 'Version 3.4 Signal Search Phase II' };
-  const report = reviewBanners(banners, [video, video, recap, phase, { ...video, id: 'ccccccccccc', title: 'Version 3.3 Special Program' },
+  const olderCatalog = banners.filter(banner => banner.game !== game || banner.version === '3.3');
+  const report = reviewBanners(olderCatalog, [video, video, recap, phase, { ...video, id: 'ccccccccccc', title: 'Version 3.3 Special Program' },
     { ...video, id: 'zzzzzzzzzzz', publishedAt: '2026-10-01T15:00Z' }], now);
   assert.deepEqual(report.candidates, [
     { game, version: '3.4', event: 'fase-2', sources: ['https://www.youtube.com/watch?v=bbbbbbbbbbb'] },
     { game, version: '3.4', event: 'programa-especial', sources: ['https://www.youtube.com/watch?v=-g94CfWB-gI', 'https://www.youtube.com/watch?v=abcdefghijk'] },
   ]);
   assert.equal(report.expired.length, 0);
-  assert.deepEqual(reviewBanners(banners, [video, recap, phase], now, bannerAnnouncements).candidates,
+  assert.deepEqual(reviewBanners(olderCatalog, [video, recap, phase], now, bannerAnnouncements).candidates,
     [report.candidates[0]]);
+  assert.deepEqual(reviewBanners(banners, [video, recap, phase], now).candidates, []);
 });
 
 test('fontes adicionais do mesmo evento não geram nova proposta', () => {
