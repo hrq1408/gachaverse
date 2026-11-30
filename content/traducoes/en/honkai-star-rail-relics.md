@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-relics"
 status: "published"
 reviewed: true
-sourceRevision: "0b3364edba578c8bbfa857b1c704896c1526a57094aed7097ea1365df58332e0"
+sourceRevision: "514f228c6785f7538d570cbe9975f847e9c0b224a7904addae266fb024d8810c"
 title: "Honkai: Star Rail Relics: stats, sets, and Customized Synthesis"
 description: "Compare Relic stats and set effects, and learn when to spend Self-Modeling Resin on Customized Synthesis in Honkai: Star Rail."
 imageAlt: "A lilac crystal suspended inside a glowing calibration ring."
@@ -39,3 +39,9 @@ The table covers stat selection during synthesis. Enhancement happens later. Jud
 Imagine a support character who needs to act before an ally, but your best available piece for that slot lacks the Main Stat you need. First, check whether another piece you own fixes the turn order. If it does not, consider synthesizing a piece with the essential stat. Spend more on Subsidiary Stats when they serve a clear purpose, such as improving survival in a fight you repeat.
 
 For other progression needs, see the Portuguese guides to [Trailblaze Power](/artigos/honkai-star-rail-poder-desbravamento/) and [character upgrades](/artigos/honkai-star-rail-evoluir-personagens/).
+
+## Double Planar Ornament rewards through December 7
+
+Version 4.7's Planar Fissure ends on **December 7, 2026 at 03:59 server time**. Unlock Planar Ornaments to participate, then claim Immersion Rewards or perform Ornament Extraction. Spending an Immersifier or Trailblaze Power uses a double-reward opportunity and adds rewards to the normal drops.
+
+Check the limited count on the event screen. It does not reset during the event, and the notice does not specify its numerical limit. Prioritize the set that addresses the biggest gap in your team. The event increases eligible rewards without changing the individual stats rolled on a piece.

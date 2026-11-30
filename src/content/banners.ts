@@ -35,6 +35,7 @@ export function validateBanners(data: unknown) {
 const hsr = { game: 'honkai-star-rail', source: sources['honkai-star-rail'], version: '4.7', start: '2026-11-11' } as const;
 const gi = { game: 'genshin-impact', source: sources['genshin-impact'], version: '7.2', start: '2026-11-24', startTime: '18:00', end: '2026-12-15', endTime: '14:59' } as const;
 const zzz = { game: 'zenless-zone-zero', source: sources['zenless-zone-zero'], version: '3.3', start: '2026-11-11', startTime: '12:00', end: '2026-12-01', endTime: '14:59' } as const;
+const zzz34 = { game: 'zenless-zone-zero', source: 'https://zenless.hoyoverse.com/m/en-us/news/167503', version: '3.4', start: '2026-12-02', end: '2027-01-12', endTime: '14:59' } as const;
 const wuwa = { game: 'wuthering-waves', source: sources['wuthering-waves'], version: '3.8', start: '2026-11-12', end: '2026-12-03', endTime: '09:59' } as const;
 
 export const banners = validateBanners([
@@ -47,11 +48,13 @@ export const banners = validateBanners([
   { ...gi, id: 'gi-72-tematico', kind: 'tematico', highlights: ['Varesa', 'Chasca', 'Xilonen', 'Mualani', 'Kinich'] },
   { ...zzz, id: 'zzz-33-agentes', kind: 'personagem', highlights: ['Severian', 'Norma'] },
   { ...zzz, id: 'zzz-33-equipamentos', kind: 'equipamento', highlights: ['Incarcerating Grip', 'Chief Sidekick'] },
+  { ...zzz34, id: 'zzz-34-agentes', kind: 'personagem', highlights: ['Sunbringer', 'Robin'] },
+  { ...zzz34, id: 'zzz-34-equipamentos', kind: 'equipamento', highlights: ['Dragonfire Mirage', 'Iridescent Starsong'] },
   { ...wuwa, id: 'wuwa-38-ressonadores', kind: 'personagem', highlights: ['Sigrika', 'Qiuyuan'] },
   { ...wuwa, id: 'wuwa-38-armas', kind: 'equipamento', highlights: ['Solsworn Ciphers', 'Emerald Sentence'] },
 ]);
 
-export const bannersCheckedOn = '2026-11-26';
+export const bannersCheckedOn = '2026-11-30';
 export const gameBanners = (game?: Game) => banners.filter(row => !game || row.game === game.slug);
 
 export const bannerAnnouncements = [
@@ -66,7 +69,7 @@ export const bannerAnnouncements = [
       'Robin, Agente de Classe S da colaboração, foi anunciada como recompensa de login durante o evento.',
       'A HoYoverse anunciou Kafka na Busca de Sinal por Tempo Limitado após 1º de janeiro.',
     ],
-    scheduleNote: 'O comunicado não especifica os horários de abertura e encerramento dessas Buscas de Sinal por servidor.',
+    scheduleNote: 'Os canais da Alvorada e de Robin vão até 12 de janeiro de 2027 às 14h59, no horário do servidor. O horário do canal de Kafka não está neste aviso.',
     source: 'https://zenless.hoyoverse.com/m/pt-pt/news/167400',
   },
 ] as const;

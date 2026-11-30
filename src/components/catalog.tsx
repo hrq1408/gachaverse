@@ -10,8 +10,8 @@ import { bannerAnnouncements, gameBanners } from '@/content/banners';
 import { BannerCalendar } from './banner-calendar';
 import type { Locale } from '@/i18n/locales';
 import { gameHubPath } from '@/i18n/tools';
-import { localizedSection, localizedSectionPath } from '@/i18n/visual-content';
-import { announcementCopy, announcementLabels } from '@/i18n/calendar-copy';
+import { localizedArticlePath, localizedSection, localizedSectionPath } from '@/i18n/visual-content';
+import { announcementCopy, announcementLabels, miliastraCalendarCopy } from '@/i18n/calendar-copy';
 
 
 const sectionIcons = { artigos: BookOpen, builds: Swords, 'tier-lists': Layers3, codigos: Gift, calendario: CalendarDays, personagens: UserRound, equipes: Users };
@@ -58,6 +58,11 @@ export function SectionContent({ section, game, locale = 'pt-BR' }: {
       </section>;
     })}
     <BannerCalendar entries={schedule} snapshot={redemptionSnapshot} locale={locale} />
+    {(!game || game.slug === 'genshin-impact') && <section className="panel banner-record mt-6" aria-labelledby="miliastra-web">
+      <h2 id="miliastra-web">Genshin Impact · Moments to Treasure</h2>
+      <p>{miliastraCalendarCopy[locale][0]} <time dateTime="2026-12-07T19:59:59Z">{miliastraCalendarCopy[locale][1]}</time>.</p>
+      <p><Link href={localizedArticlePath('genshin-miliastra-moments-to-treasure', locale)}>{miliastraCalendarCopy[locale][2]}</Link></p>
+    </section>}
     {entries.length > 0 && <div className="editorial-grid mt-6">{entries.map(article => <ArticleCard article={article} key={article.slug} />)}</div>}
   </>;
   return <div className="content-stack">

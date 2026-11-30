@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-reliquias"
 status: "published"
 reviewed: true
-sourceRevision: "0b3364edba578c8bbfa857b1c704896c1526a57094aed7097ea1365df58332e0"
+sourceRevision: "514f228c6785f7538d570cbe9975f847e9c0b224a7904addae266fb024d8810c"
 title: "Reliquias en Honkai: Star Rail: atributos, conjuntos y síntesis personalizada"
 description: "Compara atributos y conjuntos de Reliquias y decide cuándo usar resina en la síntesis personalizada de Honkai: Star Rail."
 imageAlt: "Un cristal lila suspendido dentro de un anillo luminoso de calibración."
@@ -39,3 +39,9 @@ La tabla corresponde a la selección de atributos durante la síntesis. La mejor
 Imagina que un personaje de apoyo necesita actuar antes que un aliado, pero tu mejor pieza para ese espacio carece del atributo principal necesario. Comprueba si otra pieza que ya tienes resuelve primero el orden de acciones. De lo contrario, considera sintetizar una con el atributo esencial. Invierte más en atributos secundarios si también cumplen un propósito claro, como aumentar la supervivencia en un combate habitual.
 
 Consulta en portugués las guías de [Poder trazacaminos](/artigos/honkai-star-rail-poder-desbravamento/) y [mejora de personajes](/artigos/honkai-star-rail-evoluir-personagens/) para resolver otras carencias del equipo.
+
+## Recompensas dobles de ornamentos planares hasta el 7 de diciembre
+
+El evento de recompensas dobles de la versión 4.7 termina el **7 de diciembre de 2026 a las 03:59, hora del servidor**. Desbloquea los ornamentos planares y recoge recompensas de inmersión o realiza la extracción de ornamentos. Usar un inmersificador o Poder trazacaminos consume una oportunidad de recompensa doble y añade recompensas a las habituales.
+
+Consulta el límite en la pantalla del evento. El contador no se reinicia y el anuncio no indica la cifra. Prioriza el conjunto que resuelva la mayor carencia de tu equipo. El evento aumenta las recompensas elegibles sin modificar los atributos que salen en cada pieza.

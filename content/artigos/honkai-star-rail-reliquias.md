@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-25
-atualizacao: 2026-11-26
+atualizacao: 2026-11-30
 imagem: /images/artigos/honkai-star-rail-reliquias-editorial.jpg
 textoAlternativo: Um cristal lilás suspenso no centro de um anel luminoso de calibração.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
@@ -26,6 +26,8 @@ fontes:
     url: https://hsr.hoyoverse.com/en-us/news/158598
   - titulo: Central de Ajuda HoYoverse — custos de síntese personalizada
     url: https://support.hoyoverse.com/hc/en-us/articles/50913753850905-How-many-Self-Modeling-Resin-are-required-for-Customized-Synthesis
+  - titulo: HoYoverse — evento de recompensas dobradas de Ornamentos Planares
+    url: https://www.hoyolab.com/article/47526861?reply=1
 relacionados:
   - honkai-star-rail-poder-desbravamento
   - honkai-star-rail-evoluir-personagens
@@ -61,3 +63,9 @@ Essa tabela descreve a escolha de atributos na síntese. A distribuição dos ap
 Imagine um suporte que precisa agir antes de um aliado, mas a sua melhor peça disponível para aquele espaço não oferece o atributo principal necessário. Confira primeiro se outra peça que você já possui resolve a ordem das ações. Se nenhuma resolver, considere sintetizar a peça que atende ao atributo essencial. Reserve o investimento em mais subatributos para quando eles também tiverem função clara, por exemplo melhorar a sobrevivência em um desafio recorrente.
 
 Se você ainda está coletando materiais para a equipe, use o [guia de Poder de Desbravamento](/artigos/honkai-star-rail-poder-desbravamento/) para planejar o gasto e o [guia de evolução de personagens](/artigos/honkai-star-rail-evoluir-personagens/) para identificar outros gargalos.
+
+## Ornamentos Planares em dobro até 7 de dezembro
+
+A Fenda Planar anunciada para a versão 4.7 termina em **7 de dezembro de 2026 às 3h59**, no horário do servidor. Desbloqueie os Ornamentos Planares para participar. Durante o evento, recolha Recompensas de Imersão ou faça a Extração de Ornamentos. Ao usar um Imersificador ou Poder de Desbravamento, uma chance de recompensa dobrada acrescenta um lote ao resgate normal.
+
+O limite está na tela do evento e o contador **não reinicia durante o período**. A produtora não informa a quantidade no anúncio consultado. Confira o saldo antes de confirmar o resgate. Priorize o conjunto que resolve a maior lacuna da sua equipe e guarde recursos para outras atividades se já tiver peças funcionais. O evento dobra recompensas elegíveis de Ornamentos, sem alterar os atributos sorteados de cada peça.

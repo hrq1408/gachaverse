@@ -4,6 +4,7 @@ const bannerNames: Record<string, Partial<Record<Locale, string>>> = {
   'Fragmento Lunar da Luz': { en: 'Lightbearing Moonshard', es: 'Refulgencia de la Luna' },
   'Ramo Dourado do Juramento Gelado': { en: 'Golden Frostbound Oath', es: 'Rama del Juramento Escarchado' },
   Linnea: { es: 'Linnéa' },
+  Sunbringer: { 'pt-BR': 'Alvorada', es: 'Dama del Albor' },
   'Incarcerating Grip': { es: 'Agarre de encarcelación' },
   'Chief Sidekick': { es: 'Subalterno jefe' },
   // Kuro Games, anuncio de la versión 3.8, fase I (/es/main/news/detail/5763).
