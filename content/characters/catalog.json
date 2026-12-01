@@ -1,0 +1,34 @@
+[
+  {
+    "id": "sunbringer",
+    "game": "zenless-zone-zero",
+    "name": "Alvorada (Sunbringer)",
+    "rarity": "S",
+    "attribute": "Genesis Flare",
+    "specialty": "Armorer",
+    "version": "3.4",
+    "reviewedOn": "2026-12-01",
+    "engine": "Dragonfire Mirage",
+    "guide": "zzz-alvorada-guia",
+    "banner": "zzz-34-agentes",
+    "sources": ["https://zenless.hoyoverse.com/m/en-us/news/167503","https://zenless.hoyoverse.com/en-us/news/167458"],
+    "availability": "Canal limitado anunciado para depois da atualização 3.4.",
+    "teamNote": "Compare quem assume o campo e em quais ações a especialidade Armorer participa da rotação. Confira as condições na audição antes de investir."
+  },
+  {
+    "id": "robin",
+    "game": "zenless-zone-zero",
+    "name": "Robin",
+    "rarity": "S",
+    "attribute": "Éter",
+    "specialty": "Defesa",
+    "version": "3.4",
+    "reviewedOn": "2026-12-01",
+    "engine": "Iridescent Starsong",
+    "guide": "zzz-robin-guia",
+    "banner": "zzz-34-agentes",
+    "sources": ["https://zenless.hoyoverse.com/m/en-us/news/167503","https://zenless.hoyoverse.com/m/en-us/news/167509"],
+    "availability": "Cópia de Classe S anunciada como recompensa de login após a atualização, durante 3.4 e 3.5. Também há um canal limitado separado.",
+    "teamNote": "Teste quando vale trocar para a agente de Defesa e quanto tempo a troca tira do aliado que conduz a rotação. A equipe depende do kit e dos aliados disponíveis."
+  }
+]

@@ -1,3 +1,4 @@
+import { buildCharacters, buildLabPath, characterPath } from '@/features/build-lab/catalog';
 import { games, gamePath, sectionPath, sections, type Game, type Section } from './catalog';
 
 import { articles, type Article } from './articles';
@@ -22,7 +23,8 @@ export function publishedSections(game?: Game) {
 }
 
 export function sectionHasContent(section: Section, game?: Game) {
-  return section.slug === 'codigos' || (section.slug === 'calendario' && gameBanners(game).length > 0) ||
+  return (section.slug === 'personagens' && game && buildCharacters.some(row => row.game === game.slug)) ||
+    section.slug === 'codigos' || (section.slug === 'calendario' && gameBanners(game).length > 0) ||
     findArticles(section, game).length > 0;
 }
 
@@ -36,6 +38,8 @@ export function publicPaths() {
       ...publishedSections(game)
         .map((section) => sectionPath(section, game)),
     ]),
+    buildLabPath,
+    ...buildCharacters.map(characterPath),
     ...articles.map(contentPath),
     ...(hasNews() ? ['/noticias/'] : []),
   ];

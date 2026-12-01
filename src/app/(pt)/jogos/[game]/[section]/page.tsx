@@ -1,3 +1,5 @@
+import { buildCharacters } from '@/features/build-lab/catalog';
+import { CharacterDirectory } from '@/features/build-lab/directory';
 import { SectionPage } from '@/components/page-frames';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -31,9 +33,10 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function GameSection({ params }: Props) {
   const { entry, category } = await resolvePage(params);
+  const characters = category.slug === 'personagens' ? buildCharacters.filter(row => row.game === entry.slug) : [];
   return <SectionPage eyebrow={entry.name} title={category.title} description={category.description}
     before={<Link href={gamePath(entry)} className="back-link">{entry.name}</Link>}>
-    <SectionContent section={category} game={entry} />
+    {characters.length > 0 ? <CharacterDirectory entries={characters} /> : <SectionContent section={category} game={entry} />}
   </SectionPage>;
 }
 

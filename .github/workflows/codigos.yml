@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/codigos.yml'
       - 'scripts/banner-review.ts'
+      - 'scripts/check-build-lab.ts'
+      - 'content/characters/**'
       - 'scripts/check-redemption.ts'
       - 'scripts/proposal-check.ts'
       - 'scripts/propor-revisao.sh'
@@ -50,6 +52,8 @@ jobs:
           else
             REDEMPTION_PROPOSAL="$RUNNER_TEMP/codigos.json" pnpm exec tsx scripts/check-redemption.ts --feeds | tee -a "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Registrar pendências do Build Lab
+        run: pnpm exec tsx scripts/check-build-lab.ts "$RUNNER_TEMP/youtube-publico.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Compartilhar somente metadados públicos do YouTube
         if: github.repository == 'hrq1408/gachaverse' && github.ref == 'refs/heads/main'
         id: youtube_snapshot

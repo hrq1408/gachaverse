@@ -1,3 +1,4 @@
+import { buildCharacters, characterPath } from '@/features/build-lab/catalog';
 import Link from 'next/link';
 import { AdBanner } from '@/components/ad-banner';
 import { AdSlot } from '@/features/advertising/components';
@@ -54,6 +55,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
   const c = labels[locale];
   const game = games.find(entry => article.jogos.length === 1 && article.jogos.includes(entry.slug));
   const related = localizedRelated(article, locale);
+  const character = locale === 'pt-BR' ? buildCharacters.find(row => row.guide === article.slug) : undefined;
   const crumbs = [
     { name: messages[locale].home, path: homePath(locale) },
     { name: messages[locale].guides, path: guidesPath(locale) },
@@ -76,6 +78,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       <GuideDetails article={article} locale={locale} />
       <div className="markdown-body" dangerouslySetInnerHTML={{ __html: article.html }} />
       {!preview && <AdBanner placement="articleBody" locale={locale} />}
+      {character && <p><Link href={characterPath(character)}>Planejar equipamentos de {character.name} no Build Lab</Link></p>}
       <ArticleReferences article={article} locale={locale} />
     </article><aside className="article-sidebar" aria-label={c.explore}>
       {game && <section className="panel"><h2>{game.name}</h2><p><Link href={gameHubPath(game.slug, locale)}>{c.gameGuides}</Link></p></section>}
