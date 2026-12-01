@@ -42,7 +42,8 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
     <Link className="button secondary official ml-2" href={codes}>{c.redeem}</Link>
     <h2 className="mb-4 text-xl font-bold">{c.available}</h2>
     <div className="card-grid">{publishedSections(game).map(section => <SectionCard key={section.slug} section={section} game={game} locale={locale} />)}</div>
-    {guides.length > 0 && <>{locale === 'pt-BR' && <AdSlot placement="game" />}<section id="guias" className="mt-8">
+    <AdSlot placement="game" locale={locale} />
+    {guides.length > 0 && <><section id="guias" className="mt-8">
       <h2 className="mb-4 text-xl font-bold">{c.guides} {game.name}</h2>
       <div className="editorial-grid">{guides.map(article => <ArticleCard key={article.slug} article={article} locale={locale} />)}</div>
     </section></>}
@@ -74,7 +75,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       <ArticleContents article={article} locale={locale} />
       <GuideDetails article={article} locale={locale} />
       <div className="markdown-body" dangerouslySetInnerHTML={{ __html: article.html }} />
-      {!preview && <AdBanner placement="articleBody" articlePath={path} locale={locale} />}
+      {!preview && <AdBanner placement="articleBody" locale={locale} />}
       <ArticleReferences article={article} locale={locale} />
     </article><aside className="article-sidebar" aria-label={c.explore}>
       {game && <section className="panel"><h2>{game.name}</h2><p><Link href={gameHubPath(game.slug, locale)}>{c.gameGuides}</Link></p></section>}

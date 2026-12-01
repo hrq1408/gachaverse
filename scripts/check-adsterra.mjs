@@ -138,7 +138,7 @@ try {
       await accept(page);
       await inspect(page, 300);
       requests.length = 0;
-      for (const path of ['/', '/artigos/genshin-miliastra-moments-to-treasure/', '/en/guides/honkai-star-rail-relics/', '/es/guias/honkai-star-rail-reliquias/']) {
+      for (const path of ['/busca/', '/privacidade/', '/ferramentas/calculadora-pity/']) {
         await page.goto(portal + path);
         await noAds(page, requests);
       }

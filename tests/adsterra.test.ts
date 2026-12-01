@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { adsterraDocument, adsterraFormat, adsterraFrameSandbox, adsterraUnits } from '../src/features/advertising/adsterra';
-import { parseAdsterraPilotPaths, selectAdProvider } from '../src/features/advertising/config';
+import { isAdsterraPlacement, selectAdProvider } from '../src/features/advertising/config';
 
 test('o provedor exige seleção explícita, verificação e liberação da chave de emergência', () => {
   assert.equal(selectAdProvider(undefined, false, true, true), 'none');
@@ -13,12 +13,16 @@ test('o provedor exige seleção explícita, verificação e liberação da chav
 });
 
 test('os formatos são exclusivos conforme a largura disponível', () => {
-  assert.equal(adsterraFormat('home', 319), null);
-  assert.equal(adsterraFormat('home', 320), 'mobile');
-  assert.equal(adsterraFormat('home', 727), 'mobile');
-  assert.equal(adsterraFormat('home', 728), 'desktop');
-  assert.equal(adsterraFormat('articleBody', 299), null);
-  assert.equal(adsterraFormat('articleBody', 300), 'article');
+  assert.equal(adsterraFormat('home', 299, true), null);
+  assert.equal(adsterraFormat('home', 320, true), 'mobile');
+  assert.equal(adsterraFormat('home', 727, true), 'mobile');
+  assert.equal(adsterraFormat('home', 728, true), 'desktop');
+  assert.equal(adsterraFormat('articleBody', 299, true), null);
+  assert.equal(adsterraFormat('articleBody', 300, true), 'article');
+  assert.equal(adsterraFormat('game', 728, true), 'native');
+  for (const placement of ['home', 'articleBody', 'game'] as const) {
+    assert.equal(adsterraFormat(placement, 1440, false), 'article');
+  }
 });
 
 test('cada documento usa apenas sua unidade, com CSP e sandbox restritivos', () => {
@@ -35,12 +39,7 @@ test('cada documento usa apenas sua unidade, com CSP e sandbox restritivos', () 
   assert.match(adsterraDocument('native'), /container-37acfbfb28fb20123bea60d2184ddef8/);
 });
 
-test('piloto aceita apenas caminhos de artigos autorizados e falha fechado com entrada inválida', () => {
-  assert.deepEqual([...parseAdsterraPilotPaths('/artigos/guia/, /en/guides/guide/, /es/guias/guia/, /artigos/guia/')], [
-    '/artigos/guia/', '/en/guides/guide/', '/es/guias/guia/',
-  ]);
-  for (const path of ['/', '/ferramentas/warp-tracker/painel/', '/artigos/guia/?utm_source=x', 'https://gachaverse.pages.dev/artigos/guia/']) {
-    assert.equal(parseAdsterraPilotPaths('/artigos/guia/,' + path).size, 0);
-  }
-  assert.equal(parseAdsterraPilotPaths(undefined).size, 0);
+test('somente superfícies editoriais admitem Adsterra', () => {
+  assert(isAdsterraPlacement('home') && isAdsterraPlacement('articleBody') && isAdsterraPlacement('game'));
+  assert(!isAdsterraPlacement('calculatorGuide') && !isAdsterraPlacement('trackerGuide') && !isAdsterraPlacement('articleSidebar'));
 });

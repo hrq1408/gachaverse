@@ -1,30 +1,30 @@
-# Piloto comercial do Adsterra
+# Adsterra no GachaVerse
 
-O código da unidade 32600541 foi fornecido pelo proprietário a partir de Get Code no painel autenticado. O snippet inclui bauval.org. A demonstração oficial mostra a categoria Banners para publishers em desktop e mobile. Ela serve como referência de formato. Os criativos que a conta receberá continuam sujeitos aos filtros do fornecedor e à observação de tráfego genuíno.
+O Adsterra é o provedor comercial do portal. A home, os artigos publicados e os hubs dos jogos em PT-BR, EN e ES podem exibir um único anúncio por página. A veiculação exige aceite específico, acesso elegível no Brasil, ausência de GPC e ausência de IndexedDB legado. As ferramentas, prévias, migração e Warp Tracker ficam fora do escopo. Google Analytics conserva seu próprio consentimento. AdSense permanece mutuamente exclusivo e sua verificação é preservada.
 
-## Evidências do painel
+## Unidades e elegibilidade
 
-Em 01/12/2026, o proprietário confirmou no painel autenticado que a unidade 32600541 está ativa, o formato é 300 × 250 e Adult Ads está desativado. O menu About não oferece filtros adicionais. Exclusões de apostas, downloads enganosos e falsos alertas não foram comprovadas. Esses criativos continuam sendo um risco residual, inclusive para a experiência de destino do Google Ads.
+O proprietário forneceu os quatro snippets originais por Get Code no painel autenticado do website 6244605. Na unidade 32600541, confirmou o formato 300 × 250, status ativo e Adult Ads desligado. O menu About dessa unidade não mostrou filtros adicionais. Não há evidência registrada do estado de Adult Ads para as unidades 32600539, 32600540 e 32600542, nem de exclusões granulares de apostas, downloads enganosos ou falsos alertas.
 
-## Liberação
+- Com a configuração atual, as três superfícies usam a unidade 32600541 quando há pelo menos 300 px de largura útil.
+- Com Adult Ads desativado e confirmado também nas outras três unidades, a variável de repositório ADSTERRA_ADDITIONAL_UNITS_VERIFIED=true habilita Desktop 728 × 90 ou Mobile 320 × 50 na home e Native Banner nos hubs com espaço para 728 px. Artigos e hubs menores continuam com 300 × 250. Larguras abaixo do mínimo não geram requisições.
+- A região continua verificada pelo endpoint do Pages, sem consulta a provedores externos de geolocalização. Expansões internacionais dependem de cobertura da cadeia de consentimento e revogação e das obrigações aplicáveis aos mercados. GPC permanece bloqueante, inclusive no navegador.
 
-- Unidade 32600541 do site 6244605, 300 × 250, somente em /artigos/honkai-star-rail-reliquias/. O iframe tem origem opaca, CSP própria, sem pop-ups, navegação superior ou downloads. Aceite específico, Brasil, GPC e bloqueio de IndexedDB legado continuam aplicados. Os testes do portal usam mocks e abortam tentativas inesperadas de contato com a rede publicitária.
-- A cláusula 4.9 dos termos para publishers exige divulgar coleta, compartilhamento e uso. A política pública identifica AD MARKET LIMITED (Chipre) e ADMEDIA LLC FZ (Emirados Árabes Unidos), descreve cookies e dados técnicos e admite processamento em outros países. O iframe recebe a solicitação do navegador diretamente e o portal não anexa dados de conta, do tracker ou do Analytics. Coleta direta por agente estrangeiro e transferência entre agentes são operações distintas nos arts. 5º e 6º da Resolução CD/ANPD nº 19/2024. No fluxo publicado, o GachaVerse entrega a página e controla a autorização. O navegador, depois do aceite, conecta-se ao fornecedor sem referenciador e sem parâmetros do leitor fornecidos pelo portal. Pela implementação inspecionada, é coleta direta (art. 6º); não foi identificada remessa de dados pessoais do portal a importador (art. 5º). A LGPD segue aplicável à coleta de dados no Brasil. O aceite específico e revogável e o aviso em três idiomas descrevem o tratamento potencial. Processamento posterior no fornecedor segue sujeito às obrigações aplicáveis e não foi verificado por mocks.
-- O push na main publica o piloto. Execuções manuais deixam a publicidade desligada por padrão; marque adsterra_pilot para reativar o mesmo artigo. Para travar novas publicações comerciais, defina a variável de repositório ADSTERRA_EMERGENCY_OFF=true no GitHub. A liberação não exige carregar o código comercial em teste, nem usar um ambiente comercial separado.
-- Acompanhe apenas visitas genuínas e relatórios da unidade. Em caso de banner vazio ou falha de renderização, mantenha as restrições. Não abra nem clique no anúncio para tentar gerar dados.
+Cada snippet roda em um iframe de origem opaca, com sandbox allow-scripts e referrer policy no-referrer. A CSP interna permite scripts e frames somente em bauval.org. Apenas o documento nativo permite imagens e conexões nesse mesmo host para a renderização nativa. O iframe não recebe histórico de jogo, informações de conta ou dados do Analytics. Dependências adicionais bloqueadas e criativos reais devem ser observados com tráfego genuíno. Falha de renderização não autoriza afrouxar a proteção.
+
+O navegador consulta o fornecedor diretamente depois do aceite. Na implementação inspecionada, essa conexão caracteriza coleta direta, sem remessa de dados pessoais armazenados pelo portal a um importador. A LGPD permanece aplicável ao tratamento de dados coletados no Brasil. Uma futura remessa ou compartilhamento entre agentes exige reavaliar o fluxo conforme os arts. 5º e 6º.
 
 ## Suspensão
 
-1. No Adsterra, abra Websites → gachaverse.pages.dev → unidade 32600541. Use o controle de desativação da unidade e confirme seu estado no painel. Essa é a primeira medida para interromper novas entregas pela rede. O rollback interrompe o carregamento do código nas visitas seguintes.
-2. Em paralelo, no Cloudflare, abra Workers & Pages → gachaverse → Deployments → All deployments. Na publicação de produção imediatamente anterior ao piloto, confirme que ela estava com publicidade desligada. Abra o menu de três pontos e selecione Rollback to this deployment. O alvo tem de ser um deploy de produção, disponível na lista.
-3. Para restaurar a versão mais recente do portal com publicidade desligada, execute o workflow em main com adsterra_pilot desmarcado. Confirme a publicação sem usar aceite de publicidade na origem de produção.
+1. No Adsterra, abra Websites → gachaverse.pages.dev e desative a unidade afetada.
+2. No GitHub, configure ADSTERRA_EMERGENCY_OFF=true em Settings → Secrets and variables → Actions → Variables. Execute Deploy do GachaVerse no Pages na branch main para publicar o build sem publicidade.
+3. Se precisar interromper o carregamento antes do novo build, use Workers & Pages → gachaverse → Deployments → All deployments → menu do último deploy de produção sem anúncios → Rollback to this deployment. O deploy anterior à ativação inicial corresponde ao commit b6bdc90, enquanto estiver disponível.
+4. Confirme o estado sem aceitar publicidade na origem de produção. Os testes do workflow abortam tentativas inesperadas de contato com a rede publicitária.
 
-- [Demonstração oficial dos formatos](https://adsterra.com/ad-formats/)
-- [Guia oficial do painel e Boost CPM](https://adsterra.com/blog/set-up-publishers-dashboard/)
-- [Política de privacidade do fornecedor](https://adsterra.com/privacy-policy/)
-- [Termos para publishers](https://adsterra.com/publishers-terms-managed/)
+- [Guia do painel Adsterra](https://adsterra.com/blog/set-up-publishers-dashboard/)
+- [Demonstração de formatos](https://adsterra.com/ad-formats/)
+- [Política de privacidade do Adsterra](https://adsterra.com/privacy-policy/)
+- [Termos do Adsterra para publishers](https://adsterra.com/publishers-terms-managed/)
 - [Regulamento de transferência internacional da ANPD](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024)
-- [Guia de cookies da ANPD](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf)
-- [Rollback no Cloudflare Pages](https://developers.cloudflare.com/pages/configuration/rollbacks/)
-- [Outras redes no AdSense](https://support.google.com/adsense/answer/9728)
-- [Política de destino do Google Ads](https://support.google.com/adspolicy/answer/16427615)
+- [Consentimento na cadeia de publicidade no Reino Unido](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/how-do-the-rules-apply-to-online-advertising/)
+- [Rollback do Cloudflare Pages](https://developers.cloudflare.com/pages/configuration/rollbacks/)

@@ -5,10 +5,6 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
-      adsterra_pilot:
-        description: Ativar piloto da unidade 32600541 no guia de Relíquias
-        type: boolean
-        default: false
       indexnow_dry_run:
         description: Simular o IndexNow sem enviar URLs
         type: boolean
@@ -84,11 +80,11 @@ jobs:
         env:
           SITE_URL: https://gachaverse.pages.dev
           NEXT_PUBLIC_TRACKER_RELEASED: 'true'
-          NEXT_PUBLIC_AD_PROVIDER: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' && (github.event_name == 'push' || inputs.adsterra_pilot) && 'adsterra' || 'none' }}
-          NEXT_PUBLIC_ADS_EMERGENCY_OFF: ${{ !(vars.ADSTERRA_EMERGENCY_OFF != 'true' && (github.event_name == 'push' || inputs.adsterra_pilot)) }}
-          NEXT_PUBLIC_ADS_ENABLED: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' && (github.event_name == 'push' || inputs.adsterra_pilot) }}
-          NEXT_PUBLIC_ADSTERRA_VERIFIED: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' && (github.event_name == 'push' || inputs.adsterra_pilot) }}
-          NEXT_PUBLIC_ADSTERRA_ARTICLE_PATHS: /artigos/honkai-star-rail-reliquias/
+          NEXT_PUBLIC_AD_PROVIDER: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' && 'adsterra' || 'none' }}
+          NEXT_PUBLIC_ADS_EMERGENCY_OFF: ${{ !(vars.ADSTERRA_EMERGENCY_OFF != 'true') }}
+          NEXT_PUBLIC_ADS_ENABLED: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
+          NEXT_PUBLIC_ADSTERRA_VERIFIED: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
+          NEXT_PUBLIC_ADSTERRA_ADDITIONAL_UNITS_VERIFIED: ${{ vars.ADSTERRA_ADDITIONAL_UNITS_VERIFIED == 'true' }}
           NEXT_PUBLIC_ADSENSE_AUTO_ADS: 'true'
           NEXT_PUBLIC_GA_MEASUREMENT_ID: G-LRJH89WQR7
         run: pnpm build
