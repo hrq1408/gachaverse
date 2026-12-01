@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-3-4-pre-download"
 slug: "zenless-zone-zero-3-4-pre-download"
 status: "published"
 reviewed: true
-sourceRevision: "c6e615a42bcacf843d4d16054fe2366820a15c9dae1dc721a2a9ea77fef356db"
+sourceRevision: "4e0407e7bb1a9aaa6e82ea4c0101dff72f7a0132a432ed9f8e0d78efc9671c0b"
 title: "Zenless Zone Zero 3.4: pre-download, maintenance and crossover"
 description: "Check platform download sizes, local maintenance times and confirmed Sunbringer and Robin banner details."
 imageAlt: "A city alley at dusk under amber lights and a circular anomaly."
@@ -46,3 +46,7 @@ S-Rank Robin is also a login reward during Versions 3.4 and 3.5, with materials 
 The benefits notice lists **480 Polychromes** for the battle check-in and **1,840 Polychromes, 10 Encrypted Master Tapes and 10 Boopons** for the version check-in. Check each event screen before combining figures from different announcements.
 
 The filming event with Kafka and Robin offers the crossover Bangboo Pom-Pom through limited missions. It requires Inter-Knot Level 20 and completion of Chapter 1 Intermission, and runs until **January 12 at 3:59 a.m. server time**. Claim limited rewards before it closes. See the [code center](/en/codes/) for public redemption codes.
+
+## Planning for the crossover
+
+See the separate guides to [Sunbringer](https://gachaverse.pages.dev/en/guides/zzz-alvorada-guia/), [Robin’s login copy](https://gachaverse.pages.dev/en/guides/zzz-robin-guia/) and [what is confirmed for Kafka](https://gachaverse.pages.dev/en/guides/zzz-kafka-colaboracao/). Sunbringer and Robin use the same Exclusive Channel guarantee count. W-Engine Channels count separately. Maintenance is scheduled for December 1 at 19:00 in Brasília and Buenos Aires.

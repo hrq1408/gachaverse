@@ -9,7 +9,7 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-28
-atualizacao: 2026-11-28
+atualizacao: 2026-12-01
 versao: "3.8"
 imagem: /images/jogos/wuthering-waves.webp
 textoAlternativo: Ruínas costeiras cobertas de vegetação sob rochas flutuantes e névoa azul.
@@ -48,3 +48,7 @@ No evento de combate, a Kuro Games vincula um título à participação. É uma 
 ## Se estiver decidindo entre personagem e arma
 
 As garantias das duas famílias são separadas. O anúncio diz que o contador de personagens é compartilhado entre banners de personagens em destaque. O de armas segue entre banners de armas em destaque. Antes de usar recursos, confira em qual família você acumulou tentativas e se ainda está olhando o banner correto. O encerramento da fase 1 por si só não confirma datas de outros banners.
+
+## Recompensas confirmadas de 3 de dezembro
+
+As duas atividades começam às **10h no servidor**. A campanha Lollo permite trocar os selos obtidos nas comissões por entregas especiais. Dreamfield Odyssey leva a uma nova região da Somnoire e oferece o título **Beyond the Dreamfield**, conforme o comunicado em inglês. Observe os critérios para cada recompensa na tela do evento.

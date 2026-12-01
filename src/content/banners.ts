@@ -43,6 +43,8 @@ export const banners = validateBanners([
   { ...hsr, id: 'hsr-47-cone-aha', kind: 'equipamento', highlights: ['Upon the First Echo of Aha'], end: '2026-12-22', endTime: '15:00', pityFamily: 'cone' },
   { ...hsr, id: 'hsr-47-retornos', kind: 'personagem', highlights: ['Silver Wolf LV.999', 'Sparxie', 'Yao Guang'], end: '2026-12-02', endTime: '11:59' },
   { ...hsr, id: 'hsr-47-cones-retornos', kind: 'equipamento', highlights: ['Welcome to the Cosmic City', 'Dazzled by a Flowery World', 'When She Decided to See'], end: '2026-12-02', endTime: '11:59', pityFamily: 'cone' },
+  { ...hsr, id: 'hsr-47-fase-2-personagens', source: 'https://www.hoyolab.com/article/47618004', kind: 'personagem', highlights: ['Acheron', 'Dan Heng • Imbibitor Lunae', 'Jing Yuan'], start: '2026-12-02', startTime: '12:00', end: '2026-12-22', endTime: '15:00', pityFamily: 'personagem' },
+  { ...hsr, id: 'hsr-47-fase-2-cones', source: 'https://www.hoyolab.com/article/47618004', kind: 'equipamento', highlights: ['Along the Passing Shore', 'Brighter Than the Sun', 'Before Dawn'], start: '2026-12-02', startTime: '12:00', end: '2026-12-22', endTime: '15:00', pityFamily: 'cone' },
   { ...gi, id: 'gi-72-personagens', kind: 'personagem', highlights: ['Zibai', 'Linnea'] },
   { ...gi, id: 'gi-72-armas', kind: 'equipamento', highlights: ['Fragmento Lunar da Luz', 'Ramo Dourado do Juramento Gelado'] },
   { ...gi, id: 'gi-72-tematico', kind: 'tematico', highlights: ['Varesa', 'Chasca', 'Xilonen', 'Mualani', 'Kinich'] },

@@ -3,7 +3,7 @@ editorialId: wuthering-waves-3-8-eventos-dezembro
 slug: wuthering-waves-3-8-eventos-diciembre
 status: published
 reviewed: true
-sourceRevision: 7a7770b3f4f7c74b833f87c7a6bbd55abbccc0221d79af471e1a51e4ec7fc40e
+sourceRevision: eae98eb13e5512cab7361b878d410927385122665cf550abe862f35c62a7631f
 title: "Wuthering Waves 3.8: eventos de diciembre y fin de los banners de la fase 1"
 description: "Consulta cuándo terminan los banners de Sigrika y Qiuyuan y organiza los eventos de diciembre de la versión 3.8 según la hora del servidor."
 imageAlt: Ruinas costeras cubiertas de vegetación bajo rocas flotantes y niebla azul.
@@ -31,3 +31,7 @@ Kuro Games vincula un título a la participación en el evento de combate. Es un
 ## Si estás decidiendo entre un resonador y un arma
 
 Los dos tipos de banner llevan contadores de garantía separados. El anuncio indica que el contador de resonadores se comparte entre banners de resonadores destacados, y el de armas, entre banners de armas destacadas. Comprueba en qué tipo de banner acumulaste intentos antes de gastar recursos. El fin de la fase 1 por sí solo no confirma las fechas de otros banners.
+
+## Recompensas confirmadas del 3 de diciembre
+
+Ambos eventos empiezan a las **10:00, hora del servidor**. Canjea los sellos Lollo de los encargos por entregas especiales. Dreamfield Odyssey lleva a una nueva región de Somnoire. El anuncio en inglés vincula el título **Beyond the Dreamfield** a este evento. Revisa las condiciones de cada recompensa en su menú.

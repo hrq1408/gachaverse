@@ -9,7 +9,7 @@ jogos: [zenless-zone-zero]
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-30
-atualizacao: 2026-11-30
+atualizacao: 2026-12-01
 versao: "3.4"
 imagem: /images/jogos/zenless-zone-zero.webp
 textoAlternativo: Viela urbana ao entardecer com luz âmbar e uma anomalia circular no céu.
@@ -65,3 +65,7 @@ Robin, de classe S, também pode ser obtida pelo login durante as versões 3.4 e
 O informe da versão lista **480 Policromos** no check-in da batalha e **1.840 Policromos, 10 fitas de busca e 10 cupons de Bangboo** no check-in da versão. Confira as condições de cada tela de evento antes de somar valores de comunicados diferentes.
 
 No evento de filmagem com Kafka e Robin, as missões limitadas incluem o Bangboo Pom-Pom. A participação exige nível 20 da Interlaço e o intervalo do capítulo 1 concluído. A janela vai da atualização até **12 de janeiro às 3h59**, hora do servidor. Pegue as recompensas antes desse prazo. Veja também a [Central de Códigos](/conteudo/codigos/).
+
+## Planejamento da colaboração
+
+Há guias separados para [Alvorada](/artigos/zzz-alvorada-guia/), para a [cópia de Robin por login](/artigos/zzz-robin-guia/) e para [o que já foi confirmado sobre Kafka](/artigos/zzz-kafka-colaboracao/). Os canais exclusivos de Alvorada e Robin compartilham a contagem de garantia de personagens. Os canais de equipamentos têm uma contagem independente. A manutenção continua programada para 1º de dezembro às 19h em Brasília e Buenos Aires.

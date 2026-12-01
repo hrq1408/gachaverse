@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-3-4-pre-download"
 slug: "zenless-zone-zero-3-4-predescarga"
 status: "published"
 reviewed: true
-sourceRevision: "c6e615a42bcacf843d4d16054fe2366820a15c9dae1dc721a2a9ea77fef356db"
+sourceRevision: "4e0407e7bb1a9aaa6e82ea4c0101dff72f7a0132a432ed9f8e0d78efc9671c0b"
 title: "Zenless Zone Zero 3.4: predescarga, mantenimiento y colaboración"
 description: "Consulta tamaños de predescarga, horarios locales y detalles confirmados de los banners de la Dama del Albor y Robin."
 imageAlt: "Callejón urbano al anochecer, con luz ámbar y una anomalía circular."
@@ -46,3 +46,7 @@ Robin, de grado S, también se puede conseguir al iniciar sesión durante las ve
 El aviso de beneficios indica **480 películas** en el registro de la batalla y **1.840 películas, 10 cintas exclusivas y 10 cupones de Bangbú** en el registro de la versión. Verifica cada pantalla antes de sumar cifras de avisos distintos.
 
 El evento de rodaje con Kafka y Robin ofrece el Bangbú Pom-Pom mediante misiones limitadas. Requiere nivel 20 de Inter-Knot y completar el interludio del capítulo 1. Termina el **12 de enero a las 03:59, hora del servidor**. Reclama las recompensas antes del cierre. Consulta también la [central de códigos](/es/codigos/).
+
+## Cómo planear la colaboración
+
+Consulta las guías de [Alvorada](https://gachaverse.pages.dev/es/guias/zzz-alvorada-guia/), [Robin por inicio de sesión](https://gachaverse.pages.dev/es/guias/zzz-robin-guia/) y [lo confirmado sobre Kafka](https://gachaverse.pages.dev/es/guias/zzz-kafka-colaboracao/). Los canales exclusivos de Alvorada y Robin comparten la cuenta de garantía. Los canales de amplificadores llevan su propia cuenta. El mantenimiento está programado para el 1 de diciembre a las 19:00 en Brasilia y Buenos Aires.

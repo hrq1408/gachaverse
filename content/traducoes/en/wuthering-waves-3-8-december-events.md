@@ -3,7 +3,7 @@ editorialId: wuthering-waves-3-8-eventos-dezembro
 slug: wuthering-waves-3-8-december-events
 status: published
 reviewed: true
-sourceRevision: 7a7770b3f4f7c74b833f87c7a6bbd55abbccc0221d79af471e1a51e4ec7fc40e
+sourceRevision: eae98eb13e5512cab7361b878d410927385122665cf550abe862f35c62a7631f
 title: "Wuthering Waves 3.8: December events and the end of Phase I banners"
 description: "Check when Sigrika and Qiuyuan leave Phase I banners and plan December’s Version 3.8 events using server time."
 imageAlt: Coastal ruins covered in greenery beneath floating rocks and blue mist.
@@ -31,3 +31,7 @@ Kuro Games ties a title to participation in the combat event. That is a separate
 ## If you are choosing between a Resonator and a weapon
 
 The two banner families have separate guarantee counts. The announcement says the Featured Resonator Convene count carries across featured Resonator banners, and the Featured Weapon Convene count carries across featured weapon banners. Check which family you have made attempts in before spending resources. The end of Phase I alone does not confirm other banner dates.
+
+## Confirmed December 3 rewards
+
+Both events begin at **10:00 server time**. Exchange Lollo Stamps from commissions for special deliveries. Dreamfield Odyssey sends you to a new area of the Somnoire, and the notice links the **Beyond the Dreamfield** title to this event. Check each reward’s conditions in the event menu.
