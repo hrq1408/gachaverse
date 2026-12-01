@@ -80,7 +80,9 @@ jobs:
         env:
           SITE_URL: https://gachaverse.pages.dev
           NEXT_PUBLIC_TRACKER_RELEASED: 'true'
-          NEXT_PUBLIC_ADS_ENABLED: 'true'
+          NEXT_PUBLIC_AD_PROVIDER: none
+          NEXT_PUBLIC_ADS_EMERGENCY_OFF: 'true'
+          NEXT_PUBLIC_ADS_ENABLED: 'false'
           NEXT_PUBLIC_ADSENSE_AUTO_ADS: 'true'
           NEXT_PUBLIC_GA_MEASUREMENT_ID: G-LRJH89WQR7
         run: pnpm build

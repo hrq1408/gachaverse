@@ -33,3 +33,21 @@ export function autoAdsSource(policy: typeof advertisingPolicy, automatic: boole
 export function eligible(policy: typeof advertisingPolicy, unit?: string) {
   return policy.enabled && policy.publisherApproved && policy.certifiedConsent && policy.privateOriginIsolated && /^\d{10}$/.test(unit ?? '');
 }
+
+export type AdProviderName = 'none' | 'adsterra' | 'adsense';
+
+export function selectAdProvider(provider: string | undefined, disabled: boolean, adsterraReady: boolean, adsenseApproved: boolean): AdProviderName {
+  if (disabled) return 'none';
+  if (provider === 'adsterra' && adsterraReady) return provider;
+  if (provider === 'adsense' && adsenseApproved) return provider;
+  return 'none';
+}
+
+export const adProvider = selectAdProvider(
+  process.env.NEXT_PUBLIC_AD_PROVIDER,
+  process.env.NEXT_PUBLIC_ADS_EMERGENCY_OFF !== 'false' || !advertisingPolicy.enabled || !advertisingPolicy.privateOriginIsolated,
+  process.env.NEXT_PUBLIC_ADSTERRA_VERIFIED === 'true',
+  process.env.NEXT_PUBLIC_ADSENSE_APPROVED === 'true',
+);
+
+export const configuredAutoAdsSource = adProvider === 'adsense' ? autoAdsSource(advertisingPolicy, autoAdsEnabled, adsenseClient) : null;

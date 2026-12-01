@@ -3,8 +3,8 @@ import { legacyDatabaseName } from '../tracker/legacy';
 export const adPreferenceKey = 'gachaverse:advertising:v2';
 export const adsTagId = 'gachaverse-adsense';
 
-export function readAdPreference() {
-  try { return localStorage.getItem(adPreferenceKey) === 'accepted'; }
+export function readAdPreference(key = adPreferenceKey) {
+  try { return localStorage.getItem(key) === 'accepted'; }
   catch { return false; }
 }
 
@@ -28,16 +28,19 @@ async function insertAdsenseTag(src: string, allowed: () => boolean) {
   return true;
 }
 
-export async function loadAutoAds(src: string, pageAllowed: () => boolean) {
-  const allowed = () => pageAllowed() && readAdPreference();
-  if (!allowed()) return false;
+export async function requestAdEligibility(signal?: AbortSignal) {
   try {
     const response = await fetch('/_publicidade/elegibilidade', {
-      cache: 'no-store', credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(5000),
+      cache: 'no-store', credentials: 'omit', redirect: 'error', signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(5000)]) : AbortSignal.timeout(5000),
     });
     const decision = response.ok ? await response.json() : null;
-    return decision?.eligible === true && await insertAdsenseTag(src, allowed);
+    return decision?.eligible === true;
   } catch {
     return false;
   }
+}
+
+export async function loadAutoAds(src: string, pageAllowed: () => boolean) {
+  const allowed = () => pageAllowed() && readAdPreference();
+  return allowed() && await requestAdEligibility() && await insertAdsenseTag(src, allowed);
 }

@@ -147,7 +147,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
         <div className="section-heading"><h2>{c.games}</h2><Link href={gameDirectoryPath(locale)}>{c.allGames}</Link></div>
         <div className="card-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>
       </section>
-      {locale === 'pt-BR' && <><AdBanner placement="home" /><PartnerOffers /></>}
+      <AdBanner placement="home" locale={locale} />{locale === 'pt-BR' && <PartnerOffers />}
       {featured.length > 0 && <section>
         <div className="section-heading"><h2>{c.featured}</h2><Link href={guidesHref}>{c.allGuides}</Link></div>
         <div className="editorial-grid">{featured.map(article => <ArticleCard key={article.slug} article={article} locale={locale} />)}</div>

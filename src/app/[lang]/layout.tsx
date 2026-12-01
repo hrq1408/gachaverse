@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
 import { Consent } from '@/components/consent';
 import { Footer, Header } from '@/components/chrome';
-import { advertisingPolicy, adsenseClient, autoAdsEnabled, autoAdsSource } from '@/features/advertising/config';
+import { adProvider, adsenseClient, configuredAutoAdsSource } from '@/features/advertising/config';
 import { publicPaths } from '@/content/editorial';
 import { internationalSitemapPaths } from '@/i18n/seo';
 import { feedPath, isTranslationLocale, translatedLocales } from '@/i18n/locales';
@@ -29,7 +29,7 @@ export default async function LocalizedLayout({ children, params }: { children: 
   const { lang } = await params;
   if (!isTranslationLocale(lang)) notFound();
   const copy = messages[lang];
-  const adSource = autoAdsSource(advertisingPolicy, autoAdsEnabled, adsenseClient);
+  const adSource = configuredAutoAdsSource;
   return <html lang={lang} suppressHydrationWarning>
     <head>
       {/* eslint-disable-next-line @next/next/no-sync-scripts -- Read the local theme before the first paint. */}
@@ -40,7 +40,7 @@ export default async function LocalizedLayout({ children, params }: { children: 
       <Header locale={lang} />
       <main id="principal" tabIndex={-1}>{children}</main>
       <Footer locale={lang} />
-      <Consent locale={lang} advertisingAvailable={Boolean(adSource)} paths={[...publicPaths(), ...internationalSitemapPaths().map(row => row.path)]} />
+      <Consent locale={lang} advertising={adSource ? 'adsense' : adProvider === 'adsterra' ? 'adsterra' : 'none'} paths={[...publicPaths(), ...internationalSitemapPaths().map(row => row.path)]} />
     </body>
   </html>;
 }

@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { games } from '@/content/catalog';
+import { adsterraCopy, adsterraPreferenceKey, adsterraPreferenceEvent, adsterraPrivacy } from '@/features/advertising/adsterra';
+import type { AdProviderName } from '@/features/advertising/config';
 import { adPreferenceKey, readAdPreference } from '@/features/advertising/privacy';
 import { preferenceKey, readPreference, startAnalytics, stopAnalytics, trackAction, trackPage, type Preference } from '@/lib/analytics';
 import type { Locale } from '@/i18n/locales';
@@ -14,8 +16,10 @@ export function CookiePreferencesButton({ locale = 'pt-BR' }: { locale?: Locale 
   return <button type="button" className="cookie-link" onClick={() => window.dispatchEvent(new Event('cookie-preferences'))}>{messages[locale].preferences}</button>;
 }
 
-export function Consent({ paths, advertisingAvailable = false, locale = 'pt-BR' }: { paths: string[]; advertisingAvailable?: boolean; locale?: Locale }) {
+export function Consent({ paths, advertising = 'none', locale = 'pt-BR' }: { paths: string[]; advertising?: AdProviderName; locale?: Locale }) {
   const copy = messages[locale];
+  const providerKey = advertising === 'adsterra' ? adsterraPreferenceKey : adPreferenceKey;
+  const alternative = advertising === 'adsterra' ? adsterraCopy[locale] : null;
   const path = usePathname();
   const [preference, setPreference] = useState<Preference | null | undefined>(undefined);
   const [custom, setCustom] = useState(false);
@@ -33,7 +37,7 @@ export function Consent({ paths, advertisingAvailable = false, locale = 'pt-BR' 
     function open() {
       opener.current = document.activeElement as HTMLElement;
       setEnabled(readPreference() === 'accepted');
-      setAds(readAdPreference());
+      setAds(readAdPreference(providerKey));
       setSaveError(false);
       setCustom(true);
     }
@@ -44,7 +48,7 @@ export function Consent({ paths, advertisingAvailable = false, locale = 'pt-BR' 
       window.removeEventListener('storage', storage);
       window.removeEventListener('cookie-preferences', open);
     };
-  }, []);
+  }, [providerKey]);
 
   useEffect(() => { if (custom) heading.current?.focus(); }, [custom]);
 
@@ -89,15 +93,16 @@ export function Consent({ paths, advertisingAvailable = false, locale = 'pt-BR' 
     if (value === 'declined') stopAnalytics();
     try { localStorage.setItem(preferenceKey, value); } catch { /* Keep the choice for this visit. */ }
     setPreference(value);
-    if (custom && advertisingAvailable && ads !== readAdPreference()) {
+    const adChoice = custom ? ads : value === 'declined' ? false : undefined;
+    if (advertising !== 'none' && adChoice !== undefined && adChoice !== readAdPreference(providerKey)) {
       try {
-        localStorage.setItem(adPreferenceKey, ads ? 'accepted' : 'declined');
+        localStorage.setItem(providerKey, adChoice ? 'accepted' : 'declined');
       } catch {
         setSaveError(true);
         return;
       }
-      window.location.reload();
-      return;
+      if (alternative) window.dispatchEvent(new Event(adsterraPreferenceEvent));
+      else { window.location.reload(); return; }
     }
     setCustom(false);
     opener.current?.focus();
@@ -109,16 +114,16 @@ export function Consent({ paths, advertisingAvailable = false, locale = 'pt-BR' 
     <h2 ref={heading} tabIndex={-1} id="cookie-heading">{custom ? copy.preferences : copy.consentTitle}</h2>
     <p>{copy.consentBody} <Link href={toolPath('privacy', locale)}>{copy.policy}</Link></p>
     {custom && <label className="cookie-choice"><input type="checkbox" checked={enabled} onChange={(event) => setEnabled(event.target.checked)} /> {copy.allowAnalytics}</label>}
-    {custom && advertisingAvailable && <>
-      <label className="cookie-choice"><input type="checkbox" checked={ads} onChange={(event) => setAds(event.target.checked)} /> {copy.allowAds}</label>
-      <p>{copy.adNotice} <a href={'https://policies.google.com/technologies/partner-sites?hl=' + locale}>{copy.google}</a>.</p>
+    {custom && advertising !== 'none' && <>
+      <label className="cookie-choice"><input type="checkbox" checked={ads} onChange={(event) => setAds(event.target.checked)} /> {alternative?.allow ?? copy.allowAds}</label>
+      <p>{alternative?.notice ?? copy.adNotice} {alternative ? <a href={adsterraPrivacy}>Adsterra</a> : <a href={'https://policies.google.com/technologies/partner-sites?hl=' + locale}>{copy.google}</a>}</p>
       {saveError && <p role="alert">{copy.saveError}</p>}
     </>}
     <div className="cookie-actions">
       {custom ? <button type="button" onClick={() => save(enabled ? 'accepted' : 'declined')}>{copy.save}</button> : <>
         <button type="button" onClick={() => save('accepted')}>{copy.accept}</button>
         <button type="button" onClick={() => save('declined')}>{copy.decline}</button>
-        <button type="button" onClick={() => setCustom(true)}>{copy.customize}</button>
+        <button type="button" onClick={() => { setAds(readAdPreference(providerKey)); setCustom(true); }}>{copy.customize}</button>
       </>}
     </div>
   </aside>;

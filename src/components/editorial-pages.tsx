@@ -74,7 +74,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       <ArticleContents article={article} locale={locale} />
       <GuideDetails article={article} locale={locale} />
       <div className="markdown-body" dangerouslySetInnerHTML={{ __html: article.html }} />
-      {locale === 'pt-BR' && <AdBanner placement="articleBody" />}
+      {!preview && <AdBanner placement="articleBody" locale={locale} />}
       <ArticleReferences article={article} locale={locale} />
     </article><aside className="article-sidebar" aria-label={c.explore}>
       {game && <section className="panel"><h2>{game.name}</h2><p><Link href={gameHubPath(game.slug, locale)}>{c.gameGuides}</Link></p></section>}
@@ -86,7 +86,6 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       <section className="panel article-sidebar-guides"><h2>{c.related}</h2>
         <ul>{related.map(entry => <li key={entry.slug}><Link href={localizedArticlePath(entry.slug, locale)}>{entry.titulo}</Link></li>)}</ul>
       </section>
-      {locale === 'pt-BR' && <AdBanner placement="articleSidebar" />}
     </aside></div>
     <RelatedArticles article={article} locale={locale} />
   </div>;

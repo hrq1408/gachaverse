@@ -1,5 +1,6 @@
+import { adsterraCopy, adsterraPrivacy } from '@/features/advertising/adsterra';
 import Link from 'next/link';
-import { advertisingPolicy, adsenseClient, autoAdsEnabled, autoAdsSource } from '@/features/advertising/config';
+import { configuredAutoAdsSource } from '@/features/advertising/config';
 import type { TranslationLocale } from './locales';
 import { toolPath, type ToolPage } from './tools';
 
@@ -86,7 +87,7 @@ export function InstitutionalContent({ page, locale }: { page: Institution; loca
   const en = locale === 'en';
   const contact = <Link href={toolPath('contact', locale)}>{c.contactLink}</Link>;
   const policy = <Link href={toolPath('advertising', locale)}>{c.policy}</Link>;
-  const configured = autoAdsSource(advertisingPolicy, autoAdsEnabled, adsenseClient);
+  const configured = configuredAutoAdsSource;
   const google = <a href={'https://policies.google.com/technologies/partner-sites?hl=' + locale}>{h.google}</a>;
   if (page === 'privacy') {
     const [visit, analytics, , external] = c.privacy;
@@ -97,6 +98,7 @@ export function InstitutionalContent({ page, locale }: { page: Institution; loca
       <h2>{h.calculator}</h2><p>{en ? 'Calculator inputs stay in local storage. With measurement permission, the portal records tool opens, calculations, banner changes, and resets. These events omit pity and resource balances.' : 'La calculadora guarda los valores en el almacenamiento local. Con permiso de medición, el portal registra la apertura, el cálculo, el cambio de banner y el reinicio. Los eventos omiten el pity y el saldo.'}</p>
       <h2>{h.tracker}</h2><p>{en ? 'The tracker stores history in IndexedDB on its own origin and works with local files, without audience measurement or advertising. To migrate an older history, export a copy on the portal and confirm the import on the tracker.' : 'El tracker guarda el historial en IndexedDB en su propio origen y funciona con archivos locales, sin medición ni publicidad. Para migrar un historial anterior, exporta una copia en el portal y confirma la importación en el tracker.'}</p>
       <h2>{c.adTitle}</h2><p>{configured ? c.adOn : c.adOff}</p>
+      <p>{adsterraCopy[locale].notice} {en ? "This permission is separate from audience measurement and Google advertising." : "Este permiso es independiente de la medición de audiencia y de la publicidad de Google."} <a href={adsterraPrivacy}>Adsterra</a>.</p>
       <h2>{external[0]}</h2><p>{external[1]} {policy}.</p>
       <p>{contact}</p>
     </>;
