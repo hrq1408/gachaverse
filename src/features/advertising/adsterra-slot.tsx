@@ -22,7 +22,7 @@ export function AdsterraSlot({ placement, locale }: { placement: 'home' | 'artic
     {format && <AdPlaceholder label={label}>
       <iframe key={format} title={label} sandbox={adsterraFrameSandbox} referrerPolicy="no-referrer"
         loading="lazy" width={adsterraUnits[format].width} height={adsterraUnits[format].height}
-        style={{ display: 'block', marginInline: 'auto', border: 0, maxWidth: '100%' }} srcDoc={adsterraDocument(format)} />
+        style={{ display: 'block', marginInline: 'auto', border: 0, maxWidth: '100%' }} src={'data:text/html;charset=utf-8,' + encodeURIComponent(adsterraDocument(format))} />
     </AdPlaceholder>}
   </div>;
 }

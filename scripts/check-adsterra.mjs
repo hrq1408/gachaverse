@@ -8,20 +8,20 @@ const tracker = 'https://gachaverse-tracker.pages.dev';
 const disabled = process.argv.includes('--disabled');
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.txt': 'text/plain', '.json': 'application/json' };
 const mock = [
-  'let parentBlocked=false, storageBlocked=false;',
+  '(async () => { let parentBlocked=false, storageBlocked=false;',
   'try { void parent.document.title; } catch { parentBlocked=true; }',
-  'try { void indexedDB; } catch { storageBlocked=true; }',
+  'try { await indexedDB.databases(); } catch { storageBlocked=true; }',
   'const result=document.createElement("output");',
   'result.textContent=JSON.stringify({parentBlocked,storageBlocked,popup:window.open("about:blank")===null,width:atOptions.width});',
   'document.body.append(result);',
   'try { top.location.href="https://example.invalid/redirect"; } catch {}',
-  'const blocked=document.createElement("script"); blocked.src="https://example.invalid/blocked.js"; document.body.append(blocked);',
+  'const blocked=document.createElement("script"); blocked.src="https://example.invalid/blocked.js"; document.body.append(blocked); })();',
 ].join('\n');
 const browser = await chromium.launch({
   ...(process.env.PLAYWRIGHT_BROWSERS_PATH ? {} : { channel: 'chrome' }),
   headless: true, args: ['--host-resolver-rules=MAP * ~NOTFOUND', '--no-proxy-server'],
 });
-const frames = 'iframe[sandbox="allow-scripts"][srcdoc]';
+const frames = 'iframe[sandbox="allow-scripts"][src^="data:text/html"]';
 
 async function scenario({ width = 1440, eligible = true, gpc = false, legacy = false } = {}) {
   const context = await browser.newContext({ viewport: { width, height: 900 } });
