@@ -1,12 +1,11 @@
-import { SectionPage } from '@/components/page-frames';
-import { buildCharacters, buildLabPath } from '@/features/build-lab/catalog';
-import { CharacterDirectory } from '@/features/build-lab/directory';
+import { MetaCenter } from '@/features/build-lab/meta-center';
+import { metaCopy } from '@/features/build-lab/copy';
+import { withLanguages } from '@/i18n/seo';
+import { toolAlternates, toolPath } from '@/i18n/tools';
 import { pageMetadata } from '@/lib/site';
 
-const summary = 'Pesquise personagens e acompanhe equipamentos, discos e materiais em planos individuais.';
-export const metadata = pageMetadata('Build Lab de jogos gacha', summary, buildLabPath);
+const title = metaCopy['pt-BR'].title;
+export const metadata = withLanguages(pageMetadata(title, metaCopy['pt-BR'].lead, toolPath('meta', 'pt-BR')), toolAlternates('meta'));
 export default function BuildLab() {
-  return <SectionPage eyebrow="Ferramentas" title="Build Lab" description={summary}>
-    <CharacterDirectory entries={buildCharacters} />
-  </SectionPage>;
+  return <MetaCenter />;
 }

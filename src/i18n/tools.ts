@@ -1,6 +1,7 @@
 import { homePath, languageAlternates, type TranslationLocale } from './locales';
 
 export const toolRoutes = {
+  meta: { 'pt-BR': '/ferramentas/build-lab/', en: 'meta-center', es: 'centro-meta' },
   news: { 'pt-BR': '/noticias/', en: 'news', es: 'noticias' },
   codes: { 'pt-BR': '/conteudo/codigos/', en: 'codes', es: 'codigos' },
   calendar: { 'pt-BR': '/conteudo/calendario/', en: 'banner-calendar', es: 'calendario' },
@@ -39,6 +40,7 @@ export function legacyToolAlternates(path: string) {
 
 export const toolTitles = {
   en: {
+    meta: ['GachaVerse Meta Center', 'Track confirmed builds and plan your teams.'],
     news: ['News', 'Publisher-confirmed updates, events, and changes in gacha games.'],
     codes: ['Redemption codes', 'Browse redemption codes by game, check their sources, and open official redemption channels.'],
     calendar: ['Banner calendar', 'See confirmed banner dates for all four games and check the original publisher announcements.'],
@@ -51,6 +53,7 @@ export const toolTitles = {
     advertise: ['Advertise on GachaVerse', 'Contact GachaVerse about an editorially independent commercial partnership.'],
   },
   es: {
+    meta: ['Meta Center de GachaVerse', 'Consulta builds y planifica tus equipos con fuentes verificadas.'],
     news: ['Noticias', 'Actualizaciones, eventos y cambios confirmados por las editoras de juegos gacha.'],
     codes: ['Códigos de canje', 'Consulta códigos por juego, comprueba sus fuentes y abre los canales oficiales de canje.'],
     calendar: ['Calendario de banners', 'Consulta los plazos confirmados de los cuatro juegos y sus anuncios oficiales.'],

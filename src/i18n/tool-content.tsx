@@ -1,3 +1,4 @@
+import { MetaCenter } from '@/features/build-lab/meta-center';
 import { SectionContent } from '@/components/catalog';
 import { InstitutionalPage, SectionPage } from '@/components/page-frames';
 import { PityPage } from '@/components/pity-page';
@@ -10,6 +11,7 @@ import type { TranslationLocale } from './locales';
 import { gameHubPath, toolTitles, type ToolPage } from './tools';
 
 export function ToolContent({ page, locale, game }: { page: ToolPage; locale: TranslationLocale; game?: Game }) {
+  if (page === 'meta') return <MetaCenter locale={locale} />;
   if (page === 'news') return <NewsPage locale={locale} />;
   const [title, description] = toolTitles[locale][page];
   if (page === 'pity') return <PityPage locale={locale} />;

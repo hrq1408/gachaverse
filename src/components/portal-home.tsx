@@ -98,6 +98,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
     { title: c.codes, href: codesHref, icon: Gift },
     { title: c.calendar, href: toolPath('calendar', locale), icon: CalendarDays },
     { title: c.pity, href: toolPath('pity', locale), icon: Calculator },
+    { title: 'Meta Center', href: toolPath('meta', locale), icon: Calculator },
     { title: 'Warp Tracker', href: trackerGuidePath(locale), icon: ChartNoAxesColumnIncreasing },
     { title: c.guides, href: guidesHref, icon: BookOpen },
   ];

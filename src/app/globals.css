@@ -249,7 +249,7 @@ button:not(:disabled) { cursor: pointer; }
 .portal-hero .actions { margin-top: 1.2rem; }
 .portal-hero-art { width: 100%; height: clamp(240px, 29vw, 368px); object-fit: cover; object-position: 70% 48%; border-radius: 1rem; }
 .home-content { padding-top: 1.35rem; }
-.home-shortcuts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .85rem; }
+.home-shortcuts { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .85rem; }
 .shortcut { display: flex; align-items: center; gap: .55rem; min-height: 68px; padding: .55rem .7rem; border: 1px solid var(--border); border-radius: .85rem; background: var(--surface); color: var(--heading); box-shadow: var(--shadow); }
 .shortcut:hover { background: var(--subtle); }
 .shortcut-icon { display: grid; flex: 0 0 38px; height: 38px; place-items: center; background: var(--subtle); color: var(--link); border-radius: .6rem; }
@@ -324,3 +324,48 @@ button:not(:disabled) { cursor: pointer; }
 .banner-record .eyebrow { margin-bottom: .4rem; font-size: .75rem; }
 .banner-record h3 { font-size: 1.1rem; font-weight: 750; overflow-wrap: anywhere; }
 .banner-record a { text-decoration: underline; }
+.meta-center {
+  display: grid;
+  gap: clamp(1.2rem, 3vw, 2.5rem);
+  min-width: 0;
+}
+.meta-center > section {
+  margin-top: 0;
+}
+.meta-center #meta-radar {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+.meta-center #meta-radar::before {
+  content: '';
+  width: .65rem;
+  height: .65rem;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: var(--link);
+}
+.meta-center input:not([type=radio], [type=checkbox]),
+.meta-center select,
+.build-workspace input[type=number],
+.build-workspace select {
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: var(--surface);
+  color: var(--heading);
+  min-height: 2.65rem;
+  padding: .35rem .65rem;
+}
+.meta-center .card-grid > *,
+.build-workspace .card-grid > * {
+  min-width: 0;
+}
+.build-workspace fieldset {
+  margin-block: 1rem;
+}
+.build-workspace progress {
+  max-width: 100%;
+  accent-color: var(--link);
+}

@@ -11,7 +11,10 @@
     "engine": "Dragonfire Mirage",
     "guide": "zzz-alvorada-guia",
     "banner": "zzz-34-agentes",
-    "sources": ["https://zenless.hoyoverse.com/m/en-us/news/167503","https://zenless.hoyoverse.com/en-us/news/167458"],
+    "sources": [
+      "https://zenless.hoyoverse.com/m/en-us/news/167503",
+      "https://zenless.hoyoverse.com/en-us/news/167458"
+    ],
     "availability": "Canal limitado anunciado para depois da atualização 3.4.",
     "teamNote": "Compare quem assume o campo e em quais ações a especialidade Armorer participa da rotação. Confira as condições na audição antes de investir."
   },
@@ -27,8 +30,12 @@
     "engine": "Iridescent Starsong",
     "guide": "zzz-robin-guia",
     "banner": "zzz-34-agentes",
-    "sources": ["https://zenless.hoyoverse.com/m/en-us/news/167503","https://zenless.hoyoverse.com/m/en-us/news/167509"],
-    "availability": "Cópia de Classe S anunciada como recompensa de login após a atualização, durante 3.4 e 3.5. Também há um canal limitado separado.",
+    "sources": [
+      "https://zenless.hoyoverse.com/m/en-us/news/167503",
+      "https://zenless.hoyoverse.com/m/en-us/news/167509",
+      "https://zenless.hoyoverse.com/en-us/news/167532"
+    ],
+    "availability": "A Visita Especial foi anunciada para depois da atualização 3.4 até 24/02/2027 às 05:59 (UTC+8). Exige nível 5 na Interlaço e eventos desbloqueados.",
     "teamNote": "Teste quando vale trocar para a agente de Defesa e quanto tempo a troca tira do aliado que conduz a rotação. A equipe depende do kit e dos aliados disponíveis."
   }
 ]
