@@ -74,7 +74,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       <ArticleContents article={article} locale={locale} />
       <GuideDetails article={article} locale={locale} />
       <div className="markdown-body" dangerouslySetInnerHTML={{ __html: article.html }} />
-      {!preview && <AdBanner placement="articleBody" locale={locale} />}
+      {!preview && <AdBanner placement="articleBody" articlePath={path} locale={locale} />}
       <ArticleReferences article={article} locale={locale} />
     </article><aside className="article-sidebar" aria-label={c.explore}>
       {game && <section className="panel"><h2>{game.name}</h2><p><Link href={gameHubPath(game.slug, locale)}>{c.gameGuides}</Link></p></section>}

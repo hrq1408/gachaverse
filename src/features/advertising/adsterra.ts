@@ -9,8 +9,8 @@ export const adsterraUnits = {
   desktop: { id: 32600542, key: '95da5e5d21664e5436a834c9aa7b4787', width: 728, height: 90 },
 } as const;
 
-export const adsterraPrivacy = 'https://adsterra.com/privacy-policy-managed/';
-export const adsterraPreferenceKey = 'gachaverse:adsterra:advertising:v1';
+export const adsterraPrivacy = 'https://adsterra.com/privacy-policy/';
+export const adsterraPreferenceKey = 'gachaverse:adsterra:advertising:v2';
 export const adsterraPreferenceEvent = 'gachaverse:adsterra:preference';
 export const adsterraFrameSandbox = 'allow-scripts';
 export type AdsterraFormat = keyof typeof adsterraUnits;
@@ -41,14 +41,14 @@ export function adsterraFormat(placement: 'home' | 'articleBody', width: number)
 export const adsterraCopy = {
   'pt-BR': {
     label: 'Publicidade', allow: 'Permitir publicidade do Adsterra',
-    notice: 'Se habilitado no Brasil, o Adsterra pode receber seu endereço IP, dados do navegador e informações sobre interações com anúncios. O fornecedor pode usar cookies ou identificadores. Você pode retirar a autorização nas preferências de cookies do rodapé.',
+    notice: 'Se você autorizar a publicidade no Brasil, seu navegador se conectará diretamente ao Adsterra, que pode receber seu endereço IP, dados do navegador e informações sobre interações com anúncios. O fornecedor pode usar cookies ou identificadores para exibir e medir anúncios. A política do Adsterra identifica empresas no Chipre e nos Emirados Árabes Unidos e descreve possível tratamento em outros países. Você pode retirar a autorização nas preferências de cookies do rodapé.',
   },
   en: {
     label: 'Advertisement', allow: 'Allow Adsterra advertising',
-    notice: 'If enabled in Brazil, Adsterra may receive your IP address, browser data and information about interactions with ads. The provider may use cookies or identifiers. You can withdraw permission in the footer cookie preferences.',
+    notice: 'If you allow advertising in Brazil, your browser connects directly to Adsterra, which may receive your IP address, browser data and information about interactions with ads. The provider may use cookies or identifiers to display and measure ads. Adsterra’s policy identifies companies in Cyprus and the United Arab Emirates and describes potential processing in other countries. You can withdraw permission in the footer cookie preferences.',
   },
   es: {
     label: 'Publicidad', allow: 'Permitir publicidad de Adsterra',
-    notice: 'Si se activa en Brasil, Adsterra puede recibir tu dirección IP, datos del navegador e información sobre interacciones con anuncios. El proveedor puede usar cookies o identificadores. Puedes retirar el permiso en las preferencias de cookies del pie de página.',
+    notice: 'Si autorizas la publicidad en Brasil, tu navegador se conecta directamente a Adsterra, que puede recibir tu dirección IP, datos del navegador e información sobre interacciones con anuncios. El proveedor puede usar cookies o identificadores para mostrar y medir anuncios. La política de Adsterra identifica empresas en Chipre y en los Emiratos Árabes Unidos y describe el posible tratamiento en otros países. Puedes retirar el permiso en las preferencias de cookies del pie de página.',
   },
 } satisfies Record<Locale, { label: string; allow: string; notice: string }>;

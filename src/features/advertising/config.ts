@@ -43,10 +43,18 @@ export function selectAdProvider(provider: string | undefined, disabled: boolean
   return 'none';
 }
 
+export function parseAdsterraPilotPaths(value: string | undefined): ReadonlySet<string> {
+  const paths = (value ?? '').split(',').map(path => path.trim()).filter(Boolean);
+  const article = /^\/(?:artigos|en\/guides|es\/guias)\/[a-z0-9]+(?:-[a-z0-9]+)*\/$/;
+  return paths.every(path => article.test(path)) ? new Set(paths) : new Set();
+}
+
+export const adsterraPilotPaths = parseAdsterraPilotPaths(process.env.NEXT_PUBLIC_ADSTERRA_ARTICLE_PATHS);
+
 export const adProvider = selectAdProvider(
   process.env.NEXT_PUBLIC_AD_PROVIDER,
   process.env.NEXT_PUBLIC_ADS_EMERGENCY_OFF !== 'false' || !advertisingPolicy.enabled || !advertisingPolicy.privateOriginIsolated,
-  process.env.NEXT_PUBLIC_ADSTERRA_VERIFIED === 'true',
+  process.env.NEXT_PUBLIC_ADSTERRA_VERIFIED === 'true' && adsterraPilotPaths.size > 0,
   process.env.NEXT_PUBLIC_ADSENSE_APPROVED === 'true',
 );
 

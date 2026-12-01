@@ -54,6 +54,13 @@ try {
   const context = await browser.newContext({serviceWorkers:'block'});
   const page = await context.newPage();
   const errors = [];
+  if (mode === 'portal') await context.route(
+    /^https:\/\/(?:[^/]+\.)?(?:bauval\.org|googlesyndication\.com)\//i,
+    route => {
+      errors.push('Requisição publicitária antes do consentimento: ' + new URL(route.request().url()).hostname);
+      return route.abort();
+    },
+  );
   page.on('pageerror', err=>errors.push(err.message));
   if(mode==='tracker'){
     await deployed(async()=>{

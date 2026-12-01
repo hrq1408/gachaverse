@@ -5,6 +5,7 @@ import { chromium } from 'playwright-core';
 
 const portal = 'https://gachaverse.pages.dev';
 const tracker = 'https://gachaverse-tracker.pages.dev';
+const article = '/artigos/honkai-star-rail-reliquias/';
 const disabled = process.argv.includes('--disabled');
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.txt': 'text/plain', '.json': 'application/json' };
 const mock = [
@@ -61,7 +62,7 @@ async function scenario({ width = 1440, eligible = true, gpc = false, legacy = f
   });
   if (disabled) await context.addInitScript(() => {
     if (location.hostname === 'gachaverse.pages.dev') {
-      localStorage.setItem('gachaverse:adsterra:advertising:v1', 'accepted');
+      localStorage.setItem('gachaverse:adsterra:advertising:v2', 'accepted');
       localStorage.setItem('gachaverse:advertising:v2', 'accepted');
     }
   });
@@ -116,7 +117,7 @@ async function noAds(page, requests) {
 try {
   for (const width of disabled ? [390] : [390, 1440]) {
     const { page, context, requests, popups } = await scenario({ width });
-    await page.goto(portal + '/');
+    await page.goto(portal + article);
     const decline = page.getByRole('button', { name: 'Recusar', exact: true });
     await decline.waitFor();
     await noAds(page, requests);
@@ -124,10 +125,10 @@ try {
     await noAds(page, requests);
     if (!disabled) {
       await accept(page);
-      await inspect(page, width === 390 ? 320 : 728);
-      assert.equal(requests.length, 1);
+      await inspect(page, 300);
+      assert.deepEqual(requests, ['/22/1d7b69f6c690ee8183cc22fe261aa77e']);
       assert.equal(popups(), 0);
-      assert.equal(page.url(), portal + '/');
+      assert.equal(page.url(), portal + article);
       await (await preferences(page)).uncheck();
       await page.getByRole('button', { name: 'Salvar preferências' }).click();
       await page.locator(frames).waitFor({ state: 'detached' });
@@ -135,8 +136,12 @@ try {
       requests.length = 0;
       await noAds(page, requests);
       await accept(page);
-      await page.goto(portal + '/artigos/genshin-miliastra-moments-to-treasure/');
       await inspect(page, 300);
+      requests.length = 0;
+      for (const path of ['/', '/artigos/genshin-miliastra-moments-to-treasure/', '/en/guides/honkai-star-rail-relics/', '/es/guias/honkai-star-rail-reliquias/']) {
+        await page.goto(portal + path);
+        await noAds(page, requests);
+      }
       await page.goto(portal + '/ferramentas/warp-tracker/painel/');
       assert.equal(await page.locator(frames).count(), 0);
     }
@@ -149,7 +154,7 @@ try {
   }
   if (!disabled) for (const options of [{ eligible: false }, { gpc: true }, { legacy: true }]) {
     const { page, requests, context } = await scenario(options);
-    await page.goto(portal + '/');
+    await page.goto(portal + article);
     await page.getByRole('button', { name: 'Recusar', exact: true }).click();
     await accept(page);
     await noAds(page, requests);

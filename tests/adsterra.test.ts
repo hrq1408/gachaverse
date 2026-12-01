@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { adsterraDocument, adsterraFormat, adsterraFrameSandbox, adsterraUnits } from '../src/features/advertising/adsterra';
-import { selectAdProvider } from '../src/features/advertising/config';
+import { parseAdsterraPilotPaths, selectAdProvider } from '../src/features/advertising/config';
 
 test('o provedor exige seleção explícita, verificação e liberação da chave de emergência', () => {
   assert.equal(selectAdProvider(undefined, false, true, true), 'none');
@@ -33,4 +33,14 @@ test('cada documento usa apenas sua unidade, com CSP e sandbox restritivos', () 
   }
   assert.match(adsterraDocument('native'), /<script async fetchpriority="high" data-cfasync="false"/);
   assert.match(adsterraDocument('native'), /container-37acfbfb28fb20123bea60d2184ddef8/);
+});
+
+test('piloto aceita apenas caminhos de artigos autorizados e falha fechado com entrada inválida', () => {
+  assert.deepEqual([...parseAdsterraPilotPaths('/artigos/guia/, /en/guides/guide/, /es/guias/guia/, /artigos/guia/')], [
+    '/artigos/guia/', '/en/guides/guide/', '/es/guias/guia/',
+  ]);
+  for (const path of ['/', '/ferramentas/warp-tracker/painel/', '/artigos/guia/?utm_source=x', 'https://gachaverse.pages.dev/artigos/guia/']) {
+    assert.equal(parseAdsterraPilotPaths('/artigos/guia/,' + path).size, 0);
+  }
+  assert.equal(parseAdsterraPilotPaths(undefined).size, 0);
 });
