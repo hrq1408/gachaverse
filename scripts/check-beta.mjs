@@ -20,6 +20,35 @@ async function deployed(check) {
     catch(error) { if(i===14) throw error; await delay(4000); }
   }
 }
+async function verifyPortalRelease() {
+  const probes = [
+    ['/','index.html'],
+    ['/__next._full.txt','__next._full.txt'],
+    ['/jogos/zenless-zone-zero/','jogos/zenless-zone-zero/index.html'],
+    ['/jogos/zenless-zone-zero/__next._full.txt','jogos/zenless-zone-zero/__next._full.txt'],
+  ];
+  const expected = await Promise.all(probes.map(async ([url, file]) => [url, await readFile('out/' + file)]));
+  await deployed(async () => {
+    // Normal, unversioned requests exercise the alias and its current caches.
+    for (const [url, local] of expected) {
+      const response = await request(portal + url);
+      assert(Buffer.from(await response.arrayBuffer()).equals(local), url + ' diverge do build publicado');
+    }
+    const assets = (await readdir('out/_next/static/chunks')).filter(name => /\.(js|css)$/.test(name));
+    assert(assets.length > 0, 'A exportação do portal precisa conter chunks.');
+    for (let offset = 0; offset < assets.length; offset += 12) {
+      const batch = await Promise.allSettled(assets.slice(offset, offset + 12).map(async name => {
+        const url = portal + '/_next/static/chunks/' + name;
+        const [response, local] = await Promise.all([request(url), readFile('out/_next/static/chunks/' + name)]);
+        assert(Buffer.from(await response.arrayBuffer()).equals(local), name + ' diverge do build publicado');
+      }));
+      for (const result of batch) if (result.status === 'rejected') throw result.reason;
+    }
+  });
+  console.log('Alias público conferido com o build: 4 respostas HTML/RSC e chunks JS/CSS.');
+}
+
+if (mode === 'portal') await verifyPortalRelease();
 const browser = await chromium.launch({channel:process.env.BETA_BROWSER_CHANNEL || 'chrome', headless:true});
 try {
   const context = await browser.newContext({serviceWorkers:'block'});
@@ -97,15 +126,12 @@ try {
     page.on('console', message => {
       if (message.type() !== 'error') return;
       const { url } = message.location();
-      // Chromium probes for a default favicon even when the portal has no icon declared.
-      if (url === portal + '/favicon.ico' && message.text().includes('status of 404')) return;
       assetErrors.push(url + ' ' + message.text());
     });
     page.on('response', response => {
       const url = new URL(response.url());
       const asset = ['script', 'stylesheet', 'image', 'font'].includes(response.request().resourceType());
       if (url.origin !== portal || (!asset && !url.pathname.startsWith('/_next/'))) return;
-      if (url.pathname === '/favicon.ico' && response.status() === 404) return;
       if (response.status() >= 400 || url.pathname.includes('/_next//_next/')) {
         assetErrors.push(response.status() + ' ' + url.pathname + ' (página: ' + page.url() + ')');
       }
@@ -118,6 +144,8 @@ try {
     for (const url of routes) {
       const response = await page.goto(url);
       assert.equal(response.status(), 200, url);
+      const local = await readFile('out' + new URL(url).pathname + 'index.html');
+      assert((await response.body()).equals(local), url + ' diverge do HTML do build');
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
       }

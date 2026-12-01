@@ -86,11 +86,28 @@ jobs:
           NEXT_PUBLIC_ADSENSE_AUTO_ADS: 'true'
           NEXT_PUBLIC_GA_MEASUREMENT_ID: G-LRJH89WQR7
         run: pnpm build
+      - name: Restaurar chunks do deploy anterior
+        uses: actions/cache/restore@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5
+        with:
+          path: ${{ runner.temp }}/portal-published-chunks
+          key: portal-published-chunks-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: portal-published-chunks-v1-
+      - name: Manter chunks durante a troca de versão
+        run: |
+          if [[ -d "$RUNNER_TEMP/portal-published-chunks" ]]; then
+            mv "$RUNNER_TEMP/portal-published-chunks" "$RUNNER_TEMP/portal-previous-chunks"
+          fi
+          node scripts/retain-portal-chunks.mjs "$RUNNER_TEMP/portal-previous-chunks" "$RUNNER_TEMP/portal-published-chunks"
       - name: Publicar portal
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: bash scripts/deploy-pages.sh gachaverse
+      - name: Guardar chunks do build publicado
+        uses: actions/cache/save@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5
+        with:
+          path: ${{ runner.temp }}/portal-published-chunks
+          key: portal-published-chunks-v1-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Validar artigos, ferramentas e navegação em produção
         run: node scripts/check-beta.mjs portal
       - name: Gerar manifesto das páginas validadas
