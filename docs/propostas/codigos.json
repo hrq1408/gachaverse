@@ -9,7 +9,20 @@
   ],
   "calendar": {
     "candidates": [],
-    "expired": [],
+    "expired": [
+      {
+        "id": "zzz-33-agentes",
+        "game": "zenless-zone-zero",
+        "end": "2026-12-01",
+        "endTime": "14:59"
+      },
+      {
+        "id": "zzz-33-equipamentos",
+        "game": "zenless-zone-zero",
+        "end": "2026-12-01",
+        "endTime": "14:59"
+      }
+    ],
     "uncovered": []
   }
 }
