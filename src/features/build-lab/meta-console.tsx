@@ -13,7 +13,7 @@ import { metaCopy } from './copy';
 import { consoleCopy } from './console-copy';
 import { TeamBuilder } from './team';
 import { displayedName } from './team-model';
-import { PortraitImage } from './portrait-image';
+import { CharacterPortrait } from './character-portrait';
 import { PlannerPanel } from './planner-panel';
 import s from './meta-console.module.css';
 
@@ -72,8 +72,7 @@ export function MetaConsole({ locale, guides }: { locale: Locale; guides: Record
           <div className={s.radar}>
             {(profiles.length ? roster.filter(row => profiles.some(profile => profile.id === row.id)) : roster.slice(0,2)).map(row =>
               <article key={row.id} className={s.profile}>
-                <div className={s.art}><PortraitImage src={row.portrait} size={320}
-                  fallback={<span aria-hidden="true">{displayedName(row,locale).slice(0,2)}</span>} /></div>
+                <CharacterPortrait row={row} locale={locale} className={s.art} />
                 <div><small>{[row.element?.[locale], row.role?.[locale]].filter(Boolean).join(' · ')}</small>
                 <h3>{displayedName(row, locale)}</h3>
                 <p>{profiles.some(profile => profile.id === row.id) ? c.review : ui.data}</p>

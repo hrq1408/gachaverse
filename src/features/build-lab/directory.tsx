@@ -6,8 +6,7 @@ import { useState } from 'react';
 import type { Locale } from '@/i18n/locales';
 import { characterPath, type BuildCharacter } from './catalog';
 import { metaRoster } from './meta';
-import { findPortrait } from './portraits';
-import { PortraitImage } from './portrait-image';
+import { CharacterPortrait } from './character-portrait';
 import { sheetCopy, sheetName } from './planner-copy';
 import styles from './planner.module.css';
 
@@ -20,7 +19,7 @@ export function CharacterDirectory({ entries, locale = 'pt-BR' }: { entries: Bui
   const [filters, setFilters] = useState<Record<string,string>>({});
   const rows = entries.map(row=>{
     const member=metaRoster.find(entry=>entry.game===row.game && entry.id===row.id);
-    return {row, name:sheetName(row.id,row.name,locale), rarity:row.rarity, element:row.attribute, role:member?.role?.[locale] ?? row.specialty};
+    return {row, member, name:sheetName(row.id,row.name,locale), rarity:row.rarity, element:row.attribute, role:member?.role?.[locale] ?? row.specialty};
   });
   const filtered=rows.filter(item=>normalized([item.row.id,item.row.name,item.name,item.role].join(' ')).includes(normalized(query)) &&
     facets.every(key=>!filters[key] || item[key] === filters[key]));
@@ -34,8 +33,8 @@ export function CharacterDirectory({ entries, locale = 'pt-BR' }: { entries: Bui
     </div></div>
     <p role="status">{c.results} · {filtered.length}</p>
     {filtered.length === 0 && <p>{c.noMatches}</p>}
-    <div className={styles.cards}>{filtered.map(({row,name,role,element,rarity})=><Link className={styles.directoryCard} key={row.id} href={characterPath(row)}>
-      <PortraitImage src={findPortrait(row.game,row.id)?.path ?? null} size={128} />
+    <div className={styles.cards}>{filtered.map(({row,member,name,role,element,rarity})=><Link className={styles.directoryCard} key={row.id} href={characterPath(row)}>
+      {member && <CharacterPortrait row={member} locale={locale} className={styles.directoryPortrait} compact />}
       <div><small>{c.rarity} {rarity}</small><h2>{name}</h2><p>{element} · {role}</p><span>{c.full}</span></div></Link>)}</div>
   </section>;
 }

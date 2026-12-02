@@ -40,6 +40,7 @@
 .profile>div+div,.update { padding:clamp(.8rem,2vw,1.5rem) }
 .art { display:grid; place-items:center; background:var(--subtle); position:relative; min-height:10.5rem }
 .art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 30% }
+.art > [data-affinity] { position:absolute; inset:0; }
 .profile small,.update small { color:var(--muted); font-weight:700 }
 .profile h3,.update h3 { margin:.3rem 0; font-size:clamp(1.3rem,2.5vw,1.8rem) }
 .profile a,.links a,.update a { color:var(--link); font-weight:700; text-underline-offset:.2em }

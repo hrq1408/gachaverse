@@ -68,13 +68,13 @@ export function suggestReplacements(game: MetaGame, slots: string[], upgrades: C
 }
 
 const candidates = {
-  'honkai-star-rail': reviewed,
+  'honkai-star-rail': new Set([...reviewed, 'hsr-1301']),
   'genshin-impact': new Set(['zibai','linnea','valeriy','mitya']),
   'zenless-zone-zero': new Set(['anby','sunbringer','nicole-demara','qingyi','zhu-yuan']),
   'wuthering-waves': new Set(['suisui','yangyang-xuanling','hsin','suoming','mortefi','jiyan']),
 } satisfies Record<MetaGame, Set<string>>;
 
-export function generateTeams(game: MetaGame, available: ReadonlySet<string>, required: string[], excluded: ReadonlySet<string>) {
+export function generateTeams(game: MetaGame, available: ReadonlySet<string>, required: string[], excluded: ReadonlySet<string>, upgrades: Context['upgrades'] = {}) {
   const pool = [...available].filter(id => roster[game].has(id) && !excluded.has(id));
   const supported = [...pool].sort((a, b) =>
     Number(candidates[game].has(b)) - Number(candidates[game].has(a)) || a.localeCompare(b));
@@ -84,7 +84,7 @@ export function generateTeams(game: MetaGame, available: ReadonlySet<string>, re
   function explore(slots: string[], from: number) {
     if (++iterations > 450) return;
     if (slots.length === teamSize[game]) {
-      const evaluation = evaluateTeam(game, slots);
+      const evaluation = evaluateTeam(game, slots, upgrades);
       if (evaluation.score !== null) results.push({ slots, score: evaluation.score,
         coverage: Object.keys(evaluation.scores ?? {}).length, findings: evaluation.findings });
       return;

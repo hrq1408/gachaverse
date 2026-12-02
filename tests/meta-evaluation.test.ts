@@ -64,6 +64,19 @@ test('coleção versionada valida dados, jogo, nível e personagens disponíveis
   assert.throws(() => parseCollection(serializeCollection('zenless-zone-zero', { kafka: { level: 1, upgrades: 0 } }), 'zenless-zone-zero'));
 });
 
+test('Acheron aceita outros aliados de Inexistência e o gerador considera o E2 salvo na coleção', () => {
+  const welt = metaRoster.find(row => row.game === hsr && row.name === 'Welt')!.id;
+  const party = ['acheron', welt, 'asta', 'hsr-1301'];
+  const e0 = evaluateTeam(hsr, party);
+  assert(e0.findings.some(row => row.id === 'acheron-missing-nihility'));
+  const [e2] = generateTeams(hsr, new Set(party), ['acheron'], new Set(), { acheron:2 });
+  assert(e2.findings.some(row => row.id === 'acheron-e2'));
+  assert(e2.findings.some(row => row.id === 'gallagher-mark-healing'));
+  assert(e2.findings.some(row => row.id === 'gallagher-healing-build' && row.strength === 'conditional'));
+  assert(!e2.findings.some(row => row.id === 'acheron-missing-nihility'));
+  assert(evaluateTeam(hsr, ['acheron',welt,'pela','hsr-1301']).findings.some(row => row.id === 'acheron-trace'));
+});
+
 test('formações de início recebem explicações específicas e o gerador respeita a coleção', () => {
   const fixtures = [
     ['honkai-star-rail', ['hsr-1001','hsr-1002','hsr-8001','asta'], 'march-starter'],

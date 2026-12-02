@@ -1,0 +1,73 @@
+.plate {
+  --affinity:#bdc5e5;
+  --base:#15162d;
+  --ink:#626a9b;
+  position:relative;
+  isolation:isolate;
+  box-sizing:border-box;
+  width:100%;
+  height:100%;
+  min-height:0;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  color:#fff;
+  background:radial-gradient(ellipse at 50% 38%, color-mix(in srgb,var(--affinity) 26%,var(--base)),var(--base) 72%);
+}
+.plate::before, .plate::after { content:""; position:absolute; pointer-events:none; z-index:-1; }
+.plate::before { inset:0; opacity:.42; background:var(--pattern); }
+.plate::after { inset:9%; border:1px solid color-mix(in srgb,var(--affinity) 55%,transparent); }
+.plate[data-game="honkai-star-rail"] {
+  --base:#13132d; --ink:#8073bd;
+  --pattern:repeating-radial-gradient(ellipse at 50% 108%,transparent 0 14%,var(--ink) 14.5% 15%,transparent 15.5% 23%);
+}
+.plate[data-game="honkai-star-rail"]::after { border-radius:50% 50% 18% 18%; }
+.plate[data-game="genshin-impact"] {
+  --base:#102825; --ink:#69a294;
+  --pattern:repeating-linear-gradient(45deg,transparent 0 18px,var(--ink) 19px,transparent 20px 36px);
+}
+.plate[data-game="genshin-impact"]::after { border-radius:38% 12%; }
+.plate[data-game="zenless-zone-zero"] {
+  --base:#262219; --ink:#948041;
+  --pattern:repeating-linear-gradient(115deg,transparent 0 14px,var(--ink) 15px 18px,transparent 19px 28px);
+}
+.plate[data-game="zenless-zone-zero"]::after { transform:skewX(-8deg); }
+.plate[data-game="wuthering-waves"] {
+  --base:#10242d; --ink:#659cae;
+  --pattern:repeating-radial-gradient(ellipse at 0% 100%,transparent 0 11px,var(--ink) 12px,transparent 13px 22px);
+}
+.plate[data-game="wuthering-waves"]::after { border-radius:12% 50% 12% 50%; }
+.plate[data-affinity="ember"] { --affinity:#ff9a80; }
+.plate[data-affinity="frost"] { --affinity:#a6eaff; }
+.plate[data-affinity="volt"] { --affinity:#e4a8ff; }
+.plate[data-affinity="wind"] { --affinity:#99f5ca; }
+.plate[data-affinity="gold"] { --affinity:#ffe6a2; }
+.plate[data-affinity="water"] { --affinity:#9cbfff; }
+.plate[data-affinity="void"] { --affinity:#e2aaff; }
+.plate[data-affinity="steel"] { --affinity:#d9e4f0; }
+.plate[data-rarity="5"]::after, .plate[data-rarity="S"]::after { border-color:#efc575; box-shadow:inset 0 0 1rem #efc57524; }
+.emblem { display:grid; place-items:center; position:relative; width:37%; aspect-ratio:1; min-width:1.6rem; }
+.emblem::before, .emblem::after {
+  content:""; position:absolute; inset:5%; border:1px solid var(--affinity);
+  transform:rotate(45deg); border-radius:14%; z-index:-1;
+}
+.emblem::after { inset:17%; background:var(--base); }
+.emblem span { font-size:clamp(1rem,2vw,1.8rem); font-weight:850; letter-spacing:.06em; }
+[data-mark="cross"] .emblem::before { border-width:3px 1px; }
+[data-mark="shield"] .emblem::before { transform:none; border-radius:25% 25% 48% 48%; }
+[data-mark="halo"] .emblem::before { transform:none; border-radius:50%; }
+[data-mark="burst"] .emblem::before { border-style:dashed; }
+.caption {
+  position:absolute; bottom:11%; left:19%; right:13%;
+  padding:.12rem .25rem; text-align:center; font-size:.65rem; line-height:1.15;
+  color:#f2f4ff; background:var(--base); border-radius:.22rem;
+}
+.affinity {
+  position:absolute; top:10%; left:10%; max-width:56%;
+  color:var(--affinity); background:var(--base); border:1px solid currentColor;
+  padding:.1rem .3rem; border-radius:.25rem; font-size:.64rem; font-weight:750;
+  line-height:1.15; overflow-wrap:anywhere;
+}
+.plate[data-compact="true"] .emblem span { font-size:.68rem; }
+.plate[data-compact="true"]::after { inset:5%; }
+.plate[data-compact="true"]::before { opacity:.25; }

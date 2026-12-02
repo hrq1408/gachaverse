@@ -18,7 +18,9 @@
 .profile h2 { color: white; }
 .profile small { color: #ffdb8c; }
 .profile p { color: #e5dfd5; margin: .65rem 0 0; }
-.portrait { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .85rem; background: #292a31; }
+.portrait, .directoryPortrait, .pickerPortrait { display:block; aspect-ratio:1; overflow:hidden; flex:none; }
+.portrait img, .directoryPortrait img, .pickerPortrait img { width:100%; height:100%; object-fit:cover; }
+.portrait { width:100%; border-radius:.85rem; background:#292a31; }
 .tags { display: flex; gap: .45rem; flex-wrap: wrap; margin: .65rem 0 0; list-style: none; padding: 0; }
 .tags li { color: #fff0cb; border: 1px solid #776b56; padding: .2rem .65rem; border-radius: 5rem; font-size: .87rem; }
 .buttons, .mode > div { display: flex; gap: .55rem; flex-wrap: wrap; }
@@ -36,7 +38,7 @@
 .mode legend,.field,.form label,.quantities label { font-weight: 650; }
 .mode legend { margin-block-end: .45rem; }
 .picker { padding: .3rem .85rem .3rem .3rem; }
-.picker img { width: 2.75rem; height: 2.75rem; object-fit: cover; border-radius: .45rem; }
+.pickerPortrait { width:2.75rem; border-radius:.45rem; }
 .panel,.history,.details,.info { min-width: 0; display: grid; gap: .85rem; padding: clamp(.9rem, 2.3vw, 1.55rem); background:var(--surface); border:1px solid var(--border); border-radius:1rem; }
 .panel p,.history p,.material p { margin:0; }
 .heading,.row,.equipment { display:flex; align-items:center; gap: .85rem; }
@@ -72,9 +74,9 @@
 .history summary svg { display:inline-block; margin-inline-end:.5rem; }
 .details p,.history p { padding:.5rem .25rem; }
 .workspace .directoryCard { display:flex; align-items:center; color:var(--heading); text-decoration:none; }
-.directoryCard img { width:clamp(4.5rem,10vw,7rem); height:auto; aspect-ratio:1; border-radius:.65rem; }
+.directoryPortrait { width:clamp(4.5rem,10vw,7rem); border-radius:.65rem; }
 .directoryCard h2 { font-size:1.25rem; }
-.directoryCard span { color:var(--link); text-decoration:underline; }
+.directoryCard > div > span { color:var(--link); text-decoration:underline; }
 .info { margin-block:1.15rem; }
 .info a {color:var(--link); text-decoration:underline;}
 .info ul { display:flex; flex-wrap:wrap; gap:.6rem 1rem; list-style:none; padding:0; }

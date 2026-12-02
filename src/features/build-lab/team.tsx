@@ -7,7 +7,7 @@ import { buildCharacters } from './catalog';
 import { metaCopy } from './copy';
 import { metaRoster, type MetaGame } from './meta';
 import { findPortrait } from './portraits';
-import { PortraitImage } from './portrait-image';
+import { CharacterPortrait } from './character-portrait';
 import { parseCollection, serializeCollection, type Collection } from './collection';
 import { CollectionPanel, TeamInsights } from './team-insights';
 import { saveMetaImage } from './share-image';
@@ -27,11 +27,6 @@ function read(key: string) {
 const favoriteKey = (row: RosterMember) => 'gachaverse:build-lab:v1:' + row.game + ':' + row.id;
 function isFavorite(row: RosterMember) {
   try { return JSON.parse(read(favoriteKey(row)) || '{}')?.favorite === true; } catch { return false; }
-}
-function Portrait({ row, placeholder, small = false }: { row: RosterMember; placeholder: string; small?: boolean }) {
-  return <span className={small ? styles.thumbnail : styles.portrait}>
-    <PortraitImage src={row.portrait} size={320} fallback={<span className={styles.placeholder}><b aria-hidden="true">{row.name.slice(0, 2)}</b>{!small && <small>{placeholder}</small>}</span>} />
-  </span>;
 }
 function labels(row: RosterMember, locale: Locale) {
   return [...new Set([row.element?.[locale], row.classification?.[locale], row.role?.[locale]].filter(Boolean))].join(' · ');
@@ -100,7 +95,7 @@ function TeamEditor({ locale, game, mode }: { locale: Locale; game: MetaGame; mo
       <ol className={styles.slots}>{selected.map((row, i) => <li key={i} data-active={target === i}>
         <div className={styles.slotLabel}>{t.position} {i + 1}{target === i && <strong>{t.selected}</strong>}</div>
         {row ? <>
-          <div className={styles.identity}><Portrait key={row.id} row={row} placeholder={t.placeholderArt} small /><div><b>{displayedName(row, locale)}</b><small>{labels(row, locale)}</small></div></div>
+          <div className={styles.identity}><CharacterPortrait key={row.id} row={row} locale={locale} className={styles.thumbnail} compact /><div><b>{displayedName(row, locale)}</b><small>{labels(row, locale)}</small></div></div>
           <div className={styles.actions}><button onClick={() => selectPosition(i)} aria-label={t.replace + ' ' + displayedName(row, locale)}>{t.replace}</button>
             <button onClick={() => { save(slots.map((id, index) => index === i ? '' : id), t.removed); setActive(i); }} aria-label={t.remove + ' ' + displayedName(row, locale)}>{t.remove}</button></div>
         </> : <button className={styles.emptySlot} onClick={() => selectPosition(i)} aria-label={t.open + ' · ' + t.position + ' ' + (i + 1)}><span aria-hidden="true">＋</span>{t.open}</button>}
@@ -134,7 +129,7 @@ function TeamEditor({ locale, game, mode }: { locale: Locale; game: MetaGame; mo
         const profile = buildCharacters.some(character => character.game === row.game && character.id === row.id);
         const art = findPortrait(row.game, row.id);
         return <li key={row.id} className={styles.card}>
-          <div className={styles.art}><Portrait row={row} placeholder={t.placeholderArt} />
+          <div className={styles.art}><CharacterPortrait row={row} locale={locale} className={styles.portrait} />
             {row.rarity && <span className={styles.rarity}>{row.rarity}</span>}
             <button className={styles.star} aria-label={t.star + ' · ' + name} aria-pressed={favoriteOn} onClick={() => favorite(row)}>{favoriteOn ? '★' : '☆'}</button></div>
           <div className={styles.details}><small>{profile ? t.guide : t.catalogOnly}</small>

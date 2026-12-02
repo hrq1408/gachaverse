@@ -90,11 +90,18 @@ try {
   await add('Amber');
   await editor.getByText('Preliminary score', { exact: false }).waitFor();
   assert.ok(await editor.getByText('Evidence unavailable', { exact: true }).count() > 0);
+  await button('Remove Kaeya').click();
+  await add('Lisa');
   await button('Compare').click();
-  await editor.getByText('Reference ·', { exact: false }).waitFor();
+  const reference = editor.getByRole('region', { name:'Reference', exact:true });
+  await reference.getByText('Reference ·', { exact:false }).waitFor();
+  await reference.locator('[data-affinity]').first().waitFor();
+  await reference.locator('img').first().waitFor({ state:'attached' });
+  await find('Amber');
   const amber = editor.locator('ul li').filter({ has: page.getByRole('heading', { name:'Amber', exact:true }) });
   await amber.getByRole('button', { name:'In my collection' }).click();
   await editor.locator('summary').filter({ hasText:'My characters' }).click();
+  await editor.locator('fieldset').filter({ has:page.getByText('Amber', { exact:true }) }).locator('img').waitFor({ state:'attached' });
   await editor.getByRole('spinbutton', { name:'Level' }).fill('70');
   const collection = page.waitForEvent('download');
   await button('Export collection').click();
@@ -139,7 +146,10 @@ try {
       await card.getByText('© KURO GAMES', { exact:true }).waitFor();
     }
     await catalog.getByRole('searchbox').fill('Rover: Aero');
-    await catalog.getByText('Portrait unavailable', { exact:true }).waitFor();
+    await catalog.getByText('Official portrait unavailable', { exact:true }).waitFor();
+    const identity = catalog.getByRole('img', { name:/Official portrait unavailable/ });
+    assert.equal(await identity.getAttribute('data-game'), 'wuthering-waves');
+    assert.equal(await identity.getAttribute('data-affinity'), 'wind');
     assert.equal(await catalog.locator('img[src*="/images/characters/"]').count(), 0);
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   }
