@@ -2,3 +2,4 @@ nodeLinker: hoisted
 symlink: false
 allowBuilds:
   esbuild: true
+  sharp: false

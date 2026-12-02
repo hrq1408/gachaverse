@@ -1,6 +1,6 @@
 # Catálogo e imagens do Meta Center
 
-O arquivo `content/characters/portraits.json` vincula cada imagem WebP ao jogo e ID estável do personagem. Os 14 retratos existentes são ilustrações conceituais geradas por IA para o GachaVerse. Qingxiao, Jingran e Aemeath usam artes veiculadas nos kits de imprensa da Kuro Games, com crédito no catálogo e origem registrada individualmente. As três miniaturas de imprensa foram reduzidas para WebP de 320 × 320 com margens, preservando a composição e as marcas originais. [Kit da versão 3.6](https://drive.google.com/drive/folders/1EFHUM3yYHvlLB3whOEb6IvcnImfi2avq) · [Comunicado e kit da versão 3.1](https://www.gamespress.com/en-US/Wuthering-Waves-Version-31-Launches-With-Major-Quality-of-Li-Kuro-Game)
+O arquivo `content/characters/portraits.json` vincula cada imagem WebP ao jogo e ao ID estável do personagem. O catálogo distingue as ilustrações conceituais do GachaVerse das artes de imprensa creditadas à produtora. O [guia de retratos](retratos-meta-center.md) reúne condições de uso, o inventário e o comando de importação.
 
 Os arquivos dos índices de personagens servem como fontes de metadados. O catálogo mantém placeholders para personagens e variantes sem arte editorial documentada. Uma entrada nova deve identificar o personagem e a variante, incluir o WebP local e registrar a fonte e o crédito quando a imagem vier de imprensa.
 

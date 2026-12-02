@@ -121,7 +121,12 @@ try {
     await page.setViewportSize({ width, height:900 });
     await page.goto(origin + '/en/meta-center/#characters/wuthering-waves');
     const catalog = page.locator('[data-team-editor="characters"]');
-    for (const [name, file] of [['Qingxiao','qingxiao'],['Jingran','jingran'],['Aemeath','aemeath']]) {
+    const pressAssets = [
+      ['Qingxiao','qingxiao'], ['Jingran','jingran'], ['Aemeath','aemeath'],
+      ['Galbrena','wuthering-waves/galbrena'], ['Qiuyuan','wuthering-waves/qiuyuan'],
+      ['Lynae','wuthering-waves/lynae'], ['Mornye','wuthering-waves/mornye'], ['Sigrika','sigrika'],
+    ];
+    for (const [name, file] of pressAssets) {
       await catalog.getByRole('searchbox').fill(name);
       const card = catalog.locator('li').filter({ has:page.getByRole('heading',{name,exact:true}) });
       const image = card.locator('img');

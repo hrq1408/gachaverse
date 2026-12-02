@@ -66,10 +66,12 @@
     "kind": "concept"
   },
   {
-    "game": "wuthering-waves",
     "id": "sigrika",
+    "game": "wuthering-waves",
     "path": "/images/characters/sigrika.webp",
-    "kind": "concept"
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1We2VoyrprzlPfq1z17x7woM3tb-0Vu3-/view"
   },
   {
     "game": "wuthering-waves",
@@ -106,5 +108,37 @@
     "kind": "editorial",
     "credit": "© KURO GAMES",
     "source": "https://drive.google.com/file/d/1SunsXb9IfDEZVDYTJIcltB9oI5aXbWCB/view"
+  },
+  {
+    "id": "galbrena",
+    "game": "wuthering-waves",
+    "path": "/images/characters/wuthering-waves/galbrena.webp",
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1eX8Q_Y_kqqyVxLFu7tydeJLHemd2zQNw/view"
+  },
+  {
+    "id": "lynae",
+    "game": "wuthering-waves",
+    "path": "/images/characters/wuthering-waves/lynae.webp",
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1-BnNVgLl76mf0q74aofl1s-7pjJ7sGYj/view"
+  },
+  {
+    "id": "mornye",
+    "game": "wuthering-waves",
+    "path": "/images/characters/wuthering-waves/mornye.webp",
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1_5HLba-kfRp65HuPsmuaXr_mzhQNqEMY/view"
+  },
+  {
+    "id": "qiuyuan",
+    "game": "wuthering-waves",
+    "path": "/images/characters/wuthering-waves/qiuyuan.webp",
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1FJ0-hbMpptX5nKtcoMBPESzgkSKjKz0X/view"
   }
 ]
