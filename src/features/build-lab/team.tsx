@@ -1,67 +1,142 @@
 'use client';
 
-import { useState } from 'react';
-import { games } from '@/content/catalog';
+import Image from 'next/image';
+import { useId, useState, useSyncExternalStore } from 'react';
 import type { Locale } from '@/i18n/locales';
+import { games } from '@/content/catalog';
 import { buildCharacters } from './catalog';
-import { metaRoster, teamEvidence, teamSize, type MetaGame } from './meta';
 import { metaCopy } from './copy';
+import { metaRoster, teamEvidence, type MetaGame } from './meta';
 import { saveMetaImage } from './share-image';
-import { BuildWorkspace } from './workspace';
+import { teamText } from './team-copy';
+import { displayedName, matchesCharacter, placeMember, readSlots, type RosterMember } from './team-model';
+import styles from './team.module.css';
 
-export function TeamBuilder({ locale }: { locale: Locale }) {
-  const c = metaCopy[locale];
-  const [game, setGame] = useState<MetaGame>('zenless-zone-zero');
-  const [query, setQuery] = useState('');
-  const [slots, setSlots] = useState<string[]>([]);
-  const [message, setMessage] = useState('');
-  const roster = metaRoster.filter(row => row.game === game);
-  const normalized = query.trim().toLocaleLowerCase(locale);
-  const evidence = teamEvidence.filter(row => row.game === game && row.characters.every(id => slots.includes(id)));
-  const selected = slots.flatMap(id => roster.filter(row => row.id === id));
-  return <section className="panel content-stack" aria-labelledby="team-title">
-    <h2 id="team-title">{c.team}</h2>
-    <div className="card-grid">
-      <label>{c.game}{' '}<select value={game} onChange={event => {
-        const next = games.find(row => row.slug === event.target.value);
-        if (!next) return;
-        setGame(next.slug);
-        setSlots([]);
-        setQuery('');
-      }}>{games.map(row => <option value={row.slug} key={row.slug}>{row.name}</option>)}</select></label>
-      <label>{c.filter}{' '}<input type="search" value={query} onChange={event => setQuery(event.target.value)} /></label>
-    </div>
-    <div className="card-grid">
-      {Array.from({ length: teamSize[game] }, (_, i) => <label className="panel" key={i}>{c.slot} {i + 1}{' '}
-        <select value={slots[i] ?? ''} onChange={event => {
-          const next = Array.from({ length: teamSize[game] }, (_, index) => index === i ? event.target.value : slots[index] ?? '');
-          setSlots(next);
-        }}>
-          <option value="">{c.choose}</option>
-          {roster.filter(row => row.id === slots[i] || (!slots.includes(row.id) &&
-            (row.name + ' ' + row.role[locale]).toLocaleLowerCase(locale).includes(normalized)))
-            .map(row => <option value={row.id} key={row.id}>{row.name} · {row.role[locale]}</option>)}
-        </select>
-      </label>)}
-    </div>
-    {evidence.length ? evidence.map(row => <p key={row.source}>{row.text[locale]} <a href={row.source}>{c.source}</a>.</p>) : <p>{c.empty}</p>}
-    <div><button type="button" className="button secondary" disabled={!selected.length} onClick={() => {
-      setMessage('');
-      void saveMetaImage(c.team, [games.find(row => row.slug === game)!.name, ...selected.map(row => row.name + ' · ' + row.role[locale])])
-        .catch(() => setMessage(c.shareFailed));
-    }}>{c.png}</button></div>
-    <p role="status">{message}</p>
-  </section>;
+const sync = 'gachaverse-build-lab';
+function subscribe(callback: () => void) {
+  window.addEventListener('storage', callback);
+  window.addEventListener(sync, callback);
+  return () => { window.removeEventListener('storage', callback); window.removeEventListener(sync, callback); };
+}
+function read(key: string) {
+  try { return localStorage.getItem(key) ?? ''; } catch { return ''; }
+}
+const favoriteKey = (row: RosterMember) => 'gachaverse:build-lab:v1:' + row.game + ':' + row.id;
+function isFavorite(row: RosterMember) {
+  try { return JSON.parse(read(favoriteKey(row)) || '{}')?.favorite === true; } catch { return false; }
+}
+function Portrait({ row, small = false }: { row: RosterMember; small?: boolean }) {
+  const [failed, setFailed] = useState(false);
+  return <span className={small ? styles.thumbnail : styles.portrait}>
+    {failed ? <span aria-hidden="true">{row.name.slice(0, 2)}</span> :
+      <Image src={row.portrait} width={320} height={320} sizes={small ? '64px' : '250px'} alt="" onError={() => setFailed(true)} />}
+  </span>;
+}
+function labels(row: RosterMember, locale: Locale) {
+  return [...new Set([row.element[locale], row.role[locale]].filter(Boolean))].join(' · ');
 }
 
-export function BuildPicker({ locale }: { locale: Locale }) {
+export function TeamBuilder({ locale, game = 'zenless-zone-zero', mode = 'team' }: { locale: Locale; game?: MetaGame; mode?: 'team' | 'characters' }) {
+  return <TeamEditor key={game + mode} game={game} locale={locale} mode={mode} />;
+}
+function TeamEditor({ locale, game, mode }: { locale: Locale; game: MetaGame; mode: 'team' | 'characters' }) {
+  const t = teamText[locale];
   const c = metaCopy[locale];
-  const [id, setId] = useState(buildCharacters[0].id);
-  const character = buildCharacters.find(row => row.id === id) ?? buildCharacters[0];
-  return <section className="content-stack">
-    <label>{c.choose}{' '}<select value={id} onChange={event => setId(event.target.value)}>
-      {buildCharacters.map(row => <option key={row.id} value={row.id}>{locale === 'en' && row.id === 'sunbringer' ? 'Sunbringer' : row.name}</option>)}
-    </select></label>
-    <BuildWorkspace key={character.id} character={character} locale={locale} />
+  const catalogId = useId();
+  const key = 'gachaverse:meta-team:v1:' + game;
+  const roster = metaRoster.filter(row => row.game === game);
+  const raw = useSyncExternalStore(subscribe, () => read(key), () => '');
+  const favorites = useSyncExternalStore(subscribe, () => roster.filter(isFavorite).map(row => row.id).join('/'), () => '').split('/');
+  const [localSlots, setLocalSlots] = useState<string[] | null>(null);
+  const slots = localSlots ?? readSlots(raw, game);
+  const [active, setActive] = useState<number | null>(null);
+  const [query, setQuery] = useState('');
+  const [filters, setFilters] = useState({ element: '', role: '', rarity: '' });
+  const [starred, setStarred] = useState(false);
+  const [notice, setNotice] = useState('');
+  const isTeam = mode === 'team';
+  const selected = slots.map(id => roster.find(row => row.id === id));
+  const count = selected.filter(Boolean).length;
+  const target = active ?? slots.indexOf('');
+  const evidence = teamEvidence.filter(row => row.game === game && row.characters.every(id => slots.includes(id)));
+  const fields = ['element', 'rarity', 'role'] as const;
+  const value = (row: RosterMember, field: typeof fields[number]) => field === 'rarity' ? row.rarity : row[field][locale];
+  const shown = roster.filter(row => matchesCharacter(row, query) && (!starred || favorites.includes(row.id)) &&
+    fields.every(field => !filters[field] || value(row, field) === filters[field]));
+  function save(next: string[], message: string) {
+    try {
+      localStorage.setItem(key, JSON.stringify(next));
+      setLocalSlots(null);
+      window.dispatchEvent(new Event(sync));
+      setNotice(message);
+    } catch { setLocalSlots(next); setNotice(t.storage); }
+  }
+  function favorite(row: RosterMember) {
+    try {
+      const state = JSON.parse(read(favoriteKey(row)) || '{"plans":{}}');
+      localStorage.setItem(favoriteKey(row), JSON.stringify({ ...state, favorite: !favorites.includes(row.id) }));
+      window.dispatchEvent(new Event(sync));
+    } catch { setNotice(t.storage); }
+  }
+  function selectPosition(index: number) {
+    setActive(index);
+    document.getElementById(catalogId)?.focus();
+  }
+  return <section className={styles.editor} data-team-editor={mode} aria-label={isTeam ? t.selection : t.results}>
+    {isTeam && <div className={styles.formation}>
+      <div className={styles.sectionTitle}><h3>{t.selection}</h3><span>{count} / {slots.length}</span></div>
+      <ol className={styles.slots}>{selected.map((row, i) => <li key={i} data-active={target === i}>
+        <div className={styles.slotLabel}>{t.position} {i + 1}{target === i && <strong>{t.selected}</strong>}</div>
+        {row ? <>
+          <div className={styles.identity}><Portrait key={row.id} row={row} small /><div><b>{displayedName(row, locale)}</b><small>{labels(row, locale)}</small></div></div>
+          <div className={styles.actions}><button onClick={() => selectPosition(i)} aria-label={t.replace + ' ' + displayedName(row, locale)}>{t.replace}</button>
+            <button onClick={() => { save(slots.map((id, index) => index === i ? '' : id), t.removed); setActive(i); }} aria-label={t.remove + ' ' + displayedName(row, locale)}>{t.remove}</button></div>
+        </> : <button className={styles.emptySlot} onClick={() => selectPosition(i)} aria-label={t.open + ' · ' + t.position + ' ' + (i + 1)}><span aria-hidden="true">＋</span>{t.open}</button>}
+      </li>)}</ol>
+      <div className={styles.actions}>
+        <button className={styles.primary} disabled={!count} onClick={() => save(slots, t.saved)}>{t.save}</button>
+        <button disabled={!count} onClick={() => { void saveMetaImage(t.title, [games.find(row => row.slug === game)!.name, ...selected.flatMap(row => row ? [displayedName(row, locale) + ' · ' + labels(row, locale)] : [])]).catch(() => setNotice(c.shareFailed)); }}>{t.PNG}</button>
+        <button disabled={!count} onClick={() => { save(slots.map(() => ''), t.cleared); setActive(null); }}>{t.clear}</button>
+      </div>
+    </div>}
+    <div className={styles.catalog}>
+      {isTeam && <h3>{t.roster}</h3>}
+      <div className={styles.filters}>
+        <label>{t.search}<input id={catalogId} type="search" value={query} placeholder={t.placeholder} onChange={event => setQuery(event.target.value)} /></label>
+        {fields.map(field => {
+          const options = [...new Set(roster.map(row => value(row, field)).filter(Boolean))].sort((a, b) => a.localeCompare(b, locale));
+          return options.length > 0 && <label key={field}>{t[field]}<select value={filters[field]} onChange={event => setFilters({ ...filters, [field]: event.target.value })}>
+            <option value="">{t.all}</option>{options.map(option => <option key={option}>{option}</option>)}</select></label>;
+        })}
+      </div>
+      <div className={styles.toolbar}><div className={styles.actions}><button aria-pressed={starred} onClick={() => setStarred(!starred)}><span aria-hidden="true">★ </span>{t.favorites}</button>
+        <button onClick={() => { setQuery(''); setFilters({ element: '', role: '', rarity: '' }); setStarred(false); }}>{t.reset}</button></div>
+        <span role="status">{t.results} · <b>{shown.length}</b> / {roster.length}</span></div>
+      {isTeam && !slots.includes('') && active === null && <p>{t.full}</p>}
+      {shown.length ? <ul className={styles.cards}>{shown.map(row => {
+        const name = displayedName(row, locale);
+        const included = slots.includes(row.id);
+        const favoriteOn = favorites.includes(row.id);
+        const profile = buildCharacters.some(character => character.game === row.game && character.id === row.id);
+        return <li key={row.id} className={styles.card}>
+          <div className={styles.art}><Portrait row={row} />
+            <span className={styles.rarity}>{row.rarity}</span>
+            <button className={styles.star} aria-label={t.star + ' · ' + name} aria-pressed={favoriteOn} onClick={() => favorite(row)}>{favoriteOn ? '★' : '☆'}</button></div>
+          <div className={styles.details}><small>{profile ? t.guide : t.catalogOnly}</small>
+            <h4>{name}</h4><p>{labels(row, locale)}</p>
+            {isTeam && <button disabled={included || target < 0} onClick={() => {
+              const next = placeMember(slots, row.id, active);
+              if (next !== slots) { save(next, name + ' · ' + t.added + ' ' + (target + 1)); setActive(null); }
+            }} aria-label={(included ? t.chosen : t.add) + ' · ' + name}>{included ? '✓ ' + t.chosen : '+ ' + t.add}</button>}
+            {!isTeam && <a href={row.source}>{t.source}</a>}
+          </div>
+        </li>;
+      })}</ul> : <p className={styles.noResults}>{t.none}</p>}
+      <small className={styles.credit}>{t.art}</small>
+    </div>
+    {isTeam && <aside className={styles.synergy}><h3>{t.synergy}</h3>
+      {evidence.length ? evidence.map(row => <p key={row.source}>{row.text[locale]} <a href={row.source}>{t.source}</a></p>) : <p>{count ? c.empty : t.empty}</p>}
+    </aside>}
+    <span role="status" className={styles.notice}>{notice}</span>
   </section>;
 }

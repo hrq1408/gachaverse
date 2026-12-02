@@ -8,23 +8,49 @@ export type MetaGame = z.infer<typeof game>;
 export const teamSize = { 'zenless-zone-zero': 3, 'honkai-star-rail': 4, 'genshin-impact': 4, 'wuthering-waves': 3 } as const;
 const localized = z.object({ 'pt-BR': z.string().min(1), en: z.string().min(1), es: z.string().min(1) }).strict();
 const rosterSchema = z.object({
-  id: z.string().regex(/^[a-z0-9-]+$/), game, name: z.string().min(1), role: localized,
+  id: z.string().regex(/^[a-z0-9-]+$/), game, name: z.string().min(1), role: localized, element: localized,
+  rarity: z.enum(['4', '5', 'A', 'S']), aliases: z.array(z.string().min(1)).default([]),
   source, banner: z.string().optional(), guide: z.string().optional(),
-}).strict();
+}).strict().transform(character => ({ ...character, portrait: '/images/characters/' + character.id + '.webp' }));
+
+const label = (pt: string, en = pt, es = pt) => ({ 'pt-BR': pt, en, es });
+const hsrWarp = 'https://www.hoyolab.com/article/47618004';
+const wuwa35 = 'https://wutheringwaves.kurogames.com/m/en/main/news/detail/5091';
+
 export const metaRoster = z.array(rosterSchema).parse([
   ...buildCharacters.map(row => ({
     id: row.id, game: row.game, name: row.id === 'sunbringer' ? 'Sunbringer' : row.name,
-    role: row.id === 'robin' ? { 'pt-BR': 'Defesa', en: 'Defense', es: 'Defensa' } : { 'pt-BR': row.specialty, en: row.specialty, es: row.specialty },
+    rarity: row.rarity, element: row.id === 'robin' ? label('Éter', 'Ether', 'Etéreo') : label('Chama Primordial', 'Genesis Flare', 'Fulgor de la génesis'),
+    role: row.id === 'robin' ? label('Defesa', 'Defense', 'Defensa') : label('Armeiro', 'Armorer', 'Armero'),
+    aliases: row.id === 'sunbringer' ? ['Alvorada', 'Dama del Albor'] : [],
     source: row.sources[0], banner: row.banner, guide: row.guide,
   })),
-  { id: 'acheron', game: 'honkai-star-rail', name: 'Acheron', role: { 'pt-BR': 'Inexistência', en: 'Nihility', es: 'Nihilidad' },
-    source: 'https://hsr.hoyoverse.com/en-us/news/123034', banner: 'hsr-47-fase-2-personagens', guide: 'hsr-4-7-banners-fase-2' },
-  { id: 'zibai', game: 'genshin-impact', name: 'Zibai', role: { 'pt-BR': 'Geo', en: 'Geo', es: 'Geo' },
-    source: 'https://genshin.hoyoverse.com/en/news/detail/167370', banner: 'gi-72-personagens' },
-  { id: 'linnea', game: 'genshin-impact', name: 'Linnea', role: { 'pt-BR': 'Geo', en: 'Geo', es: 'Geo' },
-    source: 'https://genshin.hoyoverse.com/en/news/detail/167370', banner: 'gi-72-personagens' },
-  { id: 'sigrika', game: 'wuthering-waves', name: 'Sigrika', role: { 'pt-BR': 'Aero · Manoplas', en: 'Aero · Gauntlets', es: 'Aero · Guanteletes' },
-    source: 'https://wutheringwaves.kurogames.com/en/main/news/detail/4447', banner: 'wuwa-38-ressonadores', guide: 'wuthering-waves-3-8-eventos-dezembro' },
+  { id: 'anby', game: 'zenless-zone-zero', name: 'Anby Demara', rarity: 'A',
+    role: label('Atordoamento', 'Stun', 'Aturdidor'), element: label('Elétrico', 'Electric', 'Eléctrico'),
+    source: 'https://wiki.hoyolab.com/pc/zzz/entry/2' },
+  { id: 'acheron', game: 'honkai-star-rail', name: 'Acheron', rarity: '5', role: label('Inexistência', 'Nihility', 'Nihilidad'),
+    element: label('Raio', 'Lightning', 'Rayo'), source: hsrWarp, banner: 'hsr-47-fase-2-personagens', guide: 'hsr-4-7-banners-fase-2' },
+  { id: 'asta', game: 'honkai-star-rail', name: 'Asta', rarity: '4', role: label('Harmonia', 'Harmony', 'Armonía'),
+    element: label('Fogo', 'Fire', 'Fuego'), source: hsrWarp, banner: 'hsr-47-fase-2-personagens' },
+  { id: 'lynx', game: 'honkai-star-rail', name: 'Lynx', rarity: '4', role: label('Abundância', 'Abundance', 'Abundancia'),
+    element: label('Quântico', 'Quantum', 'Cuántico'), source: hsrWarp, banner: 'hsr-47-fase-2-personagens' },
+  { id: 'yukong', game: 'honkai-star-rail', name: 'Yukong', rarity: '4', role: label('Harmonia', 'Harmony', 'Armonía'),
+    element: label('Imaginário', 'Imaginary', 'Imaginario'), source: hsrWarp, banner: 'hsr-47-fase-2-personagens' },
+  { id: 'zibai', game: 'genshin-impact', name: 'Zibai', rarity: '5', role: label('Dano', 'Damage dealer', 'Daño'), element: label('Geo'),
+    source: 'https://www.hoyolab.com/article/43220659', banner: 'gi-72-personagens' },
+  { id: 'linnea', game: 'genshin-impact', name: 'Linnea', rarity: '5', role: label('Suporte', 'Support', 'Apoyo'), element: label('Geo'),
+    source: 'https://genshin.hoyoverse.com/en/news/detail/163454', banner: 'gi-72-personagens' },
+  { id: 'amber', game: 'genshin-impact', name: 'Amber', rarity: '4', role: label('Arco', 'Bow', 'Arco'), element: label('Pyro'),
+    source: 'https://wiki.hoyolab.com/pc/genshin/entry/14' },
+  { id: 'kaeya', game: 'genshin-impact', name: 'Kaeya', rarity: '4', role: label('Espada', 'Sword', 'Espada'), element: label('Cryo'),
+    source: 'https://wiki.hoyolab.com/pc/genshin/entry/9' },
+  { id: 'sigrika', game: 'wuthering-waves', name: 'Sigrika', rarity: '5',
+    role: label('Manoplas', 'Gauntlets', 'Guanteletes'), element: label('Aero'),
+    source: 'https://wutheringwaves.kurogames.com/en/main/news/detail/4403', banner: 'wuwa-38-ressonadores', guide: 'wuthering-waves-3-8-eventos-dezembro' },
+  { id: 'yangyang-xuanling', game: 'wuthering-waves', name: 'Yangyang: Xuanling', rarity: '5',
+    role: label('Dano principal', 'Main damage dealer', 'Daño principal'), element: label('Havoc', 'Havoc', 'Destrucción'), source: wuwa35 },
+  { id: 'suisui', game: 'wuthering-waves', name: 'Suisui', rarity: '5',
+    role: label('Suporte e cura', 'Support and healer', 'Apoyo y curación'), element: label('Glacio'), source: wuwa35 },
 ]);
 for (const row of metaRoster) {
   if (row.banner && !banners.some(banner => banner.id === row.banner && banner.game === row.game)) throw new Error('Banner sem referência: ' + row.id);
