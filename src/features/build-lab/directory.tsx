@@ -1,12 +1,13 @@
 'use client';
 
-import Image from 'next/image';
 import Link from 'next/link';
 import { Search, SlidersHorizontal } from 'lucide-react';
 import { useState } from 'react';
 import type { Locale } from '@/i18n/locales';
 import { characterPath, type BuildCharacter } from './catalog';
 import { metaRoster } from './meta';
+import { findPortrait } from './portraits';
+import { PortraitImage } from './portrait-image';
 import { sheetCopy, sheetName } from './planner-copy';
 import styles from './planner.module.css';
 
@@ -34,7 +35,7 @@ export function CharacterDirectory({ entries, locale = 'pt-BR' }: { entries: Bui
     <p role="status">{c.results} · {filtered.length}</p>
     {filtered.length === 0 && <p>{c.noMatches}</p>}
     <div className={styles.cards}>{filtered.map(({row,name,role,element,rarity})=><Link className={styles.directoryCard} key={row.id} href={characterPath(row)}>
-      <Image src={'/images/characters/'+row.id+'.webp'} width={128} height={128} alt=""/>
+      <PortraitImage src={findPortrait(row.game,row.id)?.path ?? null} size={128} />
       <div><small>{c.rarity} {rarity}</small><h2>{name}</h2><p>{element} · {role}</p><span>{c.full}</span></div></Link>)}</div>
   </section>;
 }

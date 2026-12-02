@@ -117,6 +117,27 @@ try {
   assert.equal(await page.getByRole('spinbutton', { name: 'Obtido · Material de teste' }).inputValue(), '1');
   await page.getByRole('button', { name: 'Remover material · Material de teste' }).click();
   assert.equal(await page.getByRole('heading', { name: 'Material de teste' }).count(), 0);
+  for (const width of [390, 1440]) {
+    await page.setViewportSize({ width, height:900 });
+    await page.goto(origin + '/en/meta-center/#characters/wuthering-waves');
+    const catalog = page.locator('[data-team-editor="characters"]');
+    for (const [name, file] of [['Qingxiao','qingxiao'],['Jingran','jingran'],['Aemeath','aemeath']]) {
+      await catalog.getByRole('searchbox').fill(name);
+      const card = catalog.locator('li').filter({ has:page.getByRole('heading',{name,exact:true}) });
+      const image = card.locator('img');
+      const asset = new URL(await image.getAttribute('src'), origin);
+      assert.equal(asset.origin, origin);
+      assert.equal(asset.pathname, '/images/characters/' + file + '.webp');
+      assert.equal(await image.getAttribute('loading'), 'lazy');
+      await image.scrollIntoViewIfNeeded();
+      assert.deepEqual(await image.evaluate(async el => { await el.decode(); return [el.naturalWidth, el.naturalHeight]; }), [320, 320]);
+      await card.getByText('© KURO GAMES', { exact:true }).waitFor();
+    }
+    await catalog.getByRole('searchbox').fill('Rover: Aero');
+    await catalog.getByText('Portrait unavailable', { exact:true }).waitFor();
+    assert.equal(await catalog.locator('img[src*="/images/characters/"]').count(), 0);
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  }
   assert.deepEqual(errors, []);
   console.log('Busca e funções em PT/EN/ES, filtros combinados, favoritos, troca de jogo, posições, substituição, duplicatas, remoção, persistência, limpeza, sinergia e PNG aprovados no navegador.');
 } finally { await browser.close(); }

@@ -1,6 +1,8 @@
 # Catálogo e imagens do Meta Center
 
-Os retratos WebP em `public/images/characters/` são ilustrações conceituais geradas por IA para o GachaVerse. Os ícones de equipamentos e materiais são representações simbólicas. As capas dos jogos são as imagens locais já usadas pelo portal.
+O arquivo `content/characters/portraits.json` vincula cada imagem WebP ao jogo e ID estável do personagem. Os 14 retratos existentes são ilustrações conceituais geradas por IA para o GachaVerse. Qingxiao, Jingran e Aemeath usam artes veiculadas nos kits de imprensa da Kuro Games, com crédito no catálogo e origem registrada individualmente. As três miniaturas de imprensa foram reduzidas para WebP de 320 × 320 com margens, preservando a composição e as marcas originais. [Kit da versão 3.6](https://drive.google.com/drive/folders/1EFHUM3yYHvlLB3whOEb6IvcnImfi2avq) · [Comunicado e kit da versão 3.1](https://www.gamespress.com/en-US/Wuthering-Waves-Version-31-Launches-With-Major-Quality-of-Li-Kuro-Game)
+
+Os arquivos dos índices de personagens servem como fontes de metadados. O catálogo mantém placeholders para personagens e variantes sem arte editorial documentada. Uma entrada nova deve identificar o personagem e a variante, incluir o WebP local e registrar a fonte e o crédito quando a imagem vier de imprensa.
 
 O catálogo básico mantém a referência individual em `src/features/build-lab/meta.ts`. As fichas existentes registram versão, anúncio e data de revisão em `content/characters/catalog.json`. O catálogo básico habilita a seleção no montador. As fichas registram equipamento anunciado e permitem acompanhar planos pessoais. A confirmação de um item anunciado não implica recomendação de atributos, custos, alternativas econômicas ou prioridades de habilidades.
 

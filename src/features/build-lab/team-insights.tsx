@@ -1,12 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
 import type { Locale } from '@/i18n/locales';
 import type { MetaGame } from './meta';
 import { axes, evaluateTeam, generateTeams, suggestReplacements } from './team-evaluation';
 import { parseCollection, serializeCollection, type Collection } from './collection';
 import { displayedName, type RosterMember } from './team-model';
+import { PortraitImage } from './portrait-image';
 import styles from './team.module.css';
 
 const copy = {
@@ -71,9 +71,8 @@ export function TeamInsights({ game, locale, slots, roster, collection, apply }:
   const comparisonScore = (value: number | null, coverage: number) => score(value) + ' · ' + coverage + '/' + axes.length;
   const portrait = (id: string) => {
     const row = roster.find(entry => entry.id === id);
-    return <span className={styles.thumbnail}>{row?.portrait
-      ? <Image src={row.portrait} width={64} height={64} alt="" />
-      : <span aria-hidden="true">{name(id).slice(0, 2)}</span>}</span>;
+    return <span className={styles.thumbnail}><PortraitImage src={row?.portrait ?? null} size={320}
+      fallback={<span aria-hidden="true">{name(id).slice(0, 2)}</span>} /></span>;
   };
   return <aside className={styles.synergy}>
     <h3>{c.title}</h3>
@@ -113,6 +112,7 @@ export function TeamInsights({ game, locale, slots, roster, collection, apply }:
         </select></label>)}</div>
       <button className={styles.inlineAction} onClick={() => setGenerated(generateTeams(game, new Set(Object.keys(collection)), required ? [required] : [], new Set(excluded ? [excluded] : [])))}>{c.start}</button>
       {generated && (generated.length ? <ol aria-label={c.generated}>{generated.map(row => <li key={row.slots.join('/')}>
+        <div className={styles.swap}>{row.slots.map(id => <span key={id}>{portrait(id)}</span>)}</div>
         <p>{row.slots.map(name).join(' · ')} · {comparisonScore(row.score,row.coverage)}</p>
         <p>{row.findings[0].text[locale]}</p><button className={styles.inlineAction} onClick={() => apply(row.slots)}>{c.apply}</button>
       </li>)}</ol> : <p role="status">{c.noTeams}</p>)}
@@ -152,6 +152,7 @@ export function CollectionPanel({ game, locale, roster, entries, save, ownedOnly
     {error && <p role="alert">{c.error}</p>}
     {roster.filter(row => entries[row.id]).map(row => <fieldset key={row.id} className={styles.filters}>
       <legend>{displayedName(row, locale)}</legend>
+      {row.portrait && <span className={styles.thumbnail}><PortraitImage src={row.portrait} size={320} /></span>}
       {(['level','upgrades'] as const).map(field => <label key={field}>{c[field]}<input type="number" min={field === 'level' ? 1 : 0} max={field === 'level' ? 100 : 6}
         value={entries[row.id][field]} onChange={event => {
           const value = event.target.valueAsNumber;

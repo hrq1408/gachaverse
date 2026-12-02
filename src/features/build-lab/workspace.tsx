@@ -8,6 +8,7 @@ import type { Locale } from '@/i18n/locales';
 import { completedDiscs, discSlots, emptyPlan, characterPath, plans, planSchema, remainingMaterials, type BuildCharacter, type BuildPlan } from './catalog';
 import { metaCopy } from './copy';
 import { metaRoster } from './meta';
+import { PortraitImage } from './portrait-image';
 import { sheetCopy, sheetName } from './planner-copy';
 import { FarmPlanner } from './farm';
 import { ProfileHelp } from './profile-help';
@@ -45,7 +46,7 @@ export function BuildWorkspace({ character, locale = 'pt-BR', view }: { characte
   const ready = completedDiscs(current) + Number(current.engine);
   return <section className={styles.workspace} aria-label={c.workspace}>
     <header className={styles.profile}>
-      <Image src={'/images/characters/'+character.id+'.webp'} alt={s.image+' · '+name} width={256} height={256} className={styles.portrait}/>
+      <PortraitImage src={roster?.portrait ?? null} size={256} className={styles.portrait} />
       <div><small>Zenless Zone Zero · {character.version}</small><h2>{name}</h2>
         <ul className={styles.tags}>{[s.rarity + ' ' +character.rarity,attribute,roster?.role?.[locale] ?? character.specialty].map(tag=><li key={tag}>{tag}</li>)}</ul>
         <p>{s.descriptor}</p></div>

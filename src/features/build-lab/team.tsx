@@ -1,12 +1,13 @@
 'use client';
 
-import Image from 'next/image';
 import { useId, useState, useSyncExternalStore } from 'react';
 import type { Locale } from '@/i18n/locales';
 import { games } from '@/content/catalog';
 import { buildCharacters } from './catalog';
 import { metaCopy } from './copy';
 import { metaRoster, type MetaGame } from './meta';
+import { findPortrait } from './portraits';
+import { PortraitImage } from './portrait-image';
 import { parseCollection, serializeCollection, type Collection } from './collection';
 import { CollectionPanel, TeamInsights } from './team-insights';
 import { saveMetaImage } from './share-image';
@@ -28,10 +29,8 @@ function isFavorite(row: RosterMember) {
   try { return JSON.parse(read(favoriteKey(row)) || '{}')?.favorite === true; } catch { return false; }
 }
 function Portrait({ row, placeholder, small = false }: { row: RosterMember; placeholder: string; small?: boolean }) {
-  const [failed, setFailed] = useState(false);
   return <span className={small ? styles.thumbnail : styles.portrait}>
-    {failed || !row.portrait ? <span className={styles.placeholder}><b aria-hidden="true">{row.name.slice(0, 2)}</b>{!small && <small>{placeholder}</small>}</span> :
-      <Image src={row.portrait} width={320} height={320} sizes={small ? '64px' : '250px'} alt="" onError={() => setFailed(true)} />}
+    <PortraitImage src={row.portrait} size={320} fallback={<span className={styles.placeholder}><b aria-hidden="true">{row.name.slice(0, 2)}</b>{!small && <small>{placeholder}</small>}</span>} />
   </span>;
 }
 function labels(row: RosterMember, locale: Locale) {
@@ -133,12 +132,14 @@ function TeamEditor({ locale, game, mode }: { locale: Locale; game: MetaGame; mo
         const included = slots.includes(row.id);
         const favoriteOn = favorites.includes(row.id);
         const profile = buildCharacters.some(character => character.game === row.game && character.id === row.id);
+        const art = findPortrait(row.game, row.id);
         return <li key={row.id} className={styles.card}>
           <div className={styles.art}><Portrait row={row} placeholder={t.placeholderArt} />
             {row.rarity && <span className={styles.rarity}>{row.rarity}</span>}
             <button className={styles.star} aria-label={t.star + ' · ' + name} aria-pressed={favoriteOn} onClick={() => favorite(row)}>{favoriteOn ? '★' : '☆'}</button></div>
           <div className={styles.details}><small>{profile ? t.guide : t.catalogOnly}</small>
             <h4>{name}</h4><p>{labels(row, locale)}</p>
+            {art?.kind === 'editorial' && <small>{art.credit}</small>}
             {row.availability !== 'released' && <p>{row.availability === 'announced' ? t.announced : t.unavailable}</p>}
             {isTeam && <button disabled={included || target < 0 || slots.some((id, index) =>
               index !== target && id && variantGroup(id) === variantGroup(row.id))} onClick={() => {

@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { buildCharacters } from './catalog';
 import { banners } from '@/content/banners';
+import { findPortrait } from './portraits';
 import hsr from '../../../content/characters/rosters/honkai-star-rail.json';
 import genshin from '../../../content/characters/rosters/genshin-impact.json';
 import genshinReviewed from '../../../content/characters/rosters/genshin-confirmados.json';
@@ -87,7 +88,7 @@ export const metaRoster = validateRoster([
     const classification = row.role;
     return previous ? { ...row, ...previous, names: row.names, version: row.version, classification } : { ...row, classification };
   }),
-]).map(row => ({ ...row, portrait: legacyByKey.has(row.game + '/' + row.id) ? '/images/characters/' + row.id + '.webp' : undefined }));
+]).map(row => ({ ...row, portrait: findPortrait(row.game,row.id)?.path ?? null }));
 for (const row of metaRoster) {
   if (row.banner && !banners.some(banner => banner.id === row.banner && banner.game === row.game)) throw new Error('Banner sem referência: ' + row.id);
 }

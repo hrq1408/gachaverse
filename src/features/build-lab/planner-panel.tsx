@@ -1,12 +1,13 @@
 'use client';
 
-import Image from 'next/image';
 import { useState } from 'react';
 import type { Locale } from '@/i18n/locales';
 import { buildCharacters } from './catalog';
 import type { MetaGame } from './meta';
 import { sheetCopy, sheetName } from './planner-copy';
 import { BuildWorkspace } from './workspace';
+import { findPortrait } from './portraits';
+import { PortraitImage } from './portrait-image';
 import styles from './planner.module.css';
 
 export function PlannerPanel({ game, locale, section }: { game: MetaGame; locale: Locale; section: 'builds'|'materials' }) {
@@ -18,7 +19,7 @@ export function PlannerPanel({ game, locale, section }: { game: MetaGame; locale
   if (!character) return <div className={styles.panel}><p>{s.empty}</p><a href={'#characters/' + game}>{s.roster}</a></div>;
   return <div className={styles.workspace}>
     <fieldset className={styles.mode}><legend>{s.select}</legend><div>{candidates.map(row=><button type="button" key={row.id} className={styles.picker} aria-pressed={character.id===row.id} onClick={()=>setSelected(row.id)}>
-      <Image src={'/images/characters/'+row.id+'.webp'} alt="" width={48} height={48}/>{sheetName(row.id,row.name,locale)}</button>)}</div></fieldset>
+      <PortraitImage src={findPortrait(row.game,row.id)?.path ?? null} size={48} />{sheetName(row.id,row.name,locale)}</button>)}</div></fieldset>
     <BuildWorkspace key={character.id} character={character} locale={locale} view={section}/>
   </div>;
 }

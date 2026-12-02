@@ -1,0 +1,110 @@
+[
+  {
+    "game": "honkai-star-rail",
+    "id": "acheron",
+    "path": "/images/characters/acheron.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "honkai-star-rail",
+    "id": "asta",
+    "path": "/images/characters/asta.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "honkai-star-rail",
+    "id": "lynx",
+    "path": "/images/characters/lynx.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "honkai-star-rail",
+    "id": "yukong",
+    "path": "/images/characters/yukong.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "genshin-impact",
+    "id": "amber",
+    "path": "/images/characters/amber.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "genshin-impact",
+    "id": "kaeya",
+    "path": "/images/characters/kaeya.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "genshin-impact",
+    "id": "linnea",
+    "path": "/images/characters/linnea.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "genshin-impact",
+    "id": "zibai",
+    "path": "/images/characters/zibai.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "zenless-zone-zero",
+    "id": "anby",
+    "path": "/images/characters/anby.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "zenless-zone-zero",
+    "id": "robin",
+    "path": "/images/characters/robin.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "zenless-zone-zero",
+    "id": "sunbringer",
+    "path": "/images/characters/sunbringer.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "wuthering-waves",
+    "id": "sigrika",
+    "path": "/images/characters/sigrika.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "wuthering-waves",
+    "id": "suisui",
+    "path": "/images/characters/suisui.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "wuthering-waves",
+    "id": "yangyang-xuanling",
+    "path": "/images/characters/yangyang-xuanling.webp",
+    "kind": "concept"
+  },
+  {
+    "game": "wuthering-waves",
+    "id": "qingxiao",
+    "path": "/images/characters/qingxiao.webp",
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1cVXt36Uh5etzsR8V8tCnrOUCCa0Jp0CX/view"
+  },
+  {
+    "game": "wuthering-waves",
+    "id": "jingran",
+    "path": "/images/characters/jingran.webp",
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1KJ39QFgrSaPa0QF9TwNeAHlMANNVpFdz/view"
+  },
+  {
+    "game": "wuthering-waves",
+    "id": "aemeath",
+    "path": "/images/characters/aemeath.webp",
+    "kind": "editorial",
+    "credit": "© KURO GAMES",
+    "source": "https://drive.google.com/file/d/1SunsXb9IfDEZVDYTJIcltB9oI5aXbWCB/view"
+  }
+]
