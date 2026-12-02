@@ -1,0 +1,27 @@
+name: Auditoria do catálogo do Meta Center
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 10 * * 3'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f
+        with:
+          node-version: '22'
+      - run: npm install --global "$(node -p "require('./package.json').packageManager")"
+      - run: pnpm install --frozen-lockfile
+      - name: Cobertura e comparação de fontes
+        run: |
+          pnpm exec tsx scripts/check-meta-catalog.ts >> "$GITHUB_STEP_SUMMARY"
+          node scripts/refresh-meta-catalog.mjs >> "$GITHUB_STEP_SUMMARY"

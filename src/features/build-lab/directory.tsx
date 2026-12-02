@@ -19,7 +19,7 @@ export function CharacterDirectory({ entries, locale = 'pt-BR' }: { entries: Bui
   const [filters, setFilters] = useState<Record<string,string>>({});
   const rows = entries.map(row=>{
     const member=metaRoster.find(entry=>entry.game===row.game && entry.id===row.id);
-    return {row, name:sheetName(row.id,row.name,locale), rarity:row.rarity, element:row.attribute, role:member?.role[locale] ?? row.specialty};
+    return {row, name:sheetName(row.id,row.name,locale), rarity:row.rarity, element:row.attribute, role:member?.role?.[locale] ?? row.specialty};
   });
   const filtered=rows.filter(item=>normalized([item.row.id,item.row.name,item.name,item.role].join(' ')).includes(normalized(query)) &&
     facets.every(key=>!filters[key] || item[key] === filters[key]));

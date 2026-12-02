@@ -1,0 +1,178 @@
+[
+  {
+    "id": "mitya",
+    "names": {
+      "pt-BR": "Mitya",
+      "en": "Mitya",
+      "es": "Mitya"
+    },
+    "element": {
+      "pt-BR": "Electro",
+      "en": "Electro",
+      "es": "Electro"
+    },
+    "role": {
+      "pt-BR": "Catalisador",
+      "en": "Catalyst",
+      "es": "Catalizador"
+    },
+    "rarity": "5",
+    "version": "7.2",
+    "availability": "released",
+    "source": "https://genshin.hoyoverse.com/en/news/detail/167187"
+  },
+  {
+    "id": "valeriy",
+    "names": {
+      "pt-BR": "Valeriy",
+      "en": "Valeriy",
+      "es": "Valeriy"
+    },
+    "element": {
+      "pt-BR": "Electro",
+      "en": "Electro",
+      "es": "Electro"
+    },
+    "role": {
+      "pt-BR": "Espada",
+      "en": "Sword",
+      "es": "Espada ligera"
+    },
+    "rarity": "4",
+    "version": "7.2",
+    "availability": "released",
+    "source": "https://genshin.hoyoverse.com/en/news/detail/167187"
+  },
+  {
+    "id": "traveler-anemo",
+    "names": {
+      "pt-BR": "Viajante · Anemo",
+      "en": "Traveler · Anemo",
+      "es": "Viajero · Anemo"
+    },
+    "element": {
+      "pt-BR": "Anemo",
+      "en": "Anemo",
+      "es": "Anemo"
+    },
+    "role": {
+      "pt-BR": "Espada",
+      "en": "Sword",
+      "es": "Espada ligera"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://genshin-impact.fandom.com/wiki/Traveler"
+  },
+  {
+    "id": "traveler-geo",
+    "names": {
+      "pt-BR": "Viajante · Geo",
+      "en": "Traveler · Geo",
+      "es": "Viajero · Geo"
+    },
+    "element": {
+      "pt-BR": "Geo",
+      "en": "Geo",
+      "es": "Geo"
+    },
+    "role": {
+      "pt-BR": "Espada",
+      "en": "Sword",
+      "es": "Espada ligera"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://genshin-impact.fandom.com/wiki/Traveler"
+  },
+  {
+    "id": "traveler-electro",
+    "names": {
+      "pt-BR": "Viajante · Electro",
+      "en": "Traveler · Electro",
+      "es": "Viajero · Electro"
+    },
+    "element": {
+      "pt-BR": "Electro",
+      "en": "Electro",
+      "es": "Electro"
+    },
+    "role": {
+      "pt-BR": "Espada",
+      "en": "Sword",
+      "es": "Espada ligera"
+    },
+    "rarity": "5",
+    "version": "2.0",
+    "availability": "released",
+    "source": "https://genshin-impact.fandom.com/wiki/Traveler"
+  },
+  {
+    "id": "traveler-dendro",
+    "names": {
+      "pt-BR": "Viajante · Dendro",
+      "en": "Traveler · Dendro",
+      "es": "Viajero · Dendro"
+    },
+    "element": {
+      "pt-BR": "Dendro",
+      "en": "Dendro",
+      "es": "Dendro"
+    },
+    "role": {
+      "pt-BR": "Espada",
+      "en": "Sword",
+      "es": "Espada ligera"
+    },
+    "rarity": "5",
+    "version": "3.0",
+    "availability": "released",
+    "source": "https://genshin-impact.fandom.com/wiki/Traveler"
+  },
+  {
+    "id": "traveler-hydro",
+    "names": {
+      "pt-BR": "Viajante · Hydro",
+      "en": "Traveler · Hydro",
+      "es": "Viajero · Hydro"
+    },
+    "element": {
+      "pt-BR": "Hydro",
+      "en": "Hydro",
+      "es": "Hydro"
+    },
+    "role": {
+      "pt-BR": "Espada",
+      "en": "Sword",
+      "es": "Espada ligera"
+    },
+    "rarity": "5",
+    "version": "4.0",
+    "availability": "released",
+    "source": "https://genshin-impact.fandom.com/wiki/Traveler"
+  },
+  {
+    "id": "traveler-pyro",
+    "names": {
+      "pt-BR": "Viajante · Pyro",
+      "en": "Traveler · Pyro",
+      "es": "Viajero · Pyro"
+    },
+    "element": {
+      "pt-BR": "Pyro",
+      "en": "Pyro",
+      "es": "Pyro"
+    },
+    "role": {
+      "pt-BR": "Espada",
+      "en": "Sword",
+      "es": "Espada ligera"
+    },
+    "rarity": "5",
+    "version": "5.3",
+    "availability": "released",
+    "source": "https://genshin-impact.fandom.com/wiki/Traveler"
+  }
+]

@@ -2,6 +2,8 @@ import type { Locale } from '@/i18n/locales';
 
 export const teamText = {
   'pt-BR': {
+    placeholderArt: 'Retrato indisponível', announced: 'Anunciado · seleção indisponível',
+    owned: 'Na minha coleção', unavailable: 'Fora da seleção · disponibilidade pendente', more: 'Mostrar mais personagens',
     title: 'Montar equipe', roster: 'Personagens', lead: 'Escolha uma posição e adicione um personagem do catálogo.',
     rosterLead: 'Explore os personagens deste jogo e marque seus favoritos.',
     selection: 'Sua formação', position: 'Posição', open: 'Escolher personagem', selected: 'Em edição',
@@ -16,6 +18,8 @@ export const teamText = {
     source: 'Fonte oficial', selectNext: 'Selecione uma posição ou escolha um personagem para preencher a primeira posição livre.',
   },
   en: {
+    placeholderArt: 'Portrait unavailable', announced: 'Announced · unavailable for selection',
+    owned: 'In my collection', unavailable: 'Unavailable for selection · pending release confirmation', more: 'Show more characters',
     title: 'Team builder', roster: 'Characters', lead: 'Pick a slot and add a character from the roster.',
     rosterLead: 'Browse this game’s characters and mark your favorites.',
     selection: 'Your lineup', position: 'Slot', open: 'Choose character', selected: 'Editing',
@@ -30,6 +34,8 @@ export const teamText = {
     source: 'Official source', selectNext: 'Select a slot, or choose a character to fill the first available slot.',
   },
   es: {
+    placeholderArt: 'Retrato no disponible', announced: 'Anunciado · fuera de la selección',
+    owned: 'En mi colección', unavailable: 'Fuera de la selección · disponibilidad pendiente', more: 'Mostrar más personajes',
     title: 'Formar equipo', roster: 'Personajes', lead: 'Elige una posición y añade un personaje del catálogo.',
     rosterLead: 'Explora los personajes de este juego y marca tus favoritos.',
     selection: 'Tu formación', position: 'Posición', open: 'Elegir personaje', selected: 'En edición',

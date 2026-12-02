@@ -1,6 +1,11 @@
 import { z } from 'zod';
 import { buildCharacters } from './catalog';
 import { banners } from '@/content/banners';
+import hsr from '../../../content/characters/rosters/honkai-star-rail.json';
+import genshin from '../../../content/characters/rosters/genshin-impact.json';
+import genshinReviewed from '../../../content/characters/rosters/genshin-confirmados.json';
+import zzz from '../../../content/characters/rosters/zenless-zone-zero.json';
+import waves from '../../../content/characters/rosters/wuthering-waves.json';
 
 const source = z.url({ protocol: /^https$/ });
 const game = z.enum(['zenless-zone-zero', 'honkai-star-rail', 'genshin-impact', 'wuthering-waves']);
@@ -8,16 +13,18 @@ export type MetaGame = z.infer<typeof game>;
 export const teamSize = { 'zenless-zone-zero': 3, 'honkai-star-rail': 4, 'genshin-impact': 4, 'wuthering-waves': 3 } as const;
 const localized = z.object({ 'pt-BR': z.string().min(1), en: z.string().min(1), es: z.string().min(1) }).strict();
 const rosterSchema = z.object({
-  id: z.string().regex(/^[a-z0-9-]+$/), game, name: z.string().min(1), role: localized, element: localized,
-  rarity: z.enum(['4', '5', 'A', 'S']), aliases: z.array(z.string().min(1)).default([]),
-  source, banner: z.string().optional(), guide: z.string().optional(),
-}).strict().transform(character => ({ ...character, portrait: '/images/characters/' + character.id + '.webp' }));
+  id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/), game, name: z.string().min(1),
+  names: localized.optional(), role: localized.optional(), element: localized.optional(), classification: localized.optional(),
+  rarity: z.enum(['4', '5', 'A', 'S']).optional(), aliases: z.array(z.string().min(1)).default([]),
+  source, banner: z.string().optional(), guide: z.string().optional(), version: z.string().regex(/^\d+\.\d+$/).optional(),
+  availability: z.enum(['released','announced','unverified']).default('released'),
+}).strict();
 
 const label = (pt: string, en = pt, es = pt) => ({ 'pt-BR': pt, en, es });
 const hsrWarp = 'https://www.hoyolab.com/article/47618004';
 const wuwa35 = 'https://wutheringwaves.kurogames.com/m/en/main/news/detail/5091';
 
-export const metaRoster = z.array(rosterSchema).parse([
+const legacy = z.array(rosterSchema).parse([
   ...buildCharacters.map(row => ({
     id: row.id, game: row.game, name: row.id === 'sunbringer' ? 'Sunbringer' : row.name,
     rarity: row.rarity, element: row.id === 'robin' ? label('Éter', 'Ether', 'Etéreo') : label('Chama Primordial', 'Genesis Flare', 'Fulgor de la génesis'),
@@ -52,29 +59,38 @@ export const metaRoster = z.array(rosterSchema).parse([
   { id: 'suisui', game: 'wuthering-waves', name: 'Suisui', rarity: '5',
     role: label('Suporte e cura', 'Support and healer', 'Apoyo y curación'), element: label('Glacio'), source: wuwa35 },
 ]);
+const snapshots = [
+  ['honkai-star-rail', hsr, 'https://github.com/Mar-7th/StarRailRes/tree/master/index_new'],
+  ['genshin-impact', [...genshin, ...genshinReviewed], 'https://github.com/theBowja/genshin-db'],
+  ['zenless-zone-zero', zzz, 'https://www.icy-veins.com/zenless-zone-zero/agents'],
+  ['wuthering-waves', waves, 'https://senseos.gg/wiki/wuthering-waves/resonators/'],
+] as const;
+export function validateRoster(records: unknown) {
+  const rows = z.array(rosterSchema).parse(records);
+  const ids = new Set<string>();
+  for (const row of rows) {
+    const key = row.game + '/' + row.id;
+    if (ids.has(key)) throw new Error('Personagem duplicado: ' + key);
+    ids.add(key);
+  }
+  return rows;
+}
+const imported = validateRoster(snapshots.flatMap(([gameId, entries, origin]) => entries.map(row => ({
+  ...row, game: gameId, name: row.names.en, source: 'source' in row ? row.source : origin,
+}))));
+const legacyByKey = new Map(legacy.map(row => [row.game + '/' + row.id, row]));
+const markers = new Set(imported.map(row => row.game + '/' + row.id));
+export const metaRoster = validateRoster([
+  ...legacy.filter(row => !markers.has(row.game + '/' + row.id)),
+  ...imported.map(row => {
+    const previous = legacyByKey.get(row.game + '/' + row.id);
+    const classification = row.role;
+    return previous ? { ...row, ...previous, names: row.names, version: row.version, classification } : { ...row, classification };
+  }),
+]).map(row => ({ ...row, portrait: legacyByKey.has(row.game + '/' + row.id) ? '/images/characters/' + row.id + '.webp' : undefined }));
 for (const row of metaRoster) {
   if (row.banner && !banners.some(banner => banner.id === row.banner && banner.game === row.game)) throw new Error('Banner sem referência: ' + row.id);
 }
-
-export const teamEvidence = [{
-  game: 'honkai-star-rail',
-  characters: ['acheron'],
-  source: 'https://hsr.hoyoverse.com/en-us/news/123034',
-  text: {
-    'pt-BR': 'Acheron acumula cargas quando efeitos negativos são aplicados aos inimigos. Ao escolher aliados, procure formas de aplicar efeitos negativos. O comunicado confirma o mecanismo, sem indicar uma equipe ideal.',
-    en: 'Acheron gains charges when debuffs are applied to enemies. When choosing allies, look for ways to apply debuffs. The official notes confirm the mechanic without naming a best team.',
-    es: 'Acheron acumula cargas al aplicar estados negativos a los enemigos. Al elegir aliados, busca formas de aplicar esos estados. Las notas oficiales confirman la mecánica sin indicar un equipo ideal.',
-  },
-}, {
-  game: 'genshin-impact',
-  characters: ['zibai', 'linnea'],
-  source: 'https://genshin.hoyoverse.com/en/news/detail/103841',
-  text: {
-    'pt-BR': 'Zibai e Linnea são Geo. A dupla permite usar Ressonância Geo. As notas oficiais descrevem benefícios ligados a escudos; a composição ainda precisa de uma forma de manter o escudo para aproveitar esses efeitos.',
-    en: 'Zibai and Linnea are Geo. The pair enables Geo Resonance. The official notes describe shield-related benefits; the lineup still needs a way to maintain a shield to benefit from them.',
-    es: 'Zibai y Linnea son Geo. La pareja permite activar la resonancia Geo. Las notas oficiales describen beneficios ligados al escudo; el equipo aún necesita una forma de mantenerlo para aprovecharlos.',
-  },
-}] as const;
 
 export const tierListSchema = z.object({
   game, version: z.string().regex(/^\d+\.\d+$/), mode: z.string().trim().min(1),

@@ -1,0 +1,28 @@
+import { finding, has, text, type Rule } from './schema';
+
+export default [
+    finding('amber-kaeya-melt', 'compatibility', 'positive', 'https://library.keqingmains.com/combat-mechanics/elemental-effects/amplifying-reactions',
+      text('Cryo de Kaeya e Pyro de Amber permitem Fusão. Para amplificar um disparo Pyro de Amber, aplique Cryo primeiro e confira se a aura continua no alvo.',
+        'Kaeya’s Cryo and Amber’s Pyro enable Melt. To amplify Amber’s Pyro shot, apply Cryo first and check that the aura remains on the target.',
+        'Cryo de Kaeya y Pyro de Amber permiten Derretido. Para potenciar el disparo Pyro de Amber, aplica Cryo primero y comprueba que el aura siga en el objetivo.'), has('amber','kaeya')),
+    finding('mitya-valeriy', 'synergy', 'positive', 'https://genshin.hoyoverse.com/en/news/detail/167187',
+      text('Valeriy fornece bônus ligados a Electro e escudo para Mitya. Ative a proteção antes de entrar com Mitya e confira a aplicação Cryo para Supercondutor Estelar.',
+        'Valeriy provides Electro-related buffs and a shield for Mitya. Shield before switching to Mitya and check Cryo application for Stellar-Conduct.',
+        'Valeri aporta bonificaciones Electro y un escudo para Mitya. Activa la protección antes de cambiar a Mitya y comprueba la aplicación Cryo para Superconductor Estelar.'), has('mitya','valeriy')),
+    finding('valeriy-shield', 'survival', 'positive', 'https://genshin.hoyoverse.com/en/news/detail/167187',
+      text('O escudo de Valeriy ajuda quando o atacante precisa concluir uma sequência em campo. Confira a duração entre trocas.',
+        'Valeriy’s shield helps when the attacker needs to finish a sequence on field. Check its duration between swaps.',
+        'El escudo de Valeri ayuda cuando el personaje en uso debe completar una secuencia. Comprueba su duración entre cambios.'), has('valeriy')),
+    finding('geo-lunar', 'synergy', 'positive', 'https://genshin.hoyoverse.com/en/news/detail/163454',
+      text('Linnea reduz a RES Geo com Lumi e habilita Cristalização Lunar. Zibai é uma beneficiária Geo. Para provocar a reação com a equipe, planeje uma fonte Hydro.',
+        'Linnea reduces Geo RES with Lumi and enables Lunar-Crystallize. Zibai benefits as a Geo damage dealer. Plan a Hydro source to trigger the reaction.',
+        'Linnéa reduce la RES Geo con Lumi y habilita Cristalización Lunar. Zibai se beneficia como atacante Geo. Planifica una fuente Hydro para activar la reacción.'), has('zibai','linnea')),
+    finding('linnea-heals', 'survival', 'positive', 'https://genshin.hoyoverse.com/en/news/detail/163454',
+      text('O Supremo de Linnea aciona a cura de Lumi. Planeje Recarga de Energia suficiente para usá-lo conforme a luta.',
+        'Linnea’s Burst activates Lumi’s healing. Plan enough Energy Recharge to use it when the fight needs it.',
+        'La Definitiva de Linnéa activa la curación de Lumi. Planifica suficiente Recarga de Energía para usarla cuando el combate lo requiera.'), has('linnea')),
+    finding('geo-resonance', 'compatibility', 'conditional', 'https://genshin.hoyoverse.com/en/news/detail/103841',
+      text('A dupla habilita Ressonância Geo. Os benefícios ligados a escudos dependem de manter um escudo ativo.',
+        'The pair enables Geo Resonance. Shield-related benefits depend on keeping a shield active.',
+        'La pareja habilita la resonancia Geo. Sus beneficios ligados a escudos dependen de mantener uno activo.'), has('zibai','linnea')),
+] satisfies Rule[];

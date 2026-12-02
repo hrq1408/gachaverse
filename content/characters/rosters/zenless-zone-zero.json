@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "alexandrina-sebastiane",
+    "names": {
+      "en": "Alexandrina Sebastiane",
+      "pt-BR": "Rina",
+      "es": "Rina"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Alexandrina Sebastiane",
+      "Rina"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "alice-thymefield",
+    "names": {
+      "en": "Alice Thymefield",
+      "pt-BR": "Alice",
+      "es": "Alice"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Alice Thymefield",
+      "Alice"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "2.1"
+  },
+  {
+    "id": "aria",
+    "names": {
+      "en": "Aria",
+      "pt-BR": "Aria",
+      "es": "Aria"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Aria"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "2.6"
+  },
+  {
+    "id": "asaba-harumasa",
+    "names": {
+      "en": "Asaba Harumasa",
+      "pt-BR": "Harumasa",
+      "es": "Harumasa"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Asaba Harumasa",
+      "Harumasa"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.4"
+  },
+  {
+    "id": "astra-yao",
+    "names": {
+      "en": "Astra Yao",
+      "pt-BR": "Astra Yao",
+      "es": "Astra Yao"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Astra Yao"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "1.5"
+  },
+  {
+    "id": "banyue",
+    "names": {
+      "en": "Banyue",
+      "pt-BR": "Banyue",
+      "es": "Banyue"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Banyue"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Rupture",
+      "pt-BR": "Ruptura",
+      "es": "Disruptivo"
+    },
+    "version": "2.4"
+  },
+  {
+    "id": "burnice-white",
+    "names": {
+      "en": "Burnice White",
+      "pt-BR": "Burnice",
+      "es": "Burnice"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Burnice White",
+      "Burnice"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "1.2"
+  },
+  {
+    "id": "caesar-king",
+    "names": {
+      "en": "Caesar King",
+      "pt-BR": "Caesar",
+      "es": "César"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Caesar King",
+      "Caesar"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Defense",
+      "pt-BR": "Defesa",
+      "es": "Defensivo"
+    },
+    "version": "1.2"
+  },
+  {
+    "id": "cissia",
+    "names": {
+      "en": "Cissia",
+      "pt-BR": "Císsia",
+      "es": "Cissia"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Cissia"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "2.7"
+  },
+  {
+    "id": "claret",
+    "names": {
+      "en": "Claret",
+      "pt-BR": "Claret",
+      "es": "Claret"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/166000",
+    "aliases": [
+      "Claret"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Armorer",
+      "pt-BR": "Armeiro",
+      "es": "Armero"
+    },
+    "version": "3.2"
+  },
+  {
+    "id": "dialyn",
+    "names": {
+      "en": "Dialyn",
+      "pt-BR": "Dialyn",
+      "es": "Dialyn"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Dialyn"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "2.4"
+  },
+  {
+    "id": "ellen-joe",
+    "names": {
+      "en": "Ellen Joe",
+      "pt-BR": "Ellen",
+      "es": "Ellen"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Ellen Joe",
+      "Ellen"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "evelyn-chevalier",
+    "names": {
+      "en": "Evelyn Chevalier",
+      "pt-BR": "Evelyn",
+      "es": "Evelyn"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Evelyn Chevalier",
+      "Evelyn"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.5"
+  },
+  {
+    "id": "grace-howard",
+    "names": {
+      "en": "Grace Howard",
+      "pt-BR": "Grace",
+      "es": "Grace"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Grace Howard",
+      "Grace"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "hoshimi-miyabi",
+    "names": {
+      "en": "Hoshimi Miyabi",
+      "pt-BR": "Miyabi",
+      "es": "Miyabi"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Hoshimi Miyabi",
+      "Miyabi"
+    ],
+    "element": {
+      "en": "Frost",
+      "pt-BR": "Geada",
+      "es": "Escarcha"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "1.4"
+  },
+  {
+    "id": "hugo-vlad",
+    "names": {
+      "en": "Hugo Vlad",
+      "pt-BR": "Hugo",
+      "es": "Hugo"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Hugo Vlad",
+      "Hugo"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.7"
+  },
+  {
+    "id": "jane-doe",
+    "names": {
+      "en": "Jane Doe",
+      "pt-BR": "Jane",
+      "es": "Jane"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Jane Doe",
+      "Jane"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "1.1"
+  },
+  {
+    "id": "ju-fufu",
+    "names": {
+      "en": "Ju Fufu",
+      "pt-BR": "Ju Fufu",
+      "es": "Ju Fufu"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Ju Fufu"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "2.0"
+  },
+  {
+    "id": "koleda-belobog",
+    "names": {
+      "en": "Koleda Belobog",
+      "pt-BR": "Koleda",
+      "es": "Koleda"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Koleda Belobog",
+      "Koleda"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "lighter",
+    "names": {
+      "en": "Lighter",
+      "pt-BR": "Lighter",
+      "es": "Lighter"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Lighter"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "1.3"
+  },
+  {
+    "id": "lucia",
+    "names": {
+      "en": "Lucia",
+      "pt-BR": "Lúcia",
+      "es": "Lucía"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Lucia"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "2.3"
+  },
+  {
+    "id": "nangong-yu",
+    "names": {
+      "en": "Nangong Yu",
+      "pt-BR": "Nangong Yu",
+      "es": "Nangong Yu"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Nangong Yu"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "2.7"
+  },
+  {
+    "id": "nekomata",
+    "names": {
+      "en": "Nekomata",
+      "pt-BR": "Nekomata",
+      "es": "Nekomata"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Nekomata"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "norma",
+    "names": {
+      "en": "Norma",
+      "pt-BR": "Norma",
+      "es": "Norma"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/164775",
+    "aliases": [
+      "Norma"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "3.0"
+  },
+  {
+    "id": "orphie-magus",
+    "names": {
+      "en": "Orphie & Magus",
+      "pt-BR": "Orfeu & Magus",
+      "es": "Orfia y Magas"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Orphie & Magus"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "2.2"
+  },
+  {
+    "id": "pan-yinhu",
+    "names": {
+      "en": "Pan Yinhu",
+      "pt-BR": "Pan Yinhu",
+      "es": "Pan Yinhu"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Pan Yinhu"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Defense",
+      "pt-BR": "Defesa",
+      "es": "Defensivo"
+    },
+    "version": "2.0"
+  },
+  {
+    "id": "phoenix",
+    "names": {
+      "en": "Phoenix",
+      "pt-BR": "Phoenix",
+      "es": "Phoenix"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/166963",
+    "aliases": [
+      "Phoenix"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "3.3"
+  },
+  {
+    "id": "promeia",
+    "names": {
+      "en": "Promeia",
+      "pt-BR": "Promeia",
+      "es": "Promeia"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Promeia"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "2.8"
+  },
+  {
+    "id": "pyrois",
+    "names": {
+      "en": "Pyrois",
+      "pt-BR": "Pyrois",
+      "es": "Pyrois"
+    },
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/164775",
+    "aliases": [
+      "Pyrois"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "3.0"
+  },
+  {
+    "id": "qingyi",
+    "names": {
+      "en": "Qingyi",
+      "pt-BR": "Qingyi",
+      "es": "Qingyi"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Qingyi"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "1.1"
+  },
+  {
+    "id": "remielle-dan",
+    "names": {
+      "en": "Remielle Dan",
+      "pt-BR": "Remielle",
+      "es": "Remielle"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/165414",
+    "aliases": [
+      "Remielle Dan",
+      "Remielle"
+    ],
+    "element": {
+      "en": "Lumiflux",
+      "pt-BR": "Lumiflux",
+      "es": "Lumiflux"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "3.1"
+  },
+  {
+    "id": "robin",
+    "names": {
+      "en": "Robin",
+      "pt-BR": "Robin",
+      "es": "Robin"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/167562",
+    "aliases": [
+      "Robin"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Defense",
+      "pt-BR": "Defesa",
+      "es": "Defensivo"
+    },
+    "version": "3.4"
+  },
+  {
+    "id": "roxy",
+    "names": {
+      "en": "Roxy",
+      "pt-BR": "Roxy",
+      "es": "Roxy"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/166000",
+    "aliases": [
+      "Roxy"
+    ],
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "3.2"
+  },
+  {
+    "id": "seed",
+    "names": {
+      "en": "Seed",
+      "pt-BR": "Seed",
+      "es": "Sporos"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Seed"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "2.2"
+  },
+  {
+    "id": "severian",
+    "names": {
+      "en": "Severian",
+      "pt-BR": "Severian",
+      "es": "Severian"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/166963",
+    "aliases": [
+      "Severian"
+    ],
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "3.3"
+  },
+  {
+    "id": "sigrid",
+    "names": {
+      "en": "Sigrid",
+      "pt-BR": "Sigrid",
+      "es": "Sigrid"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/165414",
+    "aliases": [
+      "Sigrid"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "3.1"
+  },
+  {
+    "id": "soldier-0-anby",
+    "names": {
+      "en": "Soldier 0 - Anby",
+      "pt-BR": "Soldado N.º0 - Anby",
+      "es": "N.º 0: Anby"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Soldier 0 - Anby"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.6"
+  },
+  {
+    "id": "soldier-11",
+    "names": {
+      "en": "Soldier 11",
+      "pt-BR": "N.º 11",
+      "es": "N.º 11"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Soldier 11"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "starlight-billy",
+    "names": {
+      "en": "Starlight Billy",
+      "pt-BR": "Billy Estelar",
+      "es": "Billy Estelar"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Starlight Billy",
+      "Starlight - Billy"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Rupture",
+      "pt-BR": "Ruptura",
+      "es": "Disruptivo"
+    },
+    "version": "2.8"
+  },
+  {
+    "id": "sunbringer",
+    "names": {
+      "en": "Sunbringer",
+      "pt-BR": "Alvorada",
+      "es": "Dama del Albor"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/167562",
+    "aliases": [
+      "Sunbringer"
+    ],
+    "element": {
+      "en": "Genesis Flare",
+      "pt-BR": "Chama Primordial",
+      "es": "Fulgor de la génesis"
+    },
+    "role": {
+      "en": "Armorer",
+      "pt-BR": "Armeiro",
+      "es": "Armero"
+    },
+    "version": "3.4"
+  },
+  {
+    "id": "sunna",
+    "names": {
+      "en": "Sunna",
+      "pt-BR": "Sunna",
+      "es": "Sunna"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Sunna"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "2.6"
+  },
+  {
+    "id": "trigger",
+    "names": {
+      "en": "Trigger",
+      "pt-BR": "Trigger",
+      "es": "Gatillo"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Trigger"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "1.6"
+  },
+  {
+    "id": "tsukishiro-yanagi",
+    "names": {
+      "en": "Tsukishiro Yanagi",
+      "pt-BR": "Yanagi",
+      "es": "Yanagi"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Tsukishiro Yanagi",
+      "Yanagi"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "1.3"
+  },
+  {
+    "id": "ukinami-yuzuha",
+    "names": {
+      "en": "Ukinami Yuzuha",
+      "pt-BR": "Yuzuha",
+      "es": "Yuzuha"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Ukinami Yuzuha",
+      "Yuzuha"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "2.1"
+  },
+  {
+    "id": "velina",
+    "names": {
+      "en": "Velina",
+      "pt-BR": "Velina",
+      "es": "Velina"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://zenless.hoyoverse.com/en-us/news/164775",
+    "aliases": [
+      "Velina"
+    ],
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "3.0"
+  },
+  {
+    "id": "vivian",
+    "names": {
+      "en": "Vivian",
+      "pt-BR": "Vivian",
+      "es": "Vivian"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Vivian"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "1.7"
+  },
+  {
+    "id": "von-lycaon",
+    "names": {
+      "en": "Von Lycaon",
+      "pt-BR": "Lycaon",
+      "es": "Lycaon"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Von Lycaon",
+      "Lycaon"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "ye-shunguang",
+    "names": {
+      "en": "Ye Shunguang",
+      "pt-BR": "Ye Shunguang",
+      "es": "Ye Shunguang"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Ye Shunguang"
+    ],
+    "element": {
+      "en": "Honed Edge",
+      "pt-BR": "Fio Afiado",
+      "es": "Filo afilado"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "2.5"
+  },
+  {
+    "id": "yidhari",
+    "names": {
+      "en": "Yidhari",
+      "pt-BR": "Yidhari",
+      "es": "Yidhari"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Yidhari"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Rupture",
+      "pt-BR": "Ruptura",
+      "es": "Disruptivo"
+    },
+    "version": "2.3"
+  },
+  {
+    "id": "yixuan",
+    "names": {
+      "en": "Yixuan",
+      "pt-BR": "Yixuan",
+      "es": "Yixuan"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Yixuan"
+    ],
+    "element": {
+      "en": "Auric Ink",
+      "pt-BR": "Tinta Áurica",
+      "es": "Tinta áurica"
+    },
+    "role": {
+      "en": "Rupture",
+      "pt-BR": "Ruptura",
+      "es": "Disruptivo"
+    },
+    "version": "2.0"
+  },
+  {
+    "id": "zhao",
+    "names": {
+      "en": "Zhao",
+      "pt-BR": "Zhao",
+      "es": "Zhao"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Zhao"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Defense",
+      "pt-BR": "Defesa",
+      "es": "Defensivo"
+    },
+    "version": "2.5"
+  },
+  {
+    "id": "zhu-yuan",
+    "names": {
+      "en": "Zhu Yuan",
+      "pt-BR": "Zhu Yuan",
+      "es": "Zhu Yuan"
+    },
+    "rarity": "S",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Zhu Yuan"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "anby",
+    "names": {
+      "en": "Anby Demara",
+      "pt-BR": "Anby",
+      "es": "Anby"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Anby Demara",
+      "Anby"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "anton-ivanov",
+    "names": {
+      "en": "Anton Ivanov",
+      "pt-BR": "Anton",
+      "es": "Antón"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Anton Ivanov",
+      "Anton"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "ben-bigger",
+    "names": {
+      "en": "Ben Bigger",
+      "pt-BR": "Ben",
+      "es": "Ben"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Ben Bigger",
+      "Ben"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Defense",
+      "pt-BR": "Defesa",
+      "es": "Defensivo"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "billy-kid",
+    "names": {
+      "en": "Billy Kid",
+      "pt-BR": "Billy",
+      "es": "Billy"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Billy Kid",
+      "Billy"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "corin-wickes",
+    "names": {
+      "en": "Corin Wickes",
+      "pt-BR": "Corin",
+      "es": "Corin"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Corin Wickes",
+      "Corin"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Attack",
+      "pt-BR": "Ataque",
+      "es": "Ataque"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "komano-manato",
+    "names": {
+      "en": "Komano Manato",
+      "pt-BR": "Manato",
+      "es": "Manato"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Komano Manato",
+      "Manato"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Rupture",
+      "pt-BR": "Ruptura",
+      "es": "Disruptivo"
+    },
+    "version": "2.3"
+  },
+  {
+    "id": "lucy",
+    "names": {
+      "en": "Lucy",
+      "pt-BR": "Lucy",
+      "es": "Lucy"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Lucy"
+    ],
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Ígneo"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "nicole-demara",
+    "names": {
+      "en": "Nicole Demara",
+      "pt-BR": "Nicole",
+      "es": "Nicole"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Nicole Demara",
+      "Nicole"
+    ],
+    "element": {
+      "en": "Ether",
+      "pt-BR": "Éter",
+      "es": "Etéreo"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "piper-wheel",
+    "names": {
+      "en": "Piper Wheel",
+      "pt-BR": "Piper",
+      "es": "Piper"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Piper Wheel",
+      "Piper"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "pulchra",
+    "names": {
+      "en": "Pulchra",
+      "pt-BR": "Pulchra",
+      "es": "Pulchra"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Pulchra"
+    ],
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Stun",
+      "pt-BR": "Atordoamento",
+      "es": "Aturdidor"
+    },
+    "version": "1.6"
+  },
+  {
+    "id": "seth-lowell",
+    "names": {
+      "en": "Seth Lowell",
+      "pt-BR": "Seth",
+      "es": "Seth"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Seth Lowell",
+      "Seth"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Defense",
+      "pt-BR": "Defesa",
+      "es": "Defensivo"
+    },
+    "version": "1.1"
+  },
+  {
+    "id": "soukaku",
+    "names": {
+      "en": "Soukaku",
+      "pt-BR": "Soukaku",
+      "es": "Soukaku"
+    },
+    "rarity": "A",
+    "availability": "released",
+    "source": "https://github.com/EnkaNetwork/API-docs/blob/master/store/zzz/avatars.json",
+    "aliases": [
+      "Soukaku"
+    ],
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Glacial"
+    },
+    "role": {
+      "en": "Support",
+      "pt-BR": "Suporte",
+      "es": "Auxiliar"
+    },
+    "version": "1.0"
+  },
+  {
+    "id": "kafka",
+    "names": {
+      "en": "Kafka",
+      "pt-BR": "Kafka",
+      "es": "Kafka"
+    },
+    "rarity": "S",
+    "version": "3.4",
+    "availability": "announced",
+    "source": "https://zenless.hoyoverse.com/en-us/news/167559",
+    "aliases": [
+      "Kafka"
+    ],
+    "element": {
+      "en": "Electric",
+      "pt-BR": "Elétrico",
+      "es": "Eléctrico"
+    },
+    "role": {
+      "en": "Anomaly",
+      "pt-BR": "Anomalia",
+      "es": "Anómalo"
+    }
+  }
+]

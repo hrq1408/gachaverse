@@ -1,0 +1,1344 @@
+[
+  {
+    "id": "lily",
+    "names": {
+      "en": "Lily",
+      "pt-BR": "Lily",
+      "es": "Lily"
+    },
+    "rarity": "5",
+    "version": "3.8",
+    "availability": "announced",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Spectro",
+      "es": "Spectro"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    },
+    "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783"
+  },
+  {
+    "id": "hsin",
+    "names": {
+      "en": "Hsin",
+      "pt-BR": "Hsin",
+      "es": "Hsin"
+    },
+    "rarity": "5",
+    "version": "3.7",
+    "availability": "released",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Electro",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    },
+    "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5571"
+  },
+  {
+    "id": "suoming",
+    "names": {
+      "en": "Suoming",
+      "pt-BR": "Suoming",
+      "es": "Suoming"
+    },
+    "rarity": "5",
+    "version": "3.7",
+    "availability": "released",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Electro",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    },
+    "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5571"
+  },
+  {
+    "id": "jingran",
+    "names": {
+      "en": "Jingran",
+      "pt-BR": "Jingran",
+      "es": "Jingran"
+    },
+    "rarity": "5",
+    "version": "3.6",
+    "availability": "released",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Fusion",
+      "es": "Fusion"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Lâmina larga",
+      "es": "Mandoble"
+    },
+    "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5339"
+  },
+  {
+    "id": "qingxiao",
+    "names": {
+      "en": "Qingxiao",
+      "pt-BR": "Qingxiao",
+      "es": "Qingxiao"
+    },
+    "rarity": "5",
+    "version": "3.6",
+    "availability": "released",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Aero",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    },
+    "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5339"
+  },
+  {
+    "id": "suisui",
+    "names": {
+      "en": "Suisui",
+      "pt-BR": "Suisui",
+      "es": "Suisui"
+    },
+    "rarity": "5",
+    "version": "3.5",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "yangyang-xuanling",
+    "names": {
+      "en": "Yangyang: Xuanling",
+      "pt-BR": "Yangyang: Xuanling",
+      "es": "Yangyang: Xuanling"
+    },
+    "rarity": "5",
+    "version": "3.5",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "rover-electro",
+    "names": {
+      "en": "Rover: Electro",
+      "pt-BR": "Rover: Voltaico",
+      "es": "Errante: Electro"
+    },
+    "rarity": "5",
+    "version": "3.5",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "lucilla",
+    "names": {
+      "en": "Lucilla",
+      "pt-BR": "Lucilla",
+      "es": "Lucilla"
+    },
+    "rarity": "5",
+    "version": "3.4",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "lucy",
+    "names": {
+      "en": "Lucy",
+      "pt-BR": "Lucy",
+      "es": "Lucy"
+    },
+    "rarity": "5",
+    "version": "3.4",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "rebecca",
+    "names": {
+      "en": "Rebecca",
+      "pt-BR": "Rebecca",
+      "es": "Rebecca"
+    },
+    "rarity": "5",
+    "version": "3.4",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "denia",
+    "names": {
+      "en": "Denia",
+      "pt-BR": "Denia",
+      "es": "Denia"
+    },
+    "rarity": "5",
+    "version": "3.3",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "hiyuki",
+    "names": {
+      "en": "Hiyuki",
+      "pt-BR": "Hiyuki",
+      "es": "Hiyuki"
+    },
+    "rarity": "5",
+    "version": "3.3",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "sigrika",
+    "names": {
+      "en": "Sigrika",
+      "pt-BR": "Sigrika",
+      "es": "Sigrika"
+    },
+    "rarity": "5",
+    "version": "3.2",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "aemeath",
+    "names": {
+      "en": "Aemeath",
+      "pt-BR": "Aemeath",
+      "es": "Aemeath"
+    },
+    "rarity": "5",
+    "version": "3.1",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "luuk-herssen",
+    "names": {
+      "en": "Luuk Herssen",
+      "pt-BR": "Luuk Herssen",
+      "es": "Luuk Herssen"
+    },
+    "rarity": "5",
+    "version": "3.1",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "lynae",
+    "names": {
+      "en": "Lynae",
+      "pt-BR": "Lynae",
+      "es": "Lynae"
+    },
+    "rarity": "5",
+    "version": "3.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "mornye",
+    "names": {
+      "en": "Mornye",
+      "pt-BR": "Mornye",
+      "es": "Mornye"
+    },
+    "rarity": "5",
+    "version": "3.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "chisa",
+    "names": {
+      "en": "Chisa",
+      "pt-BR": "Chisa",
+      "es": "Chisa"
+    },
+    "rarity": "5",
+    "version": "2.8",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "buling",
+    "names": {
+      "en": "Buling",
+      "pt-BR": "Buling",
+      "es": "Buling"
+    },
+    "rarity": "4",
+    "version": "2.8",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "galbrena",
+    "names": {
+      "en": "Galbrena",
+      "pt-BR": "Galbrena",
+      "es": "Galbrena"
+    },
+    "rarity": "5",
+    "version": "2.7",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "qiuyuan",
+    "names": {
+      "en": "Qiuyuan",
+      "pt-BR": "Qiuyuan",
+      "es": "Qiuyuan"
+    },
+    "rarity": "5",
+    "version": "2.7",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "augusta",
+    "names": {
+      "en": "Augusta",
+      "pt-BR": "Augusta",
+      "es": "Augusta"
+    },
+    "rarity": "5",
+    "version": "2.6",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "iuno",
+    "names": {
+      "en": "Iuno",
+      "pt-BR": "Iuno",
+      "es": "Iuno"
+    },
+    "rarity": "5",
+    "version": "2.6",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "phrolova",
+    "names": {
+      "en": "Phrolova",
+      "pt-BR": "Phrolova",
+      "es": "Phrolova"
+    },
+    "rarity": "5",
+    "version": "2.5",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "cartethyia",
+    "names": {
+      "en": "Cartethyia",
+      "pt-BR": "Cartethyia",
+      "es": "Cartethyia"
+    },
+    "rarity": "5",
+    "version": "2.4",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "lupa",
+    "names": {
+      "en": "Lupa",
+      "pt-BR": "Lupa",
+      "es": "Lupa"
+    },
+    "rarity": "5",
+    "version": "2.4",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "ciaccona",
+    "names": {
+      "en": "Ciaccona",
+      "pt-BR": "Ciaccona",
+      "es": "Ciaccona"
+    },
+    "rarity": "5",
+    "version": "2.3",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "zani",
+    "names": {
+      "en": "Zani",
+      "pt-BR": "Zani",
+      "es": "Zani"
+    },
+    "rarity": "5",
+    "version": "2.3",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "cantarella",
+    "names": {
+      "en": "Cantarella",
+      "pt-BR": "Cantarella",
+      "es": "Cantarella"
+    },
+    "rarity": "5",
+    "version": "2.2",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "rover-aero",
+    "names": {
+      "en": "Rover: Aero",
+      "pt-BR": "Rover: Pneumático",
+      "es": "Errante: Aero"
+    },
+    "rarity": "5",
+    "version": "2.2",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "brant",
+    "names": {
+      "en": "Brant",
+      "pt-BR": "Brant",
+      "es": "Brant"
+    },
+    "rarity": "5",
+    "version": "2.1",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "phoebe",
+    "names": {
+      "en": "Phoebe",
+      "pt-BR": "Phoebe",
+      "es": "Phoebe"
+    },
+    "rarity": "5",
+    "version": "2.1",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "carlotta",
+    "names": {
+      "en": "Carlotta",
+      "pt-BR": "Carlotta",
+      "es": "Carlotta"
+    },
+    "rarity": "5",
+    "version": "2.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "roccia",
+    "names": {
+      "en": "Roccia",
+      "pt-BR": "Roccia",
+      "es": "Roccia"
+    },
+    "rarity": "5",
+    "version": "2.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "camellya",
+    "names": {
+      "en": "Camellya",
+      "pt-BR": "Camellya",
+      "es": "Camellya"
+    },
+    "rarity": "5",
+    "version": "1.4",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "lumi",
+    "names": {
+      "en": "Lumi",
+      "pt-BR": "Lumi",
+      "es": "Lumi"
+    },
+    "rarity": "4",
+    "version": "1.4",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "the-shorekeeper",
+    "names": {
+      "en": "The Shorekeeper",
+      "pt-BR": "Guardiã da Costa",
+      "es": "Guardacostas"
+    },
+    "rarity": "5",
+    "version": "1.3",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "youhu",
+    "names": {
+      "en": "Youhu",
+      "pt-BR": "Youhu",
+      "es": "Youhu"
+    },
+    "rarity": "4",
+    "version": "1.3",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "xiangli-yao",
+    "names": {
+      "en": "Xiangli Yao",
+      "pt-BR": "Xiangli Yao",
+      "es": "Xiangli Yao"
+    },
+    "rarity": "5",
+    "version": "1.2",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "zhezhi",
+    "names": {
+      "en": "Zhezhi",
+      "pt-BR": "Zhezhi",
+      "es": "Zhezhi"
+    },
+    "rarity": "5",
+    "version": "1.2",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "changli",
+    "names": {
+      "en": "Changli",
+      "pt-BR": "Changli",
+      "es": "Changli"
+    },
+    "rarity": "5",
+    "version": "1.1",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "jinhsi",
+    "names": {
+      "en": "Jinhsi",
+      "pt-BR": "Jinhsi",
+      "es": "Jinhsi"
+    },
+    "rarity": "5",
+    "version": "1.1",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "calcharo",
+    "names": {
+      "en": "Calcharo",
+      "pt-BR": "Calcharo",
+      "es": "Calcharo"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "encore",
+    "names": {
+      "en": "Encore",
+      "pt-BR": "Encore",
+      "es": "Encore"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "jianxin",
+    "names": {
+      "en": "Jianxin",
+      "pt-BR": "Jianxin",
+      "es": "Jianxin"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "jiyan",
+    "names": {
+      "en": "Jiyan",
+      "pt-BR": "Jiyan",
+      "es": "Jiyan"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "lingyang",
+    "names": {
+      "en": "Lingyang",
+      "pt-BR": "Lingyang",
+      "es": "Lingyang"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  },
+  {
+    "id": "rover-spectro",
+    "names": {
+      "en": "Rover: Spectro",
+      "pt-BR": "Rover: Fotônico",
+      "es": "Errante: Espectro"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "rover-havoc",
+    "names": {
+      "en": "Rover: Havoc",
+      "pt-BR": "Rover: Aniquilante",
+      "es": "Errante: Destrucción"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "verina",
+    "names": {
+      "en": "Verina",
+      "pt-BR": "Verina",
+      "es": "Verina"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Spectro",
+      "pt-BR": "Fotônico",
+      "es": "Espectro"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "yinlin",
+    "names": {
+      "en": "Yinlin",
+      "pt-BR": "Yinlin",
+      "es": "Yinlin"
+    },
+    "rarity": "5",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "aalto",
+    "names": {
+      "en": "Aalto",
+      "pt-BR": "Aalto",
+      "es": "Aalto"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "baizhi",
+    "names": {
+      "en": "Baizhi",
+      "pt-BR": "Baizhi",
+      "es": "Baizhi"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Rectifier",
+      "pt-BR": "Retificador",
+      "es": "Rectificador"
+    }
+  },
+  {
+    "id": "chixia",
+    "names": {
+      "en": "Chixia",
+      "pt-BR": "Chixia",
+      "es": "Chixia"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "danjin",
+    "names": {
+      "en": "Danjin",
+      "pt-BR": "Danjin",
+      "es": "Danjin"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "mortefi",
+    "names": {
+      "en": "Mortefi",
+      "pt-BR": "Mortefi",
+      "es": "Mortefi"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Fusion",
+      "pt-BR": "Térmico",
+      "es": "Fusión"
+    },
+    "role": {
+      "en": "Pistols",
+      "pt-BR": "Pistolas",
+      "es": "Pistolas"
+    }
+  },
+  {
+    "id": "sanhua",
+    "names": {
+      "en": "Sanhua",
+      "pt-BR": "Sanhua",
+      "es": "Sanhua"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Glacio",
+      "pt-BR": "Criogênico",
+      "es": "Gelio"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "taoqi",
+    "names": {
+      "en": "Taoqi",
+      "pt-BR": "Taoqi",
+      "es": "Taoqi"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Havoc",
+      "pt-BR": "Aniquilante",
+      "es": "Destrucción"
+    },
+    "role": {
+      "en": "Broadblade",
+      "pt-BR": "Espadão",
+      "es": "Mandoble"
+    }
+  },
+  {
+    "id": "yangyang",
+    "names": {
+      "en": "Yangyang",
+      "pt-BR": "Yangyang",
+      "es": "Yangyang"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Aero",
+      "pt-BR": "Pneumático",
+      "es": "Aero"
+    },
+    "role": {
+      "en": "Sword",
+      "pt-BR": "Espada",
+      "es": "Espada"
+    }
+  },
+  {
+    "id": "yuanwu",
+    "names": {
+      "en": "Yuanwu",
+      "pt-BR": "Yuanwu",
+      "es": "Yuanwu"
+    },
+    "rarity": "4",
+    "version": "1.0",
+    "availability": "released",
+    "source": "https://github.com/WuwaMetric/WuwaMetric-Data/blob/HEAD/en-us/character/index.json",
+    "element": {
+      "en": "Electro",
+      "pt-BR": "Voltaico",
+      "es": "Electro"
+    },
+    "role": {
+      "en": "Gauntlets",
+      "pt-BR": "Manoplas",
+      "es": "Brazales"
+    }
+  }
+]

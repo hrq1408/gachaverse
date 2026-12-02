@@ -25,6 +25,8 @@
 .thumbnail, .portrait { display:grid; place-items:center; overflow:hidden; color:var(--link); background:var(--subtle); }
 .thumbnail { width:3.5rem; aspect-ratio:1; flex:0 0 auto; border-radius:.65rem; }
 .portrait { width:100%; aspect-ratio:5/4; }
+.placeholder { display:grid; gap:.2rem; text-align:center; }
+.placeholder b { font-size:1.75rem; }
 .portrait img, .thumbnail img { width:100%; height:100%; object-fit:cover; object-position:center 33%; }
 .toolbar { margin:.9rem 0; }
 .actions { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; }
@@ -50,6 +52,12 @@
 .synergy p { margin-top:.45rem; }
 .noResults { padding:1.5rem; background:var(--page); border-radius:.7rem; }
 .notice:empty { display:none; }
+.metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr)); gap:.65rem; margin-block:.7rem; }
+.metrics dd { display:flex; align-items:center; gap:.5rem; }
+.swap { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem; margin-block:.75rem .3rem; }
+.metrics meter { width:min(9rem,80%); }
+.synergy summary { cursor:pointer; min-height:44px; padding-block:.5rem; font-weight:700; }
+.inlineAction { margin-block:.6rem; padding:.5rem .8rem; border-radius:.65rem; background:var(--action); color:white; }
 @media (prefers-reduced-motion:no-preference) {
   .editor button, .card { transition:background-color .15s ease,border-color .15s ease; }
   .card:focus-within, .card:hover { border-color:var(--link); }

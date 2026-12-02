@@ -4,10 +4,11 @@ import { extname, resolve } from 'node:path';
 import { chromium } from 'playwright-core';
 
 const origin = 'https://gachaverse.pages.dev';
+const live = process.argv.includes('--live');
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.txt': 'text/plain', '.webp': 'image/webp', '.svg': 'image/svg+xml' };
 const browser = await chromium.launch({
   channel: process.env.BETA_BROWSER_CHANNEL || 'chrome',
-  args: ['--host-resolver-rules=MAP * ~NOTFOUND', '--no-proxy-server'],
+  args: live ? [] : ['--host-resolver-rules=MAP * ~NOTFOUND', '--no-proxy-server'],
 });
 try {
   const context = await browser.newContext();
@@ -17,6 +18,7 @@ try {
     const url = new URL(route.request().url());
     if (url.protocol === 'blob:') return route.continue();
     if (url.origin !== origin) return route.abort();
+    if (live) return route.continue();
     const pathname = decodeURIComponent(url.pathname);
     const path = pathname.endsWith('/') ? pathname + 'index.html' : pathname;
     try { return await route.fulfill({ body: await readFile(resolve('out', '.' + path)), contentType: types[extname(path)] }); }
@@ -48,6 +50,9 @@ try {
   }
   await page.goto(origin + '/en/meta-center/#team/zenless-zone-zero');
   const button = (label) => editor.getByRole('button', { name: label, exact: true });
+  const find = name => editor.getByRole('searchbox').fill(name);
+  const add = async name => { await find(name); await button('Add · ' + name).click(); };
+  await find('Robin');
   await button('Favorite · Robin').click();
   await button('Favorites only').click();
   await editor.getByRole('combobox', { name: 'Role or specialty' }).selectOption({ label: 'Defense' });
@@ -55,10 +60,10 @@ try {
   assert.deepEqual(await editor.locator('ul h4').allTextContents(), ['Robin']);
   await button('Clear filters').click();
   assert.ok(await editor.locator('ul h4').count() >= 3);
-  await button('Add · Robin').click();
+  await add('Robin');
   assert.ok(await button('In team · Robin').isDisabled());
   await button('Replace Robin').click();
-  await button('Add · Sunbringer').click();
+  await add('Sunbringer');
   assert.equal(await button('Remove Robin').count(), 0);
   await button('Save team').click();
   await page.reload();
@@ -66,20 +71,38 @@ try {
   await page.locator('a[href="#team/genshin-impact"]').first().click();
   await editor.locator('ol li').nth(3).waitFor();
   assert.equal(await editor.locator('ol li').count(), 4);
-  await button('Add · Zibai').click();
-  await button('Add · Linnea').click();
+  await add('Zibai');
+  await add('Linnea');
   await editor.getByText(/pair enables Geo Resonance/).waitFor();
   const download = page.waitForEvent('download');
   await button('Export PNG').click();
   assert.equal((await readFile(await (await download).path())).subarray(1,4).toString(), 'PNG');
   await page.locator('a[href="#team/zenless-zone-zero"]').first().click();
   await button('Remove Sunbringer').click();
-  await button('Add · Robin').click();
+  await add('Robin');
   await button('Clear team').click();
   assert.ok(await button('Export PNG').isDisabled());
   await page.locator('a[href="#team/genshin-impact"]').first().click();
   await button('Remove Zibai').waitFor();
   await button('Remove Linnea').waitFor();
+  await editor.getByText('Preliminary score', { exact: false }).waitFor({ state: 'hidden' });
+  await add('Kaeya');
+  await add('Amber');
+  await editor.getByText('Preliminary score', { exact: false }).waitFor();
+  assert.ok(await editor.getByText('Evidence unavailable', { exact: true }).count() > 0);
+  await button('Compare').click();
+  await editor.getByText('Reference ·', { exact: false }).waitFor();
+  const amber = editor.locator('ul li').filter({ has: page.getByRole('heading', { name:'Amber', exact:true }) });
+  await amber.getByRole('button', { name:'In my collection' }).click();
+  await editor.locator('summary').filter({ hasText:'My characters' }).click();
+  await editor.getByRole('spinbutton', { name:'Level' }).fill('70');
+  const collection = page.waitForEvent('download');
+  await button('Export collection').click();
+  const backup = await (await collection).path();
+  assert.equal(JSON.parse(await readFile(backup, 'utf8')).entries.amber.level, 70);
+  await amber.getByRole('button', { name:'In my collection' }).click();
+  await editor.getByLabel('Import collection').setInputFiles({ name:'collection.json', mimeType:'application/json', buffer: await readFile(backup) });
+  assert.equal(await editor.getByRole('spinbutton', { name:'Level' }).inputValue(), '70');
   await page.goto(origin + '/ferramentas/build-lab/#builds/zenless-zone-zero');
   const disc = page.getByRole('button', { name: /Slot 1/ });
   await disc.click();

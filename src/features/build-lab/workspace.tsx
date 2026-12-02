@@ -25,7 +25,7 @@ export function BuildWorkspace({ character, locale = 'pt-BR', view }: { characte
   const s = sheetCopy[locale];
   const name = sheetName(character.id, character.name, locale);
   const roster = metaRoster.find(row=>row.id === character.id && row.game === character.game);
-  const attribute = roster?.element[locale] ?? character.attribute;
+  const attribute = roster?.element?.[locale] ?? character.attribute;
   const planNames = { economica: c.budget, premium: c.premium, personalizada: c.custom };
   const icons = {economica:CircleDollarSign,premium:Gem,personalizada:Settings2};
   const key = 'gachaverse:build-lab:v1:' + character.game + ':' + character.id;
@@ -47,7 +47,7 @@ export function BuildWorkspace({ character, locale = 'pt-BR', view }: { characte
     <header className={styles.profile}>
       <Image src={'/images/characters/'+character.id+'.webp'} alt={s.image+' · '+name} width={256} height={256} className={styles.portrait}/>
       <div><small>Zenless Zone Zero · {character.version}</small><h2>{name}</h2>
-        <ul className={styles.tags}>{[s.rarity + ' ' +character.rarity,attribute,roster?.role[locale] ?? character.specialty].map(tag=><li key={tag}>{tag}</li>)}</ul>
+        <ul className={styles.tags}>{[s.rarity + ' ' +character.rarity,attribute,roster?.role?.[locale] ?? character.specialty].map(tag=><li key={tag}>{tag}</li>)}</ul>
         <p>{s.descriptor}</p></div>
     </header>
     <div className={styles.details}><ProfileHelp locale={locale} character={character.id} sourceLabel={c.source}

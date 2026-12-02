@@ -71,8 +71,8 @@ export function MetaConsole({ locale, guides }: { locale: Locale; guides: Record
           <div className={s.radar}>
             {(profiles.length ? roster.filter(row => profiles.some(profile => profile.id === row.id)) : roster.slice(0,2)).map(row =>
               <article key={row.id} className={s.profile}>
-                <div className={s.art}><Image src={row.portrait} alt="" fill sizes="(max-width:640px) 110px, 150px" /></div>
-                <div><small>{row.element[locale]} · {row.role[locale]}</small>
+                <div className={s.art}>{row.portrait && <Image src={row.portrait} alt="" fill sizes="(max-width:640px) 110px, 150px" />}</div>
+                <div><small>{[row.element?.[locale], row.role?.[locale]].filter(Boolean).join(' · ')}</small>
                 <h3>{displayedName(row, locale)}</h3>
                 <p>{profiles.some(profile => profile.id === row.id) ? c.review : ui.data}</p>
                 {guides[row.id] ? <Link href={guides[row.id]}><BookOpen size={15} aria-hidden />{c.guide}</Link> : <a href={row.source}>{c.source}</a>}

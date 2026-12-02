@@ -8,6 +8,7 @@ test('o catálogo reconhece nomes alternativos e funções nos três idiomas', (
   const robin = metaRoster.find(row => row.id === 'robin')!;
   assert.equal(displayedName(dawn, 'pt-BR'), 'Alvorada');
   for (const query of ['ÀLvorÁda', 'sunBRINGER']) assert.ok(matchesCharacter(dawn, query));
+  assert.ok(robin.role);
   for (const role of Object.values(robin.role)) assert.ok(matchesCharacter(robin, role));
   assert.equal(matchesCharacter(robin, 'unlisted-identity'), false);
 });

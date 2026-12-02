@@ -1,0 +1,1882 @@
+[
+  {
+    "id": "hsr-1001",
+    "names": {
+      "en": "March 7th · Preservation",
+      "pt-BR": "7 de Março · A Preservação",
+      "es": "Siete de Marzo · Conservación"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Preservation",
+      "pt-BR": "A Preservação",
+      "es": "Conservación"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1002",
+    "names": {
+      "en": "Dan Heng",
+      "pt-BR": "Dan Heng",
+      "es": "Dan Heng"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1003",
+    "names": {
+      "en": "Himeko",
+      "pt-BR": "Himeko",
+      "es": "Himeko"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1004",
+    "names": {
+      "en": "Welt",
+      "pt-BR": "Welt",
+      "es": "Welt"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1005",
+    "names": {
+      "en": "Kafka",
+      "pt-BR": "Kafka",
+      "es": "Kafka"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1006",
+    "names": {
+      "en": "Silver Wolf",
+      "pt-BR": "Loba Prateada",
+      "es": "Silver Wolf"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1008",
+    "names": {
+      "en": "Arlan",
+      "pt-BR": "Arlan",
+      "es": "Arlan"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "asta",
+    "names": {
+      "en": "Asta",
+      "pt-BR": "Asta",
+      "es": "Asta"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1013",
+    "names": {
+      "en": "Herta",
+      "pt-BR": "Herta",
+      "es": "Herta"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1014",
+    "names": {
+      "en": "Saber",
+      "pt-BR": "Saber",
+      "es": "Saber"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1015",
+    "names": {
+      "en": "Archer",
+      "pt-BR": "Archer",
+      "es": "Archer"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1101",
+    "names": {
+      "en": "Bronya",
+      "pt-BR": "Bronya",
+      "es": "Bronya"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1102",
+    "names": {
+      "en": "Seele",
+      "pt-BR": "Seele",
+      "es": "Seele"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1103",
+    "names": {
+      "en": "Serval",
+      "pt-BR": "Serval",
+      "es": "Serval"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1104",
+    "names": {
+      "en": "Gepard",
+      "pt-BR": "Gepard",
+      "es": "Gepard"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Preservation",
+      "pt-BR": "A Preservação",
+      "es": "Conservación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1105",
+    "names": {
+      "en": "Natasha",
+      "pt-BR": "Natasha",
+      "es": "Natasha"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Abundance",
+      "pt-BR": "A Abundância",
+      "es": "Abundancia"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "pela",
+    "names": {
+      "en": "Pela",
+      "pt-BR": "Pela",
+      "es": "Pela"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1107",
+    "names": {
+      "en": "Clara",
+      "pt-BR": "Clara",
+      "es": "Clara"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1108",
+    "names": {
+      "en": "Sampo",
+      "pt-BR": "Sampo",
+      "es": "Sampo"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1109",
+    "names": {
+      "en": "Hook",
+      "pt-BR": "Hook",
+      "es": "Hook"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "lynx",
+    "names": {
+      "en": "Lynx",
+      "pt-BR": "Lynx",
+      "es": "Lynx"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Abundance",
+      "pt-BR": "A Abundância",
+      "es": "Abundancia"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1111",
+    "names": {
+      "en": "Luka",
+      "pt-BR": "Luka",
+      "es": "Luka"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1112",
+    "names": {
+      "en": "Topaz & Numby",
+      "pt-BR": "Topaz e Dinheirinho",
+      "es": "Topaz y Conti"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1201",
+    "names": {
+      "en": "Qingque",
+      "pt-BR": "Qingque",
+      "es": "Qingque"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1202",
+    "names": {
+      "en": "Tingyun",
+      "pt-BR": "Tingyun",
+      "es": "Tingyun"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1203",
+    "names": {
+      "en": "Luocha",
+      "pt-BR": "Luocha",
+      "es": "Luocha"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Abundance",
+      "pt-BR": "A Abundância",
+      "es": "Abundancia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1204",
+    "names": {
+      "en": "Jing Yuan",
+      "pt-BR": "Jing Yuan",
+      "es": "Jing Yuan"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1205",
+    "names": {
+      "en": "Blade",
+      "pt-BR": "Blade",
+      "es": "Blade"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1206",
+    "names": {
+      "en": "Sushang",
+      "pt-BR": "Sushang",
+      "es": "Sushang"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "yukong",
+    "names": {
+      "en": "Yukong",
+      "pt-BR": "Yukong",
+      "es": "Yukong"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1208",
+    "names": {
+      "en": "Fu Xuan",
+      "pt-BR": "Fu Xuan",
+      "es": "Fu Xuan"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Preservation",
+      "pt-BR": "A Preservação",
+      "es": "Conservación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1209",
+    "names": {
+      "en": "Yanqing",
+      "pt-BR": "Yanqing",
+      "es": "Yanqing"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1210",
+    "names": {
+      "en": "Guinaifen",
+      "pt-BR": "Guinaifen",
+      "es": "Guinaifen"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1211",
+    "names": {
+      "en": "Bailu",
+      "pt-BR": "Bailu",
+      "es": "Bailu"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Abundance",
+      "pt-BR": "A Abundância",
+      "es": "Abundancia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1212",
+    "names": {
+      "en": "Jingliu",
+      "pt-BR": "Jingliu",
+      "es": "Jingliu"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1213",
+    "names": {
+      "en": "Dan Heng • Imbibitor Lunae",
+      "pt-BR": "Dan Heng - Embebidor Lunae",
+      "es": "Dan Heng - Imbibitor Lunae"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1214",
+    "names": {
+      "en": "Xueyi",
+      "pt-BR": "Xueyi",
+      "es": "Xueyi"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1215",
+    "names": {
+      "en": "Hanya",
+      "pt-BR": "Hanya",
+      "es": "Hanya"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1217",
+    "names": {
+      "en": "Huohuo",
+      "pt-BR": "Huohuo",
+      "es": "Huohuo"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Abundance",
+      "pt-BR": "A Abundância",
+      "es": "Abundancia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "jiaoqiu",
+    "names": {
+      "en": "Jiaoqiu",
+      "pt-BR": "Jiaoqiu",
+      "es": "Jiaoqiu"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1220",
+    "names": {
+      "en": "Feixiao",
+      "pt-BR": "Feixiao",
+      "es": "Feixiao"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1221",
+    "names": {
+      "en": "Yunli",
+      "pt-BR": "Yunli",
+      "es": "Yunli"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1222",
+    "names": {
+      "en": "Lingsha",
+      "pt-BR": "Lingsha",
+      "es": "Lingsha"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Abundance",
+      "pt-BR": "A Abundância",
+      "es": "Abundancia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1223",
+    "names": {
+      "en": "Moze",
+      "pt-BR": "Moze",
+      "es": "Moze"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1224",
+    "names": {
+      "en": "March 7th · The Hunt",
+      "pt-BR": "7 de Março · A Caça",
+      "es": "Siete de Marzo · Cacería"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1225",
+    "names": {
+      "en": "Fugue",
+      "pt-BR": "Fugue",
+      "es": "Fugue"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1301",
+    "names": {
+      "en": "Gallagher",
+      "pt-BR": "Gallagher",
+      "es": "Gallagher"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Abundance",
+      "pt-BR": "A Abundância",
+      "es": "Abundancia"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1302",
+    "names": {
+      "en": "Argenti",
+      "pt-BR": "Argenti",
+      "es": "Argenti"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1303",
+    "names": {
+      "en": "Ruan Mei",
+      "pt-BR": "Ruan Mei",
+      "es": "Ruan Mei"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "aventurine",
+    "names": {
+      "en": "Aventurine",
+      "pt-BR": "Aventurine",
+      "es": "Aventurino"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Preservation",
+      "pt-BR": "A Preservação",
+      "es": "Conservación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1305",
+    "names": {
+      "en": "Dr. Ratio",
+      "pt-BR": "Dr. Ratio",
+      "es": "Dr. Ratio"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1306",
+    "names": {
+      "en": "Sparkle",
+      "pt-BR": "Sparkle",
+      "es": "Sparkle"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1307",
+    "names": {
+      "en": "Black Swan",
+      "pt-BR": "Cisne Negro",
+      "es": "Cisne Negro"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "acheron",
+    "names": {
+      "en": "Acheron",
+      "pt-BR": "Acheron",
+      "es": "Acheron"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1309",
+    "names": {
+      "en": "Robin",
+      "pt-BR": "Robin",
+      "es": "Robin"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1310",
+    "names": {
+      "en": "Firefly",
+      "pt-BR": "Vaga-lume",
+      "es": "Luciérnaga"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1312",
+    "names": {
+      "en": "Misha",
+      "pt-BR": "Misha",
+      "es": "Misha"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "4",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1313",
+    "names": {
+      "en": "Sunday",
+      "pt-BR": "Sunday",
+      "es": "Sunday"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1314",
+    "names": {
+      "en": "Jade",
+      "pt-BR": "Jade",
+      "es": "Jade"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1315",
+    "names": {
+      "en": "Boothill",
+      "pt-BR": "Boothill",
+      "es": "Boothill"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1317",
+    "names": {
+      "en": "Rappa",
+      "pt-BR": "Rappa",
+      "es": "Rappa"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1321",
+    "names": {
+      "en": "The Dahlia",
+      "pt-BR": "A Dália",
+      "es": "La Dalia"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1401",
+    "names": {
+      "en": "The Herta",
+      "pt-BR": "A Herta",
+      "es": "Sra. Herta"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1402",
+    "names": {
+      "en": "Aglaea",
+      "pt-BR": "Aglaea",
+      "es": "Aglaea"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Remembrance",
+      "pt-BR": "A Recordação",
+      "es": "Reminiscencia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1403",
+    "names": {
+      "en": "Tribbie",
+      "pt-BR": "Tribbie",
+      "es": "Tribbie"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1404",
+    "names": {
+      "en": "Mydei",
+      "pt-BR": "Mydei",
+      "es": "Midei"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1405",
+    "names": {
+      "en": "Anaxa",
+      "pt-BR": "Anaxa",
+      "es": "Anaxa"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1406",
+    "names": {
+      "en": "Cipher",
+      "pt-BR": "Cipher",
+      "es": "Cífer"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1407",
+    "names": {
+      "en": "Castorice",
+      "pt-BR": "Castorice",
+      "es": "Castorice"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Remembrance",
+      "pt-BR": "A Recordação",
+      "es": "Reminiscencia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1408",
+    "names": {
+      "en": "Phainon",
+      "pt-BR": "Phainon",
+      "es": "Fainón"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1409",
+    "names": {
+      "en": "Hyacine",
+      "pt-BR": "Hyacine",
+      "es": "Hyacine"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Remembrance",
+      "pt-BR": "A Recordação",
+      "es": "Reminiscencia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1410",
+    "names": {
+      "en": "Hysilens",
+      "pt-BR": "Hysilens",
+      "es": "Hysilens"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1412",
+    "names": {
+      "en": "Cerydra",
+      "pt-BR": "Cerydra",
+      "es": "Céridra"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1413",
+    "names": {
+      "en": "Evernight",
+      "pt-BR": "Noite Eterna",
+      "es": "Larganoche"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Remembrance",
+      "pt-BR": "A Recordação",
+      "es": "Reminiscencia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1414",
+    "names": {
+      "en": "Dan Heng • Permansor Terrae",
+      "pt-BR": "Dan Heng - Permansor Terrae",
+      "es": "Dan Heng - Permansor Terrae"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Preservation",
+      "pt-BR": "A Preservação",
+      "es": "Conservación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1415",
+    "names": {
+      "en": "Cyrene",
+      "pt-BR": "Cyrene",
+      "es": "Cirene"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Remembrance",
+      "pt-BR": "A Recordação",
+      "es": "Reminiscencia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1501",
+    "names": {
+      "en": "Sparxie",
+      "pt-BR": "Sparxie",
+      "es": "Chispa"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1502",
+    "names": {
+      "en": "Yao Guang",
+      "pt-BR": "Yao Guang",
+      "es": "Yao Guang"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1503",
+    "names": {
+      "en": "Pearl",
+      "pt-BR": "Pearl",
+      "es": "Perla"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1504",
+    "names": {
+      "en": "Ashveil",
+      "pt-BR": "Ashveil",
+      "es": "Ashveil"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "The Hunt",
+      "pt-BR": "A Caça",
+      "es": "Cacería"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1505",
+    "names": {
+      "en": "Evanescia",
+      "pt-BR": "Evanescia",
+      "es": "Evanescia"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1506",
+    "names": {
+      "en": "Silver Wolf LV.999",
+      "pt-BR": "Loba Prateada Nv. 999",
+      "es": "Silver Wolf Niv. 999"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1507",
+    "names": {
+      "en": "Mortenax Blade",
+      "pt-BR": "Mortenax Blade",
+      "es": "Mortenax Blade"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Nihility",
+      "pt-BR": "A Inexistência",
+      "es": "Nihilidad"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1508",
+    "names": {
+      "en": "Rin Tohsaka",
+      "pt-BR": "Rin Tohsaka",
+      "es": "Rin Tohsaka"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1509",
+    "names": {
+      "en": "Gilgamesh",
+      "pt-BR": "Gilgamesh",
+      "es": "Gilgamesh"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1510",
+    "names": {
+      "en": "Himeko • Nova",
+      "pt-BR": "Himeko - Nova",
+      "es": "Himeko Nova"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Erudition",
+      "pt-BR": "A Erudição",
+      "es": "Erudición"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1511",
+    "names": {
+      "en": "Aeon ★ Aha",
+      "pt-BR": "Aeon ★ Aha",
+      "es": "Eón ★ Aha"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-1512",
+    "names": {
+      "en": "Robin • Summeretto",
+      "pt-BR": "Robin - Summeretto",
+      "es": "Robin Estival"
+    },
+    "element": {
+      "en": "Wind",
+      "pt-BR": "Vento",
+      "es": "Viento"
+    },
+    "role": {
+      "en": "Remembrance",
+      "pt-BR": "A Recordação",
+      "es": "Reminiscencia"
+    },
+    "rarity": "5",
+    "availability": "unverified"
+  },
+  {
+    "id": "hsr-1513",
+    "names": {
+      "en": "Aventurine • Waveflair",
+      "pt-BR": "Aventurine - Veraneio",
+      "es": "Aventurino Oleaje"
+    },
+    "element": {
+      "en": "Quantum",
+      "pt-BR": "Quântico",
+      "es": "Cuántico"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "unverified"
+  },
+  {
+    "id": "hsr-8001",
+    "names": {
+      "en": "Trailblazer · Destruction",
+      "pt-BR": "Desbravador · A Destruição",
+      "es": "Trazacaminos · Destrucción"
+    },
+    "element": {
+      "en": "Physical",
+      "pt-BR": "Físico",
+      "es": "Físico"
+    },
+    "role": {
+      "en": "Destruction",
+      "pt-BR": "A Destruição",
+      "es": "Destrucción"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-8003",
+    "names": {
+      "en": "Trailblazer · Preservation",
+      "pt-BR": "Desbravador · A Preservação",
+      "es": "Trazacaminos · Conservación"
+    },
+    "element": {
+      "en": "Fire",
+      "pt-BR": "Fogo",
+      "es": "Fuego"
+    },
+    "role": {
+      "en": "Preservation",
+      "pt-BR": "A Preservação",
+      "es": "Conservación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-8005",
+    "names": {
+      "en": "Trailblazer · Harmony",
+      "pt-BR": "Desbravador · A Harmonia",
+      "es": "Trazacaminos · Armonía"
+    },
+    "element": {
+      "en": "Imaginary",
+      "pt-BR": "Imaginário",
+      "es": "Imaginario"
+    },
+    "role": {
+      "en": "Harmony",
+      "pt-BR": "A Harmonia",
+      "es": "Armonía"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-8007",
+    "names": {
+      "en": "Trailblazer · Remembrance",
+      "pt-BR": "Desbravador · A Recordação",
+      "es": "Trazacaminos · Reminiscencia"
+    },
+    "element": {
+      "en": "Ice",
+      "pt-BR": "Gelo",
+      "es": "Hielo"
+    },
+    "role": {
+      "en": "Remembrance",
+      "pt-BR": "A Recordação",
+      "es": "Reminiscencia"
+    },
+    "rarity": "5",
+    "availability": "released"
+  },
+  {
+    "id": "hsr-8009",
+    "names": {
+      "en": "Trailblazer · Elation",
+      "pt-BR": "Desbravador · A Euforia",
+      "es": "Trazacaminos · Exultación"
+    },
+    "element": {
+      "en": "Lightning",
+      "pt-BR": "Raio",
+      "es": "Rayo"
+    },
+    "role": {
+      "en": "Elation",
+      "pt-BR": "A Euforia",
+      "es": "Exultación"
+    },
+    "rarity": "5",
+    "availability": "released"
+  }
+]
