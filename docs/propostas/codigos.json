@@ -11,6 +11,18 @@
     "candidates": [],
     "expired": [
       {
+        "id": "hsr-47-retornos",
+        "game": "honkai-star-rail",
+        "end": "2026-12-02",
+        "endTime": "11:59"
+      },
+      {
+        "id": "hsr-47-cones-retornos",
+        "game": "honkai-star-rail",
+        "end": "2026-12-02",
+        "endTime": "11:59"
+      },
+      {
         "id": "zzz-33-agentes",
         "game": "zenless-zone-zero",
         "end": "2026-12-01",
