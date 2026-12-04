@@ -18,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       verify_api:
-        description: 'Testar YouTube Data API nos quatro canais e gerar apenas relatório'
+        description: 'Testar YouTube Data API nos cinco canais e gerar apenas relatório'
         type: boolean
         default: true
 
