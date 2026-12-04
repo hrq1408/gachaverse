@@ -4,6 +4,7 @@ import { gameEvents, petitLaunch } from '@/content/petit-planet';
 import type { Locale } from '@/i18n/locales';
 import { gameHubPath } from '@/i18n/tools';
 import { PlanetCenter } from '@/features/petit-planet/center';
+import { PlanetNeighbors, PlanetOffers } from '@/features/petit-planet/field-guides';
 
 const labels = {
   'pt-BR': { launch:'Lançamento recente', open:'Explorar Petit Planet', official:'Anúncio oficial', until:'Até', from:'A partir de', center:'Central de Petit Planet' },
@@ -46,6 +47,8 @@ export function PlanetPage({ locale }: { locale: Locale }) {
       </div><Image src={petitLaunch.cover} alt="" width={640} height={360} />
     </header>
     <PlanetCenter locale={locale} />
+    <PlanetNeighbors locale={locale} />
+    <PlanetOffers locale={locale} />
     <EventNotices locale={locale} game="petit-planet" />
   </div>;
 }

@@ -98,6 +98,17 @@ try {
   await center.getByRole('checkbox', { name:/Yunguo/ }).waitFor({ state:'detached' });
   await page.setViewportSize({ width:320, height:900 });
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  const neighbors = page.locator('#planet-neighbors');
+  assert.equal(await neighbors.locator('article').count(), 11);
+  await neighbors.getByRole('searchbox').fill('Yunguo');
+  assert.equal(await neighbors.locator('article').count(), 1);
+  await neighbors.getByRole('checkbox', { name:/Yunguo/ }).check();
+  await page.reload();
+  await neighbors.getByRole('checkbox', { name:/Yunguo/ }).waitFor();
+  await page.waitForFunction(() => document.querySelector('#planet-neighbors input[type=checkbox]')?.checked);
+  const offers = page.locator('#starsea-offers');
+  assert.equal(await offers.locator('article').count(), 6);
+  assert.equal(await offers.locator('time').count(), 1);
   assert.deepEqual(errors, []);
   console.log('Petit Planet: hub, códigos, calendário, canonical, hreflang, imagem, estado local e cálculo validados em três idiomas.');
 } finally {
