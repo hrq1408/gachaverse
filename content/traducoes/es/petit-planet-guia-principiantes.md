@@ -3,28 +3,37 @@ editorialId: "petit-planet-guia-iniciantes"
 slug: "petit-planet-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: "bada0d400194d203978a61e4344140d5db8ef4ef3ffaf589e40f786eb9f98593"
-title: "Petit Planet para principiantes: qué hacer primero"
-description: "Organiza tu primera partida, abre el centro de eventos y registra vecinos, cultivos y descubrimientos."
-imageAlt: "Ilustración editorial de un pequeño planeta con jardín, estanque e invernadero bajo las estrellas."
+sourceRevision: "ba154bd45ab8e10901f5069d316465c0298a3802c72f1e0e9a3a940461680bef"
+title: "Petit Planet: 15 consejos esenciales para principiantes"
+description: "Descubre qué hacer primero, cómo desbloquear eventos y cómo organizar cultivos, recompensas y vecinos en Petit Planet."
+imageAlt: "Cuaderno ilustrado, brújula, brotes y flotador de pesca sobre una mesa en un invernadero."
 ---
 
-Empieza con las tareas de historia para saber qué actividades están abiertas en tu planeta. Una primera meta útil es **Miracle Parade Station**, el episodio que HoYoverse señala como requisito para abrir el centro de eventos.
+## Antes de empezar
 
-## Qué hacer en la primera sesión
+1. Instala el juego desde una tienda oficial. La guía de descarga explica cómo evitar abrir un cliente de pruebas antiguo.
+2. Elige el servidor antes de avanzar. La FAQ confirma que el progreso se guarda por separado y que no hay transferencias.
+3. Prioriza Miracle Parade Station. Completa este episodio para abrir el centro de eventos.
 
-| Si quieres… | Empieza por… |
-| --- | --- |
-| Recoger recompensas de lanzamiento | Avanza hasta el centro de eventos y comprueba si hay mensajes en el buzón PuffPost. |
-| Planear una cosecha | Elige un cultivo que ya tengas y anota su rendimiento en tu partida para planificar lotes. |
-| Explorar la parte social | Conoce a tus vecinos y visita el Bazar Galáctico cuando aparezca en la historia. |
+## La primera sesión
 
-## Una meta para tu próxima visita
+4. Abre el centro de eventos cuando se desbloquee. Busca premios disponibles antes de terminar la sesión.
+5. Usa el reloj del servidor. El registro del evento del té se reinicia a las 06:00. Comprueba qué etapa muestra el juego.
+6. Recoge los objetos del buzón. Después de canjear un código, comprueba que retiraste los objetos de la PuffPost Box.
+7. Separa los silbatos por nombre. Los Sea Whistles y los Curio Sea Whistles tienen usos distintos.
 
-Al salir, elige algo que quieras hacer al volver: cosechar, registrar una especie o recoger el premio diario. En el evento de té, el registro se reinicia a las **06:00 del servidor** y ofrece 10 Curio Sea Whistles a lo largo de siete días. Entra en el evento para reclamar cada etapa.
+## Organiza tu planeta
 
-## Lleva un registro personal
+8. Elige una tarea cada vez. Si tienes pocos minutos, puedes cosechar, pescar o hablar con un vecino.
+9. Empieza por un cultivo conocido. Anota el rendimiento que indica el juego antes de plantar varios lotes.
+10. Calcula cuánto te falta. Si necesitas 11 unidades y tienes 3, te faltan 8.
+11. Lleva la cuenta de los ingredientes por separado. Registra las recetas descubiertas y lo que pide el juego para prepararlas.
+12. Anota dónde pescaste. Guarda el lugar junto al nombre del pez para encontrarlo de nuevo.
 
-Usa el [Centro de Petit Planet](/ferramentas/petit-planet/) para guardar los vecinos que conoces, las recetas descubiertas y los peces capturados. El progreso se guarda en este navegador. Para planificar un cultivo, indica la meta, el inventario y el rendimiento observado.
+## Retoma el progreso
 
-Antes de gastar silbatos en Starsea Call, consulta el aviso de probabilidades de tu temporada. Las tablas de prueba pueden corresponder a otra versión.
+13. Registra los encuentros. Apunta el vecino, el lugar y el último diálogo o encargo que aparezca.
+14. Acuerda una hora con tus amigos. HoYoverse presenta el Bazar Galáctico como lugar de encuentro.
+15. Cierra con un objetivo para la próxima sesión. Conserva en tu lista solo las tareas que te interesan.
+
+Crea tu lista en el [centro de Petit Planet](/ferramentas/petit-planet/). Si buscas un cosmético, consulta la [guía de intentos gratuitos](/artigos/petit-planet-tentativas-gratuitas/) antes de gastar silbatos.
