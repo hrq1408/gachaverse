@@ -22,7 +22,7 @@ test('Petit Planet indexa hub, central e traduções aprovadas e diferencia os c
   assert.ok(internationalSitemapPaths().some(row => row.path === '/en/petit-planet-center/'));
   assert.ok(internationalSitemapPaths().some(row => row.path === '/es/juegos/petit-planet/'));
   const translated = publishedTranslations.filter(row => row.source.jogos.includes('petit-planet'));
-  assert.equal(translated.length, 18);
+  assert.equal(translated.length, 26);
   assert.ok(translated.every(row => !row.stale));
   const official = redemptionCodes.find(row => row.code === 'PTPL1204')!;
   const unconfirmed = redemptionCodes.find(row => row.code === 'CUPTPL1204')!;
