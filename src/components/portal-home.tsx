@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ArrowRight, BookOpen, Calculator, CalendarDays, ChartNoAxesColumnIncreasing, Gamepad2, Gift } from 'lucide-react';
 import { AdBanner } from '@/components/ad-banner';
 import { GameCard } from '@/components/catalog';
+import { PetitLaunchCard, planetCenterLabel } from './planet-page';
 import { games } from '@/content/catalog';
 import { redemptionCodes, redemptionSnapshot } from '@/content/redemption';
 import { codeStatus, isRecent } from '@/lib/redemption-status';
@@ -99,6 +100,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
     { title: c.calendar, href: toolPath('calendar', locale), icon: CalendarDays },
     { title: c.pity, href: toolPath('pity', locale), icon: Calculator },
     { title: 'Meta Center', href: toolPath('meta', locale), icon: Calculator },
+    { title: planetCenterLabel(locale), href: toolPath('planet', locale), icon: Gamepad2 },
     { title: 'Warp Tracker', href: trackerGuidePath(locale), icon: ChartNoAxesColumnIncreasing },
     { title: c.guides, href: guidesHref, icon: BookOpen },
   ];
@@ -132,6 +134,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
         </Link>)}
       </nav>
       <BannerCalendar entries={banners} snapshot={now} locale={locale} home />
+      <PetitLaunchCard locale={locale} now={now} />
       <section>
         <div className="section-heading"><h2>{c.recent}</h2><Link href={codesHref}>{c.central}</Link></div>
         {codes.length ? <ul className="card-grid">{codes.map(({ game, code, expiresAt, rewards }) =>
@@ -146,7 +149,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
       </section>
       <section id="jogos">
         <div className="section-heading"><h2>{c.games}</h2><Link href={gameDirectoryPath(locale)}>{c.allGames}</Link></div>
-        <div className="card-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>
+        <div className="card-grid games-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>
       </section>
       <AdBanner placement="home" locale={locale} />{locale === 'pt-BR' && <PartnerOffers />}
       {featured.length > 0 && <section>

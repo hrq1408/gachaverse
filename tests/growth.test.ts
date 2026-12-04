@@ -8,7 +8,7 @@ import { restore, updatePlan } from '../src/features/pity/domain/storage';
 
 test('calendário cobre quatro jogos, preserva horários regionais e rejeita duplicatas', () => {
   assert.equal(new Set(banners.map(banner => banner.game)).size, 4);
-  assert.equal(publicPaths().filter(path => path.endsWith('/calendario/')).length, 5);
+  assert.equal(publicPaths().filter(path => path.endsWith('/calendario/')).length, 6);
   assert.throws(() => validateBanners([banners[0], banners[0]]), /duplicado/);
   assert.throws(() => validateBanners([{ ...banners[0], end: '2026-10-01' }]));
   assert.throws(() => validateBanners([{ ...banners[0], game: 'genshin-impact' }]));

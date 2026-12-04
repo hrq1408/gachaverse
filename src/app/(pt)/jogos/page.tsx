@@ -9,7 +9,7 @@ export default function GamesPage() {
   return <div className="shell interior">
     <PageHeading eyebrow="Catálogo" title="Jogos" description={description} />
     <h2 className="sr-only">Jogos cobertos pelo portal</h2>
-    <div className="card-grid">{games.map((game) => <GameCard game={game} key={game.slug} />)}</div>
+    <div className="card-grid games-grid">{games.map((game) => <GameCard game={game} key={game.slug} />)}</div>
   </div>;
 }
 

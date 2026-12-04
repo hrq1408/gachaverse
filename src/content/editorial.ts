@@ -3,6 +3,7 @@ import { games, gamePath, sectionPath, sections, type Game, type Section } from 
 
 import { articles, type Article } from './articles';
 import { gameBanners } from './banners';
+import { gameEvents } from './petit-planet';
 export { articles };
 export const hasNews = () => articles.some(article => article.noticia);
 
@@ -24,7 +25,8 @@ export function publishedSections(game?: Game) {
 
 export function sectionHasContent(section: Section, game?: Game) {
   return (section.slug === 'personagens' && game && buildCharacters.some(row => row.game === game.slug)) ||
-    section.slug === 'codigos' || (section.slug === 'calendario' && gameBanners(game).length > 0) ||
+    section.slug === 'codigos' || (section.slug === 'calendario' && (gameBanners(game).length > 0 ||
+      gameEvents.some(event => !game || event.game === game.slug))) ||
     findArticles(section, game).length > 0;
 }
 
@@ -38,7 +40,7 @@ export function publicPaths() {
       ...publishedSections(game)
         .map((section) => sectionPath(section, game)),
     ]),
-    buildLabPath,
+    buildLabPath, '/ferramentas/petit-planet/',
     ...buildCharacters.map(characterPath),
     ...articles.map(contentPath),
     ...(hasNews() ? ['/noticias/'] : []),

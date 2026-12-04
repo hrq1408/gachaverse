@@ -20,6 +20,7 @@ import s from './meta-console.module.css';
 const sections = ['overview', 'characters', 'team', 'builds', 'materials', 'updates'] as const;
 const icons = [LayoutDashboard, Users, Crosshair, Shield, Boxes, History];
 const defaultGame = 'zenless-zone-zero';
+const combatGames = games.filter(game => game.slug !== 'petit-planet');
 const subscribe = (update: () => void) => {
   window.addEventListener('hashchange', update);
   return () => window.removeEventListener('hashchange', update);
@@ -31,7 +32,7 @@ const sectionLink = (section: string, game: MetaGame) => '#' + section + '/' + g
 export function MetaConsole({ locale, guides }: { locale: Locale; guides: Record<string, string> }) {
   const hash = useSyncExternalStore(subscribe, getHash, serverHash);
   const [area, gameId] = hash.slice(1).split('/');
-  const game = games.find(row => row.slug === gameId) ?? games.find(row => row.slug === defaultGame)!;
+  const game = combatGames.find(row => row.slug === gameId) ?? combatGames.find(row => row.slug === defaultGame)!;
   const section = sections.find(id => id === area) ?? 'overview';
   const ui = consoleCopy[locale];
   const c = metaCopy[locale];
@@ -52,7 +53,7 @@ export function MetaConsole({ locale, guides }: { locale: Locale; guides: Record
     </header>
     <div className={s.body}>
       <nav className={s.games} aria-label={ui.switch}>
-        {[...games].sort((a,b) => Number(b.slug === defaultGame) - Number(a.slug === defaultGame)).map(item =>
+        {[...combatGames].sort((a,b) => Number(b.slug === defaultGame) - Number(a.slug === defaultGame)).map(item =>
           <a key={item.slug} href={sectionLink(section,item.slug)} aria-current={item.slug === game.slug ? 'true' : undefined}>
             <Image src={'/images/jogos/' + item.slug + '.webp'} alt="" fill sizes="(max-width:600px) 48vw, 270px" />
             <span>{item.name}</span>{item.slug === game.slug && <Check size={18} aria-hidden />}
@@ -83,7 +84,7 @@ export function MetaConsole({ locale, guides }: { locale: Locale; guides: Record
           <small>{ui.gallery}</small>
           <div className={s.links}><a href={sectionLink('team',game.slug)}>{ui.nav[2]}</a><Link href={toolPath('calendar',locale)}>{c.calendar}</Link><Link href={gameHubPath(game.slug,locale)}>{ui.hub}</Link></div>
           <details className={s.resources}><summary>{c.roster} · {c.guide}</summary>
-            {games.map(item => <div key={item.slug}><Link href={gameHubPath(item.slug,locale)}>{item.name}</Link>
+            {combatGames.map(item => <div key={item.slug}><Link href={gameHubPath(item.slug,locale)}>{item.name}</Link>
               <ul>{metaRoster.filter(row => row.game === item.slug && guides[row.id]).map(row =>
                 <li key={row.id}><Link href={guides[row.id]}>{displayedName(row,locale)}</Link></li>)}</ul>
             </div>)}

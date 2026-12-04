@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { planResources, readPlanetItems } from '../src/features/petit-planet/planning';
+import { publicPaths } from '../src/content/editorial';
+import { publishedTranslations } from '../src/i18n/articles';
+import { internationalSitemapPaths } from '../src/i18n/seo';
+import { redemptionCodes } from '../src/content/redemption';
+import { codeStatus } from '../src/lib/redemption-status';
+
+test('planejamento de cultivo usa rendimento informado e arredonda lotes para cima', () => {
+  assert.deepEqual(planResources(11, 3, 3), {missing:8, batches:3});
+  assert.deepEqual(planResources(2, 5, 1), {missing:0, batches:0});
+  assert.equal(planResources(2, 0, 0), null);
+  assert.equal(planResources(2.5, 0, 1), null);
+  assert.deepEqual(readPlanetItems('{"broken":true}'), []);
+  assert.equal(readPlanetItems('[{"id":"a","name":"Colher","kind":"daily","done":true,"favorite":false}]')[0].done, true);
+});
+
+test('Petit Planet indexa hub, central e traduções aprovadas e diferencia os códigos', () => {
+  assert.ok(publicPaths().includes('/ferramentas/petit-planet/'));
+  assert.ok(publicPaths().includes('/jogos/petit-planet/calendario/'));
+  assert.ok(internationalSitemapPaths().some(row => row.path === '/en/petit-planet-center/'));
+  assert.ok(internationalSitemapPaths().some(row => row.path === '/es/juegos/petit-planet/'));
+  const translated = publishedTranslations.filter(row => row.source.jogos.includes('petit-planet'));
+  assert.equal(translated.length, 8);
+  assert.ok(translated.every(row => !row.stale));
+  const official = redemptionCodes.find(row => row.code === 'PTPL1204')!;
+  const unconfirmed = redemptionCodes.find(row => row.code === 'CUPTPL1204')!;
+  assert.equal(codeStatus(official, Date.parse('2026-12-04T12:00:00Z')), 'no-prazo');
+  assert.equal(codeStatus(official, Date.parse('2027-01-03T02:00:00Z')), 'expirado');
+  assert.equal(codeStatus(unconfirmed, Date.parse('2026-12-04T12:00:00Z')), 'revisao');
+});

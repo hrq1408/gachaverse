@@ -11,14 +11,15 @@ import { pageMetadata } from '@/lib/site';
 type Props = { params: Promise<{ game: string; section: string }> };
 export const dynamicParams = false;
 export const generateStaticParams = () => games.flatMap((game) =>
-  sections.map((section) => ({ game: game.slug, section: section.slug })),
+  sections.filter(section => game.slug !== 'petit-planet' || sectionHasContent(section, game))
+    .map((section) => ({ game: game.slug, section: section.slug })),
 );
 
 async function resolvePage(params: Props['params']) {
   const { game, section } = await params;
   const entry = games.find(({ slug }) => slug === game);
   const category = sections.find(({ slug }) => slug === section);
-  if (!entry || !category) notFound();
+  if (!entry || !category || (entry.slug === 'petit-planet' && !sectionHasContent(category, entry))) notFound();
   return { entry, category };
 }
 
@@ -34,7 +35,9 @@ export async function generateMetadata({ params }: Props) {
 export default async function GameSection({ params }: Props) {
   const { entry, category } = await resolvePage(params);
   const characters = category.slug === 'personagens' ? buildCharacters.filter(row => row.game === entry.slug) : [];
-  return <SectionPage eyebrow={entry.name} title={category.title} description={category.description}
+  const eventCalendar = entry.slug === 'petit-planet' && category.slug === 'calendario';
+  return <SectionPage eyebrow={entry.name} title={eventCalendar ? 'Calendário de eventos' : category.title}
+    description={eventCalendar ? 'Veja eventos e recompensas anunciados para Petit Planet.' : category.description}
     before={<Link href={gamePath(entry)} className="back-link">{entry.name}</Link>}>
     {characters.length > 0 ? <CharacterDirectory entries={characters} /> : <SectionContent section={category} game={entry} />}
   </SectionPage>;

@@ -8,6 +8,7 @@ import { findArticles } from '@/content/editorial';
 import { redemptionCodes, redemptionSnapshot } from '@/content/redemption';
 import { bannerAnnouncements, gameBanners } from '@/content/banners';
 import { BannerCalendar } from './banner-calendar';
+import { EventNotices } from './planet-page';
 import type { Locale } from '@/i18n/locales';
 import { gameHubPath } from '@/i18n/tools';
 import { localizedArticlePath, localizedSection, localizedSectionPath } from '@/i18n/visual-content';
@@ -43,7 +44,7 @@ export function SectionContent({ section, game, locale = 'pt-BR' }: {
   const schedule = section.slug === 'calendario' ? gameBanners(game) : [];
   const announcements = section.slug === 'calendario'
     ? bannerAnnouncements.filter(item => !game || item.game === game.slug) : [];
-  if (schedule.length) return <>
+  if (section.slug === 'calendario' && (schedule.length || game?.slug === 'petit-planet')) return <>
     {announcements.map(item => {
       const copy = locale !== 'pt-BR' && item.game === 'zenless-zone-zero' && item.version === '3.4' ? announcementCopy[locale] : undefined;
       const labels = announcementLabels[locale];
@@ -57,7 +58,8 @@ export function SectionContent({ section, game, locale = 'pt-BR' }: {
         <p><a href={copy?.source ?? item.source}>{labels.source}</a></p>
       </section>;
     })}
-    <BannerCalendar entries={schedule} snapshot={redemptionSnapshot} locale={locale} />
+    {schedule.length > 0 && <BannerCalendar entries={schedule} snapshot={redemptionSnapshot} locale={locale} />}
+    <EventNotices locale={locale} game={game?.slug} />
     {(!game || game.slug === 'genshin-impact') && <section className="panel banner-record mt-6" aria-labelledby="miliastra-web">
       <h2 id="miliastra-web">Genshin Impact · Moments to Treasure</h2>
       <p>{miliastraCalendarCopy[locale][0]} <time dateTime="2026-12-07T19:59:59Z">{miliastraCalendarCopy[locale][1]}</time>.</p>

@@ -72,6 +72,7 @@ h1 em { color: var(--color-highlight); font-style: normal; }
 .section-heading h2 { @apply text-2xl font-extrabold tracking-tight md:text-3xl; }
 .section-heading a, .panel a, .prose a, .back-link { @apply font-semibold text-highlight underline-offset-4 hover:underline; }
 .card-grid { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-4; }
+@media(min-width:64rem) { .games-grid { grid-template-columns:repeat(5,minmax(0,1fr)); } }
 .game-card, .section-card, .panel { @apply overflow-hidden rounded-xl border border-[var(--border)] bg-panel; }
 .game-card, .section-card { @apply transition-colors hover:border-highlight/65; }
 .game-info { @apply px-4 py-3; }
@@ -249,7 +250,7 @@ button:not(:disabled) { cursor: pointer; }
 .portal-hero .actions { margin-top: 1.2rem; }
 .portal-hero-art { width: 100%; height: clamp(240px, 29vw, 368px); object-fit: cover; object-position: 70% 48%; border-radius: 1rem; }
 .home-content { padding-top: 1.35rem; }
-.home-shortcuts { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .85rem; }
+.home-shortcuts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,9rem), 1fr)); gap: .85rem; }
 .shortcut { display: flex; align-items: center; gap: .55rem; min-height: 68px; padding: .55rem .7rem; border: 1px solid var(--border); border-radius: .85rem; background: var(--surface); color: var(--heading); box-shadow: var(--shadow); }
 .shortcut:hover { background: var(--subtle); }
 .shortcut-icon { display: grid; flex: 0 0 38px; height: 38px; place-items: center; background: var(--subtle); color: var(--link); border-radius: .6rem; }
@@ -369,3 +370,24 @@ button:not(:disabled) { cursor: pointer; }
   max-width: 100%;
   accent-color: var(--link);
 }
+.planet-launch {
+  display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items:center;
+  gap:clamp(1rem,4vw,3rem); margin-block:1.5rem; padding:clamp(1rem,4vw,2.25rem);
+  border:1px solid var(--border); border-radius:1.25rem;
+  background:linear-gradient(130deg,color-mix(in srgb,#62cf9d 16%,var(--page)),color-mix(in srgb,#799de2 17%,var(--page)));
+}
+.planet-launch :is(h1,h2) { color:var(--heading); font-size:clamp(1.65rem,4vw,2.55rem); line-height:1.12; font-weight:800; margin-block:.4rem .6rem; }
+.planet-launch img { width:100%; height:auto; border-radius:1rem; }
+.planet-launch .button { margin-top:.85rem; }
+.planet-fields { display:flex; flex-wrap:wrap; align-items:end; gap:.75rem; margin-block:1rem; }
+.planet-fields > label { display:grid; gap:.3rem; flex:1 1 12rem; min-width:0; }
+.planet-fields input:not([type=checkbox]), .planet-fields select {
+  width:100%; min-height:44px; padding:.45rem .65rem; color:var(--heading); background:var(--page);
+  border:1px solid var(--control-border); border-radius:.55rem;
+}
+.planet-fields .planet-check, .planet-items .planet-check { display:flex; align-items:center; gap:.4rem; min-height:44px; }
+.planet-items { display:grid; gap:.45rem; margin-block:.75rem; }
+.planet-items li { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; border-bottom:1px solid var(--border); padding:.4rem 0; }
+.planet-items li > label { flex:1 1 12rem; overflow-wrap:anywhere; }
+.planet-items small { color:var(--muted); }
+@media(max-width:44rem) { .planet-launch { grid-template-columns:1fr; } }

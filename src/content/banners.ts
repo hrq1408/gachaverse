@@ -6,6 +6,7 @@ const sources = {
   'genshin-impact': 'https://genshin.hoyoverse.com/pt/news/detail/167370',
   'zenless-zone-zero': 'https://zenless.hoyoverse.com/m/en-us/news/167269',
   'wuthering-waves': 'https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754',
+  'petit-planet': 'https://planet.hoyoverse.com/en-us/',
 } as const;
 
 const entry = z.object({
@@ -37,6 +38,8 @@ const gi = { game: 'genshin-impact', source: sources['genshin-impact'], version:
 const zzz = { game: 'zenless-zone-zero', source: sources['zenless-zone-zero'], version: '3.3', start: '2026-11-11', startTime: '12:00', end: '2026-12-01', endTime: '14:59' } as const;
 const zzz34 = { game: 'zenless-zone-zero', source: 'https://zenless.hoyoverse.com/m/en-us/news/167503', version: '3.4', start: '2026-12-02', end: '2027-01-12', endTime: '14:59' } as const;
 const wuwa = { game: 'wuthering-waves', source: sources['wuthering-waves'], version: '3.8', start: '2026-11-12', end: '2026-12-03', endTime: '09:59' } as const;
+const wuwaPhase2 = { ...wuwa, source: 'https://wutheringwaves.kurogames.com/en/main/news/detail/5830',
+  start: '2026-12-03', startTime: '10:00', end: '2026-12-21', endTime: '11:59' } as const;
 
 export const banners = validateBanners([
   { ...hsr, id: 'hsr-47-aha', kind: 'personagem', highlights: ['Aeon ★ Aha'], end: '2026-12-22', endTime: '15:00', pityFamily: 'personagem' },
@@ -54,6 +57,10 @@ export const banners = validateBanners([
   { ...zzz34, id: 'zzz-34-equipamentos', kind: 'equipamento', highlights: ['Dragonfire Mirage', 'Iridescent Starsong'] },
   { ...wuwa, id: 'wuwa-38-ressonadores', kind: 'personagem', highlights: ['Sigrika', 'Qiuyuan'] },
   { ...wuwa, id: 'wuwa-38-armas', kind: 'equipamento', highlights: ['Solsworn Ciphers', 'Emerald Sentence'] },
+  { ...wuwaPhase2, id: 'wuwa-38-fase-2-ressonadores', kind: 'personagem',
+    highlights: ['Yangyang: Xuanling', 'Suisui', 'Hiyuki', 'Danjin', 'Baizhi', 'Yuanwu'] },
+  { ...wuwaPhase2, id: 'wuwa-38-fase-2-armas', kind: 'equipamento',
+    highlights: ['Azure Oath', 'Firstlight’s Herald', 'Frostburn', 'Commando of Conviction', 'Variation', 'Hollow Mirage'] },
 ]);
 
 export const bannersCheckedOn = '2026-11-30';

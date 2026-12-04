@@ -7,7 +7,7 @@ import { LanguageSwitcher } from './language-switcher';
 import { articleSwitchMap } from '@/i18n/articles';
 import { feedPath, guidesPath, homePath, type Locale } from '@/i18n/locales';
 import { messages } from '@/i18n/messages';
-import { toolPath, toolTitles } from '@/i18n/tools';
+import { gameHubPath, toolPath, toolTitles } from '@/i18n/tools';
 import { gameDirectoryPath, toolsDirectoryPath } from '@/i18n/visual-content';
 import { newsLabels } from '@/i18n/news';
 
@@ -23,6 +23,7 @@ export function Header({ locale = 'pt-BR' }: { locale?: Locale }) {
       <nav aria-label={copy.navigation}>
         <Link href={homePath(locale)}>{copy.home}</Link>
         <Link href={gameDirectoryPath(locale)}>{copy.games}</Link>
+        <Link href={gameHubPath('petit-planet',locale)}>Petit Planet</Link>
         <Link href={guidesPath(locale)}>{copy.guides}</Link>
         <Link href={toolPath('news', locale)}>{newsLabels[locale][0]}</Link>
         <Link href={toolPath('codes', locale)}>{copy.codes}</Link>

@@ -5,6 +5,7 @@ import { guidesPath, guidesSegment, isTranslationLocale } from '@/i18n/locales';
 import { editorialMessages, messages } from '@/i18n/messages';
 import { articleSeoTitle, guideAlternates, localizedMetadata, localizedNewsAlternates } from '@/i18n/seo';
 import { games } from '@/content/catalog';
+import { petitLaunch } from '@/content/petit-planet';
 import { ToolContent } from '@/i18n/tool-content';
 import { codeGameAlternates, gameHubAlternates, gameHubPath, toolAlternates, toolPages, toolPath, toolRoutes, toolTitles } from '@/i18n/tools';
 
@@ -45,7 +46,8 @@ async function resolveRoute(params: Props['params']) {
 
 export async function generateMetadata({ params }: Props) {
   const { lang, entry, tool, game, hub } = await resolveRoute(params);
-  if (hub) return localizedMetadata(lang, hub.name, hubDescription(lang, hub.name), gameHubPath(hub.slug, lang), true, gameHubAlternates(hub.slug));
+  if (hub) return localizedMetadata(lang, hub.name, hub.slug === 'petit-planet' ? petitLaunch.descriptions[lang] :
+    hubDescription(lang, hub.name), gameHubPath(hub.slug, lang), true, gameHubAlternates(hub.slug));
   if (tool) {
     const [title, description] = toolTitles[lang][tool];
     if (tool === 'news') return localizedMetadata(lang, title, description, toolPath(tool, lang),

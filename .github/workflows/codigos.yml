@@ -11,6 +11,7 @@ on:
       - 'scripts/proposal-check.ts'
       - 'scripts/propor-revisao.sh'
       - 'scripts/redemption-sources.ts'
+      - 'src/content/petit-planet.ts'
       - 'scripts/editorial-intelligence/youtube-snapshot.ts'
   schedule:
     - cron: '17 12 * * *'

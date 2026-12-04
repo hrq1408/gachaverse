@@ -20,6 +20,11 @@ export const games = [
     redemption: 'https://wutheringwaves.kurogames.com/en/main/news/detail/728',
     redemptionSteps: 'No jogo, abra Configurações, entre em Outros e selecione Código de resgate. Confirme o código e confira a caixa de correio do jogo.',
   },
+  {
+    slug: 'petit-planet', name: 'Petit Planet', mark: 'PP', theme: 'planet',
+    studio: 'HoYoverse', official: 'https://planet.hoyoverse.com/pt-pt/',
+    redemption: 'https://planet.hoyoverse.com/en-us/redeem',
+  },
 ] as const;
 
 export const sections = [

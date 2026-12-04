@@ -1,0 +1,77 @@
+export const petitLaunch = {
+  starts: '2026-12-04T09:00:00+08:00',
+  featuredUntil: '2026-12-18T01:00:00Z',
+  cover: '/images/jogos/petit-planet.webp',
+  faq: 'https://planet.hoyoverse.com/en-us/news?detail=167464',
+  download: 'https://planet.hoyoverse.com/en-us/home?detail=167463',
+  login: 'https://planet.hoyoverse.com/en-us/news?detail=167465',
+  rates: 'https://planet.hoyoverse.com/en-us/news?detail=165795',
+  neighbors: 'https://planet.hoyoverse.com/en-us/home?tab=1',
+  descriptions: {
+    'pt-BR': 'Guias e ferramentas do simulador de vida da HoYoverse. Confira como começar, resgatar recompensas e organizar seu planeta.',
+    en: 'Guides and tools for HoYoverse’s life sim. Learn how to start, claim launch rewards and organize your planet.',
+    es: 'Guías y herramientas del simulador de vida de HoYoverse. Aprende a empezar, recoger recompensas y organizar tu planeta.',
+  },
+} as const;
+
+type EventDetails = { 'pt-BR': string; en: string; es: string };
+type GameEvent = {
+  id: string; game: string; name: string; start?: string; end?: string; source: string; details: EventDetails;
+};
+
+export const gameEvents: GameEvent[] = [
+  {
+    id: 'petit-planet', game: 'petit-planet', name: 'Petit Planet · Seven Cups of Tea Beneath the Boughs',
+    start: petitLaunch.starts, source: petitLaunch.login,
+    details: {
+      'pt-BR': 'Conclua o trecho da história “Miracle Parade Station” para abrir a Central de Eventos. Reivindique 10 Curio Sea Whistles ao longo de sete dias de login. O check-in reinicia às 06h no horário do servidor.',
+      en: 'Complete the “Miracle Parade Station” story memo to open the Event Center. Claim 10 Curio Sea Whistles across seven days of check-ins. Check-ins reset at 06:00 server time.',
+      es: 'Completa el episodio «Miracle Parade Station» para abrir el centro de eventos. Recoge 10 Curio Sea Whistles durante siete días de inicio de sesión. El registro se reinicia a las 06:00 del servidor.',
+    },
+  },
+  {
+    id: 'long-night', game: 'genshin-impact', name: 'Genshin Impact · Long Night',
+    end: '2026-12-15T23:59:00+08:00', source: 'https://genshin.hoyoverse.com/m/en/news/detail/167624',
+    details: {
+      'pt-BR': 'Evento web aberto em 4 de dezembro, a partir do Rank de Aventura 1. Complete as tarefas e ilumine silhuetas para receber Gemas Essenciais pelo correio do jogo.',
+      en: 'Web event open since December 4, from Adventure Rank 1. Complete tasks and light up silhouettes to receive Primogems in your in-game mail.',
+      es: 'Evento web abierto desde el 4 de diciembre, a partir del Rango de Aventura 1. Completa tareas e ilumina siluetas para recibir Protogemas por el correo del juego.',
+    },
+  },
+  {
+    id: 'genshin-special-program-73', game: 'genshin-impact', name: 'Genshin Impact · 7.3',
+    start: '2026-12-04T07:00:00-05:00', source: 'https://genshin.hoyoverse.com/m/en/news/detail/167569',
+    details: {
+      'pt-BR': 'Horário anunciado para o programa especial: 9h de 4 de dezembro em Brasília. Consulte o comunicado para encontrar a transmissão oficial.',
+      en: 'The announced timeslot for the special program was December 4 at 12:00 UTC. Check the publisher notice for the official stream.',
+      es: 'El horario anunciado para el programa especial fue el 4 de diciembre a las 12:00 UTC. Consulta el aviso para ver los canales oficiales.',
+    },
+  },
+  {
+    id: 'zzz-34-special-visitor', game: 'zenless-zone-zero', name: 'Zenless Zone Zero · Special Visitor',
+    source: 'https://zenless.hoyoverse.com/en-us/news/167559?page=news',
+    details: {
+      'pt-BR': 'A versão 3.4 oferece Robin e materiais para o nível 40 no evento de login da colaboração. Confira o prazo no menu de eventos. Kafka tem uma Busca de Sinal própria anunciada para depois de 1º de janeiro.',
+      en: 'Version 3.4 offers Robin and materials to reach level 40 through the crossover login event. Check the event screen for its deadline. Kafka has a separate Signal Search announced for after January 1.',
+      es: 'La versión 3.4 ofrece a Robin y materiales para subirla al nivel 40 en el evento de inicio de sesión. Consulta el plazo dentro del juego. La búsqueda de señales de Kafka se anunció por separado para después del 1 de enero.',
+    },
+  },
+  {
+    id: 'hsr-47-planar-fissure', game: 'honkai-star-rail', name: 'Honkai: Star Rail · Planar Fissure',
+    source: 'https://www.hoyolab.com/article/47526861',
+    details: {
+      'pt-BR': 'Até 7 de dezembro às 03h59, no horário do servidor. Acesse a extração de Ornamentos Planares depois de desbloqueá-la. As oportunidades de recompensa dupla são limitadas e não reiniciam durante o evento.',
+      en: 'Through December 7 at 03:59 server time. Unlock Planar Ornaments to take part. Double-reward opportunities are limited and do not reset during the event.',
+      es: 'Hasta el 7 de diciembre a las 03:59 del servidor. Desbloquea los ornamentos planares para participar. Las oportunidades de recompensas dobles son limitadas y no se reinician.',
+    },
+  },
+  {
+    id: 'hsr-48-astra', game: 'honkai-star-rail', name: 'Honkai: Star Rail · Astra Yao (4.8)',
+    source: 'https://www.hoyolab.com/article/47507004',
+    details: {
+      'pt-BR': 'Benefício anunciado para depois da atualização 4.8 até o fim da 5.0: Astra Yao (Harmonia, Quântico) e materiais para o nível 60. A oferta ainda depende do lançamento da 4.8.',
+      en: 'A future login reward announced for after the 4.8 update through the end of 5.0: Astra Yao (Harmony, Quantum) and materials for level 60. This reward starts with 4.8.',
+      es: 'Recompensa anunciada para después de la actualización 4.8 y hasta el final de la 5.0: Astra Yao (Armonía, Cuántico) y materiales para el nivel 60. La recompensa comienza con la 4.8.',
+    },
+  },
+];

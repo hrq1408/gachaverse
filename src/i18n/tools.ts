@@ -1,6 +1,7 @@
 import { homePath, languageAlternates, type TranslationLocale } from './locales';
 
 export const toolRoutes = {
+  planet: { 'pt-BR': '/ferramentas/petit-planet/', en: 'petit-planet-center', es: 'centro-petit-planet' },
   meta: { 'pt-BR': '/ferramentas/build-lab/', en: 'meta-center', es: 'centro-meta' },
   news: { 'pt-BR': '/noticias/', en: 'news', es: 'noticias' },
   codes: { 'pt-BR': '/conteudo/codigos/', en: 'codes', es: 'codigos' },
@@ -40,10 +41,11 @@ export function legacyToolAlternates(path: string) {
 
 export const toolTitles = {
   en: {
+    planet: ['Petit Planet Center', 'Plan crops and resources and track your personal checklist and collection.'],
     meta: ['GachaVerse Meta Center', 'Track confirmed builds and plan your teams.'],
     news: ['News', 'Publisher-confirmed updates, events, and changes in gacha games.'],
     codes: ['Redemption codes', 'Browse redemption codes by game, check their sources, and open official redemption channels.'],
-    calendar: ['Banner calendar', 'See confirmed banner dates for all four games and check the original publisher announcements.'],
+    calendar: ['Banner and event calendar', 'See confirmed banner dates and events and check the original publisher announcements.'],
     pity: ['Honkai: Star Rail pity calculator', 'Plan how many pulls and Stellar Jades you may need for a featured character or Light Cone.'],
     search: ['Search guides', 'Find reviewed English-language guides by title, topic, or game.'],
     about: ['About GachaVerse', 'Learn about our independent gacha game guides and update process.'],
@@ -53,10 +55,11 @@ export const toolTitles = {
     advertise: ['Advertise on GachaVerse', 'Contact GachaVerse about an editorially independent commercial partnership.'],
   },
   es: {
+    planet: ['Centro de Petit Planet', 'Planifica cultivos y recursos y organiza tu lista diaria y colección.'],
     meta: ['Meta Center de GachaVerse', 'Consulta builds y planifica tus equipos con fuentes verificadas.'],
     news: ['Noticias', 'Actualizaciones, eventos y cambios confirmados por las editoras de juegos gacha.'],
     codes: ['Códigos de canje', 'Consulta códigos por juego, comprueba sus fuentes y abre los canales oficiales de canje.'],
-    calendar: ['Calendario de banners', 'Consulta los plazos confirmados de los cuatro juegos y sus anuncios oficiales.'],
+    calendar: ['Calendario de banners y eventos', 'Consulta los plazos de los banners y eventos confirmados y sus anuncios oficiales.'],
     pity: ['Calculadora de pity de Honkai: Star Rail', 'Calcula los saltos y el Jade estelar que podrías necesitar para un personaje o cono de luz destacado.'],
     search: ['Buscar guías', 'Encuentra guías revisadas en español por título, tema o juego.'],
     about: ['Sobre GachaVerse', 'Conoce nuestras guías independientes de juegos gacha y cómo las actualizamos.'],

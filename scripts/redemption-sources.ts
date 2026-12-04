@@ -5,6 +5,7 @@ export const officialChannels = {
   'genshin-impact': 'UCiS882YPwZt1NfaM0gR0D9Q',
   'zenless-zone-zero': 'UC2SpC8rL9LaeQriE4YNdyzA',
   'wuthering-waves': 'UC0Bi5KMcECRVYis5Gb_ZYZQ',
+  'petit-planet': 'UC5Qv07LfJfNHQGDfSjalw2Q',
 } as const;
 type GameSlug = keyof typeof officialChannels;
 type Evidence = { game: GameSlug; code: string; source: string; reward?: number; expiresAt?: string };
@@ -15,6 +16,7 @@ const currencies = {
   'genshin-impact': /primogems?|gemas? essenciais?/i,
   'zenless-zone-zero': /polychromes?|policromos?/i,
   'wuthering-waves': /astrites?/i,
+  'petit-planet': /curio sea whistles?/i,
 };
 
 function amount(game: GameSlug, line: string) {

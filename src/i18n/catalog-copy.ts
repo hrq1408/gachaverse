@@ -15,6 +15,10 @@ const bannerNames: Record<string, Partial<Record<Locale, string>>> = {
 export const localizedBannerName = (value: string, locale: Locale) => bannerNames[value]?.[locale] ?? value;
 
 const rewards: Record<string, readonly [string, string]> = {
+  'Curio Sea Whistles': ['Curio Sea Whistles', 'Curio Sea Whistles'],
+  'quartzo': ['Quartz', 'Cuarzo'],
+  'pedras': ['Stone', 'Piedra'],
+  'Dough': ['Dough', 'Dough'],
   "Astrites": [
     "Astrite",
     "Astrita"
@@ -77,6 +81,10 @@ const rewards: Record<string, readonly [string, string]> = {
   ]
 };
 const notes: Record<string, readonly [string, string]> = {
+  'Recompensas relatadas por guias independentes. Prazo e resgate ainda aguardam conferência na fonte primária.': [
+    'Rewards reported by independent guides. The deadline and redemption still need primary-source confirmation.',
+    'Las recompensas proceden de guías independientes. El plazo y el canje están pendientes de confirmación en la fuente primaria.',
+  ],
   "As fontes divergem sobre a disponibilidade. Não foi localizado um prazo oficial.": [
     "Sources disagree on availability. An official deadline could not be found.",
     "Las fuentes discrepan sobre la disponibilidad. No se encontró un plazo oficial."

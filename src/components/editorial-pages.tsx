@@ -7,6 +7,8 @@ import { PageHeading, SectionCard } from './catalog';
 import { publishedSections } from '@/content/editorial';
 import type { Article } from '@/content/articles';
 import { games, type Game } from '@/content/catalog';
+import { petitLaunch } from '@/content/petit-planet';
+import { planetCenterLabel } from './planet-page';
 import { articleGraph, jsonLd } from '@/lib/article-distribution';
 import { site } from '@/lib/site';
 import { guidesPath, homePath, type Locale } from '@/i18n/locales';
@@ -38,9 +40,17 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
   const codes = locale === 'pt-BR' ? gameHubPath(game.slug, locale) + 'codigos/' : toolPath('codes', locale) + game.slug + '/';
   return <div className="shell interior">
     <Link href={gameDirectoryPath(locale)} className="back-link">{c.allGames}</Link>
-    <PageHeading eyebrow={game.studio} title={game.name} description={c.description} />
+    {game.slug === 'petit-planet' && site.url && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
+      '@context':'https://schema.org', '@type':'VideoGame', name:game.name,
+      url: new URL(gameHubPath(game.slug, locale), site.url).href, sameAs:game.official,
+      image: new URL(petitLaunch.cover, site.url).href, inLanguage:locale, datePublished:petitLaunch.starts,
+      gamePlatform:['PC','Android','iOS'], publisher:{ '@type':'Organization', name:game.studio },
+      genre:'Life simulation',
+    }) }} />}
+    <PageHeading eyebrow={game.studio} title={game.name} description={game.slug === 'petit-planet' ? petitLaunch.descriptions[locale] : c.description} />
     <a className="button secondary official" href={game.official}>{c.official}</a>
     <Link className="button secondary official ml-2" href={codes}>{c.redeem}</Link>
+    {game.slug === 'petit-planet' && <Link className="button primary official ml-2" href={toolPath('planet', locale)}>{planetCenterLabel(locale)}</Link>}
     <h2 className="mb-4 text-xl font-bold">{c.available}</h2>
     <div className="card-grid">{publishedSections(game).map(section => <SectionCard key={section.slug} section={section} game={game} locale={locale} />)}</div>
     <AdSlot placement="game" locale={locale} />

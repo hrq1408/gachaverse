@@ -4,6 +4,7 @@ import { InstitutionalPage, SectionPage } from '@/components/page-frames';
 import { PityPage } from '@/components/pity-page';
 import { SearchPage } from '@/components/search-page';
 import { NewsPage } from '@/components/news-page';
+import { PlanetPage } from '@/components/planet-page';
 import { sections, type Game } from '@/content/catalog';
 import Link from 'next/link';
 import { InstitutionalContent, institutionHeadings } from './institutional';
@@ -11,6 +12,7 @@ import type { TranslationLocale } from './locales';
 import { gameHubPath, toolTitles, type ToolPage } from './tools';
 
 export function ToolContent({ page, locale, game }: { page: ToolPage; locale: TranslationLocale; game?: Game }) {
+  if (page === 'planet') return <PlanetPage locale={locale} />;
   if (page === 'meta') return <MetaCenter locale={locale} />;
   if (page === 'news') return <NewsPage locale={locale} />;
   const [title, description] = toolTitles[locale][page];

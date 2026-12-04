@@ -671,5 +671,51 @@
       }
     ],
     "publishedOn": "2026-11-20"
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204",
+    "rewards": [
+      "10 Curio Sea Whistles"
+    ],
+    "verifiedOn": "2026-12-04",
+    "publishedOn": "2026-12-04",
+    "expiresAt": "2027-01-03T10:00:00+08:00",
+    "sources": [
+      {
+        "title": "HoYoverse — programa de pré-lançamento",
+        "url": "https://www.youtube.com/watch?v=APPc11eocMM",
+        "type": "oficial"
+      },
+      {
+        "title": "HoYoLAB — registro de recompensas e validade pela comunidade",
+        "url": "https://www.hoyolab.com/article/47277207",
+        "type": "comunidade"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "CUPTPL1204",
+    "rewards": [
+      "1 quartzo",
+      "10 pedras",
+      "100 Dough"
+    ],
+    "verifiedOn": "2026-12-04",
+    "needsReview": true,
+    "editorialNote": "Recompensas relatadas por guias independentes. Prazo e resgate ainda aguardam conferência na fonte primária.",
+    "sources": [
+      {
+        "title": "AAYYY — apuração do lançamento",
+        "url": "https://www.aayyy.com/petit-planet/release-date-december-2026/",
+        "type": "editorial"
+      },
+      {
+        "title": "Petit Planet Tools — calendário de lançamento",
+        "url": "https://petitplanettools.com/release-date",
+        "type": "editorial"
+      }
+    ]
   }
 ]

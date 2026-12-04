@@ -7,7 +7,7 @@ import { games } from '../src/content/catalog';
 
 const now = Date.parse('2026-11-26T12:00:00Z');
 const entry = redemptionCodes.find(code => code.code === 'STARRAILGIFT')!;
-test('cobre os quatro jogos e rejeita registros inseguros ou duplicados', () => {
+test('cobre os cinco jogos e rejeita registros inseguros ou duplicados', () => {
   for (const game of games) assert.ok(redemptionCodes.some(code => code.game === game.slug));
   assert.throws(() => validateCodes([entry, { ...entry, code: entry.code.toLowerCase() }], now), /duplicado/);
   assert.throws(() => validateCodes([{ ...entry, verifiedOn: '2027-01-01' }], now), /futura/);
@@ -63,13 +63,13 @@ test('usa a API oficial como fallback após recusa dos feeds', async context => 
   assert.deepEqual(result.failures, []);
   assert.equal(result.evidence.length, 1);
   assert.equal(result.evidence[0].game, 'genshin-impact');
-  assert.equal(calls.filter(url => url.hostname === 'www.googleapis.com').length, 9);
+  assert.equal(calls.filter(url => url.hostname === 'www.googleapis.com').length, 2 * Object.keys(officialChannels).length + 1);
   calls.length = 0;
   await assert.rejects(() => scanFeeds(true), /não retornou vídeos oficiais/);
   assert.equal(calls.every(url => url.hostname === 'www.googleapis.com'), true);
 });
 
-test('homologação manual exige chave e dados dos quatro canais sem consultar Atom', async context => {
+test('homologação manual exige chave e dados de todos os canais sem consultar Atom', async context => {
   const previous = process.env.YOUTUBE_DATA_API_KEY;
   context.after(() => {
     if (previous === undefined) delete process.env.YOUTUBE_DATA_API_KEY;
@@ -93,6 +93,6 @@ test('homologação manual exige chave e dados dos quatro canais sem consultar A
     return Response.json({ items: [{ id, snippet: { channelId: channels[ids.indexOf(id)], description: '' } }] });
   });
   const result = await scanFeeds(true);
-  assert.equal(result.announcements.length, 4);
+  assert.equal(result.announcements.length, channels.length);
   assert.deepEqual(result.failures, []);
 });

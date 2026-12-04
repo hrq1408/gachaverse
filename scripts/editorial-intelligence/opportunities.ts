@@ -18,6 +18,7 @@ export function gameFor(query: string) {
   const aliases = {
     'honkai-star-rail': ['hsr', 'star rail'], 'genshin-impact': ['genshin'],
     'zenless-zone-zero': ['zzz', 'zenless'], 'wuthering-waves': ['wuwa'],
+    'petit-planet': ['starsea call'],
   };
   const matches = games.filter(game => [normalize(game.name), ...aliases[game.slug]].some(alias => text.includes(' ' + alias + ' ')));
   return matches.length === 1 ? matches[0] : undefined;
