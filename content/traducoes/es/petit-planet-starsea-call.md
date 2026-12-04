@@ -3,10 +3,10 @@ editorialId: "petit-planet-starsea-call"
 slug: "petit-planet-starsea-call"
 status: "published"
 reviewed: true
-sourceRevision: "c4f3f3c1fd17aedd9565c37197b39b37e9ebff57dff3f17b7c0c23435c6c4705"
+sourceRevision: "179cda074f602ee8afede714caeb2402612c8357167835d405e52993bdd3f3c9"
 title: "Starsea Call en Petit Planet: silbatos, atuendos y muebles"
 description: "Distingue los Sea Whistles de los Curio Sea Whistles, consigue silbatos gratis y consulta los plazos de Starsea Call."
-imageAlt: "Ilustración editorial de un pequeño planeta con jardín, estanque e invernadero bajo las estrellas."
+imageAlt: "Exposición imaginaria de muebles y atuendos bajo una cúpula estrellada."
 ---
 
 Antes de gastar un silbato en **Starsea Call**, comprueba el nombre completo del objeto y decide qué quieres conseguir. Los eventos de lanzamiento de Petit Planet reparten dos tipos de silbatos, cada uno con un uso distinto.
@@ -31,3 +31,22 @@ Si quieres decorar tu planeta con los muebles de Sprouting Star, por ejemplo, ap
 Los diez silbatos que entrega un evento son diez objetos en tu inventario. No garantizan un atuendo o Curio concreto. Lee las reglas y las probabilidades de la selección vigente antes de decidir cuántos vas a gastar. Las mecánicas de garantía de otros juegos de HoYoverse no determinan las probabilidades de Petit Planet.
 
 Puedes usar la [lista del centro de Petit Planet](/es/centro-petit-planet/) para llevar la cuenta de lo que ya recogiste y los objetivos que te faltan. La [guía de recompensas de lanzamiento](/artigos/petit-planet-recompensas-lancamento/) explica dónde conseguir los premios del prerregistro y los objetos enviados por correo.
+
+## Compara las selecciones de lanzamiento
+
+| Selección | Premio destacado | Plazo confirmado |
+| --- | --- | --- |
+| Cloud Waltz y Unfallen Rain | Atuendos de Seasonal Picks | 5 de enero de 2027 a las 05:59:59, hora del servidor |
+| Sprouting Star | Muebles de Seasonal Picks | 5 de enero de 2027 a las 05:59:59, hora del servidor |
+| Astral Dreamseeker y Galactic Dreamseeker | Atuendos obtenidos con Curio Sea Whistles | 13 de enero de 2027 a las 05:59:59, hora del servidor |
+| Floradise | Muebles temáticos de Starsea Call | 23 de febrero de 2027 a las 21:29:59 UTC (24 de febrero a las 05:29:59 UTC+8) |
+
+## Garantía de Dreamseeker y objetos repetidos
+
+Completa **Miracle Parade Station** para abrir Starsea Call. En cada selección Dreamseeker, el aviso garantiza **al menos una pieza del conjunto en diez intentos o menos**. Puede salir una pieza distinta de la que buscas. Completar el atuendo desbloquea su encantamiento.
+
+Si vuelve a salir una pieza Dreamseeker que ya desbloqueaste, se convierte en **Curio Cloth**. Úsalo para canjear prendas que aún no tienes de New Curios de la temporada. El aviso confirma que el tejido se conserva para la siguiente temporada. Ese saldo es independiente de **Starsea's Grace**, que cuenta los intentos de cada selección Dreamseeker por separado para sus premios de Lucasprouts. El aviso no confirma que se transfiera el progreso de la garantía.
+
+## Por dónde empezar sin gastar
+
+Elige tu objetivo, abre la selección y comprueba qué silbato pide. Empieza por los [silbatos gratis](/artigos/petit-planet-tentativas-gratuitas/) de los eventos de lanzamiento. En Seasonal Picks, compara los [dos atuendos de canje](/artigos/petit-planet-cloud-waltz-unfallen-rain/) antes de gastar. Si buscas Floradise, revisa el coste y la garantía de esa selección de muebles. Puedes convertir directamente el plazo en UTC+8. Para los plazos en hora del servidor, usa el reloj indicado en el juego.

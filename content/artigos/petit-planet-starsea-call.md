@@ -9,10 +9,10 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: "2026-12-04"
-imagem: "/images/jogos/petit-planet.webp"
-textoAlternativo: "Ilustração editorial de um pequeno planeta com jardim, lago e estufa sob as estrelas."
+imagem: "/images/artigos/petit-planet-guia-starsea.webp"
+textoAlternativo: "Vitrine imaginária de móveis e trajes sob uma cúpula estrelada."
 legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
-fontes: [{"titulo":"Petit Planet — Planet Growth Rewards","url":"https://www.hoyolab.com/article/47645520"},{"titulo":"Petit Planet — Seven Cups of Tea Beneath the Boughs","url":"https://www.hoyolab.com/article/47645530"},{"titulo":"Petit Planet — First Sprouts, Changing Skies","url":"https://www.hoyolab.com/article/47632239"},{"titulo":"Petit Planet — Astral Dreamseeker e Galactic Dreamseeker","url":"https://www.hoyolab.com/article/47643020"}]
+fontes: [{"titulo":"Petit Planet — Planet Growth Rewards","url":"https://www.hoyolab.com/article/47645520"},{"titulo":"Petit Planet — Seven Cups of Tea Beneath the Boughs","url":"https://www.hoyolab.com/article/47645530"},{"titulo":"Petit Planet — First Sprouts, Changing Skies","url":"https://www.hoyolab.com/article/47632239"},{"titulo":"Petit Planet — Astral Dreamseeker e Galactic Dreamseeker","url":"https://www.hoyolab.com/article/47645566"},{"titulo":"Petit Planet — comunicado de Floradise","url":"https://www.hoyolab.com/article/47645561"}]
 relacionados: ["petit-planet-recompensas-lancamento","petit-planet-guia-iniciantes","petit-planet-codigos-dezembro-2026"]
 ---
 
@@ -38,3 +38,22 @@ Se o seu objetivo for, por exemplo, mobiliar o planeta com Sprouting Star, anote
 Os dez apitos de um evento correspondem à quantidade de itens recebidos, sem garantir um traje ou Curio específico. Confira as regras e as chances exibidas na seleção atual antes de decidir quanto usar. A mecânica de garantia de outro jogo da HoYoverse não serve para calcular suas chances em Petit Planet.
 
 Use o [checklist da central de Petit Planet](/ferramentas/petit-planet/) para separar o que você já recolheu das metas que ainda precisa atingir. O [guia de recompensas de lançamento](/artigos/petit-planet-recompensas-lancamento/) explica onde procurar os bônus de pré-registro e os itens que chegam pelo correio.
+
+## Compare os banners de lançamento
+
+| Seleção | Recompensa em destaque | Prazo confirmado |
+| --- | --- | --- |
+| Cloud Waltz e Unfallen Rain | Trajes em Seasonal Picks | 5 de janeiro de 2027 às 05h59min59s, horário do servidor |
+| Sprouting Star | Móveis em Seasonal Picks | 5 de janeiro de 2027 às 05h59min59s, horário do servidor |
+| Astral Dreamseeker e Galactic Dreamseeker | Trajes sorteados com Curio Sea Whistles | 13 de janeiro de 2027 às 05h59min59s, horário do servidor |
+| Floradise | Móveis temáticos de Starsea Call | 23 de fevereiro de 2027 às 18h29min59s de Brasília (24 de fevereiro às 05h29min59s UTC+8) |
+
+## Garantia de Dreamseeker e itens repetidos
+
+Conclua **Miracle Parade Station** para abrir Starsea Call. Em cada seleção Dreamseeker, o comunicado garante **ao menos uma peça do conjunto em até 10 tentativas**. Você ainda pode receber uma peça diferente da que queria. Ao completar o traje, o jogo libera o encantamento correspondente.
+
+Quando uma peça Dreamseeker já desbloqueada sair novamente no sorteio, ela vira **Curio Cloth**. Use o material para resgatar peças que você ainda não tem dos New Curios da temporada. O comunicado confirma que o tecido continua disponível na próxima temporada. Essa regra de saldo é diferente do contador de **Starsea's Grace**, que é separado por seleção Dreamseeker e rende Lucasprouts ao atingir os marcos. O aviso não confirma transferência de progresso da garantia.
+
+## Por onde começar sem gastar
+
+Veja o que você quer obter, abra a seleção correta e confira o apito pedido. Comece pelos [apitos gratuitos](/artigos/petit-planet-tentativas-gratuitas/) dos eventos de lançamento. Para Seasonal Picks, compare os dois [trajes de resgate](/artigos/petit-planet-cloud-waltz-unfallen-rain/) antes de usar seus recursos. Se o alvo for Floradise, use as regras da seleção de móveis para conferir custo e garantia. O prazo em UTC+8 permite conversão direta. Nos três prazos marcados como horário do servidor, siga o relógio indicado no seu jogo.

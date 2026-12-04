@@ -3,10 +3,10 @@ editorialId: "petit-planet-starsea-call"
 slug: "petit-planet-starsea-call"
 status: "published"
 reviewed: true
-sourceRevision: "c4f3f3c1fd17aedd9565c37197b39b37e9ebff57dff3f17b7c0c23435c6c4705"
+sourceRevision: "179cda074f602ee8afede714caeb2402612c8357167835d405e52993bdd3f3c9"
 title: "Petit Planet Starsea Call: whistles, outfits, and furniture"
 description: "Learn what Sea Whistles and Curio Sea Whistles do, how to earn free whistles, and which Starsea Call deadlines to check."
-imageAlt: "Editorial illustration of a small garden planet with a pond and greenhouse under the stars."
+imageAlt: "Imaginary display of furniture and clothing under a starry dome."
 ---
 
 Before spending a whistle in **Starsea Call**, check the full item name and decide what you want to get. Petit Planet's launch events give out two types of whistle, each with its own use.
@@ -31,3 +31,22 @@ If you want the Sprouting Star furniture for your planet, for example, write dow
 Ten whistles from an event are ten items in your inventory. They do not guarantee a specific outfit or Curio. Read the rules and odds in the current selection before deciding how many to use. Guarantee mechanics from other HoYoverse games do not establish the odds in Petit Planet.
 
 Use the [Petit Planet Center checklist](/en/petit-planet-center/) to track completed claims and remaining milestones. The [launch rewards guide](/artigos/petit-planet-recompensas-lancamento/) explains where to find preregistration bonuses and items delivered by mail.
+
+## Compare the launch offers
+
+| Offer | Featured reward | Confirmed deadline |
+| --- | --- | --- |
+| Cloud Waltz and Unfallen Rain | Seasonal Picks outfits | January 5, 2027 at 05:59:59 server time |
+| Sprouting Star | Seasonal Picks furniture | January 5, 2027 at 05:59:59 server time |
+| Astral Dreamseeker and Galactic Dreamseeker | Outfits drawn with Curio Sea Whistles | January 13, 2027 at 05:59:59 server time |
+| Floradise | Starsea Call themed furniture | February 23, 2027 at 21:29:59 UTC (February 24 at 05:29:59 UTC+8) |
+
+## Dreamseeker guarantee and duplicates
+
+Complete **Miracle Parade Station** to unlock Starsea Call. For each Dreamseeker offer, the notice guarantees **at least one set piece within ten calls**. It may be a different piece from the one you want. Completing the outfit unlocks its corresponding enchantment.
+
+A Dreamseeker item you've already unlocked converts to **Curio Cloth** when drawn again. Spend the cloth on unowned clothing from the current season's New Curios. The notice confirms that unused cloth carries into the next season. That balance is separate from **Starsea's Grace**, which tracks the two Dreamseeker offers independently for Lucasprout rewards. The notice doesn't establish guarantee progress carryover.
+
+## Where to start for free
+
+Choose a target, open its offer and check which whistle it uses. Collect [free whistles](/artigos/petit-planet-tentativas-gratuitas/) from the launch events first. For Seasonal Picks, compare the [two redeemable outfits](/artigos/petit-planet-cloud-waltz-unfallen-rain/) before spending. If you want Floradise, check the furniture offer's own prices and guarantee. The UTC+8 deadline can be converted directly. For deadlines marked server time, follow the clock shown in your game.
