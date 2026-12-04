@@ -5,7 +5,7 @@ export const petitLaunch = {
   faq: 'https://planet.hoyoverse.com/en-us/news?detail=167464',
   download: 'https://planet.hoyoverse.com/en-us/home?detail=167463',
   login: 'https://planet.hoyoverse.com/en-us/news?detail=167465',
-  rates: 'https://planet.hoyoverse.com/en-us/news?detail=165795',
+  rates: 'https://planet.hoyoverse.com/en-us/home/',
   neighbors: 'https://planet.hoyoverse.com/en-us/home?tab=1',
   descriptions: {
     'pt-BR': 'Guias e ferramentas do simulador de vida da HoYoverse. Confira como começar, resgatar recompensas e organizar seu planeta.',
@@ -27,6 +27,24 @@ export const gameEvents: GameEvent[] = [
       'pt-BR': 'Conclua o trecho da história “Miracle Parade Station” para abrir a Central de Eventos. Reivindique 10 Curio Sea Whistles ao longo de sete dias de login. O check-in reinicia às 06h no horário do servidor.',
       en: 'Complete the “Miracle Parade Station” story memo to open the Event Center. Claim 10 Curio Sea Whistles across seven days of check-ins. Check-ins reset at 06:00 server time.',
       es: 'Completa el episodio «Miracle Parade Station» para abrir el centro de eventos. Recoge 10 Curio Sea Whistles durante siete días de inicio de sesión. El registro se reinicia a las 06:00 del servidor.',
+    },
+  },
+  {
+    id: 'petit-planet-growth-rewards', game: 'petit-planet', name: 'Petit Planet · Planet Growth Rewards',
+    start: petitLaunch.starts, source: 'https://www.hoyolab.com/article/47645520',
+    details: {
+      'pt-BR': 'Conclua “Miracle Parade Station” e recolha os prêmios ao subir o nível da Luca Arbor. São 10 Sea Whistles no total até o nível 30. O evento termina no dia seguinte à retirada de todas as recompensas.',
+      en: 'Complete “Miracle Parade Station” and claim rewards as you level up the Luca Arbor, including 10 Sea Whistles in total by level 30. The event ends the day after you claim all rewards.',
+      es: 'Completa «Miracle Parade Station» y recoge los premios al subir el nivel del Luca Arbor. Puedes conseguir 10 Sea Whistles en total hasta el nivel 30. El evento termina al día siguiente de recoger todos los premios.',
+    },
+  },
+  {
+    id: 'genshin-72-ley-line-overflow', game: 'genshin-impact', name: 'Genshin Impact · Ley Line Overflow',
+    source: 'https://www.hoyolab.com/article/47654970',
+    details: {
+      'pt-BR': 'De 7 de dezembro às 04h a 14 de dezembro às 03h59 (horário do servidor). Use Resina Original para resgatar recompensas em Flores da Riqueza ou da Revelação e receber o dobro, até três vezes por dia.',
+      en: 'December 7 at 04:00 to December 14 at 03:59 (server time). Spend Original Resin at Blossoms of Wealth or Revelation to earn double rewards up to three times per day.',
+      es: 'Del 7 de diciembre a las 04:00 al 14 de diciembre a las 03:59 (hora del servidor). Usa Resina original en las flores de riqueza o de revelación para duplicar las recompensas hasta tres veces al día.',
     },
   },
   {
