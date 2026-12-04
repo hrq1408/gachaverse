@@ -12,6 +12,14 @@
       {
         "game": "genshin-impact",
         "version": "7.3",
+        "event": "anuncio-de-banner",
+        "sources": [
+          "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+        ]
+      },
+      {
+        "game": "genshin-impact",
+        "version": "7.3",
         "event": "programa-especial",
         "sources": [
           "https://www.youtube.com/watch?v=Zi0amxcAoqs"
