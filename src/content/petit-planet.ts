@@ -48,6 +48,15 @@ export const gameEvents: GameEvent[] = [
     },
   },
   {
+    id: 'petit-planet-archiboo', game: 'petit-planet', name: 'Petit Planet · Archiboo Top Giveaway',
+    end: '2026-12-25T10:00:00+08:00', source: 'https://planet.hoyoverse.com/en-us/news?detail=167464',
+    details: {
+      'pt-BR': 'Forme um grupo de três pessoas pré-registradas na página oficial da campanha. Após desbloquear a Central de Eventos, recolha o pacote de escolha de uma peça Archiboo.',
+      en: 'Form a group of three preregistered players on the official campaign page. Unlock the Event Center to claim the Archiboo Top Choice Pack.',
+      es: 'Forma un grupo de tres jugadores prerregistrados en la página oficial de la campaña. Desbloquea el centro de eventos para reclamar el paquete de elección de Archiboo.',
+    },
+  },
+  {
     id: 'long-night', game: 'genshin-impact', name: 'Genshin Impact · Long Night',
     end: '2026-12-15T23:59:00+08:00', source: 'https://genshin.hoyoverse.com/m/en/news/detail/167624',
     details: {

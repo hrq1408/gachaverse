@@ -2,7 +2,7 @@
 
 import { useState, useSyncExternalStore } from 'react';
 import type { Locale } from '@/i18n/locales';
-import { kinds, planResources, readPlanetItems, type PlanetItem } from './planning';
+import { kinds, matchesPlanetItem, planResources, readPlanetItems, type PlanetItem } from './planning';
 import { petitLaunch } from '@/content/petit-planet';
 
 const key = 'gachaverse:petit-planet:v1';
@@ -21,8 +21,8 @@ function snapshot() {
 
 const copy = {
   'pt-BR': {
-    types: ['Checklist diário', 'Vizinhos', 'Agricultura', 'Pesca', 'Receitas', 'Recursos', 'Decoração'],
-    collection: 'Minha coleção e checklist', local: 'Anotações privadas, guardadas neste navegador. Elas podem ser apagadas ao limpar os dados do site.',
+    types: ['Checklist diário', 'Vizinhos', 'Agricultura', 'Pesca', 'Receitas', 'Recursos', 'Decoração', 'Eventos'],
+    progress: 'Progresso da coleção', status: 'Estado', open: 'Pendentes', notes: 'Notas, ingredientes ou amizade', collection: 'Minha coleção e checklist', local: 'Anotações privadas, guardadas neste navegador. Elas podem ser apagadas ao limpar os dados do site.',
     name: 'Nome da tarefa ou item', category: 'Categoria', add: 'Adicionar', search: 'Buscar na coleção', all: 'Todas',
     favorites: 'Só favoritos', done: 'Concluído', remove: 'Remover', reset: 'Desmarcar tarefas diárias',
     empty: 'Nenhum item neste filtro.', error: 'Não foi possível salvar neste navegador.',
@@ -34,8 +34,8 @@ const copy = {
     source: 'Abrir fonte oficial',
   },
   en: {
-    types: ['Daily checklist', 'Neighbors', 'Farming', 'Fishing', 'Recipes', 'Resources', 'Decor'],
-    collection: 'My collection and checklist', local: 'Private notes stored in this browser. Clearing site data may erase them.',
+    types: ['Daily checklist', 'Neighbors', 'Farming', 'Fishing', 'Recipes', 'Resources', 'Decor', 'Events'],
+    progress: 'Collection progress', status: 'Status', open: 'Pending', notes: 'Notes, ingredients or friendship', collection: 'My collection and checklist', local: 'Private notes stored in this browser. Clearing site data may erase them.',
     name: 'Task or item name', category: 'Category', add: 'Add', search: 'Search collection', all: 'All',
     favorites: 'Favorites only', done: 'Completed', remove: 'Remove', reset: 'Uncheck daily tasks',
     empty: 'No items match this filter.', error: 'Could not save in this browser.',
@@ -47,8 +47,8 @@ const copy = {
     source: 'Open official source',
   },
   es: {
-    types: ['Lista diaria', 'Vecinos', 'Cultivo', 'Pesca', 'Recetas', 'Recursos', 'Decoración'],
-    collection: 'Mi colección y lista diaria', local: 'Notas privadas guardadas en este navegador. Se pueden perder al borrar los datos del sitio.',
+    types: ['Lista diaria', 'Vecinos', 'Cultivo', 'Pesca', 'Recetas', 'Recursos', 'Decoración', 'Eventos'],
+    progress: 'Progreso de la colección', status: 'Estado', open: 'Pendientes', notes: 'Notas, ingredientes o amistad', collection: 'Mi colección y lista diaria', local: 'Notas privadas guardadas en este navegador. Se pueden perder al borrar los datos del sitio.',
     name: 'Nombre de la tarea o del objeto', category: 'Categoría', add: 'Añadir', search: 'Buscar en la colección', all: 'Todas',
     favorites: 'Solo favoritos', done: 'Completado', remove: 'Quitar', reset: 'Desmarcar tareas diarias',
     empty: 'No hay elementos para este filtro.', error: 'No se ha podido guardar en este navegador.',
@@ -69,13 +69,14 @@ export function PlanetCenter({ locale }: { locale: Locale }) {
   const [kind, setKind] = useState<PlanetItem['kind']>('daily');
   const [filter, setFilter] = useState('');
   const [query, setQuery] = useState('');
+  const [status, setStatus] = useState('');
   const [favorite, setFavorite] = useState(false);
   const [error, setError] = useState(false);
   const [numbers, setNumbers] = useState({ target: '', stock: '0', batch: '1' });
   const result = numbers.target && numbers.stock && numbers.batch
     ? planResources(Number(numbers.target), Number(numbers.stock), Number(numbers.batch)) : null;
   const visible = items.filter(item => (!filter || filter === item.kind) &&
-    (!favorite || item.favorite) && item.name.toLocaleLowerCase(locale).includes(query.trim().toLocaleLowerCase(locale)));
+    (!favorite || item.favorite) && (status === '' || item.done === (status === 'done')) && matchesPlanetItem(item, query, locale));
   function save(next: PlanetItem[]) {
     try {
       localStorage.setItem(key, JSON.stringify(next));
@@ -84,7 +85,7 @@ export function PlanetCenter({ locale }: { locale: Locale }) {
       return true;
     } catch { setError(true); return false; }
   }
-  function update(id: string, change: Partial<Pick<PlanetItem, 'done' | 'favorite'>>) {
+  function update(id: string, change: Partial<Pick<PlanetItem, 'done' | 'favorite' | 'notes'>>) {
     save(items.map(item => item.id === id ? { ...item, ...change } : item));
   }
   return <div className="content-stack planet-center">
@@ -107,13 +108,19 @@ export function PlanetCenter({ locale }: { locale: Locale }) {
         <label>{c.category}<select value={filter} onChange={event => setFilter(event.target.value)}>
           <option value="">{c.all}</option>{kinds.map((item, i) => <option key={item} value={item}>{c.types[i]}</option>)}
         </select></label>
+        <label>{c.status}<select value={status} onChange={event => setStatus(event.target.value)}>
+          <option value="">{c.all}</option><option value="open">{c.open}</option><option value="done">{c.done}</option>
+        </select></label>
         <label className="planet-check"><input type="checkbox" checked={favorite} onChange={event => setFavorite(event.target.checked)} /> {c.favorites}</label>
       </div>
+      {items.length > 0 && <label>{c.progress} <progress max={items.length} value={items.filter(item => item.done).length} /></label>}
       {error && <p role="alert">{c.error}</p>}
       <p role="status">{visible.length ? visible.filter(item => item.done).length + ' / ' + visible.length + ' · ' + c.done : c.empty}</p>
       <ul className="planet-items">{visible.map(item => <li key={item.id}>
         <label className="planet-check"><input type="checkbox" checked={item.done} onChange={event => update(item.id, {done:event.target.checked})} />
           <span>{item.name} <small>{c.types[kinds.indexOf(item.kind)]}</small></span></label>
+        {item.kind !== 'daily' && <label>{c.notes}<input maxLength={240} value={item.notes ?? ''}
+          onChange={event => update(item.id, { notes: event.target.value })} /></label>}
         <button className="button secondary" aria-label={c.favorites + ' · ' + item.name} aria-pressed={item.favorite}
           onClick={() => update(item.id, {favorite:!item.favorite})}>{item.favorite ? '★' : '☆'}</button>
         <button className="button secondary" aria-label={c.remove + ' · ' + item.name} onClick={() => save(items.filter(row => row.id !== item.id))}>{c.remove}</button>

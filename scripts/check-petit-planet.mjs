@@ -86,6 +86,18 @@ try {
   await center.getByText('Faltam 8 unidades · 3 lotes').waitFor();
   await center.getByRole('button', { name:/Remover · Planejar a colheita/ }).click();
   await item.waitFor({ state:'detached' });
+  await center.getByLabel('Só favoritos', { exact:true }).uncheck();
+  await center.getByLabel('Nome da tarefa ou item').fill('Yunguo');
+  await center.locator('form select').selectOption('neighbors');
+  await center.getByRole('button', { name:'Adicionar', exact:true }).click();
+  await center.getByLabel('Notas, ingredientes ou amizade').fill('Amizade em evolução');
+  await page.reload();
+  await center.getByLabel('Buscar na coleção').fill('EVOLUCAO yunguo');
+  await center.getByRole('checkbox', { name:/Yunguo/ }).waitFor();
+  await center.getByRole('combobox').nth(2).selectOption('done');
+  await center.getByRole('checkbox', { name:/Yunguo/ }).waitFor({ state:'detached' });
+  await page.setViewportSize({ width:320, height:900 });
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   assert.deepEqual(errors, []);
   console.log('Petit Planet: hub, códigos, calendário, canonical, hreflang, imagem, estado local e cálculo validados em três idiomas.');
 } finally {

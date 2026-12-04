@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { planResources, readPlanetItems } from '../src/features/petit-planet/planning';
+import { matchesPlanetItem, planResources, readPlanetItems } from '../src/features/petit-planet/planning';
 import { publicPaths } from '../src/content/editorial';
 import { publishedTranslations } from '../src/i18n/articles';
 import { internationalSitemapPaths } from '../src/i18n/seo';
@@ -29,4 +29,13 @@ test('Petit Planet indexa hub, central e traduções aprovadas e diferencia os c
   assert.equal(codeStatus(official, Date.parse('2026-12-04T12:00:00Z')), 'no-prazo');
   assert.equal(codeStatus(official, Date.parse('2027-01-03T02:00:00Z')), 'expirado');
   assert.equal(codeStatus(unconfirmed, Date.parse('2026-12-04T12:00:00Z')), 'revisao');
+});
+
+test('a coleção preserva registros antigos e encontra notas com ou sem acentos', () => {
+  const [record] = readPlanetItems(JSON.stringify([
+    {id:'1', name:'Yunguo', kind:'neighbors', done:false, favorite:true, notes:'Amizade em evolução'},
+  ]));
+  assert.ok(matchesPlanetItem(record, 'EVOLUCAO yunguo', 'pt-BR'));
+  assert.ok(!matchesPlanetItem(record, 'evolução pesca', 'pt-BR'));
+  assert.equal(readPlanetItems(JSON.stringify([{...record, kind:'events', notes:undefined}]))[0].kind, 'events');
 });
