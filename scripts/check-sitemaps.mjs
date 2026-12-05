@@ -2,23 +2,35 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
 export async function checkSitemaps(origin, page) {
-  const [xml, plain] = await Promise.all([
+  const [xml, plain, simple] = await Promise.all([
     checkDelivery(origin, 'sitemap.xml', /^(application|text)\/xml$/i),
     checkDelivery(origin, 'sitemap.txt', /^text\/plain$/i),
+    checkDelivery(origin, 'sitemap-simple.xml', /^application\/xml$/i),
   ]);
-  const urls = await page.evaluate(source => {
+  assert.match(simple, /^<\?xml version="1\.0" encoding="UTF-8"\?>/, 'Declaração UTF-8 ausente no sitemap de diagnóstico.');
+  const parse = (source, minimal = false) => page.evaluate(({ source, minimal }) => {
     const doc = new DOMParser().parseFromString(source, 'application/xml');
     const namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
     if (doc.querySelector('parsererror') || doc.documentElement.localName !== 'urlset' ||
         doc.documentElement.namespaceURI !== namespace) throw new Error('XML do sitemap inválido.');
+    if (minimal && (doc.doctype || doc.documentElement.attributes.length !== 1 ||
+        doc.documentElement.getAttribute('xmlns') !== namespace)) {
+      throw new Error('O sitemap de diagnóstico só deve declarar o namespace padrão.');
+    }
     return [...doc.documentElement.children].map(entry => {
       const locations = [...entry.children].filter(child => child.namespaceURI === namespace && child.localName === 'loc');
       if (entry.localName !== 'url' || entry.namespaceURI !== namespace || locations.length !== 1) {
         throw new Error('Cada entrada do sitemap precisa de um único loc.');
       }
-      return locations[0].textContent;
+      const [loc] = locations;
+      if (minimal && (entry.children.length !== 1 || entry.attributes.length || loc.attributes.length ||
+          loc.children.length || entry.prefix || loc.prefix)) {
+        throw new Error('O sitemap de diagnóstico só deve conter url e loc sem extensões.');
+      }
+      return loc.textContent;
     });
-  }, xml);
+  }, { source, minimal });
+  const [urls, diagnosticUrls] = await Promise.all([parse(xml), parse(simple, true)]);
 
   assert(urls.length > 0, 'O sitemap precisa listar URLs.');
   assert.equal(new Set(urls).size, urls.length, 'URLs duplicadas no sitemap.');
@@ -28,6 +40,8 @@ export async function checkSitemaps(origin, page) {
     assert(!url.search && !url.hash && url.href === value, value);
   }
   assert.equal(plain, urls.join('\n') + '\n', 'O sitemap.txt diverge das URLs do XML.');
+  assert.equal(new Set(diagnosticUrls).size, diagnosticUrls.length, 'URLs duplicadas no sitemap de diagnóstico.');
+  assert.deepEqual([...diagnosticUrls].sort(), [...urls].sort(), 'As canônicas do sitemap de diagnóstico divergem do principal.');
   console.log(urls.length + ' URLs válidas e sitemaps idênticos ao build, com e sem query string.');
   return xml;
 }

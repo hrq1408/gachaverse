@@ -11,3 +11,8 @@
 
 /es/rss.xml
   Content-Type: application/rss+xml; charset=utf-8
+
+
+/sitemap-simple.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: no-cache
