@@ -1,0 +1,77 @@
+{
+  "candidates": [],
+  "recentlyExpired": [
+    {
+      "game": "genshin-impact",
+      "code": "ArchonsAnswers",
+      "expiresAt": "2026-11-28T13:00:00-03:00"
+    }
+  ],
+  "calendar": {
+    "candidates": [
+      {
+        "game": "genshin-impact",
+        "version": "7.3",
+        "event": "anuncio-de-banner",
+        "sources": [
+          "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+        ]
+      },
+      {
+        "game": "genshin-impact",
+        "version": "7.3",
+        "event": "programa-especial",
+        "sources": [
+          "https://www.youtube.com/watch?v=Zi0amxcAoqs"
+        ]
+      },
+      {
+        "game": "wuthering-waves",
+        "version": "4.0",
+        "event": "previa-da-versao",
+        "sources": [
+          "https://www.youtube.com/watch?v=Kb8wSnPD7FE"
+        ]
+      }
+    ],
+    "expired": [
+      {
+        "id": "hsr-47-retornos",
+        "game": "honkai-star-rail",
+        "end": "2026-12-02",
+        "endTime": "11:59"
+      },
+      {
+        "id": "hsr-47-cones-retornos",
+        "game": "honkai-star-rail",
+        "end": "2026-12-02",
+        "endTime": "11:59"
+      },
+      {
+        "id": "zzz-33-agentes",
+        "game": "zenless-zone-zero",
+        "end": "2026-12-01",
+        "endTime": "14:59"
+      },
+      {
+        "id": "zzz-33-equipamentos",
+        "game": "zenless-zone-zero",
+        "end": "2026-12-01",
+        "endTime": "14:59"
+      },
+      {
+        "id": "wuwa-38-ressonadores",
+        "game": "wuthering-waves",
+        "end": "2026-12-03",
+        "endTime": "09:59"
+      },
+      {
+        "id": "wuwa-38-armas",
+        "game": "wuthering-waves",
+        "end": "2026-12-03",
+        "endTime": "09:59"
+      }
+    ],
+    "uncovered": []
+  }
+}
