@@ -3,7 +3,7 @@ import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { acknowledge, canonical, changes, checkKey, confirmedRemoval, fingerprint, keyName, origin, submit, validateState, writeKey } from '../scripts/indexnow/core.mjs';
+import { acknowledge, canonical, changes, checkKey, confirmedRemoval, fingerprint, hostKey, keyName, origin, submit, validateState, writeKey } from '../scripts/indexnow/core.mjs';
 
 const key = 'synthetic-indexnow-token';
 const location = origin + '/' + key + '.txt';
@@ -102,4 +102,13 @@ test('IndexNow usa somente HTML indexável e ignora scripts e contagens regressi
     await writeFile(index, page(one, '<h1>Guia revisto</h1>'));
     assert.notDeepEqual(await manifest(dir), first);
   } finally { await rm(dir, { recursive: true, force: true }); }
+});
+
+test('IndexNow deriva uma prova determinística e distinta da semente', () => {
+  const derived = hostKey(key);
+  assert.match(derived, /^[a-f0-9]{64}$/);
+  assert.equal(hostKey(key), derived);
+  assert.notEqual(derived, key);
+  assert.notEqual(hostKey('another-indexnow-seed'), derived);
+  assert.throws(() => hostKey('../unsafe'));
 });

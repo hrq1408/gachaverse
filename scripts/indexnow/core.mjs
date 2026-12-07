@@ -1,4 +1,4 @@
-import { createHash } from 'node:crypto';
+import { createHash, createHmac } from 'node:crypto';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
@@ -19,6 +19,11 @@ export function canonical(url) {
 export function keyName(key) {
   if (typeof key !== 'string' || !/^[a-z0-9-]{8,128}$/i.test(key)) throw new Error('INDEXNOW_KEY tem formato inválido.');
   return key + '.txt';
+}
+
+export function hostKey(seed) {
+  keyName(seed);
+  return createHmac('sha256', seed).update(origin).digest('hex');
 }
 
 export async function writeKey(root, key) {

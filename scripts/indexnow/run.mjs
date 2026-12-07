@@ -1,9 +1,10 @@
 import { readFile, appendFile, writeFile } from 'node:fs/promises';
 import { setTimeout as delay } from 'node:timers/promises';
-import { acknowledge, changes, checkKey, confirmedRemoval, outcomes, submit, validateState, writeKey } from './core.mjs';
+import { acknowledge, changes, checkKey, confirmedRemoval, hostKey, outcomes, submit, validateState, writeKey } from './core.mjs';
 
 const [mode, stateFile, nextFile] = process.argv.slice(2);
-const key = process.env.INDEXNOW_KEY;
+const seed = process.env.INDEXNOW_KEY;
+const key = seed ? hostKey(seed) : undefined;
 
 async function report(message, urls = []) {
   const summary = [message, ...urls.map(url => '- ' + url)].join('\n');
