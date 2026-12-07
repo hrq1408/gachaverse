@@ -3,7 +3,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 export const origin = 'https://gachaversehub.com';
-const endpoint = 'https://api.indexnow.org/indexnow';
+const endpoint = 'https://www.bing.com/indexnow';
 const privatePath = /\/(?:painel|dashboard|drafts?|rascunhos?|preview|migration|migracao)\//i;
 const cooldown = 15 * 60_000;
 
@@ -38,6 +38,7 @@ export function fingerprint(fields) {
 
 export function validateState(value) {
   if (!value || value.version !== 1 || !Number.isSafeInteger(value.retryAt) || value.retryAt < 0 ||
+      (value.keyRejected !== undefined && typeof value.keyRejected !== 'boolean') ||
       !value.received || Array.isArray(value.received) || typeof value.received !== 'object' ||
       !Object.entries(value.received).every(([url, hash]) => canonical(url) && /^[a-f0-9]{64}$/.test(hash))) {
     throw new Error('Registro IndexNow inválido. Preserve-o para investigação antes de tentar novamente.');
@@ -106,6 +107,7 @@ export async function submit(key, keyLocation, urls, { send = fetch, now = Date.
 }
 
 export function acknowledge(state, current, urls, result) {
+  if (result.status === 403) return { ...state, retryAt: 0, keyRejected: true };
   if (![200, 202].includes(result.status)) return { ...state, retryAt: result.retryAt };
   const received = { ...state.received };
   for (const url of urls) {

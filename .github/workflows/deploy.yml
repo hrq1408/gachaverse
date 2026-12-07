@@ -9,6 +9,10 @@ on:
         description: Simular o IndexNow sem enviar URLs
         type: boolean
         default: true
+      indexnow_recheck_key:
+        description: Após HTTP 403, testar somente uma URL pendente no Bing
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -138,4 +142,5 @@ jobs:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
           INDEXNOW_MANIFEST: ${{ needs.portal.outputs.indexnow_manifest }}
           INDEXNOW_DRY_RUN: ${{ inputs.indexnow_dry_run }}
+          INDEXNOW_RECHECK_KEY: ${{ inputs.indexnow_recheck_key }}
         run: bash scripts/indexnow/state.sh

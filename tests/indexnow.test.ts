@@ -55,13 +55,14 @@ test('IndexNow envia JSON deduplicado e preserva estado em recusas HTTP', async 
   const state = validateState({ version: 1, retryAt: 0, received: {} });
   for (const status of [200, 202, 400, 403, 422]) {
     const result = await submit(key, location, [one, one], { send: async (url, init) => {
-      assert.equal(url, 'https://api.indexnow.org/indexnow');
+      assert.equal(url, 'https://www.bing.com/indexnow');
       assert.equal(init?.method, 'POST');
       assert.deepEqual(JSON.parse(String(init?.body)), { host: 'gachaversehub.com', key, keyLocation: location, urlList: [one] });
       return new Response(null, { status });
     } });
     assert.equal(result.status, status);
-    if (status >= 400) assert.deepEqual(acknowledge(state, { [one]: fingerprint('new') }, [one], result), state);
+    if (status >= 400) assert.deepEqual(acknowledge(state, { [one]: fingerprint('new') }, [one], result),
+      status === 403 ? { ...state, keyRejected: true } : state);
   }
 });
 

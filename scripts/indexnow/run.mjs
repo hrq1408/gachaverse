@@ -30,18 +30,22 @@ async function notify() {
   if (process.env.INDEXNOW_DRY_RUN === 'true') return report('Simulação sem POST e sem alteração do registro. ' + total, urls);
   if (!urls.length) return report('Nenhuma URL para enviar. ' + total);
   if (!key) return report('Envio pendente. Configure o secret INDEXNOW_KEY. ' + total);
+  if (state.keyRejected && process.env.INDEXNOW_RECHECK_KEY !== 'true') {
+    return report('Notificação suspensa após HTTP 403. Use indexnow_recheck_key para testar uma URL. ' + total);
+  }
+  const submitted = state.keyRejected ? urls.slice(0, 1) : urls;
   if (state.retryAt > Date.now()) return report('Envio pendente até ' + new Date(state.retryAt).toISOString() + '. ' + total);
   let result;
   try {
     const keyLocation = await checkKey(key);
     await report('Prova de propriedade conferida por HTTPS. Resposta HTTP 200 e conteúdo exato.');
-    result = await submit(key, keyLocation, urls, { wait: delay });
+    result = await submit(key, keyLocation, submitted, { wait: delay });
   } catch {
     return report('Não foi possível verificar a chave ou concluir o POST. Lote pendente para próxima execução validada.');
   }
   const accepted = result.status === 200 || result.status === 202;
-  await report('HTTP ' + result.status + '. ' + (outcomes[result.status] ?? 'Resposta inesperada. Lote pendente.') + ' ' + total, accepted ? urls : []);
-  const next = acknowledge(state, current, urls, result);
+  await report('Bing IndexNow: HTTP ' + result.status + ' para ' + submitted.length + ' URL(s). ' + (outcomes[result.status] ?? 'Resposta inesperada. Lote pendente.') + ' ' + total, accepted ? submitted : []);
+  const next = acknowledge(state, current, submitted, result);
   if (JSON.stringify(next) !== JSON.stringify(state)) await writeFile(nextFile, JSON.stringify(next) + '\n');
 }
 
