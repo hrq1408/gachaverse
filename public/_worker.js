@@ -1,6 +1,6 @@
 const legacyHostname = 'gachaverse.pages.dev';
 const canonicalHostname = 'gachaversehub.com';
-const migrationFiles = new Set(['/migrar-dados.html', '/migrar-dados.js', '/google35321f89903e0b6b.html', '/ads.txt']);
+const migrationFiles = new Set(['/migrar-dados', '/migrar-dados/', '/migrar-dados.html', '/migrar-dados.js', '/google35321f89903e0b6b.html', '/ads.txt']);
 const eligibilityPath = '/_publicidade/elegibilidade';
 
 const worker = {
@@ -8,8 +8,8 @@ const worker = {
     const url = new URL(request.url);
     if ((request.method === 'GET' || request.method === 'HEAD') &&
         (url.hostname === 'www.' + canonicalHostname ||
-          (url.hostname === legacyHostname && env.PORTAL_REDIRECT_LEGACY === 'true')) &&
-        !migrationFiles.has(url.pathname)) {
+          (url.hostname === legacyHostname && env.PORTAL_REDIRECT_LEGACY === 'true' &&
+            !migrationFiles.has(url.pathname)))) {
       return new Response(null, {
         status: 301,
         headers: { Location: 'https://' + canonicalHostname + url.pathname + url.search },
