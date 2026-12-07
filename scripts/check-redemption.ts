@@ -1,7 +1,7 @@
 import { writeFile } from 'node:fs/promises';
 import { redemptionCodes } from '../src/content/redemption';
 import { codeStatus, reviewIntervalDays } from '../src/lib/redemption-status';
-import { compareEvidence, scanFeeds } from './redemption-sources';
+import { compareEvidence, officialChannels, scanFeeds } from './redemption-sources';
 import { bannerAnnouncements, banners } from '../src/content/banners';
 import { reviewBanners } from './banner-review';
 import { publicYoutubeSnapshot } from './editorial-intelligence/youtube-snapshot';
@@ -37,7 +37,9 @@ async function main() {
   }
   console.log([
     '## Auditoria de códigos · ' + new Date(now).toISOString(),
-    ...(apiOnly ? ['YouTube Data API confirmada para os quatro canais, com ' + (feedCheck?.announcements.length ?? 0) + ' vídeos públicos consultados.'] : []),
+    ...(apiOnly && feedCheck ? ['YouTube Data API: ' +
+      (Object.keys(officialChannels).length - feedCheck.failures.length) + ' canais disponíveis e ' +
+      feedCheck.announcements.length + ' vídeos públicos consultados.'] : []),
     format('Validade encerrada', expired),
     format('Revisar após ' + reviewIntervalDays + ' dias', review),
     format('Candidatos vindos dos canais oficiais', candidates.map(entry =>

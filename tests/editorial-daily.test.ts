@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { classify, collectTrends, gamingTrends, sourceKey } from '../scripts/editorial-engine/daily';
+import { publicYoutubeSnapshot, readYoutubeSnapshot } from '../scripts/editorial-intelligence/youtube-snapshot';
+import { officialChannels, type OfficialVideo } from '../scripts/redemption-sources';
 
 test('RSS do Google Trends seleciona jogos por termo completo sem buscar as notícias vinculadas', () => {
   const entries=gamingTrends(`<rss version="2.0"><channel>
@@ -31,4 +33,18 @@ test('identificadores oficiais deduplicam compartilhamentos, idiomas e parâmetr
   assert.equal(sourceKey('https://genshin.hoyoverse.com/m/pt/news/detail/167646'),sourceKey('https://genshin.hoyoverse.com/en/news/detail/167646'));
   assert.deepEqual(['Redeem codes','Event Wishes','Free-to-play launch','Special Program','Dev notes'].map(classify),
     ['codigo','banner','lancamento-gratuito','evento','noticia']);
+});
+
+test('o relatório compartilhado distribui 60 vídeos entre os cinco canais sem falhar por excesso', () => {
+  const now=new Date('2026-12-07T12:00:00Z');
+  const games=Object.keys(officialChannels) as OfficialVideo['game'][];
+  const videos=games.flatMap(game=>Array.from({length:15},(_,index)=>({
+    game,id:String(index).padStart(11,'0'),title:'Novo evento',description:'Descrição privada do coletor',
+    publishedAt:now.toISOString(),
+  })));
+  const snapshot=publicYoutubeSnapshot(videos,[],now);
+  assert.equal(readYoutubeSnapshot(snapshot,now)?.announcements.length,60);
+  assert.deepEqual(games.map(game=>snapshot.videos.filter(video=>video.game===game).length),games.map(()=>12));
+  assert.equal(readYoutubeSnapshot(publicYoutubeSnapshot([],games,now),now)?.failures.length,games.length);
+  assert(snapshot.videos.every(video=>!('description' in video)));
 });
