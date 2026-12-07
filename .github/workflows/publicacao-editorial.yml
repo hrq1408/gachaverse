@@ -1,0 +1,101 @@
+name: Publicação editorial diária
+
+on:
+  schedule:
+    - cron: '0 9 * * *'
+      timezone: America/Sao_Paulo
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Apenas coletar e selecionar pautas
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - 'docs/editorial-engine/fila-publicacao/*.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publicacao-editorial-main
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.repository == 'hrq1408/gachaverse' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+    env:
+      SITE_URL: https://gachaversehub.com
+      NEXT_PUBLIC_TRACKER_RELEASED: 'true'
+      EDITORIAL_REPORT_DIR: ${{ runner.temp }}/editorial-diario
+      EDITORIAL_YOUTUBE_SNAPSHOT: ${{ runner.temp }}/editorial-youtube/youtube-publico.json
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f
+        with:
+          node-version: '22'
+      - run: npm install --global "$(node -p "require('./package.json').packageManager")"
+      - run: pnpm install --frozen-lockfile
+      - name: Reutilizar a coleta oficial do YouTube
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/fetch-editorial-youtube.sh "$RUNNER_TEMP/editorial-youtube"
+      - name: Consultar tendências e preparar conteúdo revisado
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [[ "$DRY_RUN" == true ]]; then
+            pnpm exec tsx scripts/editorial-engine/publish-daily.ts
+          else
+            pnpm exec tsx scripts/editorial-engine/publish-daily.ts --publish
+          fi
+          {
+            echo '### Coleta pública e seleção'
+            echo '~~~json'
+            jq '{trends: [.trends[] | {country, status, matches: (.items | length)}], youtube: .video.status, propostas: (.video.items | length), selecionadas: .selected, preparadas: .published}' "$EDITORIAL_REPORT_DIR/relatorio.json"
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: editorial-diario-publico
+          path: ${{ runner.temp }}/editorial-diario/relatorio.json
+          retention-days: 7
+          if-no-files-found: error
+      - name: Validar conteúdo e builds
+        run: |
+          if [[ ! -s "$EDITORIAL_REPORT_DIR/arquivos.txt" ]]; then exit 0; fi
+          pnpm lint
+          pnpm test
+          pnpm build
+          pnpm exec tsc --noEmit
+          pnpm build:tracker
+      - name: Versionar somente as saídas editoriais e acionar o deploy oficial
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ ! -s "$EDITORIAL_REPORT_DIR/arquivos.txt" ]]; then exit 0; fi
+          mapfile -t files < "$EDITORIAL_REPORT_DIR/arquivos.txt"
+          for path in "${files[@]}"; do
+            if [[ ! "$path" =~ ^(content/artigos/[a-z0-9-]+\.md|content/traducoes/(en|es)/[a-z0-9-]+\.md|public/images/artigos/[a-z0-9-]+\.webp)$ ]]; then
+              echo 'Arquivo fora do escopo editorial.'
+              exit 1
+            fi
+          done
+          git add -- "${files[@]}"
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publica pautas revisadas da fila editorial'
+          gh auth setup-git
+          git push origin HEAD:refs/heads/main
+          # Um push do GITHUB_TOKEN não dispara o deploy. A chamada explícita dispara.
+          gh workflow run deploy.yml --ref main -f indexnow_dry_run=false
+          printf '\nCommit editorial enviado: `%s`. Deploy oficial solicitado.\n' "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"

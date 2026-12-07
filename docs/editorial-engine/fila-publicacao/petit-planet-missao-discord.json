@@ -1,0 +1,51 @@
+{
+  "id": "petit-planet-missao-discord",
+  "game": "petit-planet",
+  "kind": "evento",
+  "reviewed": true,
+  "reviewedOn": "2026-12-07",
+  "publishBy": "2026-12-14",
+  "version": "1.0",
+  "cover": "quest",
+  "related": ["petit-planet-recompensas-lancamento", "petit-planet-codigos-dezembro-2026"],
+  "sources": [
+    {"title": "HoYoverse — missão de lançamento no Discord", "url": "https://www.hoyolab.com/article/47676815"},
+    {"title": "Discord — página oficial da missão", "url": "https://discord.com/quests/1570625271126818867"},
+    {"title": "Discord — perguntas frequentes sobre missões", "url": "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ"}
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "petit-planet-missao-discord",
+      "title": "Missão de Petit Planet no Discord: prazo, participação e recompensas",
+      "description": "Veja até quando participar da missão de lançamento de Petit Planet no Discord, como resgatar a recompensa e onde ela aparece.",
+      "alt": "Emblema de missão com estrela em fundo violeta",
+      "intro": "A missão de lançamento de **Petit Planet no Discord** vai de **4 a 31 de dezembro de 2026**, segundo a HoYoverse. O comunicado indica Orbes do Discord ou uma decoração de avatar. A oferta que vale para sua conta aparece no cartão da missão.",
+      "sections": [
+        {"title": "Onde aceitar e resgatar a missão", "body": "1. Abra a [página oficial da missão](https://discord.com/quests/1570625271126818867) e entre na sua conta do Discord.\n2. Confira o prazo, a tarefa exigida e o tipo de recompensa no cartão. Aceite a missão se ela estiver disponível para sua conta.\n3. Siga a instrução do Discord até o contador mostrar a conclusão e selecione a opção de resgate enquanto ela estiver disponível."},
+        {"title": "Qual recompensa esperar", "body": "Orbes e decorações são recompensas do Discord. Para bônus dentro do jogo, consulte o [guia de recompensas de lançamento](/artigos/petit-planet-recompensas-lancamento/). Se o cartão listar requisitos diferentes ou não aparecer para você, use o FAQ do Discord para conferir disponibilidade, plataforma e restrições. O comunicado da HoYoverse informa a data final, e o cartão é a referência para a hora de fechamento da oferta."}
+      ]
+    },
+    "en": {
+      "slug": "petit-planet-discord-quest",
+      "title": "Petit Planet Discord Quest: dates, participation and rewards",
+      "description": "Check the Petit Planet launch Quest dates, how to claim the reward and where to find it in Discord.",
+      "alt": "Star quest badge against a violet background",
+      "intro": "The **Petit Planet launch Quest on Discord** runs from **December 4 to December 31, 2026**, according to HoYoverse. The announcement lists Discord Orbs or an avatar decoration. Check the Quest card for the offer available to your account.",
+      "sections": [
+        {"title": "Accept and claim the Quest", "body": "1. Open the [official Quest page](https://discord.com/quests/1570625271126818867) and sign in to Discord.\n2. Check the card for the deadline, the required task and the reward. Accept the Quest if it is available on your account.\n3. Follow Discord’s instructions until your progress shows completion, then use the claim option while it is available."},
+        {"title": "Where to look for each reward", "body": "Orbs and avatar decorations are Discord rewards. For in-game items, see the [Petit Planet launch rewards guide](https://gachaversehub.com/en/guides/petit-planet-launch-rewards/). If your card shows different requirements or does not appear, use the Discord FAQ to check eligibility, supported platforms and regional availability. Look at the card to confirm the exact cutoff for your offer."}
+      ]
+    },
+    "es": {
+      "slug": "petit-planet-mision-discord",
+      "title": "Misión de Petit Planet en Discord: fechas, participación y premios",
+      "description": "Consulta el plazo de la misión de lanzamiento de Petit Planet en Discord y cómo recoger la recompensa disponible.",
+      "alt": "Insignia de misión con estrella sobre fondo violeta",
+      "intro": "La **misión de lanzamiento de Petit Planet en Discord** está disponible del **4 al 31 de diciembre de 2026**, según HoYoverse. El anuncio menciona Orbes de Discord o una decoración de avatar. Comprueba cuál aparece en la tarjeta de tu cuenta.",
+      "sections": [
+        {"title": "Cómo aceptar la misión y reclamar el premio", "body": "1. Abre la [página oficial de la misión](https://discord.com/quests/1570625271126818867) e inicia sesión en Discord.\n2. Mira el plazo, la tarea y la recompensa en la tarjeta. Acepta la misión si está disponible para tu cuenta.\n3. Sigue las indicaciones de Discord hasta que el progreso marque la tarea como completada y reclama el premio mientras aparezca la opción."},
+        {"title": "Dónde encontrarás la recompensa", "body": "Los Orbes y las decoraciones pertenecen a Discord. Para conseguir objetos dentro del juego, consulta la [guía de recompensas de lanzamiento](https://gachaversehub.com/es/guias/petit-planet-recompensas-lanzamiento/). Si no ves la tarjeta o sus requisitos son distintos, consulta las preguntas frecuentes de Discord para revisar la disponibilidad. Usa la tarjeta de la cuenta para comprobar la hora exacta de cierre."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "petit-planet-starmigo-market",
+  "game": "petit-planet",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-07",
+  "publishBy": "2026-12-14",
+  "version": "1.0",
+  "cover": "trade",
+  "related": ["petit-planet-guia-agricultura", "petit-planet-moedas-recursos"],
+  "sources": [
+    {"title": "HoYoverse — anúncio do Starmigo Market", "url": "https://www.hoyolab.com/article/47694070"},
+    {"title": "HoYoverse — mudanças de lançamento no Greenmarket", "url": "https://www.hoyolab.com/article/47586862"}
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "petit-planet-starmigo-market",
+      "title": "Starmigo Market de Petit Planet: como comparar preços da colheita",
+      "description": "Aprenda a comparar preços do Greenmarket, visitar um planeta com Star Code e decidir onde vender sua colheita em Petit Planet.",
+      "alt": "Barraca de mercado estilizada sobre fundo verde",
+      "intro": "O **Starmigo Market**, anunciado em 6 de dezembro, é a ferramenta oficial de Petit Planet para comparar quanto diferentes Greenmarkets pagam pela sua colheita. A cotação muda, então vale conferir a oferta antes de separar os itens que você quer vender.",
+      "sections": [
+        {"title": "Compare a mesma plantação em dois mercados", "body": "1. Consulte quanto o Greenmarket do seu planeta paga pela plantação que você quer vender.\n2. Abra o Starmigo Market pelo anúncio oficial e procure a mesma plantação no quadro de ofertas de outros jogadores.\n3. Se encontrar uma oferta melhor com Star Code disponível, copie o código e use-o no jogo para visitar o planeta. Confirme o preço atual ao chegar e só então escolha a quantidade."},
+        {"title": "Decida o que vale levar para vender", "body": "Reserve primeiro o que suas tarefas e receitas pedem. Para o excedente, compare a diferença de preço com o tamanho do lote. Se a diferença for pequena e você tiver pouco para vender, o mercado local pode ser mais prático. Se quiser receber visitas no seu próprio planeta, revise no jogo as permissões do Star Code antes de abrir o acesso. Use o [guia de agricultura](/artigos/petit-planet-guia-agricultura/) para planejar a próxima colheita ou o [Petit Planet Center](/ferramentas/petit-planet/) para organizar suas tarefas."}
+      ]
+    },
+    "en": {
+      "slug": "petit-planet-starmigo-market",
+      "title": "Petit Planet Starmigo Market: how to compare crop prices",
+      "description": "Compare Greenmarket prices, visit another planet with a Star Code and decide where to sell your harvest.",
+      "alt": "Stylized market stall against a green background",
+      "intro": "Announced on December 6, **Starmigo Market** is Petit Planet’s official tool for comparing what different Greenmarkets pay for crops. Prices can change, so check an offer before setting aside a batch to sell.",
+      "sections": [
+        {"title": "Compare the same crop on two planets", "body": "1. Check what your planet’s Greenmarket pays for the crop you want to sell.\n2. Open Starmigo Market from the official announcement and find the same crop on the board of other players’ offers.\n3. If you find a better offer with a Star Code available, copy the code and enter it in game to visit that planet. Confirm the current price before choosing how many crops to sell."},
+        {"title": "Decide which crops are worth the trip", "body": "Keep what you need for Memos and recipes first. For the surplus, consider both the price difference and the size of your batch. For a small sale, your local Greenmarket may be more convenient. If you want other players to visit your planet, review your Star Code’s access settings in game. See the [farming guide](https://gachaversehub.com/en/guides/petit-planet-farming-guide/) and organize the next harvest in the [Petit Planet Center](/en/petit-planet-center/)."}
+      ]
+    },
+    "es": {
+      "slug": "petit-planet-starmigo-market",
+      "title": "Starmigo Market de Petit Planet: cómo comparar precios de cultivos",
+      "description": "Compara los precios de Greenmarket y aprende cuándo usar un Star Code para vender tu cosecha en otro planeta.",
+      "alt": "Puesto de mercado estilizado sobre fondo verde",
+      "intro": "El **Starmigo Market**, anunciado el 6 de diciembre, es la herramienta oficial de Petit Planet para comparar cuánto pagan distintos Greenmarkets por tus cultivos. Consulta el precio antes de apartar la parte de la cosecha que quieres vender.",
+      "sections": [
+        {"title": "Compara el mismo cultivo en dos planetas", "body": "1. Consulta lo que paga el Greenmarket de tu planeta por el cultivo que vas a vender.\n2. Abre Starmigo Market desde el anuncio oficial y busca ese cultivo en el tablón de ofertas de otros jugadores.\n3. Si encuentras una oferta mejor con Star Code disponible, copia el código e introdúcelo en el juego para visitar el planeta. Confirma el precio al llegar antes de elegir la cantidad."},
+        {"title": "Decide qué parte de tu cosecha vender", "body": "Reserva primero lo que pidan las tareas y recetas. Para el excedente, considera la diferencia de precio y el tamaño del lote. Si vas a vender poco, puede resultar más práctico quedarte en tu mercado. Si quieres recibir visitas, revisa los permisos del Star Code en el juego. Planifica la siguiente siembra con la [guía de agricultura](https://gachaversehub.com/es/guias/petit-planet-guia-agricultura/) y el [Centro de Petit Planet](/es/centro-petit-planet/)."}
+      ]
+    }
+  }
+}
