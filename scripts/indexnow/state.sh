@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ref=refs/heads/indexnow-state
+ref=refs/heads/indexnow-state-gachaversehub-com
 state=$(mktemp)
 next=$(mktemp)
 trap 'rm -f "$state" "$next"' EXIT

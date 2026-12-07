@@ -49,4 +49,4 @@ The filming event with Kafka and Robin offers the crossover Bangboo Pom-Pom thro
 
 ## Planning for the crossover
 
-See the separate guides to [Sunbringer](https://gachaverse.pages.dev/en/guides/zzz-alvorada-guia/), [Robin’s login copy](https://gachaverse.pages.dev/en/guides/zzz-robin-guia/) and [what is confirmed for Kafka](https://gachaverse.pages.dev/en/guides/zzz-kafka-colaboracao/). Sunbringer and Robin use the same Exclusive Channel guarantee count. W-Engine Channels count separately. Maintenance is scheduled for December 1 at 19:00 in Brasília and Buenos Aires.
+See the separate guides to [Sunbringer](https://gachaversehub.com/en/guides/zzz-alvorada-guia/), [Robin’s login copy](https://gachaversehub.com/en/guides/zzz-robin-guia/) and [what is confirmed for Kafka](https://gachaversehub.com/en/guides/zzz-kafka-colaboracao/). Sunbringer and Robin use the same Exclusive Channel guarantee count. W-Engine Channels count separately. Maintenance is scheduled for December 1 at 19:00 in Brasília and Buenos Aires.

@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { extname, resolve } from 'node:path';
 import { chromium } from 'playwright-core';
 
-const origin = 'https://gachaverse.pages.dev';
+const origin = 'https://gachaversehub.com';
 const live = process.argv.includes('--live');
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.txt': 'text/plain', '.webp': 'image/webp', '.svg': 'image/svg+xml' };
 const browser = await chromium.launch({

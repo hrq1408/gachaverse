@@ -78,14 +78,14 @@ jobs:
         run: node scripts/indexnow/run.mjs key-file
       - name: Gerar portal após validar a origem do tracker
         env:
-          SITE_URL: https://gachaverse.pages.dev
+          SITE_URL: https://gachaversehub.com
           NEXT_PUBLIC_TRACKER_RELEASED: 'true'
-          NEXT_PUBLIC_AD_PROVIDER: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' && 'adsterra' || 'none' }}
-          NEXT_PUBLIC_ADS_EMERGENCY_OFF: ${{ !(vars.ADSTERRA_EMERGENCY_OFF != 'true') }}
-          NEXT_PUBLIC_ADS_ENABLED: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
-          NEXT_PUBLIC_ADSTERRA_VERIFIED: ${{ vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
+          NEXT_PUBLIC_AD_PROVIDER: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' && 'adsterra' || 'none' }}
+          NEXT_PUBLIC_ADS_EMERGENCY_OFF: ${{ !(vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true') }}
+          NEXT_PUBLIC_ADS_ENABLED: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
+          NEXT_PUBLIC_ADSTERRA_VERIFIED: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
           NEXT_PUBLIC_ADSTERRA_ADDITIONAL_UNITS_VERIFIED: ${{ vars.ADSTERRA_ADDITIONAL_UNITS_VERIFIED == 'true' }}
-          NEXT_PUBLIC_ADSENSE_AUTO_ADS: 'true'
+          NEXT_PUBLIC_ADSENSE_AUTO_ADS: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' }}
           NEXT_PUBLIC_GA_MEASUREMENT_ID: G-LRJH89WQR7
         run: pnpm build
       - name: Restaurar chunks do deploy anterior

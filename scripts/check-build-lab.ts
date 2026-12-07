@@ -14,7 +14,7 @@ async function main() {
     const guide = articles.find(entry => entry.slug === character.guide && entry.jogos.includes(character.game));
     const banner = banners.find(entry => entry.id === character.banner && entry.game === character.game);
     if (!guide || !banner) throw new Error('Referência editorial incompleta no Build Lab: ' + character.id);
-    rows.push('- [' + character.name + '](https://gachaverse.pages.dev' + characterPath(character) + ') '
+    rows.push('- [' + character.name + '](https://gachaversehub.com' + characterPath(character) + ') '
       + '· revisão de atributos, habilidades, equipes e custos após o lançamento.');
     const coveredVersion = character.version.split('.').map(Number);
     const updates = (snapshot?.announcements ?? []).filter(video => {

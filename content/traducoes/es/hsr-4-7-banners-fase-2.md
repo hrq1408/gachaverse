@@ -21,4 +21,4 @@ Los tres regresos están anunciados del **2 de diciembre a las 12:00 al 22 de di
 
 ## Cómo elegir un objetivo
 
-Elige un objetivo principal y revisa por separado los historiales de personajes y conos de luz. Usa la [calculadora de pity](/es/calculadora-pity/) para planear el presupuesto y registra los saltos en el [Warp Tracker](https://gachaverse-tracker.pages.dev/). Consulta la [guía de artefactos](https://gachaverse.pages.dev/es/guias/honkai-star-rail-reliquias/) para revisar tu equipo actual.
+Elige un objetivo principal y revisa por separado los historiales de personajes y conos de luz. Usa la [calculadora de pity](/es/calculadora-pity/) para planear el presupuesto y registra los saltos en el [Warp Tracker](https://gachaverse-tracker.pages.dev/). Consulta la [guía de artefactos](https://gachaversehub.com/es/guias/honkai-star-rail-reliquias/) para revisar tu equipo actual.

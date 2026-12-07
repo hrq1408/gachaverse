@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { entryAttribution } from '../src/lib/analytics-attribution';
 
-const origin = 'https://gachaverse.pages.dev';
+const origin = 'https://gachaversehub.com';
 
 test('uses the search engine origin while discarding the search query and referrer path', () => {
   assert.deepEqual(entryAttribution(origin, origin + '/en/', 'https://www.google.com/search?q=private'), {

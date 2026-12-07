@@ -6,7 +6,7 @@ import { bannerAnnouncements, banners } from '../src/content/banners';
 import { reviewBanners } from '../scripts/banner-review';
 import { proposalKey } from '../scripts/proposal-check';
 
-const origin = 'https://gachaverse.pages.dev';
+const origin = 'https://gachaversehub.com';
 
 test('as estruturas usam canônica, imagem, trilha e datas editoriais', () => {
   const article = articles[0];

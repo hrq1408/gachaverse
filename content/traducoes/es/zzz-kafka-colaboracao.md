@@ -13,4 +13,4 @@ HoYoverse anunció una **búsqueda por tiempo limitado después del 1 de enero d
 
 ## Qué preparar ahora
 
-Si Kafka es tu prioridad, espera el aviso de su canal antes de invertir en equipo o en una composición concreta. Su aparición con Robin en el evento de filmación corresponde a otra actividad. El aviso de ese evento incluye al Bangbú Pom-Pom. Consulta el [calendario](/es/calendario/) y la [guía de Robin](https://gachaverse.pages.dev/es/guias/zzz-robin-guia/) para ver los demás plazos.
+Si Kafka es tu prioridad, espera el aviso de su canal antes de invertir en equipo o en una composición concreta. Su aparición con Robin en el evento de filmación corresponde a otra actividad. El aviso de ese evento incluye al Bangbú Pom-Pom. Consulta el [calendario](/es/calendario/) y la [guía de Robin](https://gachaversehub.com/es/guias/zzz-robin-guia/) para ver los demás plazos.

@@ -11,7 +11,7 @@ export function AdsterraGate({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let check: AbortController | undefined;
-    const allowed = () => location.hostname === 'gachaverse.pages.dev' &&
+    const allowed = () => location.hostname === 'gachaversehub.com' &&
       (navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl !== true &&
       readAdPreference(adsterraPreferenceKey);
     async function sync() {

@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { extname } from 'node:path';
 import { chromium } from 'playwright-core';
 
-const origin = 'https://gachaverse.pages.dev';
+const origin = 'https://gachaversehub.com';
 const live = process.argv.includes('--live');
 const paths = [
   { locale:'pt-BR', hub:'/jogos/petit-planet/', tool:'/ferramentas/petit-planet/', codes:'/jogos/petit-planet/codigos/', calendar:'/jogos/petit-planet/calendario/' },

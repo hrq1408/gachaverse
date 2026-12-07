@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-export const origin = 'https://gachaverse.pages.dev';
+export const origin = 'https://gachaversehub.com';
 const endpoint = 'https://api.indexnow.org/indexnow';
 const privatePath = /\/(?:painel|dashboard|drafts?|rascunhos?|preview|migration|migracao)\//i;
 const cooldown = 15 * 60_000;

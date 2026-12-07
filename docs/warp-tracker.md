@@ -4,7 +4,7 @@
 
 | Aplicação | Comando na raiz | Artefato | Destino previsto |
 | --- | --- | --- | --- |
-| Portal editorial e calculadora | `pnpm build` com `SITE_URL=https://gachaverse.pages.dev` | `out/` | gachaverse.pages.dev |
+| Portal editorial e calculadora | `pnpm build` com `SITE_URL=https://gachaversehub.com` | `out/` | gachaversehub.com |
 | Diário privado | `pnpm build:tracker` | `tracker-out/` | gachaverse-tracker.pages.dev |
 
 O tracker importa somente os módulos de domínio que utiliza e empacota React, validação e ícones localmente. Seu ponto de entrada, CSS, documento HTML e cabeçalhos são independentes do layout Next.js. O portal continua com exportação estática. O build do portal usa Webpack no Windows devido à falha do worker de CSS do Turbopack observada neste ambiente; o runner Linux conserva o padrão do Next.js.

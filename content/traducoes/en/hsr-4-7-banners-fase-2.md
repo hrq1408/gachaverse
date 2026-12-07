@@ -21,4 +21,4 @@ The three reruns are scheduled for **December 2 at 12:00 through December 22, 20
 
 ## Choosing a target
 
-Pick a main target, then check the character and Light Cone histories separately. Use the [pity calculator](/en/pity-calculator/) before committing your budget and keep a separate record in the [Warp Tracker](https://gachaverse-tracker.pages.dev/). Compare your existing gear in the [Relics guide](https://gachaverse.pages.dev/en/guides/honkai-star-rail-relics/).
+Pick a main target, then check the character and Light Cone histories separately. Use the [pity calculator](/en/pity-calculator/) before committing your budget and keep a separate record in the [Warp Tracker](https://gachaverse-tracker.pages.dev/). Compare your existing gear in the [Relics guide](https://gachaversehub.com/en/guides/honkai-star-rail-relics/).

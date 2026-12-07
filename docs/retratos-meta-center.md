@@ -65,7 +65,7 @@ As duas minutas abaixo estão prontas para encaminhamento. Para a HoYoverse, os 
 
 Hello HoYoverse / COGNOSPHERE Licensing and Media Relations,
 
-GachaVerse is an independent editorial website offering free guides and community tools in Brazilian Portuguese, English, and Spanish. We plan to support the site through third-party display advertising. May we obtain one written permission covering released characters from Honkai: Star Rail, Genshin Impact, and Zenless Zone Zero, so we can show official character icons in our [character catalog and team-building tools](https://gachaverse.pages.dev/ferramentas/build-lab/)?
+GachaVerse is an independent editorial website offering free guides and community tools in Brazilian Portuguese, English, and Spanish. We plan to support the site through third-party display advertising. May we obtain one written permission covering released characters from Honkai: Star Rail, Genshin Impact, and Zenless Zone Zero, so we can show official character icons in our [character catalog and team-building tools](https://gachaversehub.com/ferramentas/build-lab/)?
 
 Official head icons are our first choice, with individual portraits as a fallback. If available, please point us to an approved bundle or endpoint with stable character and variant IDs. May we self-host the files, convert them to WebP, and resize or pad them to a 320 × 320 square? Please specify whether cropping or including the icons in optional, locally generated team images is allowed.
 
@@ -80,7 +80,7 @@ The GachaVerse editorial team
 
 Hello Kuro Games Licensing and Media Relations,
 
-GachaVerse is an independent editorial website providing free Wuthering Waves guides and community tools in Brazilian Portuguese, English, and Spanish. We plan to support the site through third-party display advertising. May we obtain one written permission to show official head icons of released Resonators in our [catalog and team-building tools](https://gachaverse.pages.dev/ferramentas/build-lab/#characters/wuthering-waves)?
+GachaVerse is an independent editorial website providing free Wuthering Waves guides and community tools in Brazilian Portuguese, English, and Spanish. We plan to support the site through third-party display advertising. May we obtain one written permission to show official head icons of released Resonators in our [catalog and team-building tools](https://gachaversehub.com/ferramentas/build-lab/#characters/wuthering-waves)?
 
 If possible, please share an approved archive or endpoint with Resonator and Rover variant IDs. May we self-host, convert to WebP, and resize or pad the icons to 320 × 320, preserving the original artwork and required marks? Please let us know whether cropping or inclusion in optional, locally generated team images is allowed. Individual press portraits would be welcome for any entries with no approved icon.
 

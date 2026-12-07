@@ -8,6 +8,6 @@ export const trackerLocale: TrackerLocale = (() => {
 
 export const tr = (pt: string, en: string, es: string) => trackerLocale === 'en' ? en : trackerLocale === 'es' ? es : pt;
 
-export const trackerPortal = trackerLocale === 'en' ? 'https://gachaverse.pages.dev/en/pity-calculator/'
-  : trackerLocale === 'es' ? 'https://gachaverse.pages.dev/es/calculadora-pity/'
-  : 'https://gachaverse.pages.dev/ferramentas/warp-tracker/';
+export const trackerPortal = trackerLocale === 'en' ? 'https://gachaversehub.com/en/pity-calculator/'
+  : trackerLocale === 'es' ? 'https://gachaversehub.com/es/calculadora-pity/'
+  : 'https://gachaversehub.com/ferramentas/warp-tracker/';

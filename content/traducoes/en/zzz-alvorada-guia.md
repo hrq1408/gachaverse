@@ -17,4 +17,4 @@ Dragonfire Mirage is the announced Armorer W-Engine. For a budget plan, keep you
 
 ## Audition, skills and teams
 
-The audition requires Inter-Knot Lv. 8 and unlocked events. Use it to learn when Sunbringer enters the field, what changes her rotation and what conditions appear on the skill descriptions. Compare allied roles before committing to a team. Skill priorities and final teams are pending post-launch review. [Version coverage](https://gachaverse.pages.dev/en/guides/zenless-zone-zero-3-4-pre-download/).
+The audition requires Inter-Knot Lv. 8 and unlocked events. Use it to learn when Sunbringer enters the field, what changes her rotation and what conditions appear on the skill descriptions. Compare allied roles before committing to a team. Skill priorities and final teams are pending post-launch review. [Version coverage](https://gachaversehub.com/en/guides/zenless-zone-zero-3-4-pre-download/).

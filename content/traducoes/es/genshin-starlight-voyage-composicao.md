@@ -21,4 +21,4 @@ El límite del primer día es de **800**. Sube **400 cada dos días** hasta **1.
 
 ## Cuándo terminar las misiones
 
-Organiza la última sesión antes del **10 de diciembre a las 04:00**. [Moments to Treasure](https://gachaverse.pages.dev/es/guias/genshin-miliastra-moments-to-treasure-guia/) es otro evento de Miliastra con sus propios plazos.
+Organiza la última sesión antes del **10 de diciembre a las 04:00**. [Moments to Treasure](https://gachaversehub.com/es/guias/genshin-miliastra-moments-to-treasure-guia/) es otro evento de Miliastra con sus propios plazos.

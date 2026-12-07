@@ -11,7 +11,7 @@ const platforms = [
 ] as const;
 type Platform = (typeof platforms)[number]['id'];
 const official = 'https://support.hoyoverse.com/hc/en-us/articles/50913754903577-How-can-I-check-my-Warp-history-and-why-aren-t-my-latest-pulls-showing-up';
-const calculator = tr('https://gachaverse.pages.dev/ferramentas/calculadora-pity/', 'https://gachaverse.pages.dev/en/pity-calculator/', 'https://gachaverse.pages.dev/es/calculadora-pity/');
+const calculator = tr('https://gachaversehub.com/ferramentas/calculadora-pity/', 'https://gachaversehub.com/en/pity-calculator/', 'https://gachaversehub.com/es/calculadora-pity/');
 function External({ href, children, primary = false }: { href: string; children: ReactNode; primary?: boolean }) {
   return <a className={primary ? 'guide-link primary' : 'guide-link'} href={href} target="_blank" rel="noopener noreferrer">{children}<ExternalLink size={16} aria-hidden="true" /></a>;
 }

@@ -17,4 +17,4 @@ Dragonfire Mirage es el amplificador anunciado para Armorer. Para una preparaci�
 
 ## Audición, habilidades y equipos
 
-La audición requiere nivel 8 de Inter-Knot y eventos desbloqueados. Úsala para comprobar cuándo entra Alvorada en campo, qué acciones cambian la rotación y qué condiciones figuran en las habilidades. Compara las funciones de los aliados antes de decidir. Las prioridades y equipos definitivos quedan pendientes de la revisión posterior al lanzamiento. [Cobertura de la versión](https://gachaverse.pages.dev/es/guias/zenless-zone-zero-3-4-predescarga/).
+La audición requiere nivel 8 de Inter-Knot y eventos desbloqueados. Úsala para comprobar cuándo entra Alvorada en campo, qué acciones cambian la rotación y qué condiciones figuran en las habilidades. Compara las funciones de los aliados antes de decidir. Las prioridades y equipos definitivos quedan pendientes de la revisión posterior al lanzamiento. [Cobertura de la versión](https://gachaversehub.com/es/guias/zenless-zone-zero-3-4-predescarga/).

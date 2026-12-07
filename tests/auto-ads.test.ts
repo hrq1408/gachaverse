@@ -71,7 +71,7 @@ test('sem aceite ou com banco legado não injeta a tag; duas chamadas autorizada
 });
 
 test('a decisão regional usa metadados da Cloudflare, restringe o host e respeita GPC', async () => {
-  const base = 'https://gachaverse.pages.dev/_publicidade/elegibilidade';
+  const base = 'https://gachaversehub.com/_publicidade/elegibilidade';
   const env = { ASSETS: { fetch: () => new Response('estático') } };
   const decide = (country?: string, headers: HeadersInit = {}, url = base) => worker.fetch(
     Object.assign(new Request(url, { headers }), { cf: country ? { country } : undefined }), env,
@@ -84,5 +84,5 @@ test('a decisão regional usa metadados da Cloudflare, restringe o host e respei
   }
   assert.deepEqual(await decide('BR', { 'Sec-GPC': '1' }).json(), { eligible: false });
   assert.deepEqual(await decide('BR', {}, base.replace('https://', 'https://preview.')).json(), { eligible: false });
-  assert.equal(await decide('BR', {}, 'https://gachaverse.pages.dev/').text(), 'estático');
+  assert.equal(await decide('BR', {}, 'https://gachaversehub.com/').text(), 'estático');
 });

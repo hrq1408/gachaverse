@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { extname } from 'node:path';
 import { chromium } from 'playwright-core';
 
-const portal = 'https://gachaverse.pages.dev';
+const portal = 'https://gachaversehub.com';
 const tracker = 'https://gachaverse-tracker.pages.dev';
 const article = '/artigos/honkai-star-rail-reliquias/';
 const disabled = process.argv.includes('--disabled');
@@ -61,7 +61,7 @@ async function scenario({ width = 1440, eligible = true, gpc = false, legacy = f
     }
   });
   if (disabled) await context.addInitScript(() => {
-    if (location.hostname === 'gachaverse.pages.dev') {
+    if (location.hostname === 'gachaversehub.com') {
       localStorage.setItem('gachaverse:adsterra:advertising:v2', 'accepted');
       localStorage.setItem('gachaverse:advertising:v2', 'accepted');
     }

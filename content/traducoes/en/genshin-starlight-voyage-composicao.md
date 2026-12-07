@@ -21,4 +21,4 @@ The first-day cap is **800**. It increases by **400 every two days**, up to **1,
 
 ## Planning the last quest session
 
-Use **December 10 at 04:00** as the cutoff for starting your final quest session. [Moments to Treasure](https://gachaverse.pages.dev/en/guides/genshin-miliastra-moments-to-treasure/) is a separate Miliastra event with its own deadlines.
+Use **December 10 at 04:00** as the cutoff for starting your final quest session. [Moments to Treasure](https://gachaversehub.com/en/guides/genshin-miliastra-moments-to-treasure/) is a separate Miliastra event with its own deadlines.

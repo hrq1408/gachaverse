@@ -13,4 +13,4 @@ HoYoverse announced a **limited-time Signal Search after January 1, 2027** for K
 
 ## What to plan now
 
-If Kafka is your priority, wait for her channel notice before committing resources to gear or a team. Her appearance with Robin in the filming event is a separate activity. That event’s notice lists Pom-Pom Bangboo. Check the [banner calendar](/en/banner-calendar/) and the [Robin guide](https://gachaverse.pages.dev/en/guides/zzz-robin-guia/) for the other collaboration windows.
+If Kafka is your priority, wait for her channel notice before committing resources to gear or a team. Her appearance with Robin in the filming event is a separate activity. That event’s notice lists Pom-Pom Bangboo. Check the [banner calendar](/en/banner-calendar/) and the [Robin guide](https://gachaversehub.com/en/guides/zzz-robin-guia/) for the other collaboration windows.

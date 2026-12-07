@@ -49,4 +49,4 @@ El evento de rodaje con Kafka y Robin ofrece el Bangbú Pom-Pom mediante misione
 
 ## Cómo planear la colaboración
 
-Consulta las guías de [Alvorada](https://gachaverse.pages.dev/es/guias/zzz-alvorada-guia/), [Robin por inicio de sesión](https://gachaverse.pages.dev/es/guias/zzz-robin-guia/) y [lo confirmado sobre Kafka](https://gachaverse.pages.dev/es/guias/zzz-kafka-colaboracao/). Los canales exclusivos de Alvorada y Robin comparten la cuenta de garantía. Los canales de amplificadores llevan su propia cuenta. El mantenimiento está programado para el 1 de diciembre a las 19:00 en Brasilia y Buenos Aires.
+Consulta las guías de [Alvorada](https://gachaversehub.com/es/guias/zzz-alvorada-guia/), [Robin por inicio de sesión](https://gachaversehub.com/es/guias/zzz-robin-guia/) y [lo confirmado sobre Kafka](https://gachaversehub.com/es/guias/zzz-kafka-colaboracao/). Los canales exclusivos de Alvorada y Robin comparten la cuenta de garantía. Los canales de amplificadores llevan su propia cuenta. El mantenimiento está programado para el 1 de diciembre a las 19:00 en Brasilia y Buenos Aires.

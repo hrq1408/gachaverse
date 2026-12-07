@@ -6,7 +6,7 @@ import { chromium } from 'playwright-core';
 import { checkSitemaps } from './check-sitemaps.mjs';
 
 const tracker = 'https://gachaverse-tracker.pages.dev';
-const portal = 'https://gachaverse.pages.dev';
+const portal = 'https://gachaversehub.com';
 const mode = process.argv[2];
 assert(['tracker', 'portal'].includes(mode));
 async function request(url) {

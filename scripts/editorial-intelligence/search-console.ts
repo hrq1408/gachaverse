@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const property = 'https://gachaverse.pages.dev/';
+export const property = 'https://gachaversehub.com/';
 const endpoint = 'https://www.googleapis.com/webmasters/v3/sites/' + encodeURIComponent(property);
 const day = 86_400_000;
 const metrics = z.object({
