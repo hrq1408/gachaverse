@@ -717,5 +717,74 @@
         "type": "editorial"
       }
     ]
+  },
+  {
+    "game": "genshin-impact",
+    "code": "THEWORLDSHELOVES",
+    "rewards": [
+      "100 Gemas Essenciais",
+      "10 Minérios de Refinamento Místico"
+    ],
+    "verifiedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "expiresAt": "2026-12-06T23:00:00-05:00",
+    "sources": [
+      {
+        "title": "HoYoverse — códigos do programa especial 7.3",
+        "url": "https://www.youtube.com/watch?v=BiRyA5HAvFY",
+        "type": "oficial"
+      },
+      {
+        "title": "HoYoverse — prazo dos códigos no programa especial",
+        "url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
+        "type": "oficial"
+      }
+    ]
+  },
+  {
+    "game": "genshin-impact",
+    "code": "CRYOARCHONAFS",
+    "rewards": [
+      "100 Gemas Essenciais",
+      "5 EXP do Herói"
+    ],
+    "verifiedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "expiresAt": "2026-12-06T23:00:00-05:00",
+    "sources": [
+      {
+        "title": "HoYoverse — códigos do programa especial 7.3",
+        "url": "https://www.youtube.com/watch?v=BiRyA5HAvFY",
+        "type": "oficial"
+      },
+      {
+        "title": "HoYoverse — prazo dos códigos no programa especial",
+        "url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
+        "type": "oficial"
+      }
+    ]
+  },
+  {
+    "game": "genshin-impact",
+    "code": "THEHEADMAID",
+    "rewards": [
+      "100 Gemas Essenciais",
+      "50.000 Mora"
+    ],
+    "verifiedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "expiresAt": "2026-12-06T23:00:00-05:00",
+    "sources": [
+      {
+        "title": "HoYoverse — códigos do programa especial 7.3",
+        "url": "https://www.youtube.com/watch?v=BiRyA5HAvFY",
+        "type": "oficial"
+      },
+      {
+        "title": "HoYoverse — prazo dos códigos no programa especial",
+        "url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
+        "type": "oficial"
+      }
+    ]
   }
 ]

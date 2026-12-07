@@ -1,29 +1,39 @@
 ---
 status: publicado
 revisado: true
-titulo: "Kafka em Zenless Zone Zero: o que a colaboração confirmou"
+titulo: "Kafka em Zenless Zone Zero: como se preparar para o banner"
 slug: zzz-kafka-colaboracao
-descricao: "Confira o anúncio sobre o canal de Kafka e a diferença entre a participação no evento e obter a agente."
-jogos: [zenless-zone-zero]
+descricao: Organize suas Fitas Criptografadas e veja o que a colaboração
+  confirmou sobre o canal de Kafka e o evento com Robin.
+jogos:
+  - zenless-zone-zero
 categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
-atualizacao: 2026-12-01
+atualizacao: 2026-12-07
 versao: "3.4"
-imagem: /images/jogos/zenless-zone-zero.webp
-textoAlternativo: "Ruas urbanas iluminadas com néon."
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: /images/artigos/zzz-kafka-colaboracao.webp
+textoAlternativo: Antena de sinal sobre fundo magenta
+legendaImagem: Ilustração editorial original do GachaVerse.
 fontes:
-  - titulo: "Comunicado oficial da HoYoverse"
+  - titulo: HoYoverse — crossover schedule
     url: https://zenless.hoyoverse.com/en-us/news/167400
-  - titulo: "Evento oficial de filmagem"
+  - titulo: HoYoverse — filming event
     url: https://zenless.hoyoverse.com/m/en-us/news/167527
-relacionados: [zenless-zone-zero-3-4-pre-download, zzz-robin-guia]
+  - titulo: HoYoverse — update overview
+    url: https://zenless.hoyoverse.com/en-us/news/167559
+relacionados:
+  - zenless-zone-zero-3-4-pre-download
+  - zzz-robin-guia
 ---
 
-A HoYoverse anunciou Kafka para uma **Busca de Sinal por Tempo Limitado após 1º de janeiro de 2027**. O aviso consultado não informa o horário de abertura ou fechamento do canal. O prazo do canal de Robin diz respeito a outra unidade.
+A HoYoverse anunciou uma **Busca de Sinal por Tempo Limitado de Kafka após 1º de janeiro de 2027**. O aviso consultado ainda não dá a hora de abertura ou fechamento.
 
-## O que dá para planejar agora
+## Separe canal, evento e orçamento
 
-Se Kafka é sua prioridade, espere pelo aviso do canal antes de reservar recursos para um equipamento ou uma equipe específica. A aparição no evento de filmagem, junto de Robin, tem sua própria participação e recompensa. O aviso do evento lista o Bangboo Pom-Pom. Consulte o [calendário de banners](/conteudo/calendario/) e o [guia de Robin](/artigos/zzz-robin-guia/) para ver as outras janelas da colaboração.
+O evento de filmagem com Robin tem sua própria recompensa, o Bangboo Pom-Pom. Para Kafka, anote suas Fitas Criptografadas e revise no jogo o histórico do canal de agente limitado. Defina quanto quer reservar antes de usar recursos em outro canal.
+
+## O que esperar antes de preparar a build
+
+Aguarde a ficha oficial para decidir quais habilidades, equipamentos e materiais merecem investimento. Evite gastar materiais específicos com base no kit de Kafka em Honkai: Star Rail. Acompanhe o [calendário](/conteudo/calendario/) e o [guia de Robin](/artigos/zzz-robin-guia/).

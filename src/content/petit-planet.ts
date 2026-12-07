@@ -21,6 +21,34 @@ type GameEvent = {
 
 export const gameEvents: GameEvent[] = [
   {
+    id: 'hsr-48-special-program', game: 'honkai-star-rail', name: 'Honkai: Star Rail · 4.8 Special Program',
+    start: '2026-12-11T19:30:00+08:00', source: 'https://www.hoyolab.com/article/47713469',
+    details: {
+      'pt-BR': 'Programa especial Traveler from the Film Reel, em 11 de dezembro às 8h30 de Brasília.',
+      en: 'Traveler from the Film Reel Special Program, December 11 at 11:30 UTC.',
+      es: 'Programa especial Traveler from the Film Reel, el 11 de diciembre a las 11:30 UTC.',
+    },
+  },
+  {
+    id: 'petit-planet-snowfall-pass', game: 'petit-planet', name: 'Petit Planet · Season of Snowfall Travel Pass',
+    start: '2026-12-11T06:00:00+08:00', end: '2027-02-22T05:59:59+08:00',
+    source: 'https://www.hoyolab.com/article/47645471',
+    details: {
+      'pt-BR': 'Conclua “First Starsea Voyage” para abrir o passe. A venda encerra três horas antes do fim da validade do passe.',
+      en: 'Complete “First Starsea Voyage” to unlock the pass. Pass sales close three hours before the active period ends.',
+      es: 'Completa «First Starsea Voyage» para desbloquear el pase. La venta termina tres horas antes de que acabe su periodo activo.',
+    },
+  },
+  {
+    id: 'genshin-73-release', game: 'genshin-impact', name: 'Genshin Impact · 7.3 The World She Loves',
+    source: 'https://www.youtube.com/watch?v=OCC5F4cqTdc',
+    details: {
+      'pt-BR': 'Lançamento anunciado em 16 de dezembro. Anastasya e Danica estreiam após a atualização. Nicole e Varka retornam na segunda fase.',
+      en: 'Release announced for December 16. Anastasya and Danica debut after the update. Nicole and Varka return in the second phase.',
+      es: 'Lanzamiento anunciado para el 16 de diciembre. Anastasya y Danica debutan tras la actualización. Nicole y Varka regresan en la segunda fase.',
+    },
+  },
+  {
     id: 'petit-planet', game: 'petit-planet', name: 'Petit Planet · Seven Cups of Tea Beneath the Boughs',
     start: petitLaunch.starts, source: petitLaunch.login,
     details: {

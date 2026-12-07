@@ -3,14 +3,19 @@ editorialId: zzz-kafka-colaboracao
 slug: zzz-kafka-colaboracao
 status: published
 reviewed: true
-sourceRevision: "428da36c386de0700cdd364e4adcad308c0e29a355d09dfb951f8aab0b5fb068"
-title: "Kafka en Zenless Zone Zero: qué confirmó la colaboración"
-description: "Consulta el anuncio del canal de Kafka y la diferencia entre el evento y conseguir a la agente."
-imageAlt: "Calles urbanas iluminadas con neón."
+sourceRevision: be6b3452aff14c706a941d26c902ddbed9d894e2663966b127d1f740f2c725dc
+title: "Kafka en Zenless Zone Zero: cómo prepararte para su canal"
+description: Organiza tus cintas cifradas y distingue la búsqueda de señales de
+  Kafka del evento de rodaje con Robin.
+imageAlt: Antena sobre fondo magenta
 ---
 
-HoYoverse anunció una **búsqueda por tiempo limitado después del 1 de enero de 2027** para Kafka. El aviso no indica la hora de apertura o cierre. El canal de Robin tiene su propio calendario.
+HoYoverse anunció una **búsqueda de señales por tiempo limitado para Kafka después del 1 de enero de 2027**. El comunicado todavía no concreta a qué hora abre o cierra.
 
-## Qué preparar ahora
+## Reserva recursos para el canal correcto
 
-Si Kafka es tu prioridad, espera el aviso de su canal antes de invertir en equipo o en una composición concreta. Su aparición con Robin en el evento de filmación corresponde a otra actividad. El aviso de ese evento incluye al Bangbú Pom-Pom. Consulta el [calendario](/es/calendario/) y la [guía de Robin](https://gachaversehub.com/es/guias/zzz-robin-guia/) para ver los demás plazos.
+El evento de rodaje con Robin tiene su propia recompensa, el bangbú Pom-Pom. Cuenta tus cintas cifradas y comprueba el historial del canal de agentes limitados en el juego. Fija una reserva antes de gastar en otro canal.
+
+## Cuándo preparar equipo y materiales
+
+Espera a la ficha oficial de Kafka en ZZZ antes de invertir en una configuración concreta. Sus habilidades y materiales en Honkai: Star Rail no establecen cómo funcionará aquí. Consulta el [calendario](/es/calendario/) y la [guía de Robin](https://gachaversehub.com/es/guias/zzz-robin-guia/) para ver el resto de la colaboración.
