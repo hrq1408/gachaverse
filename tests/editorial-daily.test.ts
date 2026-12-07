@@ -23,7 +23,7 @@ test('a coleta distingue falha de rede, HTTP 429 e RSS válido sem tendências d
     throw new Error('network error');
   };
   const result=await collectTrends(get);
-  assert.deepEqual(result.map(row=>row.status),[200,429,'indisponível']);
+  assert.deepEqual(result.map(row=>row.status),[200,429,'indisponível','indisponível','indisponível']);
   assert.deepEqual(result.flatMap(row=>row.items),[]);
 });
 

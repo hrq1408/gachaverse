@@ -1,0 +1,87 @@
+{
+  "id": "epic-jogos-gratuitos-semana-2026-12-07",
+  "category": "jogos-gratuitos",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-07",
+  "publishBy": "2026-12-10",
+  "cover": "quest",
+  "related": [
+    "petit-planet-como-baixar"
+  ],
+  "sources": [
+    {
+      "title": "Epic Games Store — jogos gratuitos",
+      "url": "https://store.epicgames.com/en-US/free-games"
+    },
+    {
+      "title": "Epic Games Store — perguntas frequentes",
+      "url": "https://store.epicgames.com/en-US/faq"
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "epic-jogos-gratuitos-semana-2026-12-07",
+      "title": "Epic Games grátis na semana: como resgatar Strange Antiquities",
+      "description": "Strange Antiquities é o jogo para manter na Epic Games Store até 10 de dezembro. Confira o horário, como resgatar e o que vem depois.",
+      "alt": "Emblema de presente em fundo violeta",
+      "intro": "A Epic Games Store oferece **Strange Antiquities** para resgate gratuito entre **3 e 10 de dezembro de 2026**. O prazo desta rodada termina às **13h de Brasília** de quinta-feira, 10 de dezembro (**16h UTC**).",
+      "sections": [
+        {
+          "title": "Como adicionar à sua biblioteca",
+          "body": "Abra a [central de jogos gratuitos da Epic](https://store.epicgames.com/pt-BR/free-games), entre na sua conta e abra Strange Antiquities. Confira se o pedido está a zero na sua região antes de concluir e confirme se o jogo entrou na biblioteca. O download pode ficar para depois. A campanha desta semana é para manter o jogo resgatado, com prazo para concluir o pedido."
+        },
+        {
+          "title": "Que tipo de jogo é Strange Antiquities?",
+          "body": "Você trabalha numa loja de antiguidades ocultas e identifica objetos usando pistas. É uma opção para quem quer resolver enigmas de observação, ler descrições com calma e combinar informações de itens, mapas e clientes. Antes de baixar, confira os idiomas e requisitos na loja."
+        },
+        {
+          "title": "E o jogo seguinte?",
+          "body": "A Epic exibia um jogo misterioso no momento da consulta. Confira o título depois que a loja liberar a próxima oferta. Veja também a nossa [central de jogos gratuitos](/conteudo/jogos-gratuitos/) para distinguir promoções, demos e jogos free-to-play."
+        }
+      ]
+    },
+    "en": {
+      "slug": "epic-free-games-week-2026-12-07",
+      "title": "Epic free games this week: how to claim Strange Antiquities",
+      "description": "See when Strange Antiquities leaves Epic’s giveaway, how to add it to your library and what Epic has revealed about the next offer.",
+      "alt": "Gift emblem against a violet background",
+      "intro": "**Strange Antiquities** is free to claim on the Epic Games Store from **December 3 to December 10, 2026**. The offer ends at **16:00 UTC / 11 a.m. EST / 8 a.m. PST** on December 10.",
+      "sections": [
+        {
+          "title": "Add the game before the deadline",
+          "body": "Open the [Epic free games page](https://store.epicgames.com/en-US/free-games), sign in, select the game and check that the total is zero before completing the order. Verify it is in your library. You can download it later. The deadline applies to claiming this free-to-keep offer."
+        },
+        {
+          "title": "What you do in Strange Antiquities",
+          "body": "You examine objects at an occult antiques shop and work out what they are from clues. It suits players who enjoy reading descriptions and connecting details at their own pace. Check the store listing for system requirements and supported languages."
+        },
+        {
+          "title": "What happens after this giveaway",
+          "body": "Epic showed a mystery game for the next slot when we checked. The title remains unconfirmed until Epic reveals it. Compare other offers and access types in the [free-games center](/en/free-games/)."
+        }
+      ]
+    },
+    "es": {
+      "slug": "epic-juegos-gratis-semana-2026-12-07",
+      "title": "Juegos gratis de Epic esta semana: cómo conseguir Strange Antiquities",
+      "description": "Confirma cuándo acaba la promoción, cómo añadir Strange Antiquities a tu biblioteca y qué ha revelado Epic del próximo regalo.",
+      "alt": "Emblema de regalo sobre fondo violeta",
+      "intro": "**Strange Antiquities** se puede reclamar gratis en Epic Games Store del **3 al 10 de diciembre de 2026**. La oferta termina el jueves 10 a las **16:00 UTC**, las **10:00 en Ciudad de México**, las **13:00 en Buenos Aires** y las **17:00 en Madrid**.",
+      "sections": [
+        {
+          "title": "Cómo conservar el juego",
+          "body": "Entra en la [página de juegos gratuitos de Epic](https://store.epicgames.com/es-ES/free-games), inicia sesión y abre el juego. Antes de confirmar, revisa que el importe sea cero en tu región. Comprueba que se haya añadido a tu biblioteca: la promoción pone plazo al canje, así que puedes descargarlo más adelante."
+        },
+        {
+          "title": "Qué encontrarás en Strange Antiquities",
+          "body": "Investigas objetos de una tienda de antigüedades ocultas y resuelves acertijos observando sus características y relacionando pistas. Mira los idiomas y requisitos en la tienda antes de instalarlo."
+        },
+        {
+          "title": "Qué se sabe del siguiente juego",
+          "body": "Epic mostraba un juego misterioso para la próxima oferta. Su nombre queda pendiente del anuncio de la tienda. Nuestra [central de juegos gratis](/es/juegos-gratis/) distingue regalos para conservar, juegos free-to-play y pruebas."
+        }
+      ]
+    }
+  }
+}

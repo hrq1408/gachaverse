@@ -4,8 +4,10 @@ import { games, gamePath, sectionPath, sections, type Game, type Section } from 
 import { articles, type Article } from './articles';
 import { gameBanners } from './banners';
 import { gameEvents } from './petit-planet';
+import { gamingCategories, gamingDesks } from '@/lib/gaming-editorial';
+import { toolPath } from '@/i18n/tools';
 export { articles };
-export const hasNews = () => articles.some(article => article.noticia);
+export const hasNews = () => articles.some(article => article.noticia || article.categoria === 'noticias');
 
 export function findArticles(section: Section, game?: Game) {
   const entries = articles.filter((article) =>
@@ -44,6 +46,7 @@ export function publicPaths() {
     ...buildCharacters.map(characterPath),
     ...articles.map(contentPath),
     ...(hasNews() ? ['/noticias/'] : []),
+    ...gamingCategories.filter(category => category !== 'noticias').map(category => toolPath(gamingDesks[category].tool,'pt-BR')),
   ];
 }
 

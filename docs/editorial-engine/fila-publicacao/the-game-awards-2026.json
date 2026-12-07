@@ -1,0 +1,99 @@
+{
+  "id": "the-game-awards-2026",
+  "category": "eventos",
+  "kind": "evento",
+  "reviewed": true,
+  "reviewedOn": "2026-12-07",
+  "publishBy": "2026-12-10",
+  "cover": "trophy",
+  "related": [
+    "genshin-impact-7-3-banners-eventos"
+  ],
+  "sources": [
+    {
+      "title": "The Game Awards — transmissão",
+      "url": "https://thegameawards.com/watch"
+    },
+    {
+      "title": "The Game Awards — votação e regras",
+      "url": "https://thegameawards.com/faq"
+    },
+    {
+      "title": "The Game Awards — anúncio oficial dos indicados",
+      "url": "https://www.youtube.com/watch?v=_e0oJSfmIFU"
+    },
+    {
+      "title": "The Game Awards — lista oficial",
+      "url": "https://thegameawards.com/nominees"
+    },
+    {
+      "title": "Nintendo — indicados da edição 2026",
+      "url": "https://www.nintendo.com/us/whatsnew/congrats-to-the-game-awards-2026-nominees/"
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "the-game-awards-2026",
+      "title": "The Game Awards 2026: horário, indicados e onde assistir",
+      "description": "Veja o horário em Brasília, os seis indicados a Jogo do Ano e como assistir de graça ao The Game Awards 2026.",
+      "alt": "Troféu geométrico dourado com duas alças",
+      "intro": "O **The Game Awards 2026** acontece na quinta-feira, **10 de dezembro**, no Peacock Theater, em Los Angeles. A abertura começa às **21h30 de Brasília**. Esse é o horário do *Opening Act*, a referência mais útil para quem quer acompanhar a transmissão desde o começo.",
+      "sections": [
+        {
+          "title": "Horário e transmissão",
+          "body": "A abertura começa às 19h30 de Nova York e 16h30 de Los Angeles. Em Buenos Aires são 21h30, na Cidade do México 18h30 e em Madri 01h30 de sexta, 11 de dezembro. Acesse a [página oficial para assistir](https://thegameawards.com/watch) e escolha YouTube, Twitch ou outra plataforma listada. A organização anuncia transmissão gratuita. Use a página oficial para evitar retransmissões com contagem regressiva ou horários diferentes."
+        },
+        {
+          "title": "Indicados a Jogo do Ano",
+          "body": "Os indicados a Jogo do Ano são **007 First Light**, **Control Resonant**, **Grand Theft Auto VI**, **Phantom Blade Zero**, **Resident Evil Requiem** e **The Legend of Zelda: Ocarina of Time**. Para conferir as demais categorias, abra a [lista de indicados](https://thegameawards.com/nominees)."
+        },
+        {
+          "title": "Como funciona a votação",
+          "body": "O prazo de votação pública indicado no FAQ é **9 de dezembro, às 18h de Los Angeles**, ou **23h de Brasília**. Cada categoria tem seus próprios indicados. A regra geral combina 90% de peso do júri com 10% do público; a categoria Players’ Voice tem votação separada. Veja também o [calendário de eventos](/conteudo/eventos/)."
+        }
+      ]
+    },
+    "en": {
+      "slug": "the-game-awards-2026",
+      "title": "The Game Awards 2026: start time, nominees and where to watch",
+      "description": "Find the free livestream, opening-act times and all six Game of the Year nominees.",
+      "alt": "Gold geometric trophy with two handles",
+      "intro": "**The Game Awards 2026** takes place on **Thursday, December 10** at the Peacock Theater in Los Angeles. The opening act starts at **7:30 p.m. EST / 4:30 p.m. PST**.",
+      "sections": [
+        {
+          "title": "Where to watch live",
+          "body": "The [official watch page](https://thegameawards.com/watch) lists the free YouTube and Twitch streams and other distribution partners. The opening act is at 00:30 GMT on Friday, December 11. Use the official time above if a platform adds its own countdown or preshow."
+        },
+        {
+          "title": "Game of the Year nominees",
+          "body": "The six nominees are **007 First Light**, **Control Resonant**, **Grand Theft Auto VI**, **Phantom Blade Zero**, **Resident Evil Requiem** and **The Legend of Zelda: Ocarina of Time**. The [official nominee directory](https://thegameawards.com/nominees) has the other categories."
+        },
+        {
+          "title": "Voting before the show",
+          "body": "Official fan voting closes December 9 at **9 p.m. EST / 6 p.m. PST**. Under the general rule, the jury makes up 90% of the result and the public vote makes up 10%. Players’ Voice has a separate vote. Find other dates in our [events calendar](/en/events/)."
+        }
+      ]
+    },
+    "es": {
+      "slug": "the-game-awards-2026",
+      "title": "The Game Awards 2026: horario, nominados y dónde verlo",
+      "description": "Consulta el horario en España y América Latina, el directo gratuito y los seis nominados a Juego del Año.",
+      "alt": "Trofeo geométrico dorado con dos asas",
+      "intro": "**The Game Awards 2026** se celebra el **jueves 10 de diciembre** en el Peacock Theater de Los Ángeles. La apertura empieza a las **16:30 PST** y se puede ver gratis en línea.",
+      "sections": [
+        {
+          "title": "Horario local y canales",
+          "body": "La apertura será a las **18:30 en Ciudad de México**, **21:30 en Buenos Aires** y **01:30 del viernes 11 en Madrid**. La [página oficial de la emisión](https://thegameawards.com/watch) enlaza con YouTube, Twitch y otros canales. Algunas plataformas pueden emitir su propia previa."
+        },
+        {
+          "title": "Los seis candidatos a Juego del Año",
+          "body": "Compiten **007 First Light**, **Control Resonant**, **Grand Theft Auto VI**, **Phantom Blade Zero**, **Resident Evil Requiem** y **The Legend of Zelda: Ocarina of Time**. La [lista oficial](https://thegameawards.com/nominees) reúne también al resto de nominados."
+        },
+        {
+          "title": "Hasta cuándo se puede votar",
+          "body": "La votación pública general cierra el **9 de diciembre a las 18:00 en Los Ángeles**. Por norma general, el jurado pesa un 90% y el voto del público un 10%. Players’ Voice sigue su propio proceso. Consulta otras retransmisiones en el [calendario de eventos](/es/eventos/)."
+        }
+      ]
+    }
+  }
+}

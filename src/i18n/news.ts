@@ -1,7 +1,8 @@
 import { toolTitles } from './tools';
+import { gamingDesks } from '@/lib/gaming-editorial';
 
 export const newsLabels = {
-  'pt-BR': ['Notícias', 'Atualizações, eventos e mudanças em jogos gacha confirmados pelas produtoras.'],
+  'pt-BR': gamingDesks.noticias['pt-BR'],
   en: toolTitles.en.news,
   es: toolTitles.es.news,
 } as const;

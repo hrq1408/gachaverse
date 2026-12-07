@@ -1,0 +1,87 @@
+{
+  "id": "steam-lancamentos-promocoes-dezembro-2026",
+  "category": "noticias",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-07",
+  "publishBy": "2026-12-20",
+  "cover": "trade",
+  "related": [
+    "petit-planet-como-baixar"
+  ],
+  "sources": [
+    {
+      "title": "Valve — calendário oficial do Steam Winter Sale",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+    },
+    {
+      "title": "Steam — próximos lançamentos",
+      "url": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "title": "Andy Sztark — estreia de Citystate Metropolis",
+      "url": "https://store.steampowered.com/news/app/2828020/view/684145170657051127"
+    },
+    {
+      "title": "Steam — STAGE TOUR",
+      "url": "https://store.steampowered.com/app/4452700/STAGE_TOUR/"
+    },
+    {
+      "title": "Steam — ofertas especiais",
+      "url": "https://store.steampowered.com/specials"
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "steam-lancamentos-promocoes-dezembro-2026",
+      "title": "Steam em dezembro de 2026: lançamentos e data da promoção de fim de ano",
+      "description": "Confira estreias de dezembro na Steam, a data da Winter Sale e a diferença entre pré-compra com desconto e oferta sazonal.",
+      "alt": "Vitrine geométrica iluminada em verde",
+      "intro": "A **Steam Winter Sale 2026** começa em **17 de dezembro** e vai até **4 de janeiro de 2027**, às **15h de Brasília** nas duas pontas (10h no horário do Pacífico). Algumas estreias e promoções de editoras têm calendários próprios antes do evento da Valve.",
+      "sections": [
+        {
+          "title": "O que chega antes da Winter Sale",
+          "body": "| Data | Jogo | O que conferir |\n| --- | --- | --- |\n| 10 de dezembro | Citystate Metropolis | Acesso antecipado e conteúdo disponível no primeiro dia |\n| 10 de dezembro | STAGE TOUR | Jogo de ritmo e condições da oferta de pré-compra na região |\n| 11 de dezembro | Path of Exile 2 | Lançamento da 1.0 e início do free-to-play |\n\nEm Citystate Metropolis, o desenvolvedor lista zoneamento sem grade e editor de terreno na primeira versão. Ele deixou metrô e aeroportos para depois. Em STAGE TOUR, a Steam aponta desconto de pré-compra até 10 de dezembro."
+        },
+        {
+          "title": "Como decidir se vale esperar",
+          "body": "Se o jogo já tem uma oferta, confira na página o preço final, a edição e a data de encerramento. A Valve publica a janela da promoção sazonal, mas cada produto pode ter preço, participação e prazo próprios. Use a lista de desejos para separar os títulos que pretende comparar. Consulte o [calendário de lançamentos](/conteudo/lancamentos/) para revisar as datas sem misturar ofertas com estreias."
+        }
+      ]
+    },
+    "en": {
+      "slug": "steam-december-2026-releases-sales",
+      "title": "Steam December 2026: upcoming releases and Winter Sale dates",
+      "description": "Plan around the Steam Winter Sale, check December’s upcoming releases and compare pre-purchase offers with seasonal discounts.",
+      "alt": "Green geometric storefront",
+      "intro": "The **2026 Steam Winter Sale** runs from **December 17 to January 4, 2027**, beginning and ending at **10 a.m. Pacific / 18:00 UTC**. Separate publisher sales and new releases appear on Steam before the seasonal event.",
+      "sections": [
+        {
+          "title": "What arrives before the sale",
+          "body": "| Date | Game | What to check |\n| --- | --- | --- |\n| December 10 | Citystate Metropolis | Early Access and day-one features |\n| December 10 | STAGE TOUR | Rhythm gameplay and regional pre-purchase terms |\n| December 11 | Path of Exile 2 | Full 1.0 launch and the switch to free-to-play |\n\nThe Citystate Metropolis developer lists gridless zoning and a terrain editor for day one. Subways and airports come later. Steam shows a STAGE TOUR pre-purchase offer through December 10."
+        },
+        {
+          "title": "Compare the offer you can actually use",
+          "body": "Check the store page for the final price in your region, the edition offered and the cutoff. A Steam-wide sale has set dates, but each game’s eligibility and price can differ. Wishlist the games you want to compare and use the [release calendar](/en/releases/) to track dates separately from prices."
+        }
+      ]
+    },
+    "es": {
+      "slug": "steam-lanzamientos-ofertas-diciembre-2026",
+      "title": "Steam en diciembre de 2026: lanzamientos y rebajas de invierno",
+      "description": "Consulta los próximos estrenos de Steam y distingue las ofertas de reserva de las rebajas de invierno.",
+      "alt": "Escaparate geométrico iluminado en verde",
+      "intro": "Las **rebajas de invierno de Steam 2026** van del **17 de diciembre al 4 de enero de 2027**. Empiezan y terminan a las **18:00 UTC**. Los lanzamientos y las promociones de cada editora pueden tener fechas distintas.",
+      "sections": [
+        {
+          "title": "Estrenos antes de las rebajas",
+          "body": "| Fecha | Juego | Qué comprobar |\n| --- | --- | --- |\n| 10 de diciembre | Citystate Metropolis | Contenido de su acceso anticipado |\n| 10 de diciembre | STAGE TOUR | Oferta de reserva en tu región |\n| 11 de diciembre | Path of Exile 2 | Lanzamiento 1.0 y paso al modelo free-to-play |\n\nEl desarrollador de Citystate Metropolis incluye la zonificación libre y un editor de terreno desde el primer día. El metro y los aeropuertos llegarán más adelante. La ficha de STAGE TOUR indica una promoción de reserva hasta el 10 de diciembre."
+        },
+        {
+          "title": "Decide con los precios de tu región",
+          "body": "Consulta cuánto cuesta la edición que quieres y cuándo caduca su oferta. Valve confirma el periodo general de las rebajas, pero la participación y los precios dependen de cada juego. Guarda los títulos que quieras comparar en la lista de deseados y consulta nuestro [calendario de lanzamientos](/es/lanzamientos/)."
+        }
+      ]
+    }
+  }
+}

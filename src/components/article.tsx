@@ -3,7 +3,8 @@ import Image from 'next/image';
 import { games, sections } from '@/content/catalog';
 import type { Article } from '@/content/articles';
 import type { Locale } from '@/i18n/locales';
-import { gameHubPath } from '@/i18n/tools';
+import { gameHubPath, toolPath } from '@/i18n/tools';
+import { gamingDesks, isGamingCategory } from '@/lib/gaming-editorial';
 import { localizedArticlePath, localizedRelated, localizedSection, localizedSectionPath } from '@/i18n/visual-content';
 
 const labels = {
@@ -57,10 +58,11 @@ export function ArticleCard({ article, level = 3, locale = 'pt-BR', href }: { ar
 
 export function ArticleHeader({ article, locale = 'pt-BR' }: { article: Article; locale?: Locale }) {
   const section = sections.find((entry) => entry.slug === article.categoria)!;
+  const categoryHref = isGamingCategory(article.categoria) ? toolPath(gamingDesks[article.categoria].tool, locale) : localizedSectionPath(section, locale);
   const minutes = Math.max(1, Math.ceil(article.html.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length / 200));
   const caption = article.legendaImagem && locale !== 'pt-BR' ? captions[article.legendaImagem]?.[locale] : undefined;
   return <header className="page-heading article-heading">
-    <div className="article-labels"><Link href={localizedSectionPath(section, locale)}>{localizedSection(section.slug, locale).title}</Link>
+    <div className="article-labels"><Link href={categoryHref}>{localizedSection(article.categoria, locale).title}</Link>
       {games.filter(game => article.jogos.includes(game.slug)).map(game =>
         <Link key={game.slug} data-game={game.slug} href={gameHubPath(game.slug, locale)}>{game.name}</Link>)}</div>
     <h1>{article.titulo}</h1><p className="intro">{article.descricao}</p>

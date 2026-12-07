@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { officialChannels } from '../redemption-sources';
 import { readYoutubeSnapshot } from '../editorial-intelligence/youtube-snapshot';
 
-export const markets = ['BR', 'US', 'ES'] as const;
+export const markets = ['BR', 'US', 'ES', 'MX', 'AR'] as const;
 const aliases = {
   'genshin-impact': ['genshin impact', 'genshin'],
   'honkai-star-rail': ['honkai star rail', 'star rail'],
@@ -15,7 +15,7 @@ export const normalize = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, ''
 const gamesFor = (title: string) => Object.entries(aliases)
   .filter(([, terms]) => terms.some(term => (' ' + normalize(title) + ' ').includes(' ' + term + ' ')))
   .map(([id]) => id as GameId);
-const gamingSignal = /\b(steam|epic games|playstation|xbox|nintendo|minecraft|fortnite|roblox|game awards|game pass|gacha|videojuegos|videogames)\b/;
+const gamingSignal = /\b(steam|epic games|playstation|ps5|xbox|nintendo|switch 2|minecraft|fortnite|roblox|game awards|game pass|gacha|videojuegos|videogames|game launch|free games|jogos gratis|juegos gratis|gta|grand theft auto|path of exile|resident evil|zelda|call of duty|elder scrolls|league of legends|valorant|pokemon|counter strike)\b/;
 
 const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 export function gamingTrends(xml: string) {
@@ -43,6 +43,28 @@ export async function collectTrends(get = fetch) {
       if (!r.ok) return { country, status: r.status, items: [] };
       return { country, status: r.status, items: gamingTrends(await r.text()) };
     } catch { return { country, status: 'indisponível', items: [] }; }
+  }));
+}
+
+const storefronts = [
+  {publisher:'Steam', kind:'releases', url:'https://store.steampowered.com/explore/upcoming/'},
+  {publisher:'Steamworks', kind:'events', url:'https://partner.steamgames.com/doc/marketing/upcoming_events'},
+  {publisher:'Epic Games Store', kind:'free-games', url:'https://store.epicgames.com/en-US/free-games'},
+  {publisher:'Nintendo', kind:'releases', url:'https://www.nintendo.com/us/store/games/coming-soon/'},
+  {publisher:'PlayStation', kind:'news', url:'https://blog.playstation.com/feed/'},
+  {publisher:'Xbox Wire', kind:'news', url:'https://news.xbox.com/en-us/feed/'},
+  {publisher:'The Game Awards', kind:'events', url:'https://thegameawards.com/news'},
+] as const;
+
+export async function monitorStorefronts(get = fetch) {
+  return Promise.all(storefronts.map(async source=>{
+    try {
+      const response=await get(source.url,{redirect:'manual',signal:AbortSignal.timeout(12_000)});
+      const document=response.ok?await response.text():'';
+      const titles=[...new Set([...document.matchAll(/<(?:title|h[1-3])\b[^>]*>([^<>]{3,180})<\/(?:title|h[1-3])>/gi)]
+        .map(match=>match[1].trim()).filter(Boolean))].slice(0,12);
+      return {...source,status:response.status,titles};
+    } catch { return {...source,status:'indisponível',titles:[]}; }
   }));
 }
 

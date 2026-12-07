@@ -1,0 +1,35 @@
+import { z } from 'zod';
+import { officialEditorialUrl } from '@/lib/gaming-editorial';
+
+const base = z.object({
+  article: z.string().regex(/^[a-z0-9-]+$/), title: z.string().min(1), platform: z.string().min(1),
+  source: z.url().refine(officialEditorialUrl), startsAt: z.union([z.iso.date(), z.iso.datetime({offset:true})]),
+  endsAt: z.iso.datetime({offset:true}).optional(),
+});
+
+export const accessKinds = ['permanent','keep','demo','weekend'] as const;
+export const freeGameSchema = base.extend({ kind:z.enum(accessKinds) }).strict()
+  .refine(row=> !row.endsAt || Date.parse(row.endsAt)>Date.parse(row.startsAt))
+  .refine(row=>row.kind === 'keep' || row.kind === 'weekend' ? !!row.endsAt : row.kind !== 'permanent' || !row.endsAt);
+
+const dates = [
+  { article:'steam-lancamentos-promocoes-dezembro-2026',title:'Citystate Metropolis',platform:'Steam · Early Access',
+    source:'https://store.steampowered.com/news/app/2828020/view/684145170657051127',startsAt:'2026-12-10',kind:'release' },
+  { article:'steam-lancamentos-promocoes-dezembro-2026',title:'STAGE TOUR',platform:'Steam',
+    source:'https://store.steampowered.com/app/4452700/STAGE_TOUR/',startsAt:'2026-12-10',kind:'release' },
+  { article:'the-game-awards-2026',title:'The Game Awards 2026',platform:'The Game Awards',
+    source:'https://thegameawards.com/watch',startsAt:'2026-12-10T19:30:00-05:00',kind:'event' },
+  { article:'path-of-exile-2-lancamento-gratis',title:'Path of Exile 2 · 1.0',platform:'PC · Mac · PS5 · Xbox Series',
+    source:'https://store.steampowered.com/news/app/2694490/view/698783137904199598',startsAt:'2026-12-11T11:00:00-08:00',kind:'release' },
+  { article:'steam-lancamentos-promocoes-dezembro-2026',title:'Steam Winter Sale',platform:'Steam',
+    source:'https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale',
+    startsAt:'2026-12-17T10:00:00-08:00',endsAt:'2027-01-04T10:00:00-08:00',kind:'sale' },
+];
+
+export const gamingCalendar = z.array(base.extend({kind:z.enum(['event','release','sale'])}).strict()
+  .refine(row=>!row.endsAt || Date.parse(row.endsAt)>Date.parse(row.startsAt))).parse(dates);
+export const freeGameCalendar = z.array(freeGameSchema).parse([
+  { article:'epic-jogos-gratuitos-semana-2026-12-07',title:'Strange Antiquities',platform:'Epic Games Store',
+    source:'https://store.epicgames.com/en-US/free-games',startsAt:'2026-12-03T16:00:00Z',endsAt:'2026-12-10T16:00:00Z',kind:'keep' },
+  { ...gamingCalendar.find(row=>row.title==='Path of Exile 2 · 1.0')!, kind:'permanent' },
+]);

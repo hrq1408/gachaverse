@@ -1,0 +1,90 @@
+{
+  "id": "melhores-jogos-gacha-2027",
+  "category": "tendencias",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-07",
+  "publishBy": "2026-12-31",
+  "cover": "banner",
+  "related": [
+    "genshin-impact-guia-iniciantes",
+    "honkai-star-rail-guia-iniciantes",
+    "wuthering-waves-guia-iniciantes",
+    "petit-planet-guia-iniciantes"
+  ],
+  "sources": [
+    {
+      "title": "HoYoverse — Genshin Impact",
+      "url": "https://genshin.hoyoverse.com/"
+    },
+    {
+      "title": "HoYoverse — Honkai: Star Rail",
+      "url": "https://hsr.hoyoverse.com/"
+    },
+    {
+      "title": "HoYoverse — Zenless Zone Zero",
+      "url": "https://zenless.hoyoverse.com/"
+    },
+    {
+      "title": "Kuro Games — Wuthering Waves",
+      "url": "https://wutheringwaves.kurogames.com/en/"
+    },
+    {
+      "title": "HoYoverse — Petit Planet",
+      "url": "https://planet.hoyoverse.com/en-us/news/detail/167317"
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "melhores-jogos-gacha-2027",
+      "title": "Melhores jogos gacha para 2027: qual combina com você?",
+      "description": "Compare cinco jogos disponíveis por estilo, tempo de jogo e tipo de coleção para escolher por onde começar em 2027.",
+      "alt": "Estandarte geométrico rosa com uma estrela",
+      "intro": "Entre os jogos disponíveis em dezembro de 2026, estes cinco são bons pontos de partida para quem quer jogar em 2027. A seleção compara **estilos e objetivos**. Datas e recompensas de versões futuras ficam sujeitas aos comunicados das produtoras.",
+      "sections": [
+        {
+          "title": "Escolha pelo que você quer fazer",
+          "body": "| Se você quer… | Comece por | Por quê |\n| --- | --- | --- |\n| Explorar um mundo aberto | Genshin Impact | A exploração e as reações elementais conduzem a aventura |\n| Montar equipes de combate por turnos | Honkai: Star Rail | Dá para decidir ações e combinações a cada turno |\n| Sessões de ação urbana | Zenless Zone Zero | Esquivas, assistências e trocas de agentes dão ritmo ao combate |\n| Mundo aberto com ação e contra-ataques | Wuthering Waves | A execução em tempo real tem peso nas lutas |\n| Cuidar de um planeta e colecionar visuais | Petit Planet | O foco está em vizinhos, decoração e atividades tranquilas |"
+        },
+        {
+          "title": "Faça um teste antes de adotar uma rotina",
+          "body": "Escolha dois jogos da tabela e jogue o tutorial de cada um antes de buscar números de dano ou personagens limitados. Em combate, observe se prefere turnos ou reações em tempo real. Em Petit Planet, experimente uma atividade como pesca antes de gastar apitos. Use a [central de códigos](/conteudo/codigos/) para ver resgates com prazo confirmado e o [calendário gacha](/conteudo/calendario/) para descobrir o que já foi anunciado."
+        }
+      ]
+    },
+    "en": {
+      "slug": "best-gacha-games-2027",
+      "title": "Best gacha games for 2027: choose by play style",
+      "description": "Compare five games you can already try, from turn-based combat and open-world exploration to cozy cosmetic collecting.",
+      "alt": "Pink geometric banner with a bright star",
+      "intro": "These five games were available as of December 2026 and offer distinct ways to start playing in 2027. The picks are organized by **what you enjoy doing**. For upcoming versions and rewards, follow the publishers’ announcements.",
+      "sections": [
+        {
+          "title": "Which game fits your play style?",
+          "body": "| If you want… | Start with | Why |\n| --- | --- | --- |\n| Open-world exploration | Genshin Impact | Exploring Teyvat and combining elemental reactions give you different ways to approach the adventure |\n| Turn-based team building | Honkai: Star Rail | You can plan each action and team interaction before taking your turn |\n| Urban action in shorter sessions | Zenless Zone Zero | Dodges, assists and Agent swaps shape encounters |\n| Open-world fights with timing | Wuthering Waves | Real-time execution and counters matter |\n| A cozy world and cosmetic collecting | Petit Planet | Neighbors and decorating are central goals |"
+        },
+        {
+          "title": "Try two tutorials before committing",
+          "body": "Use the first session to compare the games themselves, before worrying about limited characters or build targets. In combat games, notice whether you enjoy turn planning or real-time timing. In Petit Planet, try a daily activity before spending whistles. See the [redeem codes](/en/codes/) and [banner calendar](/en/banner-calendar/) for benefits and deadlines we have already verified."
+        }
+      ]
+    },
+    "es": {
+      "slug": "mejores-juegos-gacha-2027",
+      "title": "Mejores juegos gacha para 2027: cuál encaja contigo",
+      "description": "Compara cinco juegos disponibles según su combate, exploración y coleccionismo para elegir por dónde empezar en 2027.",
+      "alt": "Estandarte geométrico rosa con una estrella",
+      "intro": "Estos cinco juegos ya están disponibles en diciembre de 2026 y ofrecen formas distintas de empezar 2027. La lista se organiza por **estilo de juego**. Consulta los anuncios de cada editora para conocer las novedades y recompensas futuras.",
+      "sections": [
+        {
+          "title": "Elige según lo que más disfrutas",
+          "body": "| Si buscas… | Prueba | Por qué |\n| --- | --- | --- |\n| Explorar un mundo abierto | Genshin Impact | La exploración y las reacciones elementales marcan la aventura |\n| Formar equipos por turnos | Honkai: Star Rail | Puedes planificar cada acción y combinación antes de actuar |\n| Acción urbana en sesiones más cortas | Zenless Zone Zero | Las esquivas, las asistencias y los cambios de agente dan ritmo al combate |\n| Un mundo abierto con acción rápida | Wuthering Waves | Los tiempos de ataque y los contraataques importan |\n| Decorar y coleccionar cosméticos | Petit Planet | Los vecinos y las actividades tranquilas son parte central del juego |"
+        },
+        {
+          "title": "Prueba el juego antes de invertir tiempo",
+          "body": "Juega los tutoriales de dos candidatos antes de buscar personajes limitados o cifras de daño. Fíjate en si prefieres planificar turnos o reaccionar en tiempo real. En Petit Planet, prueba una actividad cotidiana antes de gastar silbatos. Consulta la [central de códigos](/es/codigos/) y el [calendario gacha](/es/calendario/) para ver recompensas y plazos confirmados."
+        }
+      ]
+    }
+  }
+}

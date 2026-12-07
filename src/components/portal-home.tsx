@@ -16,6 +16,7 @@ import { guidesPath, type Locale } from '@/i18n/locales';
 import { gameDirectoryPath, localizedArticles, localizedArticlePath, trackerGuidePath } from '@/i18n/visual-content';
 import { toolPath } from '@/i18n/tools';
 import { localizedReward } from '@/i18n/catalog-copy';
+import { GamingHighlights } from './gaming-desk';
 
 const homeCopy = {
   "pt-BR": {
@@ -135,6 +136,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
       </nav>
       <BannerCalendar entries={banners} snapshot={now} locale={locale} home />
       <PetitLaunchCard locale={locale} now={now} />
+      <GamingHighlights locale={locale} />
       <section>
         <div className="section-heading"><h2>{c.recent}</h2><Link href={codesHref}>{c.central}</Link></div>
         {codes.length ? <ul className="card-grid">{codes.map(({ game, code, expiresAt, rewards }) =>

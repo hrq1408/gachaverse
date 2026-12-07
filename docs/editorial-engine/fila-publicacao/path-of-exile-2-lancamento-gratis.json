@@ -1,0 +1,91 @@
+{
+  "id": "path-of-exile-2-lancamento-gratis",
+  "category": "lancamentos",
+  "kind": "lancamento-gratuito",
+  "reviewed": true,
+  "reviewedOn": "2026-12-07",
+  "publishBy": "2026-12-13",
+  "cover": "release",
+  "related": [
+    "petit-planet-como-baixar"
+  ],
+  "sources": [
+    {
+      "title": "Grinding Gear Games — perguntas frequentes da versão 1.0",
+      "url": "https://store.steampowered.com/news/app/2694490/view/698783137904199598"
+    },
+    {
+      "title": "Grinding Gear Games — página oficial de lançamento",
+      "url": "https://pathofexile2.com/fullrelease"
+    },
+    {
+      "title": "Grinding Gear Games — trailer da campanha",
+      "url": "https://www.youtube.com/watch?v=GiJ_2QdjoWg"
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "path-of-exile-2-lancamento-gratis",
+      "title": "Path of Exile 2 fica grátis em 11 de dezembro: horário e plataformas",
+      "description": "Confira quando Path of Exile 2 sai do acesso antecipado, em quais plataformas jogar e como funciona a gratuidade da versão 1.0.",
+      "alt": "Foguete estilizado em um painel azul",
+      "intro": "**Path of Exile 2** sai do acesso antecipado em **11 de dezembro de 2026**. A Grinding Gear Games marcou o lançamento da versão 1.0 para **11h PST**, ou **16h em Brasília**. A partir desse horário, o jogo entra no modelo **free-to-play**.",
+      "sections": [
+        {
+          "title": "Plataformas e acesso gratuito",
+          "body": "O FAQ lista o cliente de PC independente, Steam, o cliente para Mac, Epic Games Store, Xbox Series e PlayStation 5. O acesso antecipado pago existe até a transição. Se você só quer começar na 1.0, espere a versão gratuita ser liberada em sua loja. Pacotes opcionais têm sua própria descrição."
+        },
+        {
+          "title": "Como se preparar para o download",
+          "body": "Segundo o FAQ, novos jogadores de PC podem baixar o cliente independente durante a manutenção anterior. Para as demais lojas, confira a opção de download no lançamento. Jogadores que já têm o acesso antecipado podem atualizar o cliente conforme as instruções da plataforma."
+        },
+        {
+          "title": "O que chega com a 1.0",
+          "body": "A atualização conclui a campanha com os Atos 5 e 6, incluindo a volta a Oriath. A indicação da desenvolvedora é começar um personagem novo para experimentar a 1.0; personagens antigos continuam acessíveis. Veja o [calendário de lançamentos](/conteudo/lancamentos/) para outras datas confirmadas."
+        }
+      ]
+    },
+    "en": {
+      "slug": "path-of-exile-2-free-release",
+      "title": "Path of Exile 2 free release: December 11 launch time and platforms",
+      "description": "Check when Path of Exile 2 leaves paid Early Access, where to play the free 1.0 release and how to get ready.",
+      "alt": "Stylized rocket on a blue panel",
+      "intro": "**Path of Exile 2** leaves paid Early Access on **December 11, 2026** at **11 a.m. PST / 2 p.m. EST / 19:00 UTC**. From that point, the 1.0 game is free to play.",
+      "sections": [
+        {
+          "title": "Where to download 1.0",
+          "body": "Grinding Gear Games lists the standalone PC client, Steam, the Mac client, the Epic Games Store, Xbox Series and PlayStation 5. If you only want the free version, check your store after launch rather than buying Early Access. Optional purchases are listed separately by the store."
+        },
+        {
+          "title": "Preloading as a new player",
+          "body": "The FAQ says new players can download the standalone PC client while the realms are down before launch. For other storefronts, check for the free download at release. Existing Early Access players can patch their current client when updates are available on their platform."
+        },
+        {
+          "title": "What to play first",
+          "body": "The 1.0 campaign adds Acts 5 and 6 and returns to Oriath. The developer recommends a new character to experience 1.0; existing characters remain accessible. Check our [release calendar](/en/releases/) for other confirmed launch dates."
+        }
+      ]
+    },
+    "es": {
+      "slug": "path-of-exile-2-lanzamiento-gratis",
+      "title": "Path of Exile 2 gratis: fecha, hora y plataformas del lanzamiento 1.0",
+      "description": "Consulta cuándo termina el acceso anticipado de pago y cuándo puedes descargar la versión gratuita de Path of Exile 2.",
+      "alt": "Cohete estilizado sobre un panel azul",
+      "intro": "**Path of Exile 2** sale del acceso anticipado el **11 de diciembre de 2026 a las 19:00 UTC**. Eso equivale a las **13:00 en Ciudad de México**, las **16:00 en Buenos Aires** y las **20:00 en Madrid**. A partir del lanzamiento adopta el modelo free-to-play.",
+      "sections": [
+        {
+          "title": "En qué plataformas puedes jugar",
+          "body": "Grinding Gear Games cita el cliente independiente para PC, Steam, el cliente para Mac, Epic Games Store, Xbox Series y PlayStation 5. Si solo te interesa la versión gratuita, espera a que se active en tu tienda. Los paquetes opcionales tienen condiciones propias."
+        },
+        {
+          "title": "Cuándo empezar la descarga",
+          "body": "Según las preguntas frecuentes oficiales, los nuevos jugadores pueden descargar el cliente independiente de PC durante el mantenimiento previo. En las demás tiendas conviene buscar la descarga gratuita al inicio. Quienes ya tengan acceso anticipado pueden actualizar su cliente cuando lo permita la plataforma."
+        },
+        {
+          "title": "Qué añade la versión 1.0",
+          "body": "La campaña incorpora los actos 5 y 6, incluido el regreso a Oriath. El estudio recomienda crear un personaje nuevo para vivir la versión 1.0, aunque los anteriores siguen accesibles. Consulta el [calendario de lanzamientos](/es/lanzamientos/) para ver otras fechas confirmadas."
+        }
+      ]
+    }
+  }
+}

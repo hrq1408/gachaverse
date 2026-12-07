@@ -1,9 +1,14 @@
 import { homePath, languageAlternates, type TranslationLocale } from './locales';
+import { gamingDesks } from '@/lib/gaming-editorial';
 
 export const toolRoutes = {
   planet: { 'pt-BR': '/ferramentas/petit-planet/', en: 'petit-planet-center', es: 'centro-petit-planet' },
   meta: { 'pt-BR': '/ferramentas/build-lab/', en: 'meta-center', es: 'centro-meta' },
   news: { 'pt-BR': '/noticias/', en: 'news', es: 'noticias' },
+  trends: { 'pt-BR': '/conteudo/tendencias/', en: 'trending', es: 'tendencias' },
+  freeGames: { 'pt-BR': '/conteudo/jogos-gratuitos/', en: 'free-games', es: 'juegos-gratis' },
+  releases: { 'pt-BR': '/conteudo/lancamentos/', en: 'releases', es: 'lanzamientos' },
+  events: { 'pt-BR': '/conteudo/eventos/', en: 'events', es: 'eventos' },
   codes: { 'pt-BR': '/conteudo/codigos/', en: 'codes', es: 'codigos' },
   calendar: { 'pt-BR': '/conteudo/calendario/', en: 'banner-calendar', es: 'calendario' },
   pity: { 'pt-BR': '/ferramentas/calculadora-pity/', en: 'pity-calculator', es: 'calculadora-pity' },
@@ -43,7 +48,8 @@ export const toolTitles = {
   en: {
     planet: ['Petit Planet Center', 'Plan crops and resources and track your personal checklist and collection.'],
     meta: ['GachaVerse Meta Center', 'Track confirmed builds and plan your teams.'],
-    news: ['News', 'Publisher-confirmed updates, events, and changes in gacha games.'],
+    news: gamingDesks.noticias.en, trends: gamingDesks.tendencias.en, freeGames: gamingDesks['jogos-gratuitos'].en,
+    releases: gamingDesks.lancamentos.en, events: gamingDesks.eventos.en,
     codes: ['Redemption codes', 'Browse redemption codes by game, check their sources, and open official redemption channels.'],
     calendar: ['Banner and event calendar', 'See confirmed banner dates and events and check the original publisher announcements.'],
     pity: ['Honkai: Star Rail pity calculator', 'Plan how many pulls and Stellar Jades you may need for a featured character or Light Cone.'],
@@ -57,7 +63,8 @@ export const toolTitles = {
   es: {
     planet: ['Centro de Petit Planet', 'Planifica cultivos y recursos y organiza tu lista diaria y colección.'],
     meta: ['Meta Center de GachaVerse', 'Consulta builds y planifica tus equipos con fuentes verificadas.'],
-    news: ['Noticias', 'Actualizaciones, eventos y cambios confirmados por las editoras de juegos gacha.'],
+    news: gamingDesks.noticias.es, trends: gamingDesks.tendencias.es, freeGames: gamingDesks['jogos-gratuitos'].es,
+    releases: gamingDesks.lancamentos.es, events: gamingDesks.eventos.es,
     codes: ['Códigos de canje', 'Consulta códigos por juego, comprueba sus fuentes y abre los canales oficiales de canje.'],
     calendar: ['Calendario de banners y eventos', 'Consulta los plazos de los banners y eventos confirmados y sus anuncios oficiales.'],
     pity: ['Calculadora de pity de Honkai: Star Rail', 'Calcula los saltos y el Jade estelar que podrías necesitar para un personaje o cono de luz destacado.'],

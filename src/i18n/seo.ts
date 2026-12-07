@@ -11,7 +11,7 @@ export const homeAlternates = languageAlternates({ 'pt-BR': '/', en: '/en/', es:
 export const localizedNewsAlternates = () => languageAlternates({
   ...(hasNews() && { 'pt-BR': toolPath('news', 'pt-BR') }),
   ...Object.fromEntries(translatedLocales
-    .filter(locale => publishedTranslations.some(entry => entry.locale === locale && entry.article.noticia))
+    .filter(locale => publishedTranslations.some(entry => entry.locale === locale && (entry.article.noticia || entry.article.categoria === 'noticias')))
     .map(locale => [locale, toolPath('news', locale)])),
 });
 export const homeSeoTitles = {

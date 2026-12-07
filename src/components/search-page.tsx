@@ -20,9 +20,10 @@ export function SearchPage({ locale }: { locale: Locale }) {
     article.titulo, article.descricao, localizedSection(article.categoria, locale).title,
     ...games.filter(game => article.jogos.includes(game.slug)).map(game => game.name),
   ].join(' '));
+  const categories = articles.map(article => localizedSection(article.categoria, locale).title);
   return <SectionPage {...heading}>
     <Suspense fallback={<p>{loading}</p>}>
-      <ArticleSearch terms={terms} locale={locale}>{articles.map(article => <ArticleCard key={article.slug} article={article} locale={locale} level={2} />)}</ArticleSearch>
+      <ArticleSearch terms={terms} categories={categories} locale={locale}>{articles.map(article => <ArticleCard key={article.slug} article={article} locale={locale} level={2} />)}</ArticleSearch>
     </Suspense>
   </SectionPage>;
 }

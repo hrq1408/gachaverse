@@ -9,10 +9,12 @@ import { games } from '../../src/content/catalog';
 import { redemptionCodes } from '../../src/content/redemption';
 import { gameEvents } from '../../src/content/petit-planet';
 import { banners } from '../../src/content/banners';
+import { freeGameCalendar, gamingCalendar } from '../../src/content/gaming-calendar';
 import { loadTranslations, publishedTranslations, sourceRevision } from '../../src/i18n/articles';
 import { codeStatus } from '../../src/lib/redemption-status';
 import { similar } from './draft';
-import { collectTrends, discoverVideos, normalize, sourceKey } from './daily';
+import { collectTrends, discoverVideos, monitorStorefronts, normalize, sourceKey } from './daily';
+import { gamingCategories, officialEditorialUrl } from '../../src/lib/gaming-editorial';
 
 const queueDir = 'docs/editorial-engine/fila-publicacao';
 const locales = ['pt-BR','en','es'] as const;
@@ -28,20 +30,18 @@ const art = {
   quest: ['#4a449c','#e0ddff','M-93-61h186l8 37-28 28-12 71-61-27-61 27-12-71-28-28zM0-31l14 29 32 5-23 22 5 32L0 43l-28 14 5-32-23-22 32-5z'],
   banner: ['#853c79','#ffceef','M-69-113H69v226L0 76l-69 37zM0-61l18 27 31 7-29 15L0 19l-20-31-29-15 31-7z'],
   release: ['#23678e','#e1faff','M-80 54c-7-80 50-145 160-167C78-6 45 51-40 78zm52-25L92 80M-46 34l-50 45m-23 18 24-24m-6 55 59-59M13-35a19 19 0 1 1 38 0 19 19 0 0 1-38 0z'],
+  trophy: ['#684921','#ffde8a','M-58-95H58v58a58 58 0 0 1-116 0zm0 10h-63v31a43 43 0 0 0 55 43m124-74h63v31a43 43 0 0 1-55 43M0 21v65m-58 19h116M-38 86h76'],
 } as const;
-const officialHosts = new Set(['www.hoyolab.com','www.hoyoverse.com','planet.hoyoverse.com','genshin.hoyoverse.com',
-  'zenless.hoyoverse.com','wutheringwaves.kurogames.com','hsr.hoyoverse.com','discord.com','support.discord.com','www.youtube.com']);
-const source = z.object({ title: text(160), url:z.url({protocol:/^https$/}).refine(raw => {
-  const u=new URL(raw);
-  return officialHosts.has(u.hostname) && !u.username && !u.password && !u.port && u.pathname.length>1;
-}) }).strict();
+const source = z.object({ title: text(160), url:z.url().refine(officialEditorialUrl) }).strict();
 const packSchema = z.object({
-  id:slug, game:z.enum(games.map(game=>game.slug)), kind:z.enum(['noticia','lancamento-gratuito','codigo','banner','evento']),
+  id:slug, game:z.enum(games.map(game=>game.slug)).optional(), category:z.enum(gamingCategories).optional(),
+  kind:z.enum(['noticia','lancamento-gratuito','codigo','banner','evento']),
   reviewed:z.literal(true), sources:z.array(source).min(2).max(6),
   reviewedOn:z.iso.date(), publishBy:z.iso.date(), version:text(22).optional(),
-  cover:z.enum(['trade','quest','banner','release']), related:z.array(slug).min(1).max(4),
+  cover:z.enum(['trade','quest','banner','release','trophy']), related:z.array(slug).min(1).max(4),
   locales:z.object({'pt-BR':local,en:local,es:local}).strict(),
 }).strict().refine(row=>row.id===row.locales['pt-BR'].slug&&row.reviewedOn<=row.publishBy)
+  .refine(row=>!!row.game||!!row.category,'Pauta geral precisa de uma editoria')
   .refine(row=>new Set(row.sources.map(source=>sourceKey(source.url))).size===row.sources.length,'Fontes duplicadas');
 
 type Pack = z.infer<typeof packSchema>;
@@ -82,12 +82,13 @@ async function queue(today: string, trending: Set<string>) {
   const files = new Set(await readdir('content/artigos'));
   const publishedSources = new Set(articles.flatMap(row=>row.fontes.slice(0,1).map(source=>sourceKey(source.url))));
   const selected: Pack[]=[];
-  for(const entry of entries.sort((a,b)=>Number(trending.has(b.game))-Number(trending.has(a.game)) || a.publishBy.localeCompare(b.publishBy))) {
+  const priority=(row: Pack)=>row.game&&trending.has(row.game)?1:0;
+  for(const entry of entries.sort((a,b)=>priority(b)-priority(a) || a.publishBy.localeCompare(b.publishBy))) {
     const pt = entry.locales['pt-BR'];
     if(files.has(entry.id+'.md') || entry.reviewedOn>today || entry.publishBy<today) continue;
     if(!entry.related.every(id=>articles.some(article=>article.slug===id))) throw new Error('Pauta com artigo relacionado ausente: '+entry.id);
     const primary = sourceKey(entry.sources[0].url);
-    if(publishedSources.has(primary) || articles.some(article=>article.jogos.includes(entry.game) &&
+    if(publishedSources.has(primary) || articles.some(article=>(entry.game?article.jogos.includes(entry.game):!article.jogos.length) &&
       (normalize(article.titulo)===normalize(pt.title) || similar(article.titulo,pt.title,0.85)))) continue;
     for(const lang of ['en','es'] as const){
       if(publishedTranslations.some(row=>row.locale===lang&&row.slug===entry.locales[lang].slug) ||
@@ -106,8 +107,9 @@ async function publish(packs: Pack[], today: string) {
     await create('public'+image,await cover(pack));
     const pt=pack.locales['pt-BR'];
     await create('content/artigos/'+pack.id+'.md',markdown({
-      status:'publicado',revisado:true,titulo:pt.title,slug:pack.id,descricao:pt.description,jogos:[pack.game],
-      categoria:'artigos',noticia:true,autor:'Equipe editorial do GachaVerse',publicacao:today,atualizacao:today,
+      status:'publicado',revisado:true,titulo:pt.title,slug:pack.id,descricao:pt.description,jogos:pack.game?[pack.game]:[],
+      categoria:pack.category??'artigos',noticia:!pack.category||pack.category==='noticias'?true:undefined,
+      autor:'Equipe editorial do GachaVerse',publicacao:today,atualizacao:today,
       imagem:image,textoAlternativo:pt.alt,legendaImagem:'Ilustração editorial original do GachaVerse.',
       ...(pack.version?{versao:pack.version}:{}),fontes:pack.sources.map(s=>({titulo:s.title,url:s.url})),relacionados:pack.related,
     },pt));
@@ -130,7 +132,7 @@ async function main() {
   const now=new Date();
   const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',dateStyle:'short'}).format(now);
   const used=new Set(articles.flatMap(row=>row.fontes.map(source=>sourceKey(source.url))));
-  const [trends,video]=await Promise.all([collectTrends(),discoverVideos(process.env.EDITORIAL_YOUTUBE_SNAPSHOT,now,used)]);
+  const [trends,video,stores]=await Promise.all([collectTrends(),discoverVideos(process.env.EDITORIAL_YOUTUBE_SNAPSHOT,now,used),monitorStorefronts()]);
   const trending=new Set(trends.flatMap(market=>market.items.flatMap(item=>item.games)));
   const selected=await queue(today,trending);
   const recentCodes=redemptionCodes.filter(row=>row.publishedOn&&Date.parse(row.publishedOn)>=now.getTime()-7*86_400_000)
@@ -139,8 +141,10 @@ async function main() {
     Date.parse(row.start)<=now.getTime()+7*86_400_000).map(({id,game,start,source})=>({id,game,start,source}));
   const relevantBanners=banners.filter(row=>row.end>=today&&Date.parse(row.start)<=now.getTime()+7*86_400_000)
     .map(({id,game,start,end,source})=>({id,game,start,end,source}));
-  const report={trends,video,catalog:{recentCodes,upcomingEvents,relevantBanners},
-    selected:selected.map(row=>({id:row.id,game:row.game,kind:row.kind})),published:[] as string[]};
+  const freeGames=freeGameCalendar.map(row=>({...row,status:row.endsAt&&Date.parse(row.endsAt)<=now.getTime()
+    ?'encerrado':Date.parse(row.startsAt)>now.getTime()?'programado':'aberto'}));
+  const report={trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames},
+    selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),published:[] as string[]};
   if(process.argv.includes('--publish')){
     await publish(selected,today);
     report.published=selected.map(row=>row.id);

@@ -4,6 +4,7 @@ import { sections, sectionPath, type Game, type Section } from '@/content/catalo
 import { publishedTranslations, translationPath } from './articles';
 import { guidesPath, homePath, type Locale } from './locales';
 import { gameHubPath, toolPath } from './tools';
+import { gamingDesks, isGamingCategory } from '@/lib/gaming-editorial';
 
 export function localizedArticles(locale: Locale) {
   if (locale === 'pt-BR') return articles;
@@ -58,7 +59,11 @@ const categoryCopy = {
   },
 } as const;
 
-export function localizedSection(slug: Section['slug'], locale: Locale) {
+export function localizedSection(slug: Section['slug'] | Article['categoria'], locale: Locale) {
+  if (isGamingCategory(slug)) {
+    const [title, description] = gamingDesks[slug][locale];
+    return { title, description };
+  }
   const section = sections.find(entry => entry.slug === slug)!;
   const [title, description] = locale === 'pt-BR' ? [section.title, section.description] : categoryCopy[locale][slug];
   return { title, description };

@@ -4,6 +4,7 @@ import MarkdownIt from 'markdown-it';
 import { parse } from 'yaml';
 import { z } from 'zod';
 import { games } from './catalog';
+import { gamingCategories, secureEditorialUrl } from '@/lib/gaming-editorial';
 
 const text = z.string().trim().min(1);
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -13,8 +14,8 @@ const schema = z.object({
   titulo: text,
   slug,
   descricao: text,
-  jogos: z.array(z.enum(games.map((game) => game.slug))).min(1),
-  categoria: z.enum(['artigos', 'builds', 'tier-lists', 'personagens', 'equipes', 'calendario']),
+  jogos: z.array(z.enum(games.map((game) => game.slug))).default([]),
+  categoria: z.enum(['artigos', 'builds', 'tier-lists', 'personagens', 'equipes', 'calendario', ...gamingCategories]),
   personagem: text.optional(),
   equipamentos: z.array(z.object({ nome: text, motivo: text })).optional(),
   equipe: z.array(z.object({ personagem: text, funcao: text })).optional(),
@@ -30,7 +31,7 @@ const schema = z.object({
   imagem: z.string().regex(/^\/(?:[\w-]+\/)*[\w-]+\.(?:webp|png|jpe?g|avif)$/i),
   textoAlternativo: text,
   legendaImagem: text.optional(),
-  fontes: z.array(z.object({ titulo: text, url: z.url({ protocol: /^https?$/ }) })).min(1),
+  fontes: z.array(z.object({ titulo: text, url: z.url().refine(secureEditorialUrl) })).min(1),
   relacionados: z.array(slug).default([]),
 }).refine((meta) => meta.atualizacao >= meta.publicacao, 'Atualização anterior à publicação')
   .refine((meta) => meta.categoria !== 'calendario' || !!meta.periodo, 'Banner sem período confirmado');
@@ -87,6 +88,8 @@ export const articles = loadArticles();
 export function relatedArticles(article: Article, collection = articles) {
   const candidates = collection.filter((item) => item.slug !== article.slug);
   const selected = article.relacionados.flatMap((slug) => candidates.filter((item) => item.slug === slug));
-  const matches = candidates.filter((item) => item.jogos.some((game) => article.jogos.includes(game)));
+  const matches = candidates.filter((item) => article.jogos.length
+    ? item.jogos.some((game) => article.jogos.includes(game))
+    : item.jogos.length === 0 && item.categoria === article.categoria);
   return [...new Set([...selected, ...matches])].slice(0, 3);
 }
