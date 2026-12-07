@@ -4,6 +4,7 @@ import { relative, sep } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { chromium } from 'playwright-core';
 import { checkSitemaps } from './check-sitemaps.mjs';
+import { matchesPortalHtml } from './portal-html.mjs';
 
 const tracker = 'https://gachaverse-tracker.pages.dev';
 const portal = 'https://gachaversehub.com';
@@ -152,7 +153,7 @@ try {
       const response = await page.goto(url);
       assert.equal(response.status(), 200, url);
       const local = await readFile('out' + new URL(url).pathname + 'index.html');
-      assert((await response.body()).equals(local), url + ' diverge do HTML do build');
+      assert(matchesPortalHtml(local, await response.body()), url + ' diverge do HTML do build');
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
       }
