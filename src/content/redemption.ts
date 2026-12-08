@@ -12,14 +12,15 @@ const source = z.object({
 const record = z.object({
   game: z.enum(games.map(game => game.slug)),
   code: z.string().regex(/^[A-Za-z0-9]{4,40}$/),
-  rewards: z.array(z.string().trim().min(1)).min(1),
+  rewards: z.array(z.string().trim().min(1)),
   verifiedOn: z.iso.date(),
   publishedOn: z.iso.date().optional(),
   expiresAt: z.iso.datetime({ offset: true }).optional(),
   editorialNote: z.string().trim().min(1).optional(),
   needsReview: z.boolean().optional(),
   sources: z.array(source).min(1),
-}).strict().refine(entry => new Set(entry.sources.map(item => item.url)).size === entry.sources.length, 'Fontes repetidas')
+}).strict().refine(entry => entry.rewards.length > 0 || entry.needsReview === true, 'Recompensas pendentes exigem revisão')
+  .refine(entry => new Set(entry.sources.map(item => item.url)).size === entry.sources.length, 'Fontes repetidas')
   .refine(entry => !entry.expiresAt || entry.sources.some(item => item.type === 'oficial'), 'Prazo confirmado exige anúncio oficial')
   .refine(entry => !entry.publishedOn || entry.publishedOn <= entry.verifiedOn, 'Data do anúncio posterior à conferência')
   .refine(entry => entry.sources.some(item => item.type === 'oficial') || entry.sources.length >= 2, 'Use fonte oficial ou duas fontes distintas');

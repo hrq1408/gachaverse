@@ -3,39 +3,39 @@ status: "publicado"
 revisado: true
 titulo: "Códigos de Petit Planet em dezembro de 2026"
 slug: "petit-planet-codigos-dezembro-2026"
-descricao: "Confira a recompensa e o prazo de PTPL1204, o status de CUPTPL1204 e como retirar os itens no correio."
+descricao: "Confira os códigos de Petit Planet, recompensas confirmadas, prazos e como resgatar no site da HoYoverse."
 jogos: ["petit-planet"]
 categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
-atualizacao: "2026-12-04"
+atualizacao: "2026-12-08"
 imagem: "/images/jogos/petit-planet.webp"
 textoAlternativo: "Ilustração editorial de um pequeno planeta com jardim, lago e estufa sob as estrelas."
 legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
-fontes: [{"titulo":"HoYoverse — programa de pré-lançamento","url":"https://www.youtube.com/watch?v=APPc11eocMM"},{"titulo":"HoYoverse — página de resgate","url":"https://planet.hoyoverse.com/en-us/redeem"},{"titulo":"HoYoLAB — apuração da comunidade","url":"https://www.hoyolab.com/article/47277207"},{"titulo":"Petit Planet Tools — apuração independente","url":"https://petitplanettools.com/release-date"}]
+fontes: [{"titulo":"HoYoverse — programa oficial de pré-lançamento","url":"https://www.youtube.com/watch?v=APPc11eocMM"},{"titulo":"Petit Planet — anúncio oficial da contagem regressiva","url":"https://x.com/PetitPlanetGame/status/2126504562337173864"},{"titulo":"Espelho público do anúncio original de Petit Planet","url":"https://instalker.org/PetitPlanetGame/status/2126504562337173864"},{"titulo":"HoYoverse — página de resgate","url":"https://planet.hoyoverse.com/en-us/redeem"},{"titulo":"HoYoLAB — levantamento da comunidade","url":"https://www.hoyolab.com/article/47709183"},{"titulo":"Petit Planet Guide Wiki — apuração independente","url":"https://petitplanetwiki.net/codes/"}]
 relacionados: ["petit-planet-como-baixar","petit-planet-guia-iniciantes","petit-planet-recompensas-lancamento"]
 ---
 
-O código de lançamento **PTPL1204** rende **10 Curio Sea Whistles**, usados para obter Curios sazonais no Starsea Call. A lista da [Central de Códigos](/jogos/petit-planet/codigos/) diferencia a oferta anunciada pela HoYoverse de registros que ainda precisam de confirmação editorial.
+Na revisão de **8 de dezembro de 2026**, separamos os códigos anunciados oficialmente dos que ainda precisam de confirmação. Na [Central de Códigos de Petit Planet](/jogos/petit-planet/codigos/), use **Copiar código** ou abra o resgate oficial ao lado de cada registro.
 
-## Códigos e evidência
+## Códigos com anúncio oficial
 
-| Código | Recompensa | Situação |
+| Código | Recompensa | Prazo em Brasília |
 | --- | --- | --- |
-| PTPL1204 | 10 Curio Sea Whistles | Anunciado no lançamento. Prazo até 3/1/2027 às 10h (UTC+8), ou 2/1 às 23h em Brasília. |
-| CUPTPL1204 | 1 quartzo, 10 pedras e 100 Dough, segundo os guias consultados | Em revisão. Recompensa e validade ainda dependem da conferência direta do anúncio. |
+| PTPL1204 | 10 Curio Sea Whistles | 2/1/2027 às 23h |
+| CUPTPL1204 | 1 quartzo, 10 pedras e 100 Dough | 24/2/2027 às 12h59 |
 
-A comunidade também divulgou códigos associados a criadores e campanhas. Eles ficam fora da lista de ativos enquanto a disponibilidade, as recompensas ou o público elegível estiverem em dúvida. A verificação desta matéria foi documental.
+O prazo original de PTPL1204 é 3/1 às 10h (UTC+8). O anúncio de CUPTPL1204 informa 24/2 às 23h59 (UTC+8). Não localizamos restrição regional nesses anúncios. Isso não confirma disponibilidade em todos os servidores.
 
-## Onde inserir e recolher
+## Códigos em verificação
 
-1. Entre no servidor onde criou seu personagem.
-2. No menu do jogo, abra **Configurações → Conta → Código de resgate**.
-3. Cole o código completo. Depois da confirmação, abra a **PuffPost Box** e retire a recompensa.
-4. Confira o prazo exibido na mensagem. Para PTPL1204, o anúncio informa que o correio expira após 30 dias.
+- **EB6BZW2FK4YV**: as fontes comunitárias relatam 1 Sea Whistle e 60 Lucasprouts. Não confirmamos o prazo na fonte primária.
+- **PTPL1204MUFFIN**, **PTPL1204WINX**, **PTPL1204MIRALA**, **PTPL1204GA**, **PTPL1204PLANET**, **PTPL1204COZY**, **PTPL1204LOOPY**, **PTPL1204SMURFS**, **PTPL1204CHIITAN** e **PTPL1204LIFESIM**: registros em verificação. A disponibilidade, a recompensa e a validade ainda não estão estabelecidas pelo GachaVerse.
 
-O site também oferece um [canal oficial de resgate](https://planet.hoyoverse.com/en-us/redeem). Se a página não estiver disponível para sua sessão, use o menu do jogo.
+## Como resgatar
 
-## Se o código for recusado
+1. Abra a [página oficial de resgate](https://planet.hoyoverse.com/en-us/redeem) e entre na conta HoYoverse do seu personagem.
+2. Confira o servidor e cole o código exato. Também é possível usar **Configurações → Conta → Código de resgate** no jogo.
+3. Após a confirmação, retire os itens na **PuffPost Box**. O anúncio de PTPL1204 informa que a mensagem expira após 30 dias.
 
-Confirme o servidor, retire espaços do início e fim e verifique o horário no fuso indicado pela fonte. Se a interface informar que o código já foi usado, consulte primeiro o correio daquele personagem. O prazo de digitar o código e o prazo de retirar o item do correio são diferentes.
+O site oficial confirma o resgate para a sua conta. Se houver recusa, confira servidor, caracteres, prazo e se você já usou o código. Veja também a [Central geral de códigos](/conteudo/codigos/).

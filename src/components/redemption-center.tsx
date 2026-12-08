@@ -54,7 +54,7 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
   const date = new Intl.DateTimeFormat(locale, { dateStyle: 'short', timeZone: 'UTC' });
   const deadline = new Intl.DateTimeFormat(locale, { dateStyle: 'short', timeStyle: 'short', timeZone: 'America/Sao_Paulo' });
   const [gameFilter, setGameFilter] = useState<Game['slug'] | ''>(game?.slug ?? '');
-  const [statusFilter, setStatusFilter] = useState('disponiveis');
+  const [statusFilter, setStatusFilter] = useState(game?.slug === 'petit-planet' ? 'todos' : 'disponiveis');
   const [now, setNow] = useState(snapshot);
   const [notice, setNotice] = useState('');
   const [used, setUsed] = useState<string[]>([]);
@@ -148,20 +148,22 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
             const remaining = confirmedTimeLeft(entry, now);
             const marked = used.includes(codeKey(entry));
             const redeemable = status === 'no-prazo' || status === 'sem-prazo';
+            const petitPlanetReview = item.slug === 'petit-planet' && status === 'revisao';
+            const canTry = redeemable || petitPlanetReview;
             const redemptionUrl = new URL(item.redemption);
             redemptionUrl.searchParams.set('code', entry.code);
             return <li className="redemption-record" key={entry.code}>
             <div className="redemption-record-head">
-              <code>{entry.code}</code><span className="redemption-state" data-status={status}>{labels[status]}</span>
+              <code>{entry.code}</code><span className="redemption-state" data-status={status}>{petitPlanetReview ? c.verifying : labels[status]}</span>
             </div>
             {((status !== 'expirado' && isRecent(entry, now)) || (remaining !== null && remaining > 0 && remaining <= 48 * 3600000)) &&
               <p className="redemption-highlight">{remaining !== null && remaining > 0 && remaining <= 48 * 3600000 ? c.expiring : c.recent}</p>}
-            <p><strong>{c.rewards}</strong><br />{entry.rewards.map((reward, index) => {
+            <p><strong>{c.rewards}</strong><br />{entry.rewards.length === 0 && c.pendingRewards}{petitPlanetReview && entry.needsReview && entry.rewards.length > 0 && c.reportedRewards}{entry.rewards.map((reward, index) => {
               const label = localizedReward(reward, locale);
               return <span key={reward}>{index > 0 && ' · '}<span lang={label.lang}>{label.text}</span></span>;
             })}</p>
             <p>{entry.expiresAt ? <>{c.deadline}: <time dateTime={entry.expiresAt}>{deadline.format(Date.parse(entry.expiresAt))} (Brasília)</time></>
-              : c.unknown}</p>
+              : petitPlanetReview ? c.pendingDeadline : c.unknown}</p>
             {remaining !== null && remaining > 0 && <p>{c.remaining}: {Math.floor(remaining / 3600000)} h {Math.floor(remaining / 60000) % 60} min {Math.floor(remaining / 1000) % 60} s</p>}
             {entry.editorialNote && <p>{c.editorialNote}: <span lang={localizedCodeNote(entry.editorialNote, locale).lang}>{localizedCodeNote(entry.editorialNote, locale).text}</span></p>}
             <p>{c.checked}: <time dateTime={entry.verifiedOn}>{date.format(Date.parse(entry.verifiedOn))}</time></p>
@@ -169,12 +171,12 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
               <a href={source.url} lang="pt-BR">{source.title}</a> <span lang="pt-BR">({source.type})</span>
             </li>)}</ul>
             <div className="redemption-actions">
-              {redeemable && <button type="button" className="button primary" onClick={() => void copy(entry)} aria-label={c.copy + ' ' + entry.code}>
+              {canTry && <button type="button" className="button primary" onClick={() => void copy(entry)} aria-label={c.copy + ' ' + entry.code}>
                 <Copy size={16} aria-hidden="true" />{c.copyCode}
               </button>}
-              {redeemable && item.slug !== 'wuthering-waves' && <a className="button secondary"
+              {canTry && item.slug !== 'wuthering-waves' && <a className="button secondary"
                 href={redemptionUrl.href} target="_blank" rel="noreferrer" data-game={item.slug} data-redemption=""
-                onClick={() => void copy(entry)}>{c.copyAndRedeem} <ExternalLink size={15} aria-hidden="true" /></a>}
+                onClick={() => void copy(entry)}>{petitPlanetReview ? c.official : c.copyAndRedeem} <ExternalLink size={15} aria-hidden="true" /></a>}
               <label><input type="checkbox" checked={marked} onChange={() => savePreferences(
                 marked ? used.filter(key => key !== codeKey(entry)) : [...used, codeKey(entry)], hideUsed
               )} /> {c.used}</label>

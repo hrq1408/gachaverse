@@ -47,7 +47,7 @@ function feedVideos(xml: string, game: GameSlug) {
   return videos;
 }
 
-function extractDescription(description: string, game: GameSlug, video: string): Evidence[] {
+export function extractDescription(description: string, game: GameSlug, video: string): Evidence[] {
     const findings: Evidence[] = [];
     const codes = [...description.matchAll(/^\s*(?:redemption|redeem|gift) code\s*[:：]\s*([A-Za-z0-9]{4,40})\b/gim)];
     for (const match of codes) {

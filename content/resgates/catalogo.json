@@ -678,7 +678,7 @@
     "rewards": [
       "10 Curio Sea Whistles"
     ],
-    "verifiedOn": "2026-12-04",
+    "verifiedOn": "2026-12-08",
     "publishedOn": "2026-12-04",
     "expiresAt": "2027-01-03T10:00:00+08:00",
     "sources": [
@@ -702,10 +702,18 @@
       "10 pedras",
       "100 Dough"
     ],
-    "verifiedOn": "2026-12-04",
-    "needsReview": true,
-    "editorialNote": "Recompensas relatadas por guias independentes. Prazo e resgate ainda aguardam conferência na fonte primária.",
+    "verifiedOn": "2026-12-08",
     "sources": [
+      {
+        "title": "Petit Planet — anúncio oficial da contagem regressiva",
+        "url": "https://x.com/PetitPlanetGame/status/2126504562337173864",
+        "type": "oficial"
+      },
+      {
+        "title": "Espelho público do anúncio original de Petit Planet",
+        "url": "https://instalker.org/PetitPlanetGame/status/2126504562337173864",
+        "type": "editorial"
+      },
       {
         "title": "AAYYY — apuração do lançamento",
         "url": "https://www.aayyy.com/petit-planet/release-date-december-2026/",
@@ -714,6 +722,260 @@
       {
         "title": "Petit Planet Tools — calendário de lançamento",
         "url": "https://petitplanettools.com/release-date",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-11-28",
+    "expiresAt": "2027-02-24T23:59:00+08:00"
+  },
+  {
+    "game": "petit-planet",
+    "code": "EB6BZW2FK4YV",
+    "rewards": [
+      "1 Sea Whistle",
+      "60 Lucasprouts"
+    ],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Tooltip.GG — apuração da campanha de lançamento",
+        "url": "https://tooltip.gg/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204MUFFIN",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204WINX",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204MIRALA",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204GA",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204PLANET",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204COZY",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204LOOPY",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204SMURFS",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204CHIITAN",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204LIFESIM",
+    "rewards": [],
+    "verifiedOn": "2026-12-08",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "HoYoLAB — levantamento da comunidade",
+        "url": "https://www.hoyolab.com/article/47709183",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet Guide Wiki — apuração independente",
+        "url": "https://petitplanetwiki.net/codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Puchi — acompanhamento independente de códigos",
+        "url": "https://puchi.mochi-owo.com/petit-planet/codes/",
         "type": "editorial"
       }
     ]

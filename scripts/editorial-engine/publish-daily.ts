@@ -159,6 +159,8 @@ async function main() {
     .map(({id,game,start,end,source})=>({id,game,start,end,source}));
   const freeGames=freeGameCalendar.map(row=>({...row,status:row.endsAt&&Date.parse(row.endsAt)<=now.getTime()
     ?'encerrado':Date.parse(row.startsAt)>now.getTime()?'programado':'aberto'}));
+  const knownPetitCodes = new Set(redemptionCodes.filter(row => row.game === 'petit-planet').map(row => row.code.toUpperCase()));
+  video.petitPlanetCodes = video.petitPlanetCodes.filter(candidate => !knownPetitCodes.has(candidate.code.toUpperCase()));
   const report={trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames},
     selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),published:[] as string[]};
   if(process.argv.includes('--publish')){

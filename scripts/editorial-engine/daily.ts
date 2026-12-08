@@ -92,15 +92,19 @@ export function sourceKey(raw: string) {
 }
 
 export async function discoverVideos(path: string | undefined, now: Date, used: Set<string>) {
-  if (!path) return { status: 'sem snapshot', items: [] };
+  if (!path) return { status: 'sem snapshot', items: [], petitPlanetCodes: [] };
   let snapshot;
   try { snapshot = readYoutubeSnapshot(JSON.parse(await readFile(path,'utf8')), now); }
-  catch { return { status: 'snapshot indisponível', items: [] }; }
-  if (!snapshot) return { status: 'snapshot vencido ou inválido', items: [] };
+  catch { return { status: 'snapshot indisponível', items: [], petitPlanetCodes: [] }; }
+  if (!snapshot) return { status: 'snapshot vencido ou inválido', items: [], petitPlanetCodes: [] };
   const items = snapshot.announcements.flatMap(video => {
     const age = now.getTime() - Date.parse(video.publishedAt);
     if (!Object.hasOwn(officialChannels, video.game) || age < 0 || age > 7 * 86_400_000 || used.has('youtube:' + video.id)) return [];
     return [{ game: video.game, title: video.title, kind: classify(video.title), source: 'https://www.youtube.com/watch?v=' + video.id }];
   });
-  return { status: 'snapshot validado', items };
+  const petitPlanetCodes = snapshot.petitPlanetCodes.filter(candidate => snapshot.announcements.some(video =>
+    video.game === 'petit-planet' && video.id === candidate.videoId &&
+    now.getTime() - Date.parse(video.publishedAt) >= 0 && now.getTime() - Date.parse(video.publishedAt) <= 7 * 86_400_000))
+    .map(candidate => ({ code: candidate.code, status: 'em verificação', source: 'https://www.youtube.com/watch?v=' + candidate.videoId }));
+  return { status: 'snapshot validado', items, petitPlanetCodes };
 }

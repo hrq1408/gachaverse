@@ -48,3 +48,14 @@ test('o relatório compartilhado distribui 60 vídeos entre os cinco canais sem 
   assert.equal(readYoutubeSnapshot(publicYoutubeSnapshot([],games,now),now)?.failures.length,games.length);
   assert(snapshot.videos.every(video=>!('description' in video)));
 });
+
+test('snapshot de Petit Planet compartilha apenas candidatos de códigos vinculados a vídeos oficiais', () => {
+  const now = new Date('2026-12-08T12:00:00Z');
+  const make = (game: OfficialVideo['game'], id: string): OfficialVideo => ({
+    game, id, title: 'Anúncio', description: 'Redemption Code: SAMPLE123', publishedAt: now.toISOString(),
+  });
+  const snapshot = publicYoutubeSnapshot([make('petit-planet', 'official123'), make('genshin-impact', 'genshin1234')], [], now);
+  assert.deepEqual(readYoutubeSnapshot(snapshot, now)?.petitPlanetCodes, [{ code: 'SAMPLE123', videoId: 'official123' }]);
+  snapshot.petitPlanetCodes?.push({ code: 'UNLINKED99', videoId: 'unlinked123' });
+  assert.equal(readYoutubeSnapshot(snapshot, now)?.petitPlanetCodes.length, 1);
+});

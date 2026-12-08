@@ -3,29 +3,32 @@ editorialId: "petit-planet-codigos-dezembro-2026"
 slug: "petit-planet-december-2026-codes"
 status: "published"
 reviewed: true
-sourceRevision: "a5c13aa3fe3b5d56e126856cc6371b42a2deb78ec8fdecfe6e4a496ee447898e"
+sourceRevision: "f224106dc19341a6fe1737a735ef58c829477e469d48d51531685f125ecd838c"
 title: "Petit Planet codes for December 2026"
-description: "Check PTPL1204 rewards and its deadline, the status of CUPTPL1204, and where to collect your mail."
+description: "Check Petit Planet redemption codes, confirmed rewards, deadlines and how to redeem on the HoYoverse site."
 imageAlt: "Editorial illustration of a small garden planet with a pond and greenhouse under the stars."
 ---
 
-The launch code **PTPL1204** grants **10 Curio Sea Whistles** for seasonal Curios in Starsea Call. Our [code tracker](/jogos/petit-planet/codigos/) separates publisher-announced offers from entries under review.
+In our **December 8, 2026** update, we separated officially announced codes from codes we are still checking. Use **Copy code** or open the official redemption page from any entry in the [Petit Planet code tracker](/en/codes/petit-planet/).
 
-## Launch codes
+## Officially announced codes
 
-| Code | Reward | Evidence |
+| Code | Reward | Deadline in UTC+8 |
 | --- | --- | --- |
-| PTPL1204 | 10 Curio Sea Whistles | Announced for launch. Expires January 3, 2027 at 10:00 UTC+8, or 02:00 UTC. |
-| CUPTPL1204 | 1 Quartz, 10 Stone and 100 Dough, according to the guides reviewed | Under review. The rewards and deadline still need direct confirmation from the announcement. |
+| PTPL1204 | 10 Curio Sea Whistles | January 3, 2027, at 10:00 |
+| CUPTPL1204 | 1 Quartz, 10 Stone and 100 Dough | February 24, 2027, at 23:59 |
 
-Community posts also list creator and campaign codes. They remain outside the active list while eligibility, rewards or validity are uncertain. This guide is based on published sources.
+Those deadlines are January 3 at 02:00 UTC and February 24 at 15:59 UTC, respectively. We found no regional restriction in the announcements. Availability across all servers remains unverified.
 
-## Redeem and pick up your reward
+## Codes under verification
 
-Enter your character’s server, then open **Settings → Account → Redemption Code**. Paste the full code, confirm, and collect the items in your **PuffPost Box**. The PTPL1204 announcement specifies a 30-day mail window.
+- **EB6BZW2FK4YV**: community sources report 1 Sea Whistle and 60 Lucasprouts. We could not verify the deadline from the original announcement.
+- **PTPL1204MUFFIN**, **PTPL1204WINX**, **PTPL1204MIRALA**, **PTPL1204GA**, **PTPL1204PLANET**, **PTPL1204COZY**, **PTPL1204LOOPY**, **PTPL1204SMURFS**, **PTPL1204CHIITAN** and **PTPL1204LIFESIM**: we are still checking availability, rewards and deadlines.
 
-You can also open the [official redemption page](https://planet.hoyoverse.com/en-us/redeem). If it does not work for your session, use the in-game menu.
+## How to redeem
 
-## What if the code is rejected?
+1. Open the [official redemption page](https://planet.hoyoverse.com/en-us/redeem) and sign into the HoYoverse account linked to your character.
+2. Check your server and paste the exact code. In the game, you can also use **Settings → Account → Redemption Code**.
+3. Once the code is accepted, collect the items from your **PuffPost Box**. The PTPL1204 announcement gives you 30 days to claim the mail.
 
-Remove any extra spaces and check the server and time zone. If the game says the code was already used, look in that character’s mail before retrying. The code deadline and the mail deadline are separate.
+The redemption screen confirms eligibility for your account. If it rejects a code, check the server, spelling, deadline and whether you have already used it. See also the [all-games code tracker](/en/codes/).
