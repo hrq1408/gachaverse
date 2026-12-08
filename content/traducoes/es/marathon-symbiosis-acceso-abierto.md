@@ -1,0 +1,21 @@
+---
+editorialId: marathon-symbiosis-acesso-aberto
+slug: marathon-symbiosis-acceso-abierto
+status: published
+reviewed: true
+sourceRevision: ee5d2e5f7b17dcd86d76cf2a3a304133b789b4db2019e2a5c7574c90a976f307
+title: "Marathon Symbiosis: acceso gratuito del 8 al 15 de diciembre"
+description: Consulta las plataformas, cómo probar Marathon y qué traen
+  Expedition, Bishop y el mapa Perimeter.
+imageAlt: Insignia de misión violeta
+---
+
+**Symbiosis** y la semana de acceso abierto comienzan el **8 de diciembre de 2026**. La prueba gratuita termina el **15 de diciembre**. Consulta la hora de cierre en tu tienda antes de organizar una sesión.
+
+## En qué plataformas jugar y por dónde empezar
+
+Busca Marathon en **Steam para PC**, **PS5** o **Xbox Series X|S**. Empieza por Expedition para practicar movimiento y coordinación contra enemigos controlados por el juego. Prueba luego Perimeter para conocer el mapa actualizado y comparar su ritmo con las partidas de extracción.
+
+## Qué se queda tras la prueba
+
+Expedition inicia el modo JcE permanente. La actualización incorpora el shell Bishop, cambios en Perimeter y más equipo y recompensas. El acceso sin compra termina con la semana de prueba y Crew Up tiene su propio plazo. Consulta otras ofertas en [Juegos gratis](/es/juegos-gratis/).

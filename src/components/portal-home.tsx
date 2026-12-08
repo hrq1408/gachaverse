@@ -16,7 +16,7 @@ import { guidesPath, type Locale } from '@/i18n/locales';
 import { gameDirectoryPath, localizedArticles, localizedArticlePath, trackerGuidePath } from '@/i18n/visual-content';
 import { toolPath } from '@/i18n/tools';
 import { localizedReward } from '@/i18n/catalog-copy';
-import { GamingHighlights } from './gaming-desk';
+import { GamingFrontPage, GamingHighlights } from './gaming-desk';
 
 const homeCopy = {
   "pt-BR": {
@@ -129,6 +129,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
       </div>
     </section>
     <div className="shell home-content">
+      <GamingFrontPage locale={locale} />
       <nav id="atalhos" className="home-shortcuts" aria-label={c.quick}>
         {shortcuts.map(({ title, href, icon: Icon }) => <Link className="shortcut" key={href} href={href}>
           <span className="shortcut-icon"><Icon size={22} aria-hidden="true" /></span>{title}<ArrowRight className="shortcut-arrow" size={16} aria-hidden="true" />

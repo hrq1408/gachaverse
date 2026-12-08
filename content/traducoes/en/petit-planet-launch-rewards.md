@@ -1,12 +1,14 @@
 ---
-editorialId: "petit-planet-recompensas-lancamento"
-slug: "petit-planet-launch-rewards"
-status: "published"
+editorialId: petit-planet-recompensas-lancamento
+slug: petit-planet-launch-rewards
+status: published
 reviewed: true
-sourceRevision: "c7fc680a540ed2a9b0011106a3b64f83250769cc2313c4dd6613de3b50915b81"
-title: "How to claim Petit Planet launch rewards"
-description: "Find the steps for Petit Planet preregistration rewards, seven-day check-ins and PuffPost Box mail."
-imageAlt: "Editorial illustration of a small garden planet with a pond and greenhouse under the stars."
+sourceRevision: 21f52eecbcdc29f31522fd3b6ce96a530bd8df7ffd18e42f37b79c2affca9f49
+title: How to claim Petit Planet launch rewards
+description: Find the steps for Petit Planet preregistration rewards, seven-day
+  check-ins and PuffPost Box mail.
+imageAlt: Editorial illustration of a small garden planet with a pond and
+  greenhouse under the stars.
 ---
 
 Treat **preregistration**, **check-ins** and **redeem codes** as separate reward paths. First confirm you signed in with the account you preregistered with and opened the right server.
@@ -25,3 +27,7 @@ The publisher announced **Bestie Star-Light** for preregistered players, includi
 ## Code rewards and mail
 
 Check and copy PTPL1204 from the [code center](/jogos/petit-planet/codigos/). In game, open **Settings → Account → Redemption Code**, then collect from the **PuffPost Box**. Keep separate checklist entries for submitting the code and collecting its mail so you can tell which step remains.
+
+## Deadline for A Letter to Planet Tenders
+
+The Event Center claim window ends **January 3, 2027 at 05:59:59 UTC+8**, or **January 2 at 21:59:59 UTC**. HoYoverse says players can still collect unclaimed event rewards from the **PuffPost Box** after the event. The redemption code has a separate deadline.

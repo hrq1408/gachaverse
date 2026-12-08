@@ -1,5 +1,7 @@
 'use client';
 
+import { editorialSlug, measuredTool } from '@/lib/analytics-routes';
+
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
@@ -69,19 +71,22 @@ export function Consent({ paths, advertising = 'none', locale = 'pt-BR' }: { pat
       if (!URL.canParse(link.href)) return;
       const destination = new URL(link.href);
       if (destination.origin !== location.origin || !paths.includes(destination.pathname) || destination.pathname === path) return;
-      if (destination.pathname.startsWith('/artigos/')) {
-        trackAction('article_link_click', { article_slug: destination.pathname.split('/')[2] });
-      } else if (['/ferramentas/calculadora-pity/', '/ferramentas/warp-tracker/'].includes(destination.pathname)) {
-        trackAction('tool_link_click', { tool_slug: destination.pathname.split('/')[2] });
+      const articleSlug = editorialSlug(destination.pathname);
+      const toolSlug = measuredTool(destination.pathname);
+      if (articleSlug) {
+        trackAction('article_link_click', { article_slug: articleSlug });
+      } else if (toolSlug) {
+        trackAction('tool_link_click', { tool_slug: toolSlug });
       } else if (destination.pathname.endsWith('/calendario/')) {
         trackAction('calendar_link_click', { calendar_path: destination.pathname });
       }
     }
     document.addEventListener('click', click, true);
     const article = document.querySelector('[data-article-end]');
+    const slug = editorialSlug(path);
     const observer = new IntersectionObserver((entries) => {
-      if (entries.some((entry) => entry.isIntersecting) && paths.includes(path) && path.startsWith('/artigos/')) {
-        trackAction('article_read', { article_slug: path.split('/')[2] });
+      if (entries.some((entry) => entry.isIntersecting) && paths.includes(path) && slug) {
+        trackAction('article_read', { article_slug: slug });
         observer.disconnect();
       }
     });

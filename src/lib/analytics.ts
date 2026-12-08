@@ -1,4 +1,5 @@
 import { entryAttribution } from './analytics-attribution';
+import { editorialSlug, measuredTool } from './analytics-routes';
 
 const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 export const preferenceKey = 'gachaverse:analytics:v1';
@@ -127,13 +128,13 @@ export function trackPage(path: string, allowedPaths: readonly string[]) {
   entry = undefined;
   if (previousLocation) {
     const previous = new URL(previousLocation).pathname;
-    if ((previous.startsWith('/artigos/') && path.startsWith('/ferramentas/')) ||
-        (previous.startsWith('/ferramentas/') && path.startsWith('/artigos/'))) {
+    if ((editorialSlug(previous) && measuredTool(path)) ||
+        (measuredTool(previous) && editorialSlug(path))) {
       command('event', 'tool_article_navigation', fields);
     }
   }
   if (path === '/conteudo/codigos/') command('event', 'redemption_center_view', fields);
-  if (path === '/ferramentas/calculadora-pity/') command('event', 'pity_calculator_open', fields);
+  if (measuredTool(path) === 'calculadora-pity') command('event', 'pity_calculator_open', fields);
 }
 
 export function trackAction(name: 'game_click' | 'article_read' | 'redemption_click' | 'redemption_code_copy' | 'redemption_game_select' | 'pity_calculation' | 'pity_banner_change' | 'pity_calculator_reset' | 'commercial_offer_click' | 'article_link_click' | 'tool_link_click' | 'calendar_link_click', fields: Record<string, string>) {

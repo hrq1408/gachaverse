@@ -11,7 +11,7 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-08
 versao: "4.8"
 imagem: /images/artigos/honkai-star-rail-4-8-transmissao.webp
 textoAlternativo: Quadro de filme com símbolo de reprodução
@@ -21,6 +21,8 @@ fontes:
     url: https://www.hoyolab.com/article/47713469
   - titulo: HoYoverse — crossover announcement
     url: https://www.youtube.com/watch?v=GpykEcVpzGs
+  - titulo: HoYoverse — teaser Terra Innominata
+    url: https://www.hoyolab.com/article/47710157
 relacionados:
   - honkai-star-rail-astra-yao-gratis
   - honkai-star-rail-guia-iniciantes
@@ -35,3 +37,7 @@ O anúncio marca **19h30 em UTC+8**, o que equivale a 11h30 UTC, 8h30 em Brasíl
 ## O que já foi anunciado
 
 A colaboração com Zenless Zone Zero ficou confirmada para a 4.8, com Ellen e Astra Yao em Star Rail. A recompensa de login da Astra tem sua própria janela e começa após a atualização. Confira a [central de códigos](/conteudo/codigos/) somente depois do programa para ver se houve anúncio de resgate e qual o prazo.
+
+## O que diz o teaser Terra Innominata
+
+A HoYoverse publicou um teaser que remete a um novo rumo em **11 de dezembro**, mesma data do programa especial. O teaser ainda não confirma funções de personagens, datas de banners ou códigos de resgate. Use o link oficial da transmissão acima para acompanhar o anúncio.

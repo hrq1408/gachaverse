@@ -1,0 +1,79 @@
+{
+  "id": "minecraft-deep-freeze-guia-iniciantes",
+  "category": "tendencias",
+  "kind": "noticia",
+  "cover": "banner",
+  "sources": [
+    {
+      "title": "Mojang — lançamento de Deep Freeze",
+      "url": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date"
+    },
+    {
+      "title": "Mojang — primeira noite",
+      "url": "https://www.minecraft.net/en-us/article/how-survive-your-first-night-minecraft"
+    },
+    {
+      "title": "Microsoft — balanço FY26 Q1",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1"
+    }
+  ],
+  "related": [
+    "melhores-jogos-gacha-2027"
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-08",
+  "publishBy": "2026-12-15",
+  "locales": {
+    "pt-BR": {
+      "slug": "minecraft-deep-freeze-guia-iniciantes",
+      "title": "Minecraft Deep Freeze: como começar e sobreviver à primeira noite",
+      "description": "Comece no modo Sobrevivência, organize a primeira noite e saiba o que a atualização Deep Freeze acrescenta em 8 de dezembro.",
+      "intro": "A Mojang anunciou **Deep Freeze para 8 de dezembro de 2026**. É uma oportunidade para começar em Minecraft. A Microsoft informou **155 milhões de usuários ativos mensais em outubro de 2025**, no balanço do primeiro trimestre fiscal de 2026. Esse número é histórico e não representa uma medição atual de popularidade ou de buscas.",
+      "sections": [
+        {
+          "title": "Faça o básico antes de explorar",
+          "body": "Em Sobrevivência, reúna madeira, faça uma bancada e use a primeira picareta para obter pedra. Antes de escurecer, monte um abrigo que possa fechar e coloque tochas. Se ainda não tiver iluminação suficiente, reduza a área do abrigo ou aguarde o amanhecer antes de voltar a explorar."
+        },
+        {
+          "title": "O que muda com Deep Freeze",
+          "body": "O anúncio destaca cavernas de gelo, estalactites de gelo, cristais e uma variante congelada de zumbi chamada Frostbite que arremessa bolas de gelo. Deixe a exploração dessas cavernas para depois de estabelecer um ponto seguro. Em um mundo antigo, guarde uma cópia antes de instalar versões de teste. Veja outras datas no [calendário de lançamentos](/conteudo/lancamentos/)."
+        }
+      ],
+      "alt": "Estandarte geométrico com estrela"
+    },
+    "en": {
+      "slug": "minecraft-deep-freeze-beginners-guide",
+      "title": "Minecraft Deep Freeze: a beginner’s guide to the first night",
+      "description": "Use your first day well, make shelter and see what the December 8 Deep Freeze game drop adds.",
+      "intro": "Mojang announced **December 8, 2026** for **Deep Freeze**. Microsoft reported **155 million monthly active Minecraft users in October 2025**, during its fiscal 2026 first-quarter earnings call. That is a historical audience figure rather than a reading of current searches.",
+      "sections": [
+        {
+          "title": "A practical first-day checklist",
+          "body": "In Survival, gather wood, make a crafting table and use your first pickaxe to collect stone. Before dark, build a shelter you can close and place torches. If you lack the materials to light a large space, build smaller or wait for daylight before exploring."
+        },
+        {
+          "title": "When to look for the new biome",
+          "body": "The announcement introduces ice caves with icicles, ice crystals and a Frostbite zombie variant that throws ice balls. Build a safe base first. If you want to try test versions in a world you already play, keep a backup. See the [release calendar](/en/releases/) for other confirmed dates."
+        }
+      ],
+      "alt": "Geometric banner with a star"
+    },
+    "es": {
+      "slug": "minecraft-deep-freeze-guia-principiantes",
+      "title": "Minecraft Deep Freeze: guía para sobrevivir a la primera noche",
+      "description": "Aprende a preparar un refugio en Supervivencia y conoce las novedades de Deep Freeze del 8 de diciembre.",
+      "intro": "Mojang anunció **Deep Freeze para el 8 de diciembre de 2026**. Microsoft informó de **155 millones de usuarios activos mensuales en octubre de 2025**, en los resultados del primer trimestre fiscal de 2026. Es un dato histórico y no mide las búsquedas ni el público actual.",
+      "sections": [
+        {
+          "title": "Qué hacer durante el primer día",
+          "body": "En Supervivencia, recoge madera, fabrica una mesa de trabajo y usa tu primer pico para conseguir piedra. Antes de que caiga la noche, construye un refugio que puedas cerrar y coloca antorchas. Si te faltan materiales, hazlo más pequeño o espera a que amanezca antes de salir."
+        },
+        {
+          "title": "Cuándo explorar las cuevas nuevas",
+          "body": "El anuncio presenta cuevas de hielo, carámbanos, cristales y una variante de zombi llamada Frostbite que lanza bolas de hielo. Entra después de asegurar un refugio. Si pruebas versiones experimentales en un mundo anterior, guarda una copia. Consulta el [calendario de lanzamientos](/es/lanzamientos/) para otras fechas."
+        }
+      ],
+      "alt": "Estandarte geométrico con una estrella"
+    }
+  }
+}

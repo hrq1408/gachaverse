@@ -1,12 +1,14 @@
 ---
-editorialId: "petit-planet-recompensas-lancamento"
-slug: "petit-planet-recompensas-lanzamiento"
-status: "published"
+editorialId: petit-planet-recompensas-lancamento
+slug: petit-planet-recompensas-lanzamiento
+status: published
 reviewed: true
-sourceRevision: "c7fc680a540ed2a9b0011106a3b64f83250769cc2313c4dd6613de3b50915b81"
-title: "Cómo recoger las recompensas de lanzamiento de Petit Planet"
-description: "Consulta los pasos del prerregistro, el evento de siete días y el buzón PuffPost para recoger premios."
-imageAlt: "Ilustración editorial de un pequeño planeta con jardín, estanque e invernadero bajo las estrellas."
+sourceRevision: 21f52eecbcdc29f31522fd3b6ce96a530bd8df7ffd18e42f37b79c2affca9f49
+title: Cómo recoger las recompensas de lanzamiento de Petit Planet
+description: Consulta los pasos del prerregistro, el evento de siete días y el
+  buzón PuffPost para recoger premios.
+imageAlt: Ilustración editorial de un pequeño planeta con jardín, estanque e
+  invernadero bajo las estrellas.
 ---
 
 El **prerregistro**, el **registro diario** y los **códigos de canje** tienen pasos distintos. Antes de empezar, confirma que usas la cuenta del prerregistro y el servidor de tu personaje.
@@ -25,3 +27,7 @@ HoYoverse anunció **Bestie Star-Light** para jugadores prerregistrados, incluid
 ## Código y buzón
 
 Comprueba y copia PTPL1204 en el [centro de canje](/jogos/petit-planet/codigos/). En el juego, abre **Ajustes → Cuenta → Código de canje** y recoge el mensaje en el **buzón PuffPost**. En tu lista personal, separa canjear el código de recoger sus objetos.
+
+## Plazo de A Letter to Planet Tenders
+
+El plazo en el centro de eventos termina el **3 de enero de 2027 a las 05:59:59 UTC+8**, es decir, el **2 de enero a las 21:59:59 UTC**. HoYoverse indica que las recompensas pendientes pasan al **PuffPost Box** después del evento. El código de canje tiene otro plazo.

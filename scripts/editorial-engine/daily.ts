@@ -54,6 +54,7 @@ const storefronts = [
   {publisher:'PlayStation', kind:'news', url:'https://blog.playstation.com/feed/'},
   {publisher:'Xbox Wire', kind:'news', url:'https://news.xbox.com/en-us/feed/'},
   {publisher:'The Game Awards', kind:'events', url:'https://thegameawards.com/news'},
+  {publisher:'The Game Awards · YouTube', kind:'events', url:'https://www.youtube.com/feeds/videos.xml?channel_id=UCqDS7KWjAPKv-7ZSlro9OiQ'},
 ] as const;
 
 export async function monitorStorefronts(get = fetch) {

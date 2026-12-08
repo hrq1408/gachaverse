@@ -1,0 +1,80 @@
+{
+  "id": "marathon-symbiosis-acesso-aberto",
+  "category": "eventos",
+  "kind": "evento",
+  "cover": "quest",
+  "sources": [
+    {
+      "title": "Bungie — Open Play Week e Crew Up",
+      "url": "https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up"
+    },
+    {
+      "title": "Bungie — trailer oficial de Symbiosis",
+      "url": "https://www.youtube.com/watch?v=Jnoj3ePnL4s"
+    },
+    {
+      "title": "Bungie — visão geral de Symbiosis",
+      "url": "https://press.bungie.com/en-AU/Future-of-Marathon-Part-2-takes-players-deeper-into-Tau-Ceti-and-shows"
+    }
+  ],
+  "related": [
+    "epic-jogos-gratuitos-semana-2026-12-07",
+    "path-of-exile-2-lancamento-gratis"
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-08",
+  "publishBy": "2026-12-15",
+  "locales": {
+    "pt-BR": {
+      "slug": "marathon-symbiosis-acesso-aberto",
+      "title": "Marathon Symbiosis: acesso aberto de 8 a 15 de dezembro",
+      "description": "Confira como testar Marathon no PC, PS5 e Xbox Series e o que muda com Expedition, Bishop e Perimeter.",
+      "intro": "A Bungie marcou **Symbiosis** para **8 de dezembro** e abriu uma semana de acesso gratuito até **15 de dezembro de 2026**. O teste permite jogar sem comprar o título durante a janela de acesso. Confira os horários da sua loja antes de marcar uma sessão.",
+      "alt": "Emblema de missão violeta",
+      "sections": [
+        {
+          "title": "Onde testar e por onde começar",
+          "body": "Procure Marathon no **Steam para PC**, **PlayStation 5** ou **Xbox Series X|S**. Na primeira sessão, use Expedition para aprender movimentação e trabalho de equipe contra inimigos controlados pelo jogo. Depois, experimente Perimeter para conhecer o mapa revisado e comparar o ritmo com as partidas de extração."
+        },
+        {
+          "title": "O que é temporário e o que continua",
+          "body": "Expedition estreia como a primeira fase do PvE permanente. A atualização também inclui o novo shell Bishop, alterações em Perimeter e novos equipamentos e recompensas. A semana de teste termina em 15 de dezembro; a janela de recompensas de Crew Up é separada. Veja outros tipos de acesso na [central de jogos gratuitos](/conteudo/jogos-gratuitos/)."
+        }
+      ]
+    },
+    "en": {
+      "slug": "marathon-symbiosis-open-play",
+      "title": "Marathon Symbiosis: free Open Play Week and what changed",
+      "description": "Try Marathon on Steam, PS5 or Xbox Series from December 8 to 15 and learn what Expedition and Bishop add.",
+      "intro": "Bungie scheduled **Symbiosis** and the start of Open Play Week for **December 8, 2026**. The free trial runs through **December 15**. Check your storefront for the local cutoff before arranging a session.",
+      "alt": "Purple mission badge",
+      "sections": [
+        {
+          "title": "Where to play and what to try first",
+          "body": "Look for Marathon on **Steam for PC**, **PS5** or **Xbox Series X|S**. Start in Expedition if you want to learn movement and coordination against computer-controlled enemies. Then play on the updated Perimeter map to compare the pace with extraction matches."
+        },
+        {
+          "title": "What stays after the trial",
+          "body": "Expedition is the first stage of the permanent PvE mode. Symbiosis adds the Bishop shell, Perimeter changes and gear and rewards. Access without purchase ends with Open Play Week. Crew Up rewards have a separate window. Browse other types of offers in the [free games desk](/en/free-games/)."
+        }
+      ]
+    },
+    "es": {
+      "slug": "marathon-symbiosis-acceso-abierto",
+      "title": "Marathon Symbiosis: acceso gratuito del 8 al 15 de diciembre",
+      "description": "Consulta las plataformas, cómo probar Marathon y qué traen Expedition, Bishop y el mapa Perimeter.",
+      "intro": "**Symbiosis** y la semana de acceso abierto comienzan el **8 de diciembre de 2026**. La prueba gratuita termina el **15 de diciembre**. Consulta la hora de cierre en tu tienda antes de organizar una sesión.",
+      "alt": "Insignia de misión violeta",
+      "sections": [
+        {
+          "title": "En qué plataformas jugar y por dónde empezar",
+          "body": "Busca Marathon en **Steam para PC**, **PS5** o **Xbox Series X|S**. Empieza por Expedition para practicar movimiento y coordinación contra enemigos controlados por el juego. Prueba luego Perimeter para conocer el mapa actualizado y comparar su ritmo con las partidas de extracción."
+        },
+        {
+          "title": "Qué se queda tras la prueba",
+          "body": "Expedition inicia el modo JcE permanente. La actualización incorpora el shell Bishop, cambios en Perimeter y más equipo y recompensas. El acceso sin compra termina con la semana de prueba y Crew Up tiene su propio plazo. Consulta otras ofertas en [Juegos gratis](/es/juegos-gratis/)."
+        }
+      ]
+    }
+  }
+}

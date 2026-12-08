@@ -1,0 +1,75 @@
+{
+  "id": "xbox-game-pass-dezembro-2026",
+  "category": "noticias",
+  "kind": "noticia",
+  "cover": "trade",
+  "sources": [
+    {
+      "title": "Xbox Wire — catálogo de dezembro de 2026",
+      "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+    },
+    {
+      "title": "Xbox — catálogo e disponibilidade",
+      "url": "https://www.xbox.com/en-US/xbox-game-pass/games"
+    }
+  ],
+  "related": [
+    "steam-lancamentos-promocoes-dezembro-2026"
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-08",
+  "publishBy": "2026-12-15",
+  "locales": {
+    "pt-BR": {
+      "slug": "xbox-game-pass-dezembro-2026",
+      "title": "Xbox Game Pass em dezembro de 2026: jogos e planos",
+      "description": "Veja as entradas confirmadas para 8 de dezembro e como conferir o plano e a plataforma de cada jogo no Game Pass.",
+      "intro": "A seleção de dezembro do **Xbox Game Pass** inclui **The Grinch 2: Saving Christmas** e **The Precinct** em **8 de dezembro**. O Xbox Wire também lista Hela: of Mice & Magic e The Outlast Trials entre as adições de 1º de dezembro.",
+      "alt": "Vitrine estilizada em verde",
+      "sections": [
+        {
+          "title": "O que jogar em dezembro",
+          "body": "The Grinch 2 e The Precinct foram listados para Cloud, Xbox Series X|S, portáteis e PC nos planos Ultimate, Premium e PC Game Pass. Hela foi anunciado para Ultimate e PC Game Pass, enquanto The Outlast Trials também foi listado para Premium. Em 15 de dezembro, Luna Abyss se torna disponível no Premium, além de Ultimate e PC Game Pass."
+        },
+        {
+          "title": "Como conferir antes de baixar",
+          "body": "Abra o catálogo com a conta que tem a assinatura e selecione seu dispositivo. Confira se a ficha está incluída no plano e se o aparelho é compatível com a modalidade desejada. Jogos que entram em um plano podem já estar em outro. Para opções fora de assinatura, consulte [Jogos Gratuitos](/conteudo/jogos-gratuitos/)."
+        }
+      ]
+    },
+    "en": {
+      "slug": "xbox-game-pass-december-2026",
+      "title": "Xbox Game Pass December 2026: games, devices and plans",
+      "description": "See what Xbox confirmed for December 8 and how to check the plan and device for each game.",
+      "intro": "The December **Xbox Game Pass** lineup includes **The Grinch 2: Saving Christmas** and **The Precinct** on **December 8**. The publisher’s announcement also lists Hela: of Mice & Magic and The Outlast Trials from December 1.",
+      "alt": "Stylized green storefront",
+      "sections": [
+        {
+          "title": "What to play this month",
+          "body": "Xbox lists The Grinch 2 and The Precinct on Cloud, Xbox Series X|S, handheld and PC for Ultimate, Premium and PC Game Pass. Hela is listed for Ultimate and PC Game Pass, while The Outlast Trials also includes Premium. Luna Abyss comes to Premium on December 15 after being available on Ultimate and PC Game Pass."
+        },
+        {
+          "title": "Check your plan before downloading",
+          "body": "Open the catalog on the device you intend to use and check the title card with your own account. A game joining one plan can already be on another. For offers that do not require Game Pass, check [Free games](/en/free-games/)."
+        }
+      ]
+    },
+    "es": {
+      "slug": "xbox-game-pass-diciembre-2026",
+      "title": "Xbox Game Pass en diciembre de 2026: juegos y planes",
+      "description": "Consulta las incorporaciones del 8 de diciembre, el calendario y cómo comprobar el plan de cada juego.",
+      "intro": "El catálogo de **Xbox Game Pass** incorpora **The Grinch 2: Saving Christmas** y **The Precinct** el **8 de diciembre**. Xbox Wire también anunció Hela: of Mice & Magic y The Outlast Trials desde el día 1.",
+      "alt": "Escaparate estilizado en verde",
+      "sections": [
+        {
+          "title": "Qué jugar en diciembre",
+          "body": "The Grinch 2 y The Precinct figuran para nube, Xbox Series X|S, dispositivos portátiles y PC en Ultimate, Premium y PC Game Pass. Hela se anunció para Ultimate y PC Game Pass. The Outlast Trials también figura en Premium. Luna Abyss se incorpora a Premium el 15 de diciembre y ya estaba en Ultimate y PC Game Pass."
+        },
+        {
+          "title": "Cómo comprobar la disponibilidad",
+          "body": "Entra en el catálogo desde tu dispositivo y verifica la ficha con tu cuenta. Una incorporación a un plan puede llevar tiempo disponible en otro. Si buscas opciones sin suscripción de Xbox, consulta [Juegos gratis](/es/juegos-gratis/)."
+        }
+      ]
+    }
+  }
+}

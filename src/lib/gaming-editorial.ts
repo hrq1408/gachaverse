@@ -26,6 +26,8 @@ const officialHosts = new Set([
   'store.steampowered.com','steamcommunity.com','partner.steamgames.com','store.epicgames.com','www.epicgames.com',
   'www.nintendo.com','www.nintendo.co.jp','www.playstation.com','blog.playstation.com','www.xbox.com','news.xbox.com',
   'thegameawards.com','www.thegameawards.com','pathofexile2.com','www.pathofexile.com','www.pathofexile2.com',
+  'www.bungie.net','press.bungie.com','www.warframe.com','www.minecraft.net','help.minecraft.net','www.microsoft.com',
+  'www.rockstargames.com','www.roblox.com',
 ]);
 
 export function secureEditorialUrl(raw: string) {

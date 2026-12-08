@@ -4,15 +4,19 @@ import { officialEditorialUrl } from '@/lib/gaming-editorial';
 const base = z.object({
   article: z.string().regex(/^[a-z0-9-]+$/), title: z.string().min(1), platform: z.string().min(1),
   source: z.url().refine(officialEditorialUrl), startsAt: z.union([z.iso.date(), z.iso.datetime({offset:true})]),
-  endsAt: z.iso.datetime({offset:true}).optional(),
+  endsAt: z.union([z.iso.date(),z.iso.datetime({offset:true})]).optional(),
 });
 
-export const accessKinds = ['permanent','keep','demo','weekend'] as const;
+export const accessKinds = ['permanent','keep','demo','weekend','trial'] as const;
 export const freeGameSchema = base.extend({ kind:z.enum(accessKinds) }).strict()
   .refine(row=> !row.endsAt || Date.parse(row.endsAt)>Date.parse(row.startsAt))
-  .refine(row=>row.kind === 'keep' || row.kind === 'weekend' ? !!row.endsAt : row.kind !== 'permanent' || !row.endsAt);
+  .refine(row=>['keep','weekend','trial'].includes(row.kind) ? !!row.endsAt : row.kind !== 'permanent' || !row.endsAt);
 
 const dates = [
+  { article:'minecraft-deep-freeze-guia-iniciantes',title:'Minecraft · Deep Freeze',platform:'Minecraft',
+    source:'https://www.minecraft.net/en-us/article/deep-freeze-official-release-date',startsAt:'2026-12-08',kind:'release' },
+  { article:'warframe-tau-atualizacao',title:'Warframe · Tau',platform:'Warframe',
+    source:'https://www.warframe.com/en/news/devstream199',startsAt:'2026-12-09',kind:'release' },
   { article:'steam-lancamentos-promocoes-dezembro-2026',title:'Citystate Metropolis',platform:'Steam · Early Access',
     source:'https://store.steampowered.com/news/app/2828020/view/684145170657051127',startsAt:'2026-12-10',kind:'release' },
   { article:'steam-lancamentos-promocoes-dezembro-2026',title:'STAGE TOUR',platform:'Steam',
@@ -29,6 +33,9 @@ const dates = [
 export const gamingCalendar = z.array(base.extend({kind:z.enum(['event','release','sale'])}).strict()
   .refine(row=>!row.endsAt || Date.parse(row.endsAt)>Date.parse(row.startsAt))).parse(dates);
 export const freeGameCalendar = z.array(freeGameSchema).parse([
+  { article:'marathon-symbiosis-acesso-aberto',title:'Marathon · Open Play Week',platform:'Steam · PS5 · Xbox Series',
+    source:'https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up',
+    startsAt:'2026-12-08',endsAt:'2026-12-15',kind:'trial' },
   { article:'epic-jogos-gratuitos-semana-2026-12-07',title:'Strange Antiquities',platform:'Epic Games Store',
     source:'https://store.epicgames.com/en-US/free-games',startsAt:'2026-12-03T16:00:00Z',endsAt:'2026-12-10T16:00:00Z',kind:'keep' },
   { ...gamingCalendar.find(row=>row.title==='Path of Exile 2 · 1.0')!, kind:'permanent' },

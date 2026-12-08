@@ -9,11 +9,11 @@ import { localizedArticlePath, localizedArticles } from '@/i18n/visual-content';
 
 const copy = {
   'pt-BR': { browse:'Editorias de games', free:'Jogos gratuitos da semana', all:'Ver todos', source:'Fonte oficial',
-    kinds:{keep:'Grátis para manter',permanent:'Free-to-play permanente',demo:'Demonstração',weekend:'Fim de semana gratuito', event:'Evento',release:'Lançamento',sale:'Promoção'} },
+    kinds:{keep:'Grátis para manter',permanent:'Free-to-play permanente',demo:'Demonstração',weekend:'Fim de semana gratuito',trial:'Teste temporário', event:'Evento',release:'Lançamento',sale:'Promoção'} },
   en: { browse:'Gaming coverage', free:'Free games this week', all:'View all', source:'Official source',
-    kinds:{keep:'Free to keep',permanent:'Free-to-play',demo:'Demo',weekend:'Free weekend',event:'Event',release:'Release',sale:'Sale'} },
+    kinds:{keep:'Free to keep',permanent:'Free-to-play',demo:'Demo',weekend:'Free weekend',trial:'Limited-time trial',event:'Event',release:'Release',sale:'Sale'} },
   es: { browse:'Secciones de videojuegos', free:'Juegos gratis de la semana', all:'Ver todo', source:'Fuente oficial',
-    kinds:{keep:'Gratis para conservar',permanent:'Free-to-play',demo:'Demo',weekend:'Fin de semana gratis',event:'Evento',release:'Lanzamiento',sale:'Oferta'} },
+    kinds:{keep:'Gratis para conservar',permanent:'Free-to-play',demo:'Demo',weekend:'Fin de semana gratis',trial:'Prueba temporal',event:'Evento',release:'Lanzamiento',sale:'Oferta'} },
 } as const;
 
 function deskEntries(category: GamingCategory, locale: Locale) {
@@ -44,7 +44,7 @@ function ScheduleCards({ category, locale, heading: Heading = 'h3' }: {
       <p className="eyebrow">{copy[locale].kinds[row.kind]} · {row.platform}</p>
       <Heading>{row.title}</Heading>
       <p><time dateTime={row.startsAt}>{(row.startsAt.length===10?day:fmt).format(new Date(row.startsAt))}</time>{row.endsAt&&
-        <> – <time dateTime={row.endsAt}>{fmt.format(new Date(row.endsAt))}</time></>}{row.startsAt.length>10?' UTC':''}</p>
+        <> – <time dateTime={row.endsAt}>{(row.endsAt.length===10?day:fmt).format(new Date(row.endsAt))}</time></>}{row.startsAt.length>10?' UTC':''}</p>
       <a href={row.source}>{copy[locale].source}<span className="sr-only"> · {row.title}</span></a>
     </li>)}
   </ul>;
@@ -65,9 +65,7 @@ export function GamingDesk({ category, locale }: { category: GamingCategory; loc
 }
 
 export function GamingHighlights({ locale }: { locale: Locale }) {
-  const trends=deskEntries('tendencias',locale);
-  const featured=[...trends,...deskEntries('eventos',locale)].slice(0,3);
-  const categories=['tendencias','jogos-gratuitos','lancamentos'] as const;
+  const categories=['jogos-gratuitos','lancamentos'] as const;
   return <>
     {categories.map(category=><section key={category}>
       <div className="section-heading">
@@ -75,9 +73,21 @@ export function GamingHighlights({ locale }: { locale: Locale }) {
         <Link href={toolPath(gamingDesks[category].tool,locale)}>{copy[locale].all}
           <span className="sr-only"> · {gamingDesks[category][locale][0]}</span></Link>
       </div>
-      {category==='tendencias'?<div className="editorial-grid">
-        {featured.map(article=><ArticleCard key={article.slug} article={article} locale={locale} />)}
-      </div>:<ScheduleCards category={category} locale={locale} />}
+      <ScheduleCards category={category} locale={locale} />
     </section>)}
   </>;
+}
+
+export function GamingFrontPage({ locale }: { locale: Locale }) {
+  const recent=localizedArticles(locale)
+    .filter(article=>article.noticia || gamingCategories.some(category=>category===article.categoria && category!=='tendencias'))
+    .sort((a,b)=>b.publicacao.localeCompare(a.publicacao)||Number(!b.jogos.length)-Number(!a.jogos.length));
+  const featured=[...recent.slice(0,2),...deskEntries('tendencias',locale).slice(0,1)];
+  return <section aria-labelledby="gaming-front-heading">
+    <div className="section-heading"><h2 id="gaming-front-heading">
+      {({'pt-BR':'Notícias recentes e assuntos em alta',en:'Latest news and trending topics',es:'Últimas noticias y tendencias'})[locale]}
+    </h2></div>
+    <GamingDeskLinks locale={locale} />
+    <div className="editorial-grid">{featured.map(article=><ArticleCard key={article.slug} article={article} locale={locale} />)}</div>
+  </section>;
 }
