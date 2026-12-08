@@ -75,10 +75,17 @@ async function create(file: string, value: string | Buffer) {
   filesMade.push(file);
 }
 
-async function queue(today: string, trending: Set<string>) {
+async function queue(today: string, trending: Set<string>, proposed?: Pack) {
   const entries = await Promise.all((await readdir(queueDir)).filter(file=>file.endsWith('.json')).sort()
     .map(async file=>packSchema.parse(JSON.parse(await readFile(join(queueDir,file),'utf8')))));
   if(new Set(entries.map(entry=>entry.id)).size!==entries.length) throw new Error('Pauta duplicada na fila.');
+  if (proposed) {
+    const conflict = entries.some(entry => entry.id === proposed.id ||
+      entry.locales.en.slug === proposed.locales.en.slug || entry.locales.es.slug === proposed.locales.es.slug ||
+      sourceKey(entry.sources[0].url) === sourceKey(proposed.sources[0].url));
+    if (conflict) throw new Error('O pacote conflita com a fila existente.');
+    entries.splice(0, entries.length, proposed);
+  }
   const files = new Set(await readdir('content/artigos'));
   const publishedSources = new Set(articles.flatMap(row=>row.fontes.slice(0,1).map(source=>sourceKey(source.url))));
   const selected: Pack[]=[];
@@ -131,6 +138,15 @@ async function publish(packs: Pack[], today: string) {
 async function main() {
   const now=new Date();
   const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',dateStyle:'short'}).format(now);
+  if (process.argv[2] === '--validate-pack') {
+    const file = process.argv[3];
+    if (!file || (await stat(file)).size > 128_000) throw new Error('Arquivo do pacote inválido.');
+    const candidate = packSchema.parse(JSON.parse(await readFile(file, 'utf8')));
+    if (candidate.reviewedOn !== today) throw new Error('O pacote precisa da data de revisão atual.');
+    if ((await queue(today, new Set(), candidate)).length !== 1) throw new Error('Pacote duplicado ou fora da validade.');
+    console.log('Pacote validado: ' + candidate.id);
+    return;
+  }
   const used=new Set(articles.flatMap(row=>row.fontes.map(source=>sourceKey(source.url))));
   const [trends,video,stores]=await Promise.all([collectTrends(),discoverVideos(process.env.EDITORIAL_YOUTUBE_SNAPSHOT,now,used),monitorStorefronts()]);
   const trending=new Set(trends.flatMap(market=>market.items.flatMap(item=>item.games)));

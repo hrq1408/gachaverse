@@ -8,10 +8,10 @@ import { toolPath } from '../src/i18n/tools';
 import { gamingTrends } from '../scripts/editorial-engine/daily';
 
 test('só aceita origens públicas HTTPS sem credenciais, portas ou domínios semelhantes na fila oficial', () => {
-  for (const host of ['store.steampowered.com','store.epicgames.com','www.nintendo.com','www.playstation.com','news.xbox.com','thegameawards.com','pathofexile2.com']) {
+  for (const host of ['store.steampowered.com','store.epicgames.com','www.nintendo.com','www.playstation.com','news.xbox.com','thegameawards.com','pathofexile2.com','forums.warframe.com']) {
     assert(officialEditorialUrl('https://'+host+'/news'));
   }
-  for (const url of ['https://store.steampowered.com.evil.example/','https://store.steampowered.com@evil.example/','https://thegameawards.com:444/news/']) {
+  for (const url of ['https://store.steampowered.com.evil.example/','https://store.steampowered.com@evil.example/','https://thegameawards.com:444/news/','https://forums.warframe.com.evil.example/','https://other.warframe.com/']) {
     assert(!officialEditorialUrl(url));
   }
   for (const url of ['http://thegameawards.com/','https://127.0.0.1/','https://host.local/','javascript:alert(1)']) {
