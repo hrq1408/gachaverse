@@ -164,7 +164,9 @@ try {
     await page.getByRole('button',{name:'Salvar preferências'}).click();
     await page.evaluate(() => { document.body.dataset.navigationCheck = 'gachaverse-navigation-check'; });
     await page.getByRole('navigation',{name:'Navegação principal'}).getByText('Ferramentas').click();
-    await page.getByRole('link',{name:/Calculadora de pity/}).click();
+    await page.waitForURL(portal + '/ferramentas/');
+    await page.getByRole('main').getByRole('link',{name:/Calculadora de pity/}).click();
+    await page.waitForURL(portal + '/ferramentas/calculadora-pity/');
     assert.equal(await page.locator('body').getAttribute('data-navigation-check'), 'gachaverse-navigation-check');
     await page.locator('#pity').fill('70');await page.locator('.guarantee input').check();
     await page.locator('.pity-wallet input').first().fill('2879');await page.locator('.pity-wallet input').last().fill('2');
