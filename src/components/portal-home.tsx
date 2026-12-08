@@ -1,5 +1,4 @@
 import { ArticleCard } from '@/components/article';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Calculator, CalendarDays, ChartNoAxesColumnIncreasing, Gamepad2, Gift } from 'lucide-react';
 import { AdBanner } from '@/components/ad-banner';
@@ -13,18 +12,14 @@ import { BannerCalendar } from '@/components/banner-calendar';
 import { banners } from '@/content/banners';
 import { PartnerOffers } from '@/features/partners/partner-offers';
 import { guidesPath, type Locale } from '@/i18n/locales';
-import { gameDirectoryPath, localizedArticles, localizedArticlePath, trackerGuidePath } from '@/i18n/visual-content';
+import { gameDirectoryPath, localizedArticles, toolsDirectoryPath, trackerGuidePath } from '@/i18n/visual-content';
 import { toolPath } from '@/i18n/tools';
 import { localizedReward } from '@/i18n/catalog-copy';
-import { GamingFrontPage, GamingHighlights } from './gaming-desk';
+import { GamingDeskLinks, GamingHighlights } from './gaming-desk';
+import { selectEditorialNews, isEditorialNews } from '@/lib/editorial-news';
 
 const homeCopy = {
   "pt-BR": {
-    "eyebrow": "Guias de jogos gacha",
-    "title": "Guias, ferramentas e códigos dos seus",
-    "accent": "jogos favoritos.",
-    "intro": "Dicas, builds, códigos de resgate, banners, calculadoras e guias completos dos principais jogos gacha.",
-    "explore": "Explorar jogos",
     "codes": "Códigos de resgate",
     "calendar": "Calendário de banners",
     "pity": "Calculadora de pity",
@@ -37,17 +32,9 @@ const homeCopy = {
     "empty": "Consulte a central para conferir os códigos disponíveis por jogo.",
     "games": "Jogos disponíveis",
     "allGames": "Ver todos os jogos",
-    "featured": "Conteúdo em destaque",
     "allGuides": "Ver todos os artigos",
-    "latest": "Últimos artigos",
-    "search": "Buscar no acervo"
   },
   "en": {
-    "eyebrow": "Gacha game guides",
-    "title": "Guides, tools, and codes for your",
-    "accent": "favorite games.",
-    "intro": "Tips, builds, redemption codes, banners, calculators, and in-depth guides for the major gacha games.",
-    "explore": "Explore games",
     "codes": "Redemption codes",
     "calendar": "Banner calendar",
     "pity": "Pity calculator",
@@ -60,17 +47,9 @@ const homeCopy = {
     "empty": "Visit the code center to check which codes are available for each game.",
     "games": "Featured games",
     "allGames": "View all games",
-    "featured": "Featured content",
     "allGuides": "View all articles",
-    "latest": "Latest articles",
-    "search": "Search the guides"
   },
   "es": {
-    "eyebrow": "Guías de juegos gacha",
-    "title": "Guías, herramientas y códigos de tus",
-    "accent": "juegos favoritos.",
-    "intro": "Consejos, configuraciones, códigos de canje, banners, calculadoras y guías completas de los principales juegos gacha.",
-    "explore": "Explorar juegos",
     "codes": "Códigos de canje",
     "calendar": "Calendario de banners",
     "pity": "Calculadora de pity",
@@ -83,10 +62,7 @@ const homeCopy = {
     "empty": "Consulta el centro de códigos para ver los códigos disponibles de cada juego.",
     "games": "Juegos disponibles",
     "allGames": "Ver todos los juegos",
-    "featured": "Contenido destacado",
     "allGuides": "Ver todos los artículos",
-    "latest": "Últimos artículos",
-    "search": "Buscar en las guías"
   }
 } as const;
 
@@ -110,34 +86,44 @@ export function PortalHome({ locale }: { locale: Locale }) {
     .filter(entry => isRecent(entry, now) && ['no-prazo', 'sem-prazo'].includes(codeStatus(entry, now)))
     .sort((a, b) => (b.publishedOn ?? '').localeCompare(a.publishedOn ?? ''))
     .slice(0, 4);
-  const featured = ['honkai-star-rail-cones-de-luz', 'honkai-star-rail-jades-estelares', 'onde-resgatar-codigos']
-    .flatMap(slug => entries.filter(article => localizedArticlePath(article.slug, locale) === localizedArticlePath(slug, locale)));
+  const [lead, second, third, ...news] = selectEditorialNews(entries);
+  const secondary = [second, third].filter(Boolean);
+  const guides = entries.filter(article => !isEditorialNews(article) && article.categoria === 'artigos').slice(0, 6);
+  const editorial = ({
+    'pt-BR': { heading: 'Notícias de jogos e guias gacha', intro: 'Acompanhe as novidades e encontre códigos, banners e ferramentas para os jogos que você joga.', top: 'Destaques', latest: 'Últimas notícias', all: 'Ver todas as notícias', guides: 'Guias recentes', tools: 'Ferramentas de gacha', allTools: 'Ver todas as ferramentas' },
+    en: { heading: 'Gaming news and gacha guides', intro: 'Catch up on gaming news and find codes, banners, and tools for the games you play.', top: 'Top stories', latest: 'Latest news', all: 'View all news', guides: 'Recent guides', tools: 'Gacha tools', allTools: 'View all tools' },
+    es: { heading: 'Noticias de juegos y guías gacha', intro: 'Ponte al día con las novedades y encuentra códigos, banners y herramientas para tus juegos.', top: 'Destacadas', latest: 'Últimas noticias', all: 'Ver todas las noticias', guides: 'Guías recientes', tools: 'Herramientas gacha', allTools: 'Ver todas las herramientas' },
+  })[locale];
+  const newsHref = toolPath('news', locale);
 
   return <>
-    <section className="portal-hero">
-      <div className="shell portal-hero-inner">
-        <div>
-          <p className="eyebrow">{c.eyebrow}</p>
-          <h1>{c.title} <em>{c.accent}</em></h1>
-          <p className="intro">{c.intro}</p>
-          <div className="actions">
-            <a className="button primary" href="#jogos"><Gamepad2 size={19} aria-hidden="true" /> {c.explore}</a>
-            <Link className="button secondary" href={codesHref}><Gift size={18} aria-hidden="true" /> {c.codes}</Link>
-          </div>
+    <div className="shell home-content editorial-shell editorial-home">
+      <header className="editorial-intro">
+        <h1>{editorial.heading}</h1><p>{editorial.intro}</p>
+      </header>
+      {lead && <section aria-labelledby="home-showcase-heading">
+        <div className="section-heading"><h2 id="home-showcase-heading">{editorial.top}</h2><Link href={newsHref}>{editorial.all}</Link></div>
+        <div className="lead-news-grid" data-editorial-showcase>
+          <ArticleCard article={lead} locale={locale} variant="lead" priority />
+          {secondary.length > 0 && <div className="lead-news-secondary">{secondary.map(article =>
+            <ArticleCard key={article.slug} article={article} locale={locale} variant="secondary" />)}</div>}
         </div>
-        <Image className="portal-hero-art" src="/images/hero-gachaverse.webp" alt="" width={900} height={793} preload />
-      </div>
-    </section>
-    <div className="shell home-content">
-      <GamingFrontPage locale={locale} />
+      </section>}
       <nav id="atalhos" className="home-shortcuts" aria-label={c.quick}>
         {shortcuts.map(({ title, href, icon: Icon }) => <Link className="shortcut" key={href} href={href}>
           <span className="shortcut-icon"><Icon size={22} aria-hidden="true" /></span>{title}<ArrowRight className="shortcut-arrow" size={16} aria-hidden="true" />
         </Link>)}
       </nav>
-      <BannerCalendar entries={banners} snapshot={now} locale={locale} home />
-      <PetitLaunchCard locale={locale} now={now} />
-      <GamingHighlights locale={locale} />
+      {news.length > 0 && <section aria-labelledby="home-latest-heading">
+        <div className="section-heading"><h2 id="home-latest-heading">{editorial.latest}</h2><Link href={newsHref}>{editorial.all}</Link></div>
+        <GamingDeskLinks locale={locale} />
+        <div className="news-feed-grid home-news-grid" data-editorial-feed>{news.slice(0, 6).map(article =>
+          <ArticleCard key={article.slug} article={article} locale={locale} variant="compact" />)}</div>
+      </section>}
+      <section id="jogos">
+        <div className="section-heading"><h2>{c.games}</h2><Link href={gameDirectoryPath(locale)}>{c.allGames}</Link></div>
+        <div className="card-grid games-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>
+      </section>
       <section>
         <div className="section-heading"><h2>{c.recent}</h2><Link href={codesHref}>{c.central}</Link></div>
         {codes.length ? <ul className="card-grid">{codes.map(({ game, code, expiresAt, rewards }) =>
@@ -150,19 +136,19 @@ export function PortalHome({ locale }: { locale: Locale }) {
             <CopyRedemptionCode entry={{ game, code, expiresAt }} locale={locale} />
           </li>)}</ul> : <p>{c.empty}</p>}
       </section>
-      <section id="jogos">
-        <div className="section-heading"><h2>{c.games}</h2><Link href={gameDirectoryPath(locale)}>{c.allGames}</Link></div>
-        <div className="card-grid games-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>
-      </section>
       <AdBanner placement="home" locale={locale} />{locale === 'pt-BR' && <PartnerOffers />}
-      {featured.length > 0 && <section>
-        <div className="section-heading"><h2>{c.featured}</h2><Link href={guidesHref}>{c.allGuides}</Link></div>
-        <div className="editorial-grid">{featured.map(article => <ArticleCard key={article.slug} article={article} locale={locale} />)}</div>
-      </section>}
+      <BannerCalendar entries={banners} snapshot={now} locale={locale} home />
+      <PetitLaunchCard locale={locale} now={now} />
       <section>
-        <div className="section-heading"><h2>{c.latest}</h2><Link href={toolPath('search', locale)}>{c.search}</Link></div>
-        <div className="editorial-grid">{entries.filter(article => !featured.includes(article)).slice(0, 6).map(article => <ArticleCard key={article.slug} article={article} locale={locale} />)}</div>
+        <div className="section-heading"><h2>{editorial.guides}</h2><Link href={guidesHref}>{c.allGuides}</Link></div>
+        <div className="editorial-grid">{guides.map(article => <ArticleCard key={article.slug} article={article} locale={locale} />)}</div>
       </section>
+      <section>
+        <div className="section-heading"><h2>{editorial.tools}</h2><Link href={toolsDirectoryPath(locale)}>{editorial.allTools}</Link></div>
+        <div className="home-shortcuts">{shortcuts.slice(2, 6).map(({ title, href, icon: Icon }) =>
+          <Link className="shortcut" key={href} href={href}><span className="shortcut-icon"><Icon size={22} aria-hidden="true" /></span>{title}</Link>)}</div>
+      </section>
+      <GamingHighlights locale={locale} />
     </div>
   </>;
 }

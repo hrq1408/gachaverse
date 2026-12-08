@@ -5,6 +5,7 @@ import { freeGameCalendar, gamingCalendar } from '@/content/gaming-calendar';
 import { gamingCategories, gamingDesks, type GamingCategory } from '@/lib/gaming-editorial';
 import type { Locale } from '@/i18n/locales';
 import { toolPath } from '@/i18n/tools';
+import { selectEditorialNews } from '@/lib/editorial-news';
 import { localizedArticlePath, localizedArticles } from '@/i18n/visual-content';
 
 const copy = {
@@ -17,12 +18,12 @@ const copy = {
 } as const;
 
 function deskEntries(category: GamingCategory, locale: Locale) {
-  return localizedArticles(locale).filter(article=>article.categoria===category ||
-    (category==='noticias' && article.noticia));
+  const articles = localizedArticles(locale);
+  return category === 'noticias' ? selectEditorialNews(articles) : articles.filter(article => article.categoria === category);
 }
 
 export function GamingDeskLinks({ locale, current }: { locale: Locale; current?: GamingCategory }) {
-  return <nav className="actions" aria-label={copy[locale].browse}>
+  return <nav className="actions editorial-desk-nav" aria-label={copy[locale].browse}>
     {gamingCategories.map(category=><Link key={category} className="button secondary"
       href={toolPath(gamingDesks[category].tool,locale)} aria-current={current===category?'page':undefined}>
       {gamingDesks[category][locale][0]}
@@ -52,9 +53,9 @@ function ScheduleCards({ category, locale, heading: Heading = 'h3' }: {
 
 export function GamingDesk({ category, locale }: { category: GamingCategory; locale: Locale }) {
   const [title,description]=gamingDesks[category][locale];
-  return <SectionPage eyebrow="GachaVerse" title={title} description={description}>
+  return <SectionPage eyebrow="GachaVerse" title={title} description={description} editorial>
     <GamingDeskLinks locale={locale} current={category} />
-    <div className="content-stack">
+    <div className="content-stack editorial-stack">
       <ScheduleCards category={category} locale={locale} heading="h2" />
       <div className="editorial-grid">
         {deskEntries(category,locale).map(article=><ArticleCard key={article.slug} article={article} locale={locale}
@@ -76,18 +77,4 @@ export function GamingHighlights({ locale }: { locale: Locale }) {
       <ScheduleCards category={category} locale={locale} />
     </section>)}
   </>;
-}
-
-export function GamingFrontPage({ locale }: { locale: Locale }) {
-  const recent=localizedArticles(locale)
-    .filter(article=>article.noticia || gamingCategories.some(category=>category===article.categoria && category!=='tendencias'))
-    .sort((a,b)=>b.publicacao.localeCompare(a.publicacao)||Number(!b.jogos.length)-Number(!a.jogos.length));
-  const featured=[...recent.slice(0,2),...deskEntries('tendencias',locale).slice(0,1)];
-  return <section aria-labelledby="gaming-front-heading">
-    <div className="section-heading"><h2 id="gaming-front-heading">
-      {({'pt-BR':'Notícias recentes e assuntos em alta',en:'Latest news and trending topics',es:'Últimas noticias y tendencias'})[locale]}
-    </h2></div>
-    <GamingDeskLinks locale={locale} />
-    <div className="editorial-grid">{featured.map(article=><ArticleCard key={article.slug} article={article} locale={locale} />)}</div>
-  </section>;
 }

@@ -47,7 +47,7 @@ try {
       if (width === 1440) {
         const articles = await page.locator('#guias .editorial-grid article').evaluateAll(cards =>
           cards.map(card => card.querySelector('h3 a')?.href ?? card.querySelector('a')?.href));
-        assert.equal(articles.length, 13);
+        assert.equal(articles.length, 21, locale + " deve mostrar os 21 guias publicados de Petit Planet.");
         for (const link of articles) {
           assert(link?.startsWith(origin));
           assert.equal((await page.goto(link)).status(), 200);

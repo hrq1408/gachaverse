@@ -6,7 +6,6 @@ slug: zzz-alvorada-guia
 descricao: "Confira o equipamento anunciado, a especialidade e como aproveitar a audição antes de investir em uma build."
 jogos: [zenless-zone-zero]
 categoria: artigos
-noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
 atualizacao: 2026-12-01

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { games, sections } from '@/content/catalog';
+import { isEditorialNews } from '@/lib/editorial-news';
 import type { Article } from '@/content/articles';
 import type { Locale } from '@/i18n/locales';
 import { gameHubPath, toolPath } from '@/i18n/tools';
@@ -43,15 +44,19 @@ function BannerPeriod({ article, locale }: { article: Article; locale: Locale })
   return <p>{labels[locale].period} (UTC) · <time dateTime={article.periodo.inicio}>{format.format(new Date(article.periodo.inicio))}</time> {labels[locale].until} <time dateTime={article.periodo.fim}>{format.format(new Date(article.periodo.fim))}</time></p>;
 }
 
-export function ArticleCard({ article, level = 3, locale = 'pt-BR', href }: { article: Article; level?: 2 | 3; locale?: Locale; href?: string }) {
+export function ArticleCard({ article, level = 3, locale = 'pt-BR', href, variant = 'standard', priority = false }: { article: Article; level?: 2 | 3; locale?: Locale; href?: string; variant?: 'standard' | 'lead' | 'secondary' | 'compact'; priority?: boolean }) {
   const Heading = level === 2 ? 'h2' : 'h3';
-  return <article className="editorial-card">
-    <Image className="editorial-cover" src={article.imagem} alt="" width={640} height={360} />
+  const news = isEditorialNews(article);
+  const category = news && !isGamingCategory(article.categoria) ? gamingDesks.noticias[locale][0] : localizedSection(article.categoria, locale).title;
+  const game = games.find(item => article.jogos.includes(item.slug));
+  return <article className={'editorial-card' + (variant === 'standard' ? '' : ' editorial-card--' + variant)} data-kind={news ? 'news' : 'guide'}>
+    <Image className="editorial-cover" src={article.imagem} alt={variant === 'standard' ? '' : article.textoAlternativo}
+      width={1200} height={675} preload={priority} />
     <div className="editorial-copy"><div className="editorial-meta">
-      <span>{localizedSection(article.categoria, locale).title}</span>
+      <span>{game && variant !== 'standard' ? game.name + ' · ' : ''}{category}</span>
       <ArticleDate value={article.publicacao} locale={locale} /></div>
     <Heading><Link href={href ?? localizedArticlePath(article.slug, locale)}>{article.titulo}</Link></Heading>
-    <p>{article.descricao}</p>
+    {variant !== 'compact' && <p>{article.descricao}</p>}
     <BannerPeriod article={article} locale={locale} /></div>
   </article>;
 }
@@ -80,7 +85,7 @@ export function ArticleHeader({ article, locale = 'pt-BR' }: { article: Article;
 export function ArticleContents({ article, locale = 'pt-BR' }: { article: Article; locale?: Locale }) {
   if (!article.headings.length) return null;
   return <nav className="panel article-toc" aria-label={labels[locale].tocLabel}>
-    <h2>{labels[locale].toc}</h2><ol className="mt-3 list-decimal pl-5">
+    <h2>{isEditorialNews(article) ? ({ 'pt-BR': 'Nesta matéria', en: 'In this article', es: 'En este artículo' })[locale] : labels[locale].toc}</h2><ol className="mt-3 list-decimal pl-5">
       {article.headings.map((heading) => <li key={heading.id} style={{ marginInlineStart: (heading.level - 2) + 'em' }}>
         <a href={'#' + heading.id}>{heading.title}</a>
       </li>)}

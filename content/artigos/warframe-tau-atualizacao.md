@@ -7,6 +7,7 @@ descricao: Veja a data de Tau, as áreas Fornax e Perita, Brysko, Kullervo Prime
   e os requisitos confirmados.
 jogos: []
 categoria: lancamentos
+noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-08

@@ -115,7 +115,7 @@ async function publish(packs: Pack[], today: string) {
     const pt=pack.locales['pt-BR'];
     await create('content/artigos/'+pack.id+'.md',markdown({
       status:'publicado',revisado:true,titulo:pt.title,slug:pack.id,descricao:pt.description,jogos:pack.game?[pack.game]:[],
-      categoria:pack.category??'artigos',noticia:!pack.category||pack.category==='noticias'?true:undefined,
+      categoria:pack.category??'artigos',noticia:pack.kind==='noticia'||pack.kind==='evento'||pack.category==='noticias'?true:undefined,
       autor:'Equipe editorial do GachaVerse',publicacao:today,atualizacao:today,
       imagem:image,textoAlternativo:pt.alt,legendaImagem:'Ilustração editorial original do GachaVerse.',
       ...(pack.version?{versao:pack.version}:{}),fontes:pack.sources.map(s=>({titulo:s.title,url:s.url})),relacionados:pack.related,
