@@ -1,0 +1,73 @@
+{
+  "id": "warframe-prime-time-505-xenoflora",
+  "category": "eventos",
+  "kind": "evento",
+  "reviewed": true,
+  "sources": [
+    {
+      "title": "Digital Extremes — programação das transmissões de 7 a 13 de dezembro de 2026",
+      "url": "https://forums.warframe.com/topic/1534442-community-stream-schedule-december-7-13-2026/"
+    },
+    {
+      "title": "Digital Extremes — campanha de emblemas de chat de Tau na Twitch",
+      "url": "https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-starts-december-9/"
+    }
+  ],
+  "reviewedOn": "2026-12-08",
+  "publishBy": "2026-12-10",
+  "cover": "banner",
+  "related": ["warframe-tau-atualizacao"],
+  "locales": {
+    "pt-BR": {
+      "slug": "warframe-prime-time-505-xenoflora",
+      "title": "Warframe Prime Time #505: horário e como ganhar Xenoflora",
+      "description": "Veja quando começa o Prime Time #505 e como ganhar o emblema Xenoflora com 30 minutos de transmissão na Twitch.",
+      "alt": "Ilustração editorial de um estandarte estilizado em fundo roxo",
+      "intro": "O Prime Time #505 de Warframe vai ao ar na quinta-feira, 10 de dezembro de 2026, às 19h30 no horário de Brasília. A live oficial participa da campanha de emblemas de chat da Twitch que celebra o lançamento de Tau.",
+      "sections": [
+        {
+          "title": "Onde assistir ao Prime Time #505",
+          "body": "A transmissão acontece no [canal oficial de Warframe na Twitch](https://www.twitch.tv/warframe). A Digital Extremes antecipou o início para 17h30 no horário do leste dos EUA (19h30 em Brasília) porque o The Game Awards acontece mais tarde na mesma noite."
+        },
+        {
+          "title": "Como ganhar o emblema Xenoflora",
+          "body": "Assista a 30 minutos do Prime Time #505 ou de qualquer live na [categoria Warframe da Twitch](https://www.twitch.tv/directory/category/warframe) durante a campanha. Ela começa em 9 de dezembro às 14h e termina em 23 de dezembro às 14h, no horário de Brasília. Você pode equipar Xenoflora como emblema no chat da Twitch."
+        }
+      ]
+    },
+    "en": {
+      "slug": "warframe-prime-time-505-xenoflora-badge",
+      "title": "Warframe Prime Time #505: Start time and how to earn Xenoflora",
+      "description": "Find out when Prime Time #505 starts and how to earn the Xenoflora chat badge by watching 30 minutes on Twitch.",
+      "alt": "Editorial illustration of a stylized banner on a purple background",
+      "intro": "Warframe Prime Time #505 airs on Thursday, December 10, 2026, at 5:30 p.m. ET (7:30 p.m. Brasília time). The official stream is part of a Twitch chat badge campaign celebrating the launch of Tau.",
+      "sections": [
+        {
+          "title": "Where to watch Prime Time #505",
+          "body": "Watch on the [official Warframe Twitch channel](https://www.twitch.tv/warframe). Digital Extremes moved the start to 5:30 p.m. ET because The Game Awards takes place later that evening."
+        },
+        {
+          "title": "How to earn the Xenoflora badge",
+          "body": "Watch 30 minutes of Prime Time #505 or any stream in the [Warframe category on Twitch](https://www.twitch.tv/directory/category/warframe) during the campaign. It runs from noon ET on December 9 to noon ET on December 23. You can equip Xenoflora as a badge in Twitch chat."
+        }
+      ]
+    },
+    "es": {
+      "slug": "warframe-prime-time-505-insignia-xenoflora",
+      "title": "Warframe Prime Time #505: horario y cómo conseguir Xenoflora",
+      "description": "Consulta el horario del Prime Time #505 y cómo conseguir la insignia Xenoflora viendo 30 minutos de directo en Twitch.",
+      "alt": "Ilustración editorial de un estandarte estilizado sobre un fondo morado",
+      "intro": "El Prime Time #505 de Warframe se emite el jueves 10 de diciembre de 2026 a las 17:30, hora del este de Estados Unidos (19:30 en Brasilia). El directo oficial forma parte de la campaña de insignias de chat de Twitch que celebra el lanzamiento de Tau.",
+      "sections": [
+        {
+          "title": "Dónde ver el Prime Time #505",
+          "body": "El directo se emite en el [canal oficial de Warframe en Twitch](https://www.twitch.tv/warframe). Digital Extremes adelantó el inicio a las 17:30, hora del este de Estados Unidos, porque The Game Awards se celebra más tarde esa misma noche."
+        },
+        {
+          "title": "Cómo conseguir la insignia Xenoflora",
+          "body": "Mira 30 minutos del Prime Time #505 o de cualquier directo de la [categoría Warframe en Twitch](https://www.twitch.tv/directory/category/warframe) durante la campaña. Empieza el 9 de diciembre a las 12:00 y termina el 23 de diciembre a las 12:00, hora del este de Estados Unidos. Puedes equipar Xenoflora como insignia en el chat de Twitch."
+        }
+      ]
+    }
+  }
+}
