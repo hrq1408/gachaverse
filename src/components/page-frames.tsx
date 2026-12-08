@@ -3,8 +3,8 @@ import { PageHeading } from './catalog';
 
 type Heading = { eyebrow: string; title: string; description: string };
 
-export function SectionPage({ children, before, ...heading }: Heading & { children: ReactNode; before?: ReactNode }) {
-  return <div className="shell interior">{before}<PageHeading {...heading} />{children}</div>;
+export function SectionPage({ children, before, editorial = false, ...heading }: Heading & { children: ReactNode; before?: ReactNode; editorial?: boolean }) {
+  return <div className={editorial ? 'shell interior editorial-shell' : 'shell interior'}>{before}<PageHeading {...heading} />{children}</div>;
 }
 
 export function InstitutionalPage({ children, as: Body = 'article', ...heading }: Heading & {

@@ -30,6 +30,6 @@ export function pageMetadata(title: string, description: string, path: string, i
       description,
       ...(site.url ? { images: ['/portal.webp'] } : {}),
     },
-    robots: { index: Boolean(site.url && index), follow: true },
+    robots: { index: Boolean(site.url && index), follow: true, ...(index && { 'max-image-preview': 'large' }) },
   };
 }

@@ -7,6 +7,7 @@ descricao: "Veja quando começa o Prime Time #505 e como ganhar o emblema
   Xenoflora com 30 minutos de transmissão na Twitch."
 jogos: []
 categoria: eventos
+noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-08

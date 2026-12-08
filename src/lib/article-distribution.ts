@@ -1,3 +1,4 @@
+import { isEditorialNews } from './editorial-news';
 import type { Article } from '@/content/articles';
 import type { Locale } from '@/i18n/locales';
 
@@ -10,7 +11,7 @@ export function articleGraph(article: Article, crumbs: Breadcrumb[], origin: str
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Article',
+        '@type': isEditorialNews(article) ? 'NewsArticle' : 'Article',
         '@id': canonical + '#article',
         mainEntityOfPage: canonical,
         headline: article.titulo,

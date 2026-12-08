@@ -6,7 +6,6 @@ slug: zzz-robin-guia
 descricao: "Entenda a recompensa de login, o canal limitado e o equipamento anunciado de Robin."
 jogos: [zenless-zone-zero]
 categoria: artigos
-noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
 atualizacao: 2026-12-01
