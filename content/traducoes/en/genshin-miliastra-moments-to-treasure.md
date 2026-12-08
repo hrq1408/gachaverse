@@ -3,10 +3,10 @@ editorialId: "genshin-miliastra-moments-to-treasure"
 slug: "genshin-miliastra-moments-to-treasure"
 status: "published"
 reviewed: true
-sourceRevision: "bdeb45863cce179820712e6de66b397e85b60ee6e1bad3e73b6f92b85188713e"
+sourceRevision: "cebf21a45b8a900258207c4028155ee2c0e14b232f64453dcd329fcc3bd37bbc"
 title: "Miliastra Wonderland: how to join Moments to Treasure"
 description: "Check the Adventure Rank requirement, claim deadline and web rewards in Genshin Impact."
-imageAlt: "A lakeside city with windmills between green hills."
+imageAlt: "Open scrapbook with frames and paper stars by the water."
 ---
 
 Moments to Treasure is a web event available at **Adventure Rank 1 or above**. It began November 27 and ends on **December 8 at 03:59:59 (UTC+8)**, which is **December 7 at 19:59:59 UTC**.

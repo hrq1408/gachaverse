@@ -3,11 +3,11 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-livestream
 status: published
 reviewed: true
-sourceRevision: 08a73af6804c5ce34f0b6b926d94954af9476f1ae18a13760a6905a0717b5eb0
+sourceRevision: "e6a566abb26ed4f1d430aea730e522c8906e592e69bdbb86c86f8b6a43902016"
 title: "Honkai: Star Rail 4.8 livestream date, time and where to watch"
 description: Find the official Traveler from the Film Reel broadcast and convert
   the December 11 start time to your region.
-imageAlt: Film frame with a play symbol
+imageAlt: "Space railway observation deck facing a luminous spiral."
 ---
 
 The Honkai: Star Rail 4.8 Special Program, *Traveler from the Film Reel*, is scheduled for **Friday, December 11 at 11:30 UTC**. This is the broadcast slot. The game update follows a separate schedule.

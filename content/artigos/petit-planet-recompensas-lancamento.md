@@ -12,10 +12,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
 atualizacao: 2026-12-08
 noticia: true
-imagem: /images/jogos/petit-planet.webp
-textoAlternativo: Ilustração editorial de um pequeno planeta com jardim, lago e
-  estufa sob as estrelas.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: "/images/artigos/petit-planet-recompensas-lancamento-editorial.webp"
+textoAlternativo: "Presente de boas-vindas com conchas e fitas acima de um planeta-jardim."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: HoYoverse — FAQ de lançamento
     url: https://planet.hoyoverse.com/en-us/news?detail=167464

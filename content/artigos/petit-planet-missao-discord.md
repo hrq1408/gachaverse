@@ -12,9 +12,9 @@ noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-07
-imagem: /images/artigos/petit-planet-missao-discord.webp
-textoAlternativo: Emblema de missão com estrela em fundo violeta
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/petit-planet-missao-discord-editorial.webp"
+textoAlternativo: "Pacote laranja entre pequenos asteroides ligados por balões de conversa."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 versao: "1.0"
 fontes:
   - titulo: HoYoverse — missão de lançamento no Discord

@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-3-4-pre-download"
 slug: "zenless-zone-zero-3-4-predescarga"
 status: "published"
 reviewed: true
-sourceRevision: "4e0407e7bb1a9aaa6e82ea4c0101dff72f7a0132a432ed9f8e0d78efc9671c0b"
+sourceRevision: "b1873c58a4b00610f4060356f9cce08bc3fd829decf473e5ad4edd6337ccdbe4"
 title: "Zenless Zone Zero 3.4: predescarga, mantenimiento y colaboración"
 description: "Consulta tamaños de predescarga, horarios locales y detalles confirmados de los banners de la Dama del Albor y Robin."
-imageAlt: "Callejón urbano al anochecer, con luz ámbar y una anomalía circular."
+imageAlt: "Flecha luminosa de descarga sobre una ciudad nocturna."
 ---
 
 HoYoverse habilitó la predescarga el **30 de noviembre a las 12:00 (UTC+8)**. Termina el 2 de diciembre a las 05:50 (UTC+8), diez minutos antes del mantenimiento previsto. La versión 3.4 se anunció para el **2 de diciembre** y el mantenimiento durará unas cinco horas.

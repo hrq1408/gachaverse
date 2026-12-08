@@ -3,11 +3,11 @@ editorialId: petit-planet-starmigo-market
 slug: petit-planet-starmigo-market
 status: published
 reviewed: true
-sourceRevision: 5144c3e72aa4ac62550ad8a61eb31fb4bd43ef687f6113ba0e541825e0b02466
+sourceRevision: "f9e42984ded8bc8503f7acec770e9344917dd81c15da220481caad92063f9540"
 title: "Starmigo Market de Petit Planet: cómo comparar precios de cultivos"
 description: Compara los precios de Greenmarket y aprende cuándo usar un Star
   Code para vender tu cosecha en otro planeta.
-imageAlt: Puesto de mercado estilizado sobre fondo verde
+imageAlt: "Mercado al aire libre con faroles y puestos en un planeta diminuto."
 ---
 
 El **Starmigo Market**, anunciado el 6 de diciembre, es la herramienta oficial de Petit Planet para comparar cuánto pagan distintos Greenmarkets por tus cultivos. Consulta el precio antes de apartar la parte de la cosecha que quieres vender.

@@ -13,9 +13,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-07
 versao: "7.3"
-imagem: /images/artigos/genshin-impact-7-3-banners-eventos.webp
-textoAlternativo: Coroa azul sobre círculos concêntricos
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp"
+textoAlternativo: "Dois estandartes sobre uma praça alpina iluminada por lanternas."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: HoYoverse — Version 7.3 events overview
     url: https://www.youtube.com/watch?v=OCC5F4cqTdc

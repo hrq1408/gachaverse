@@ -11,9 +11,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-28
 atualizacao: 2026-12-01
 versao: "3.8"
-imagem: /images/jogos/wuthering-waves.webp
-textoAlternativo: Ruínas costeiras cobertas de vegetação sob rochas flutuantes e névoa azul.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: "/images/artigos/wuthering-waves-3-8-eventos-dezembro-editorial.webp"
+textoAlternativo: "Aurora e ondas luminosas sobre uma costa rochosa."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: Kuro Games — notas da versão 3.8 em português
     url: https://wutheringwaves.kurogames.com/pt-BR/main/news/detail/5781

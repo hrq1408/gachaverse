@@ -11,9 +11,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-30
 atualizacao: 2026-12-01
 versao: "3.4"
-imagem: /images/jogos/zenless-zone-zero.webp
-textoAlternativo: Viela urbana ao entardecer com luz âmbar e uma anomalia circular no céu.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: "/images/artigos/zenless-zone-zero-3-4-pre-download-editorial.webp"
+textoAlternativo: "Seta luminosa de download sobre uma cidade noturna."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: HoYoverse — pré-download e manutenção
     url: https://www.hoyolab.com/article/47606997

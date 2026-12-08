@@ -3,11 +3,11 @@ editorialId: petit-planet-season-of-snowfall
 slug: petit-planet-season-of-snowfall
 status: published
 reviewed: true
-sourceRevision: 47a7b1c3e25c7aeb75c632743620a21f0aa2bcb73bab8e12f47357ad0ae43560
+sourceRevision: "35e0491bf9dd9c7597b913282317bb49a4e53cf59c97f93251995dc059aefccf"
 title: "Petit Planet Season of Snowfall: start time and Travel Pass"
 description: Check the first season’s start time, how to unlock the Travel Pass
   and when to exchange seasonal Keepsakes.
-imageAlt: Snowflake against a blue background
+imageAlt: "Snow-covered cottage on a tiny planet under a lavender sky."
 ---
 
 Season of Snowfall begins **December 10 at 22:00 UTC** (5 p.m. EST), or **December 11 at 06:00 UTC+8**. The HoYoLAB winter creation contest opened earlier and has a separate schedule.

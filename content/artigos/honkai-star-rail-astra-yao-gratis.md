@@ -13,9 +13,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-07
 versao: "4.8"
-imagem: /images/artigos/honkai-star-rail-astra-yao-gratis.webp
-textoAlternativo: Microfone rosa com anéis luminosos
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/honkai-star-rail-astra-yao-gratis-editorial.webp"
+textoAlternativo: "Microfone em um palco futurista iluminado em rosa e violeta."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: HoYoverse — Astra Yao login reward
     url: https://www.hoyolab.com/article/47507004

@@ -55,7 +55,7 @@ export function ArticleCard({ article, level = 3, locale = 'pt-BR', href, varian
     <div className="editorial-copy"><div className="editorial-meta">
       <span>{game && variant !== 'standard' ? game.name + ' · ' : ''}{category}</span>
       <ArticleDate value={article.publicacao} locale={locale} /></div>
-    <Heading><Link href={href ?? localizedArticlePath(article.slug, locale)}>{article.titulo}</Link></Heading>
+    <Heading><Link data-editorial-card={variant} href={href ?? localizedArticlePath(article.slug, locale)}>{article.titulo}</Link></Heading>
     {variant !== 'compact' && <p>{article.descricao}</p>}
     <BannerPeriod article={article} locale={locale} /></div>
   </article>;

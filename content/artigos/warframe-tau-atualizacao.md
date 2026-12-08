@@ -8,12 +8,13 @@ descricao: Veja a data de Tau, as áreas Fornax e Perita, Brysko, Kullervo Prime
 jogos: []
 categoria: lancamentos
 noticia: true
+editorial: { subject: warframe, importance: major }
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-08
-imagem: /images/artigos/warframe-tau-atualizacao.webp
-textoAlternativo: Foguete estilizado em azul
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/warframe-tau-atualizacao-editorial.webp"
+textoAlternativo: "Nave e ruínas sob duas luas, cercadas por um mapa estelar luminoso."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: Digital Extremes — visão geral do Devstream 199
     url: https://www.warframe.com/en/news/devstream199

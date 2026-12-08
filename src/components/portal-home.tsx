@@ -16,7 +16,7 @@ import { gameDirectoryPath, localizedArticles, toolsDirectoryPath, trackerGuideP
 import { toolPath } from '@/i18n/tools';
 import { localizedReward } from '@/i18n/catalog-copy';
 import { GamingDeskLinks, GamingHighlights } from './gaming-desk';
-import { selectEditorialNews, isEditorialNews } from '@/lib/editorial-news';
+import { editorialDay, selectHeadlines, isEditorialNews } from '@/lib/editorial-news';
 
 const homeCopy = {
   "pt-BR": {
@@ -86,8 +86,8 @@ export function PortalHome({ locale }: { locale: Locale }) {
     .filter(entry => isRecent(entry, now) && ['no-prazo', 'sem-prazo'].includes(codeStatus(entry, now)))
     .sort((a, b) => (b.publishedOn ?? '').localeCompare(a.publishedOn ?? ''))
     .slice(0, 4);
-  const [lead, second, third, ...news] = selectEditorialNews(entries);
-  const secondary = [second, third].filter(Boolean);
+  const { highlights, feed: news } = selectHeadlines(entries, editorialDay());
+  const [lead, ...secondary] = highlights;
   const guides = entries.filter(article => !isEditorialNews(article) && article.categoria === 'artigos').slice(0, 6);
   const editorial = ({
     'pt-BR': { heading: 'Notícias de jogos e guias gacha', intro: 'Acompanhe as novidades e encontre códigos, banners e ferramentas para os jogos que você joga.', top: 'Destaques', latest: 'Últimas notícias', all: 'Ver todas as notícias', guides: 'Guias recentes', tools: 'Ferramentas de gacha', allTools: 'Ver todas as ferramentas' },

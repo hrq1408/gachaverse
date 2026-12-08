@@ -13,9 +13,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-07
 versao: "1.0"
-imagem: /images/artigos/petit-planet-correcoes-dezembro.webp
-textoAlternativo: Chave de manutenção sobre um painel laranja
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/petit-planet-correcoes-dezembro-editorial.webp"
+textoAlternativo: "Pequeno planeta com uma oficina de brinquedo e ferramentas."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: HoYoverse — Known Issues & Optimizations
     url: https://www.hoyolab.com/article/47663555

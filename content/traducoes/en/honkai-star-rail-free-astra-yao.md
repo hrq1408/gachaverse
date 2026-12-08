@@ -3,11 +3,11 @@ editorialId: honkai-star-rail-astra-yao-gratis
 slug: honkai-star-rail-free-astra-yao
 status: published
 reviewed: true
-sourceRevision: 514c239b63e61b57d43679e6fbe761365805321fbef32f9b61ffb0086cb3a4e7
+sourceRevision: "3bce041a61bffa64c68f8dd73b4b0bd3b3daf6ecdd9ac2fc026992ac15971eea"
 title: "How to get Astra Yao for free in Honkai: Star Rail"
 description: See when Astra Yao’s login reward begins, when it ends and what
   comes with the free five-star.
-imageAlt: Pink microphone with luminous rings
+imageAlt: "Microphone on a futuristic stage lit in pink and violet."
 ---
 
 HoYoverse announced **one free limited 5-star Astra Yao** in Honkai: Star Rail. The Quantum Harmony character comes with materials to build her to level 60. The claim window runs from after the 4.8 update through the end of 5.0.

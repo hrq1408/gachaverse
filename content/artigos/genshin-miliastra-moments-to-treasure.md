@@ -11,9 +11,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-30
 atualizacao: 2026-11-30
 versao: "7.2"
-imagem: /images/jogos/genshin-impact.webp
-textoAlternativo: Cidade de moinhos à beira de um lago, entre colinas verdes.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: "/images/artigos/genshin-miliastra-moments-to-treasure-editorial.webp"
+textoAlternativo: "Álbum aberto com molduras e estrelas de papel sobre a água."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: Genshin Impact — anúncio oficial do evento web
     url: https://genshin.hoyoverse.com/m/en/news/detail/167477

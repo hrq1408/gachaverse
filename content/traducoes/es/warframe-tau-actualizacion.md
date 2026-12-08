@@ -3,11 +3,11 @@ editorialId: warframe-tau-atualizacao
 slug: warframe-tau-actualizacion
 status: published
 reviewed: true
-sourceRevision: 9fcc5a01e5181bfd9499c34f5123d480d711b4f99edf89fed6d1d5319b150efb
+sourceRevision: "422b4e782b2c07c2ed1d50e8840e9a287e2cf445a5506dd3f7d679459c1ce78f"
 title: "Warframe Tau: fecha del 9 de diciembre y novedades confirmadas"
 description: Consulta el lanzamiento de Tau, las zonas de Fornax y Perita y cómo
   preparar el Camino de Acero.
-imageAlt: Cohete estilizado en azul
+imageAlt: "Nave y ruinas bajo dos lunas y un mapa estelar luminoso."
 ---
 
 Digital Extremes confirmó **Tau para el 9 de diciembre de 2026 en todas las plataformas**. El Devstream 199 mostró parte del nuevo sistema. Consulta la hora de disponibilidad en tu cliente.

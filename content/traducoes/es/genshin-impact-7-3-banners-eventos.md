@@ -3,11 +3,11 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-eventos
 status: published
 reviewed: true
-sourceRevision: 427cfb0f41c81b10f716055997bc23f2560e80a73fe00bef9df02b14eb0a5c43
+sourceRevision: "c6b7e638a98e478ba2ec20516dafc125acbef2eb259a95039db0eeb580371ee6"
 title: "Genshin Impact 7.3: personajes, banners y eventos confirmados"
 description: Repasa el lanzamiento del 16 de diciembre, las dos fases de
   gachapones y los eventos de la versión 7.3.
-imageAlt: Corona azul sobre círculos concéntricos
+imageAlt: "Dos estandartes sobre una plaza alpina iluminada por faroles."
 ---
 
 Genshin Impact **7.3**, *The World She Loves*, llega el **16 de diciembre**. La presentación oficial confirmó dos debuts y dos regresos. Consulta en tu servidor la hora de cierre de cada gachapón.

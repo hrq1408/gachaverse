@@ -3,10 +3,10 @@ editorialId: wuthering-waves-3-8-eventos-dezembro
 slug: wuthering-waves-3-8-eventos-diciembre
 status: published
 reviewed: true
-sourceRevision: eae98eb13e5512cab7361b878d410927385122665cf550abe862f35c62a7631f
+sourceRevision: "0d7be538c93210990c9edd6e5cf045e5e2007a3e00a973ad281dba6c31aef3e0"
 title: "Wuthering Waves 3.8: eventos de diciembre y fin de los banners de la fase 1"
 description: "Consulta cuándo terminan los banners de Sigrika y Qiuyuan y organiza los eventos de diciembre de la versión 3.8 según la hora del servidor."
-imageAlt: Ruinas costeras cubiertas de vegetación bajo rocas flotantes y niebla azul.
+imageAlt: "Aurora y ondas luminosas sobre una costa rocosa."
 ---
 
 El primer plazo del 3 de diciembre es el de los banners de Sigrika y Qiuyuan. Kuro Games sitúa su cierre a las **09:59, hora del servidor**. La campaña de Logística Lollo y el evento de combate empiezan a las **10:00**, pero terminan en fechas distintas. Comprueba la cuenta regresiva del juego antes de organizarte según tu hora local.

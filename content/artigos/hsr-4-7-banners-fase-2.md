@@ -11,9 +11,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
 atualizacao: 2026-12-01
 versao: "4.7"
-imagem: /images/jogos/honkai-star-rail.webp
-textoAlternativo: "Trem futurista entre estrelas."
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: "/images/artigos/hsr-4-7-banners-fase-2-editorial.webp"
+textoAlternativo: "Estandartes turquesa e âmbar sobre uma plataforma no espaço."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: "Comunicado oficial da HoYoverse"
     url: https://www.hoyolab.com/article/47618004?reply=1

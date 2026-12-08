@@ -3,10 +3,10 @@ editorialId: hsr-4-7-banners-fase-2
 slug: hsr-4-7-banners-fase-2
 status: published
 reviewed: true
-sourceRevision: "718e6e3866571e7e362b4facaaa40fe8ccf80eae370235cb16b843d34790919b"
+sourceRevision: "0c21cad8ff1c389cf8124ed4a677588255a442d11d21d385fd1c420273e9f0d3"
 title: "Honkai: Star Rail 4.7 Phase II banners and Light Cones"
 description: "Check the Phase II reruns, Light Cones, and server-time schedule."
-imageAlt: "A futuristic train among stars."
+imageAlt: "Turquoise and amber banners over a platform in space."
 ---
 
 The three reruns are scheduled for **December 2 at 12:00 through December 22, 2026 at 15:00**, server time. Aeon ★ Aha's Warp began with the version update and ends at the same time.

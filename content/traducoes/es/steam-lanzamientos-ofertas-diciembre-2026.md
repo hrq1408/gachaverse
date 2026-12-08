@@ -3,11 +3,11 @@ editorialId: steam-lancamentos-promocoes-dezembro-2026
 slug: steam-lanzamientos-ofertas-diciembre-2026
 status: published
 reviewed: true
-sourceRevision: 24cea1ad4ce2d4b8a28e305d5a5608cf89bdb9999e233773e41cd9957cdb6462
+sourceRevision: "df47a00113c327c541e3616f4a2382be3561c851152b46d1d3e3ece13fc49faf"
 title: "Steam en diciembre de 2026: lanzamientos y rebajas de invierno"
 description: Consulta los próximos estrenos de Steam y distingue las ofertas de
   reserva de las rebajas de invierno.
-imageAlt: Escaparate geométrico iluminado en verde
+imageAlt: "Tienda de videojuegos futurista iluminada entre la nieve."
 ---
 
 Las **rebajas de invierno de Steam 2026** van del **17 de diciembre al 4 de enero de 2027**. Empiezan y terminan a las **18:00 UTC**. Los lanzamientos y las promociones de cada editora pueden tener fechas distintas.
