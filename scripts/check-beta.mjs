@@ -157,7 +157,12 @@ try {
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
       }
-      await page.waitForLoadState('networkidle');
+      // goto waits for the document load. Verify rendered content and assets, independent of background prefetches.
+      await page.locator('main').waitFor({ state:'visible' });
+      const brokenImages = await page.locator('main img').evaluateAll(images =>
+        images.filter(image => image.complete && image.currentSrc && !image.naturalWidth).map(image => image.currentSrc));
+      assert.deepEqual(brokenImages, [], 'Imagens quebradas em ' + url);
+      assert.deepEqual(assetErrors, [], 'Erros no console ou nos assets em ' + url);
     }
     await page.goto(portal);
     await page.getByRole('button',{name:'Preferências de cookies'}).click();
