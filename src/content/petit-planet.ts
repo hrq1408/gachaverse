@@ -16,12 +16,12 @@ export const petitLaunch = {
 
 type EventDetails = { 'pt-BR': string; en: string; es: string };
 type GameEvent = {
-  id: string; game: string; name: string; start?: string; end?: string; source: string; details: EventDetails;
+  id: string; game: string; name: string; start?: string; end?: string; source: string; details: EventDetails; format?: 'broadcast' | 'release';
 };
 
 export const gameEvents: GameEvent[] = [
   {
-    id: 'hsr-48-special-program', game: 'honkai-star-rail', name: 'Honkai: Star Rail · 4.8 Special Program',
+    id: 'hsr-48-special-program', format: 'broadcast', game: 'honkai-star-rail', name: 'Honkai: Star Rail · 4.8 Special Program',
     start: '2026-12-11T19:30:00+08:00', source: 'https://www.hoyolab.com/article/47713469',
     details: {
       'pt-BR': 'Programa especial Traveler from the Film Reel, em 11 de dezembro às 8h30 de Brasília.',

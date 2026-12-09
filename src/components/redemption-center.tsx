@@ -82,8 +82,11 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
     };
   }, []);
   const listed = entries.map(entry => ({ entry, status: codeStatus(entry, now) }))
-    .filter(({ entry, status }) => (!gameFilter || entry.game === gameFilter) && (!hideUsed || !used.includes(codeKey(entry))) &&
+    .filter(({ entry, status }) => (!gameFilter || entry.game === gameFilter) && (!hideUsed || statusFilter === 'resgatados' || !used.includes(codeKey(entry))) &&
       (statusFilter === 'todos' || statusFilter === status ||
+        (statusFilter === 'recentes' && status !== 'expirado' && isRecent(entry, now)) ||
+        (statusFilter === 'vence-breve' && status !== 'expirado' && entry.expiresAt && Date.parse(entry.expiresAt) - now <= 48 * 3600000) ||
+        (statusFilter === 'resgatados' && used.includes(codeKey(entry))) ||
         (statusFilter === 'disponiveis' && (status === 'no-prazo' || status === 'sem-prazo'))))
     .sort((a, b) => (confirmedTimeLeft(a.entry, now) || Infinity) - (confirmedTimeLeft(b.entry, now) || Infinity) ||
       (b.entry.publishedOn ?? '').localeCompare(a.entry.publishedOn ?? ''));
@@ -124,6 +127,9 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
       </select></div>}
       <div><label htmlFor="redemption-status-filter">{c.available}</label><select id="redemption-status-filter" value={statusFilter} onChange={event => setStatusFilter(event.target.value)}>
         <option value="disponiveis">{c.try}</option>
+        <option value="recentes">{c.recentOnly}</option>
+        <option value="vence-breve">{c.expiringOnly}</option>
+        <option value="resgatados">{c.usedOnly}</option>
         <option value="todos">{c.records}</option>
         {Object.entries(labels).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
       </select></div>
@@ -154,7 +160,7 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
             redemptionUrl.searchParams.set('code', entry.code);
             return <li className="redemption-record" key={entry.code}>
             <div className="redemption-record-head">
-              <code>{entry.code}</code><span className="redemption-state" data-status={status}>{petitPlanetReview ? c.verifying : labels[status]}</span>
+              <code>{entry.code}</code>{marked && <span className="redemption-state redemption-used">{c.used}</span>}<span className="redemption-state" data-status={status}>{petitPlanetReview ? c.verifying : labels[status]}</span>
             </div>
             {((status !== 'expirado' && isRecent(entry, now)) || (remaining !== null && remaining > 0 && remaining <= 48 * 3600000)) &&
               <p className="redemption-highlight">{remaining !== null && remaining > 0 && remaining <= 48 * 3600000 ? c.expiring : c.recent}</p>}

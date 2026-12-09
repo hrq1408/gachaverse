@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import MarkdownIt from 'markdown-it';
 import { parse } from 'yaml';
 import { z } from 'zod';
+import { editorialPlatforms } from '@/lib/editorial-discovery';
 import { games } from './catalog';
 import { gamingCategories, secureEditorialUrl } from '@/lib/gaming-editorial';
 
@@ -28,6 +29,7 @@ const schema = z.object({
   atualizacao: z.iso.date(),
   versao: text.optional(),
   noticia: z.literal(true).optional(),
+  platforms: z.array(z.enum(editorialPlatforms)).optional(),
   editorial: z.object({
     importance: z.enum(['routine', 'notable', 'major']).optional(),
     subject: slug.optional(),

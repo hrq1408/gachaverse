@@ -1,3 +1,6 @@
+import { FavoriteGames } from './favorite-games';
+import { agendaFor } from '@/content/unified-agenda';
+import { localizedArticlePath } from '@/i18n/visual-content';
 import { ArticleCard } from '@/components/article';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Calculator, CalendarDays, ChartNoAxesColumnIncreasing, Gamepad2, Gift } from 'lucide-react';
@@ -94,6 +97,12 @@ export function PortalHome({ locale }: { locale: Locale }) {
     en: { heading: 'Gaming news and gacha guides', intro: 'Catch up on gaming news and find codes, banners, and tools for the games you play.', top: 'Top stories', latest: 'Latest news', all: 'View all news', guides: 'Recent guides', tools: 'Gacha tools', allTools: 'View all tools' },
     es: { heading: 'Noticias de juegos y guías gacha', intro: 'Ponte al día con las novedades y encuentra códigos, banners y herramientas para tus juegos.', top: 'Destacadas', latest: 'Últimas noticias', all: 'Ver todas las noticias', guides: 'Guías recientes', tools: 'Herramientas gacha', allTools: 'Ver todas las herramientas' },
   })[locale];
+  const favoriteNews = [...highlights, ...news].flatMap(article => article.jogos.map(game =>
+    ({ game, title: article.titulo, href: localizedArticlePath(article.slug,locale) })));
+  const favoriteCodes = redemptionCodes.filter(row => ['no-prazo','sem-prazo'].includes(codeStatus(row, now)))
+    .map(row => ({ game:row.game, title:row.code, href:locale==='pt-BR' ? '/jogos/'+row.game+'/codigos/' : codesHref+row.game+'/' }));
+  const favoriteAgenda = agendaFor(editorialDay()).flatMap(row => row.game
+    ? [{ game:row.game,title:row.title,href:toolPath('events',locale)+'#unified-agenda' }] : []);
   const newsHref = toolPath('news', locale);
 
   return <>
@@ -120,6 +129,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
         <div className="news-feed-grid home-news-grid" data-editorial-feed>{news.slice(0, 6).map(article =>
           <ArticleCard key={article.slug} article={article} locale={locale} variant="compact" />)}</div>
       </section>}
+      <FavoriteGames locale={locale} games={games.map(game=>({slug:game.slug,name:game.name}))} news={favoriteNews} codes={favoriteCodes} agenda={favoriteAgenda} />
       <section id="jogos">
         <div className="section-heading"><h2>{c.games}</h2><Link href={gameDirectoryPath(locale)}>{c.allGames}</Link></div>
         <div className="card-grid games-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>

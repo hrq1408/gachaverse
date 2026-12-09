@@ -8,6 +8,7 @@ descricao: Saiba onde recolher bônus de pré-registro, recompensas de login e
 jogos:
   - petit-planet
 categoria: artigos
+platforms: ["pc","android","ios"]
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
 atualizacao: 2026-12-08

@@ -9,11 +9,13 @@ import { games } from '../../src/content/catalog';
 import { redemptionCodes } from '../../src/content/redemption';
 import { gameEvents } from '../../src/content/petit-planet';
 import { banners } from '../../src/content/banners';
+import { agendaFor } from '../../src/content/unified-agenda';
 import { freeGameCalendar, gamingCalendar } from '../../src/content/gaming-calendar';
 import { loadTranslations, publishedTranslations, sourceRevision } from '../../src/i18n/articles';
 import { codeStatus } from '../../src/lib/redemption-status';
 import { similar } from './draft';
 import { collectTrends, discoverVideos, monitorStorefronts, normalize, sourceKey } from './daily';
+import { editorialPlatforms } from '../../src/lib/editorial-discovery';
 import { gamingCategories, officialEditorialUrl } from '../../src/lib/gaming-editorial';
 
 const queueDir = 'docs/editorial-engine/fila-publicacao';
@@ -39,7 +41,7 @@ const coverArt = z.discriminatedUnion('origin', [
     terms: z.url().refine(officialEditorialUrl) }).strict(),
 ]);
 const packSchema = z.object({
-  id:slug, subject:slug.optional(), importance:z.enum(['routine','notable','major']).optional(), game:z.enum(games.map(game=>game.slug)).optional(), category:z.enum(gamingCategories).optional(),
+  id:slug, platforms:z.array(z.enum(editorialPlatforms)).optional(), subject:slug.optional(), importance:z.enum(['routine','notable','major']).optional(), game:z.enum(games.map(game=>game.slug)).optional(), category:z.enum(gamingCategories).optional(),
   kind:z.enum(['noticia','lancamento-gratuito','codigo','banner','evento']),
   reviewed:z.literal(true), sources:z.array(source).min(2).max(6),
   reviewedOn:z.iso.date(), publishBy:z.iso.date(), version:text(22).optional(),
@@ -129,6 +131,7 @@ async function publish(packs: Pack[], today: string) {
     await create('content/artigos/'+pack.id+'.md',markdown({
       status:'publicado',revisado:true,titulo:pt.title,slug:pack.id,descricao:pt.description,jogos:pack.game?[pack.game]:[],
       categoria:pack.category??'artigos',noticia:pack.kind==='noticia'||pack.kind==='evento'||pack.category==='noticias'?true:undefined,
+      platforms: pack.platforms,
       editorial: { subject: pack.subject ?? pack.game, importance: pack.importance ?? (pack.kind === 'evento' ? 'notable' : 'routine') },
       autor:'Equipe editorial do GachaVerse',publicacao:today,atualizacao:today,
       imagem:image,textoAlternativo:pt.alt,legendaImagem:pack.coverArt?.credit ?? 'Ilustração geométrica original do GachaVerse.',
@@ -176,7 +179,7 @@ async function main() {
     ?'encerrado':Date.parse(row.startsAt)>now.getTime()?'programado':'aberto'}));
   const knownPetitCodes = new Set(redemptionCodes.filter(row => row.game === 'petit-planet').map(row => row.code.toUpperCase()));
   video.petitPlanetCodes = video.petitPlanetCodes.filter(candidate => !knownPetitCodes.has(candidate.code.toUpperCase()));
-  const report={trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames},
+  const report={trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames,agenda:agendaFor(today)},
     selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),published:[] as string[]};
   if(process.argv.includes('--publish')){
     await publish(selected,today);

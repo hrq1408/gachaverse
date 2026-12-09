@@ -22,7 +22,7 @@ const dates = [
   { article:'steam-lancamentos-promocoes-dezembro-2026',title:'STAGE TOUR',platform:'Steam',
     source:'https://store.steampowered.com/app/4452700/STAGE_TOUR/',startsAt:'2026-12-10',kind:'release' },
   { article:'the-game-awards-2026',title:'The Game Awards 2026',platform:'The Game Awards',
-    source:'https://thegameawards.com/watch',startsAt:'2026-12-10T19:30:00-05:00',kind:'event' },
+    source:'https://thegameawards.com/watch',startsAt:'2026-12-10T19:30:00-05:00',kind:'event',format:'broadcast' },
   { article:'path-of-exile-2-lancamento-gratis',title:'Path of Exile 2 · 1.0',platform:'PC · Mac · PS5 · Xbox Series',
     source:'https://store.steampowered.com/news/app/2694490/view/698783137904199598',startsAt:'2026-12-11T11:00:00-08:00',kind:'release' },
   { article:'steam-lancamentos-promocoes-dezembro-2026',title:'Steam Winter Sale',platform:'Steam',
@@ -30,7 +30,7 @@ const dates = [
     startsAt:'2026-12-17T10:00:00-08:00',endsAt:'2027-01-04T10:00:00-08:00',kind:'sale' },
 ];
 
-export const gamingCalendar = z.array(base.extend({kind:z.enum(['event','release','sale'])}).strict()
+export const gamingCalendar = z.array(base.extend({kind:z.enum(['event','release','sale']), format:z.literal('broadcast').optional()}).strict()
   .refine(row=>!row.endsAt || Date.parse(row.endsAt)>Date.parse(row.startsAt))).parse(dates);
 export const freeGameCalendar = z.array(freeGameSchema).parse([
   { article:'marathon-symbiosis-acesso-aberto',title:'Marathon · Open Play Week',platform:'Steam · PS5 · Xbox Series',

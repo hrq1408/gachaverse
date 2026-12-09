@@ -7,6 +7,7 @@ descricao: Confira como testar Marathon no PC, PS5 e Xbox Series e o que muda
   com Expedition, Bishop e Perimeter.
 jogos: []
 categoria: eventos
+platforms: ["steam","ps5","xbox-series"]
 noticia: true
 editorial: { subject: marathon, importance: major }
 autor: Equipe editorial do GachaVerse

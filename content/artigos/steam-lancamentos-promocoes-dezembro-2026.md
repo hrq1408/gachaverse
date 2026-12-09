@@ -7,6 +7,7 @@ descricao: Confira estreias de dezembro na Steam, a data da Winter Sale e a
   diferença entre pré-compra com desconto e oferta sazonal.
 jogos: []
 categoria: noticias
+platforms: ["steam"]
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07

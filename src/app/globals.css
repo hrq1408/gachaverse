@@ -459,3 +459,26 @@ button:not(:disabled) { cursor: pointer; }
   .editorial-shell .news-sidebar { margin-block-start: .5rem; }
 }
 .news-curated { margin-block: -.4rem .65rem; color: var(--muted); font-size: .82rem; }
+
+.editorial-filter-row { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin-block: 0 1rem; }
+.editorial-filter-row label { display: grid; gap: .3rem; min-width: 0; color: var(--text); font-size: .88rem; font-weight: 700; }
+.editorial-filter-row label:first-child { flex: 1 1 12rem; }
+.editorial-filter-row :is(input,select) { min-width: 0; min-height: 44px; max-width: 100%; border: 1px solid var(--control-border); border-radius: .6rem; background: var(--surface); color: var(--heading); padding-inline: .65rem; }
+.editorial-filter-row :is(input,select):focus-visible, .editorial-pager button:focus-visible, .favorite-game:focus-visible, .article-share button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.editorial-result-status { margin-block: .5rem; color: var(--text); }
+.editorial-pager { display: flex; justify-content: center; align-items: center; gap: .6rem; margin-block-start: 1rem; }
+.editorial-pager button:disabled { opacity: .55; cursor: default; }
+.editorial-shell:has(.editorial-discovery[data-filtered="true"]) [data-news-featured] { display: none; }
+.editorial-agenda { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: .75rem; }
+.editorial-agenda .section-card { overflow-wrap: anywhere; }
+.editorial-agenda h3 { color: var(--heading); font-weight: 750; }
+.favorite-games > p { color: var(--text); }
+.favorite-games .actions { margin-block: .6rem 1rem; }
+.favorite-games li a { display: inline-block; padding-block: .25rem; color: var(--link); }
+.favorite-game[aria-pressed="true"] { background: var(--subtle); border-color: var(--link); }
+.article-share { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin-block: .75rem; }
+.redemption-used { color: var(--success-text); }
+@media (max-width: 520px) {
+  .editorial-filter-row label { flex: 1 1 8rem; }
+  .editorial-filter-row label:first-child { flex-basis: 100%; }
+}

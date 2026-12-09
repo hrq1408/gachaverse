@@ -1,3 +1,5 @@
+import { ShareArticle } from './share-article';
+import { FavoriteGameButton } from './favorite-games';
 import { buildCharacters, characterPath } from '@/features/build-lab/catalog';
 import Link from 'next/link';
 import { AdBanner } from '@/components/ad-banner';
@@ -48,6 +50,7 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
       genre:'Life simulation',
     }) }} />}
     <PageHeading eyebrow={game.studio} title={game.name} description={game.slug === 'petit-planet' ? petitLaunch.descriptions[locale] : c.description} />
+    <div className="actions"><FavoriteGameButton locale={locale} game={game.slug} label={game.name} /></div>
     <a className="button secondary official" href={game.official}>{c.official}</a>
     <Link className="button secondary official ml-2" href={codes}>{c.redeem}</Link>
     {game.slug === 'petit-planet' && <Link className="button primary official ml-2" href={toolPath('planet', locale)}>{planetCenterLabel(locale)}</Link>}
@@ -84,6 +87,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
     <div className="article-columns"><article className="prose">
       {preview && <p className="panel">{preview}</p>}
       <ArticleHeader article={article} locale={locale} />
+      {!preview && <ShareArticle locale={locale} path={path} title={article.titulo} slug={article.slug} origin={site.url} />}
       <ArticleContents article={article} locale={locale} />
       <GuideDetails article={article} locale={locale} />
       <div className="markdown-body" dangerouslySetInnerHTML={{ __html: article.html }} />

@@ -7,6 +7,7 @@ descricao: Strange Antiquities é o jogo para manter na Epic Games Store até 10
   de dezembro. Confira o horário, como resgatar e o que vem depois.
 jogos: []
 categoria: jogos-gratuitos
+platforms: ["epic"]
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-07

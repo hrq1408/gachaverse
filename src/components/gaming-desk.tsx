@@ -5,6 +5,7 @@ import { freeGameCalendar, gamingCalendar } from '@/content/gaming-calendar';
 import { gamingCategories, gamingDesks, type GamingCategory } from '@/lib/gaming-editorial';
 import type { Locale } from '@/i18n/locales';
 import { toolPath } from '@/i18n/tools';
+import { UnifiedAgenda } from './unified-agenda';
 import { selectEditorialNews } from '@/lib/editorial-news';
 import { localizedArticlePath, localizedArticles } from '@/i18n/visual-content';
 
@@ -55,8 +56,9 @@ export function GamingDesk({ category, locale }: { category: GamingCategory; loc
   const [title,description]=gamingDesks[category][locale];
   return <SectionPage eyebrow="GachaVerse" title={title} description={description} editorial>
     <GamingDeskLinks locale={locale} current={category} />
+    {category === 'eventos' && <UnifiedAgenda locale={locale} />}
     <div className="content-stack editorial-stack">
-      <ScheduleCards category={category} locale={locale} heading="h2" />
+      {category !== 'eventos' && <ScheduleCards category={category} locale={locale} heading="h2" />}
       <div className="editorial-grid">
         {deskEntries(category,locale).map(article=><ArticleCard key={article.slug} article={article} locale={locale}
           href={localizedArticlePath(article.slug,locale)} level={2} />)}
