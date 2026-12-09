@@ -3,11 +3,11 @@ editorialId: warframe-prime-time-505-xenoflora
 slug: warframe-prime-time-505-xenoflora-badge
 status: published
 reviewed: true
-sourceRevision: 6659ee3c8a53ece7c437a395bb7c1157d0d257614384ef9549c6e779e87c0d8e
+sourceRevision: "bf8a77a651c0040f11f48cb4e0d7e09181d2eeb6b66d3ec95480d6faf7eb44d3"
 title: "Warframe Prime Time #505: Start time and how to earn Xenoflora"
 description: "Find out when Prime Time #505 starts and how to earn the Xenoflora
   chat badge by watching 30 minutes on Twitch."
-imageAlt: Editorial illustration of a stylized banner on a purple background
+imageAlt: "Glowing alien plant under a dome with broadcast waves."
 ---
 
 Warframe Prime Time #505 airs on Thursday, December 10, 2026, at 5:30 p.m. ET (7:30 p.m. Brasília time). The official stream is part of a Twitch chat badge campaign celebrating the launch of Tau.

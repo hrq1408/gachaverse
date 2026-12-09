@@ -13,9 +13,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-08
 versao: "4.8"
-imagem: /images/artigos/honkai-star-rail-4-8-transmissao.webp
-textoAlternativo: Quadro de filme com símbolo de reprodução
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/honkai-star-rail-4-8-transmissao-editorial.webp"
+textoAlternativo: "Mirante de estação ferroviária espacial diante de uma espiral luminosa."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: "HoYoverse — Honkai: Star Rail 4.8 Special Program"
     url: https://www.hoyolab.com/article/47713469

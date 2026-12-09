@@ -3,11 +3,11 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-events
 status: published
 reviewed: true
-sourceRevision: 427cfb0f41c81b10f716055997bc23f2560e80a73fe00bef9df02b14eb0a5c43
+sourceRevision: "c6b7e638a98e478ba2ec20516dafc125acbef2eb259a95039db0eeb580371ee6"
 title: "Genshin Impact 7.3: confirmed characters, banners and events"
 description: See the December 16 release, both Event Wish phases, and what the
   Version 7.3 preview confirmed.
-imageAlt: Blue crown against concentric circles
+imageAlt: "Two banners above a lantern-lit alpine square."
 ---
 
 Genshin Impact **7.3**, *The World She Loves*, launches **December 16**. The official preview separates two debut characters from two reruns. Check your server’s Event Wish screen for exact cutoff times.

@@ -33,12 +33,17 @@ const art = {
   trophy: ['#684921','#ffde8a','M-58-95H58v58a58 58 0 0 1-116 0zm0 10h-63v31a43 43 0 0 0 55 43m124-74h63v31a43 43 0 0 1-55 43M0 21v65m-58 19h116M-38 86h76'],
 } as const;
 const source = z.object({ title: text(160), url:z.url().refine(officialEditorialUrl) }).strict();
+const coverArt = z.discriminatedUnion('origin', [
+  z.object({ origin: z.literal('original'), asset: slug, credit: text(160) }).strict(),
+  z.object({ origin: z.literal('licensed'), asset: slug, credit: text(160),
+    terms: z.url().refine(officialEditorialUrl) }).strict(),
+]);
 const packSchema = z.object({
-  id:slug, game:z.enum(games.map(game=>game.slug)).optional(), category:z.enum(gamingCategories).optional(),
+  id:slug, subject:slug.optional(), importance:z.enum(['routine','notable','major']).optional(), game:z.enum(games.map(game=>game.slug)).optional(), category:z.enum(gamingCategories).optional(),
   kind:z.enum(['noticia','lancamento-gratuito','codigo','banner','evento']),
   reviewed:z.literal(true), sources:z.array(source).min(2).max(6),
   reviewedOn:z.iso.date(), publishBy:z.iso.date(), version:text(22).optional(),
-  cover:z.enum(['trade','quest','banner','release','trophy']), related:z.array(slug).min(1).max(4),
+  cover:z.enum(['trade','quest','banner','release','trophy']), coverArt: coverArt.optional(), related:z.array(slug).min(1).max(4),
   locales:z.object({'pt-BR':local,en:local,es:local}).strict(),
 }).strict().refine(row=>row.id===row.locales['pt-BR'].slug&&row.reviewedOn<=row.publishBy)
   .refine(row=>!!row.game||!!row.category,'Pauta geral precisa de uma editoria')
@@ -47,6 +52,14 @@ const packSchema = z.object({
 type Pack = z.infer<typeof packSchema>;
 
 async function cover(pack: Pack) {
+  if (pack.coverArt) {
+    const bytes = await readFile(join('public', 'images', 'artigos', pack.coverArt.asset + '.webp'));
+    const metadata = await sharp(bytes).metadata();
+    if (metadata.format !== 'webp' || metadata.width !== 1200 || metadata.height !== 675 || bytes.length > 150_000) {
+      throw new Error('Capa editorial deve ser WebP de 1200 × 675 e até 150 KB.');
+    }
+    return bytes;
+  }
   const [accent,ink,glyph]=art[pack.cover];
   const seed=createHash('sha256').update(pack.id).digest();
   const points=Array.from({length:64},(_,i)=>
@@ -116,8 +129,9 @@ async function publish(packs: Pack[], today: string) {
     await create('content/artigos/'+pack.id+'.md',markdown({
       status:'publicado',revisado:true,titulo:pt.title,slug:pack.id,descricao:pt.description,jogos:pack.game?[pack.game]:[],
       categoria:pack.category??'artigos',noticia:pack.kind==='noticia'||pack.kind==='evento'||pack.category==='noticias'?true:undefined,
+      editorial: { subject: pack.subject ?? pack.game, importance: pack.importance ?? (pack.kind === 'evento' ? 'notable' : 'routine') },
       autor:'Equipe editorial do GachaVerse',publicacao:today,atualizacao:today,
-      imagem:image,textoAlternativo:pt.alt,legendaImagem:'Ilustração editorial original do GachaVerse.',
+      imagem:image,textoAlternativo:pt.alt,legendaImagem:pack.coverArt?.credit ?? 'Ilustração geométrica original do GachaVerse.',
       ...(pack.version?{versao:pack.version}:{}),fontes:pack.sources.map(s=>({titulo:s.title,url:s.url})),relacionados:pack.related,
     },pt));
     const all=loadArticles();
@@ -142,6 +156,7 @@ async function main() {
     const file = process.argv[3];
     if (!file || (await stat(file)).size > 128_000) throw new Error('Arquivo do pacote inválido.');
     const candidate = packSchema.parse(JSON.parse(await readFile(file, 'utf8')));
+    if (candidate.coverArt) await cover(candidate);
     if (candidate.reviewedOn !== today) throw new Error('O pacote precisa da data de revisão atual.');
     if ((await queue(today, new Set(), candidate)).length !== 1) throw new Error('Pacote duplicado ou fora da validade.');
     console.log('Pacote validado: ' + candidate.id);

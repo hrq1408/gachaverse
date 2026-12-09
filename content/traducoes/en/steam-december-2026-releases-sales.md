@@ -3,11 +3,11 @@ editorialId: steam-lancamentos-promocoes-dezembro-2026
 slug: steam-december-2026-releases-sales
 status: published
 reviewed: true
-sourceRevision: 24cea1ad4ce2d4b8a28e305d5a5608cf89bdb9999e233773e41cd9957cdb6462
+sourceRevision: "df47a00113c327c541e3616f4a2382be3561c851152b46d1d3e3ece13fc49faf"
 title: "Steam December 2026: upcoming releases and Winter Sale dates"
 description: Plan around the Steam Winter Sale, check December’s upcoming
   releases and compare pre-purchase offers with seasonal discounts.
-imageAlt: Green geometric storefront
+imageAlt: "Glowing futuristic game shop amid snow."
 ---
 
 The **2026 Steam Winter Sale** runs from **December 17 to January 4, 2027**, beginning and ending at **10 a.m. Pacific / 18:00 UTC**. Separate publisher sales and new releases appear on Steam before the seasonal event.

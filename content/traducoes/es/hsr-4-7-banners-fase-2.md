@@ -3,10 +3,10 @@ editorialId: hsr-4-7-banners-fase-2
 slug: hsr-4-7-banners-fase-2
 status: published
 reviewed: true
-sourceRevision: "718e6e3866571e7e362b4facaaa40fe8ccf80eae370235cb16b843d34790919b"
+sourceRevision: "0c21cad8ff1c389cf8124ed4a677588255a442d11d21d385fd1c420273e9f0d3"
 title: "Honkai: Star Rail 4.7 fase II: banners y conos de luz"
 description: "Consulta los regresos de la fase II, sus conos de luz y el horario del servidor."
-imageAlt: "Un tren futurista entre estrellas."
+imageAlt: "Estandartes turquesa y ámbar sobre una plataforma en el espacio."
 ---
 
 Los tres regresos están anunciados del **2 de diciembre a las 12:00 al 22 de diciembre de 2026 a las 15:00**, hora del servidor. El salto de Aeon ★ Aha comenzó con la versión y acaba a la misma hora.

@@ -3,11 +3,11 @@ editorialId: warframe-prime-time-505-xenoflora
 slug: warframe-prime-time-505-insignia-xenoflora
 status: published
 reviewed: true
-sourceRevision: 6659ee3c8a53ece7c437a395bb7c1157d0d257614384ef9549c6e779e87c0d8e
+sourceRevision: "bf8a77a651c0040f11f48cb4e0d7e09181d2eeb6b66d3ec95480d6faf7eb44d3"
 title: "Warframe Prime Time #505: horario y cómo conseguir Xenoflora"
 description: "Consulta el horario del Prime Time #505 y cómo conseguir la
   insignia Xenoflora viendo 30 minutos de directo en Twitch."
-imageAlt: Ilustración editorial de un estandarte estilizado sobre un fondo morado
+imageAlt: "Planta alienígena luminosa bajo una cúpula con ondas de emisión."
 ---
 
 El Prime Time #505 de Warframe se emite el jueves 10 de diciembre de 2026 a las 17:30, hora del este de Estados Unidos (19:30 en Brasilia). El directo oficial forma parte de la campaña de insignias de chat de Twitch que celebra el lanzamiento de Tau.

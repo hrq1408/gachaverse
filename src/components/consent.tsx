@@ -75,6 +75,11 @@ export function Consent({ paths, advertising = 'none', locale = 'pt-BR' }: { pat
       const toolSlug = measuredTool(destination.pathname);
       if (articleSlug) {
         trackAction('article_link_click', { article_slug: articleSlug });
+        const variant = link.dataset.editorialCard;
+        if (variant === 'lead' || variant === 'secondary' || variant === 'compact' || variant === 'standard') {
+          const event = variant === 'lead' || variant === 'secondary' ? 'editorial_headline_click' : 'editorial_card_click';
+          trackAction(event, { article_slug: articleSlug, card_variant: variant, locale });
+        }
       } else if (toolSlug) {
         trackAction('tool_link_click', { tool_slug: toolSlug });
       } else if (destination.pathname.endsWith('/calendario/')) {
@@ -92,7 +97,7 @@ export function Consent({ paths, advertising = 'none', locale = 'pt-BR' }: { pat
     });
     if (article) observer.observe(article);
     return () => { document.removeEventListener('click', click, true); observer.disconnect(); };
-  }, [preference, path, paths]);
+  }, [preference, path, paths, locale]);
 
   function save(value: Preference) {
     if (value === 'declined') stopAnalytics();

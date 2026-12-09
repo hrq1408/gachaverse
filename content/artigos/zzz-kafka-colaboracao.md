@@ -13,9 +13,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
 atualizacao: 2026-12-07
 versao: "3.4"
-imagem: /images/artigos/zzz-kafka-colaboracao.webp
-textoAlternativo: Antena de sinal sobre fundo magenta
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/zzz-kafka-colaboracao-editorial.webp"
+textoAlternativo: "Fios violetas e notas musicais ligam duas cidades abstratas à noite."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: HoYoverse — crossover schedule
     url: https://zenless.hoyoverse.com/en-us/news/167400

@@ -28,12 +28,20 @@ const schema = z.object({
   atualizacao: z.iso.date(),
   versao: text.optional(),
   noticia: z.literal(true).optional(),
+  editorial: z.object({
+    importance: z.enum(['routine', 'notable', 'major']).optional(),
+    subject: slug.optional(),
+    featuredUntil: z.iso.date().optional(),
+  }).strict().optional(),
   imagem: z.string().regex(/^\/(?:[\w-]+\/)*[\w-]+\.(?:webp|png|jpe?g|avif)$/i),
   textoAlternativo: text,
   legendaImagem: text.optional(),
   fontes: z.array(z.object({ titulo: text, url: z.url().refine(secureEditorialUrl) })).min(1),
   relacionados: z.array(slug).default([]),
 }).refine((meta) => meta.atualizacao >= meta.publicacao, 'Atualização anterior à publicação')
+  .refine(meta => !meta.editorial?.featuredUntil ||
+    ((meta.noticia || meta.categoria === 'noticias') && meta.editorial.featuredUntil >= meta.publicacao),
+    'Destaque editorial exige notícia e validade a partir da publicação')
   .refine((meta) => meta.categoria !== 'calendario' || !!meta.periodo, 'Banner sem período confirmado');
 
 const markdown = new MarkdownIt({ html: false });

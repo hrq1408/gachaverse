@@ -11,9 +11,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
 atualizacao: 2026-12-01
 versao: "7.2"
-imagem: /images/jogos/genshin-impact.webp
-textoAlternativo: "Cidade com moinhos entre colinas."
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: "/images/artigos/genshin-starlight-voyage-composicao-editorial.webp"
+textoAlternativo: "Quatro cristais dispostos como uma bússola sob constelações douradas."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: "Comunicado oficial da HoYoverse"
     url: https://www.hoyolab.com/article/47597059?reply=1

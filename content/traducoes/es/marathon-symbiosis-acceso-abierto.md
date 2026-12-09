@@ -3,11 +3,11 @@ editorialId: marathon-symbiosis-acesso-aberto
 slug: marathon-symbiosis-acceso-abierto
 status: published
 reviewed: true
-sourceRevision: ee5d2e5f7b17dcd86d76cf2a3a304133b789b4db2019e2a5c7574c90a976f307
+sourceRevision: "392aff88365cb2ae0dad24cfcb468bbce23f2597f38b5a8170bb86537d24da14"
 title: "Marathon Symbiosis: acceso gratuito del 8 al 15 de diciembre"
 description: Consulta las plataformas, cómo probar Marathon y qué traen
   Expedition, Bishop y el mapa Perimeter.
-imageAlt: Insignia de misión violeta
+imageAlt: "Puesto industrial en una llanura naranja, con luces verde azulado."
 ---
 
 **Symbiosis** y la semana de acceso abierto comienzan el **8 de diciembre de 2026**. La prueba gratuita termina el **15 de diciembre**. Consulta la hora de cierre en tu tienda antes de organizar una sesión.

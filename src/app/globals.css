@@ -448,3 +448,14 @@ button:not(:disabled) { cursor: pointer; }
   .editorial-card--secondary .editorial-meta { margin-bottom: .3rem; }
   .editorial-card--secondary .editorial-copy > p { display: none; }
 }
+
+@media (max-width: 520px) {
+  .editorial-home { gap: 1.65rem; }
+  .editorial-home .editorial-intro { margin-block-end: -.4rem; padding-block-end: .65rem; }
+  .editorial-shell .lead-news-grid, .editorial-shell .lead-news-secondary { gap: .65rem; }
+  .editorial-shell .editorial-desk-nav { gap: .4rem; margin-block: .7rem; }
+  .editorial-shell .editorial-desk-nav a { padding-inline: .72rem; }
+  .editorial-shell .news-columns { gap: .5rem; }
+  .editorial-shell .news-sidebar { margin-block-start: .5rem; }
+}
+.news-curated { margin-block: -.4rem .65rem; color: var(--muted); font-size: .82rem; }

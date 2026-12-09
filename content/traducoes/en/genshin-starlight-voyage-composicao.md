@@ -3,10 +3,10 @@ editorialId: genshin-starlight-voyage-composicao
 slug: genshin-starlight-voyage-composicao
 status: published
 reviewed: true
-sourceRevision: "f516075190a516a86fc82d72507e7359e92903e0d1e1614e36b085a3e35f37c7"
+sourceRevision: "a8801c6c20882321afefce5106efc2c4b25975689e1d507eea93f8e04e1302c6"
 title: "Genshin Impact: how to earn Prismatic Crystals in Starlight Voyage"
 description: "Learn how to join Spontaneous Composition and check its progress cap and task deadline."
-imageAlt: "A city with windmills among green hills."
+imageAlt: "Four crystals arranged like a compass under golden constellations."
 ---
 
 Awaken your Manekin in Miliastra Wonderland to enter **Starlight Voyage: Spontaneous Composition**. The event ends on **December 14, 2026 at 03:59**, but the quest completion period ends on **December 10 at 04:00**. Check the in-game clock.

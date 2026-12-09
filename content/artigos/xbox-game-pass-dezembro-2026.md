@@ -11,9 +11,9 @@ noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-08
-imagem: /images/artigos/xbox-game-pass-dezembro-2026.webp
-textoAlternativo: Vitrine estilizada em verde
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/xbox-game-pass-dezembro-2026-editorial.webp"
+textoAlternativo: "Controle verde em forma de presente num cenário de inverno."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: Xbox Wire — catálogo de dezembro de 2026
     url: https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/

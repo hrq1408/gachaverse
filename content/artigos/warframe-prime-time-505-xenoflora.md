@@ -8,12 +8,13 @@ descricao: "Veja quando começa o Prime Time #505 e como ganhar o emblema
 jogos: []
 categoria: eventos
 noticia: true
+editorial: { subject: warframe, importance: notable }
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-08
-imagem: /images/artigos/warframe-prime-time-505-xenoflora.webp
-textoAlternativo: Ilustração editorial de um estandarte estilizado em fundo roxo
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/warframe-prime-time-505-xenoflora-editorial.webp"
+textoAlternativo: "Planta alienígena luminosa sob uma cúpula com ondas de transmissão."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: Digital Extremes — programação das transmissões de 7 a 13 de dezembro de
       2026

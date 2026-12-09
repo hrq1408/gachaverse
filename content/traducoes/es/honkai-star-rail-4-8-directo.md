@@ -3,11 +3,11 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-directo
 status: published
 reviewed: true
-sourceRevision: 08a73af6804c5ce34f0b6b926d94954af9476f1ae18a13760a6905a0717b5eb0
+sourceRevision: "e6a566abb26ed4f1d430aea730e522c8906e592e69bdbb86c86f8b6a43902016"
 title: "Honkai: Star Rail 4.8: fecha, hora y dónde ver el directo"
 description: "Consulta el horario del programa especial del 11 de diciembre y
   los canales oficiales de Honkai: Star Rail."
-imageAlt: Fotograma con símbolo de reproducción
+imageAlt: "Mirador de una estación ferroviaria espacial frente a una espiral luminosa."
 ---
 
 El programa especial *Traveler from the Film Reel* de Honkai: Star Rail 4.8 se emitirá el **viernes 11 de diciembre a las 11:30 UTC**. Ese horario corresponde al directo. La actualización del juego tiene su propio calendario.

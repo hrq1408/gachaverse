@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-3-4-pre-download"
 slug: "zenless-zone-zero-3-4-pre-download"
 status: "published"
 reviewed: true
-sourceRevision: "4e0407e7bb1a9aaa6e82ea4c0101dff72f7a0132a432ed9f8e0d78efc9671c0b"
+sourceRevision: "b1873c58a4b00610f4060356f9cce08bc3fd829decf473e5ad4edd6337ccdbe4"
 title: "Zenless Zone Zero 3.4: pre-download, maintenance and crossover"
 description: "Check platform download sizes, local maintenance times and confirmed Sunbringer and Robin banner details."
-imageAlt: "A city alley at dusk under amber lights and a circular anomaly."
+imageAlt: "Glowing download arrow over a city at night."
 ---
 
 HoYoverse opened the pre-download on **November 30 at noon (UTC+8)**. It ends on December 2 at 5:50 a.m. (UTC+8), ten minutes before the scheduled maintenance. Version 3.4 is announced for **December 2**, and maintenance is estimated to take five hours.

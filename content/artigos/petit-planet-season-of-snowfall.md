@@ -13,9 +13,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-07
 versao: "1.0"
-imagem: /images/artigos/petit-planet-season-of-snowfall.webp
-textoAlternativo: Floco de neve sobre fundo azul
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: "/images/artigos/petit-planet-season-of-snowfall-editorial.webp"
+textoAlternativo: "Casa nevada em um pequeno planeta sob céu lavanda."
+legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
 fontes:
   - titulo: HoYoverse — Launch Update Overview
     url: https://www.hoyolab.com/article/47586862

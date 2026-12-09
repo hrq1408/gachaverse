@@ -3,11 +3,11 @@ editorialId: xbox-game-pass-dezembro-2026
 slug: xbox-game-pass-diciembre-2026
 status: published
 reviewed: true
-sourceRevision: 29e40661cf84c96a3eccc5f45cb53361700f90b33ea74bdca6238a2df74c63a3
+sourceRevision: "659806b7585a4b87f2591691ad1b54d86e5e992953db66152cb989f6e00a4c0f"
 title: "Xbox Game Pass en diciembre de 2026: juegos y planes"
 description: Consulta las incorporaciones del 8 de diciembre, el calendario y
   cómo comprobar el plan de cada juego.
-imageAlt: Escaparate estilizado en verde
+imageAlt: "Mando verde envuelto como regalo en un paisaje invernal."
 ---
 
 El catálogo de **Xbox Game Pass** incorpora **The Grinch 2: Saving Christmas** y **The Precinct** el **8 de diciembre**. Xbox Wire también anunció Hela: of Mice & Magic y The Outlast Trials desde el día 1.

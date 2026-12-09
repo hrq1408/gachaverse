@@ -3,11 +3,11 @@ editorialId: zzz-kafka-colaboracao
 slug: zzz-kafka-colaboracao
 status: published
 reviewed: true
-sourceRevision: be6b3452aff14c706a941d26c902ddbed9d894e2663966b127d1f740f2c725dc
+sourceRevision: "203f37886ccd2e4de2f2cd630b5156506e0c746de5b8d877522143ca7c83bebc"
 title: "Kafka in Zenless Zone Zero: how to prepare for her banner"
 description: Budget Encrypted Master Tapes and distinguish Kafka’s upcoming
   Signal Search from the filming event with Robin.
-imageAlt: Signal antenna against a magenta background
+imageAlt: "Violet threads and music notes connect two abstract nighttime cities."
 ---
 
 HoYoverse announced a **limited-time Signal Search for Kafka after January 1, 2027**. The announcement leaves the exact opening and closing times unspecified.
