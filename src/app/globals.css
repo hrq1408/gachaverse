@@ -410,7 +410,8 @@ button:not(:disabled) { cursor: pointer; }
 .editorial-card--compact .editorial-copy :is(h2,h3) { font-size: clamp(.93rem, 1.35vw, 1.13rem); }
 .editorial-card--compact .editorial-meta { margin-bottom: .3rem; gap: .2rem .55rem; font-size: .78rem; }
 .editorial-card--compact .editorial-meta span { padding: .18rem .38rem; }
-.editorial-card--compact .editorial-cover { align-self: start; }
+.editorial-card--compact :is(.editorial-cover, .editorial-picture) { align-self: start; }
+.editorial-picture { display: block; min-width: 0; }
 .lead-news-grid :is(h2,h3), .news-feed-grid :is(h2,h3), .news-sidebar a { overflow-wrap: anywhere; }
 .editorial-card:focus-within { outline: 2px solid var(--link); outline-offset: 2px; }
 .editorial-shell .editorial-stack { max-width: none; }

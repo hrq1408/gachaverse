@@ -68,6 +68,11 @@ try {
                 await image.decode();
               }
             });
+            if (!baseline && width === 390 && name === 'home') {
+              const lead = page.locator('[data-editorial-showcase] .editorial-card--lead img');
+              assert.equal(await lead.getAttribute('fetchpriority'), 'high', path);
+              assert(await lead.evaluate(image => new URL(image.currentSrc).pathname.startsWith('/images/editorial-responsive/')), path);
+            }
             await page.evaluate(() => document.fonts.ready);
             if (destination) await page.screenshot({ path: join(destination, locale + '-' + name + '-' + theme + '-' + width + '.png') });
           }

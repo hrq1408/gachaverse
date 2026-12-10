@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { coverWidths, responsiveCoverPath } from '@/lib/responsive-covers';
 import { games, sections } from '@/content/catalog';
 import { isEditorialNews } from '@/lib/editorial-news';
 import type { Article } from '@/content/articles';
@@ -49,9 +50,23 @@ export function ArticleCard({ article, level = 3, locale = 'pt-BR', href, varian
   const news = isEditorialNews(article);
   const category = news && !isGamingCategory(article.categoria) ? gamingDesks.noticias[locale][0] : localizedSection(article.categoria, locale).title;
   const game = games.find(item => article.jogos.includes(item.slug));
+  const sizes = variant === 'lead' ? '(max-width: 969px) calc(100vw - 2rem), min(58vw, 800px)'
+    : variant === 'compact' ? '(max-width: 679px) 30vw, 180px'
+    : variant === 'secondary' ? '(max-width: 520px) 33vw, (max-width: 969px) 48vw, 240px'
+    : '(max-width: 640px) calc(100vw - 2rem), (max-width: 969px) 45vw, 440px';
+  const responsive = process.env.PORTAL_RESPONSIVE_COVERS === 'true';
+  const media = variant === 'lead' ? '(max-width: 969px)' : undefined;
+  const srcSet = coverWidths.map(width => responsiveCoverPath(article.imagem, width) + ' ' + width + 'w').join(', ');
+  const alt = variant === 'standard' ? '' : article.textoAlternativo;
+  const image = <Image className="editorial-cover" src={article.imagem} alt={alt}
+    width={1200} height={675} preload={priority && !responsive}
+    loading={priority && responsive ? 'eager' : undefined}
+    fetchPriority={priority && responsive ? 'high' : undefined} />;
   return <article className={'editorial-card' + (variant === 'standard' ? '' : ' editorial-card--' + variant)} data-kind={news ? 'news' : 'guide'}>
-    <Image className="editorial-cover" src={article.imagem} alt={variant === 'standard' ? '' : article.textoAlternativo}
-      width={1200} height={675} preload={priority} />
+    {responsive ? <picture className="editorial-picture">
+      <source media={media} type="image/webp" sizes={sizes} srcSet={srcSet} />
+      {image}
+    </picture> : image}
     <div className="editorial-copy"><div className="editorial-meta">
       <span>{game && variant !== 'standard' ? game.name + ' · ' : ''}{category}</span>
       <ArticleDate value={article.publicacao} locale={locale} /></div>
