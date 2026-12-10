@@ -3,7 +3,7 @@ editorialId: warframe-tau-atualizacao
 slug: warframe-tau-actualizacion
 status: published
 reviewed: true
-sourceRevision: 50413b6b42d787435a0f4369578a5b0a761f92124ec3e9895e2c81c020f3a96d
+sourceRevision: c9c2afb09be51e6b8c64afa54d65de0e5ae452d1750137c284d7cd8d2afbd327
 title: "Warframe Tau: fecha del 9 de diciembre y novedades confirmadas"
 description: Consulta el lanzamiento de Tau, las zonas de Fornax y Perita y cómo preparar el Camino de Acero.
 imageAlt: Nave y ruinas bajo dos lunas y un mapa estelar luminoso.
@@ -21,7 +21,7 @@ Avanza primero en la historia si quieres acceder a Perita. Para jugar Tau en el 
 
 ## Tras el lanzamiento, revisa la aventura antes de buscar Perita
 
-La actualización 45 salió el 9 de diciembre. Si quieres visitar Perita, empieza por la aventura principal de Tau. Las notas y el Devstream sitúan esa visita después de la aventura. Usa el resumen de actividades para decidir qué hacer una vez terminada la historia.
+¿Qué te falta para iniciar Tau y desbloquear Perita? Para iniciar la aventura Tau desde el Códice, completa las aventuras principales hasta el final del Prólogo de Tau, incluidos los capítulos Lua, Vessel y Eris Mortem. En PC, la corrección 45.0.1 también exige completar la aventura Rising Tide e instalar el Reliquary Drive en tu Railjack. Si compraste tu Railjack cuando estaba disponible en el Mercado, comprueba que cumples ambos requisitos antes de volver al Códice. Perita queda disponible al completar la aventura Tau.
 
 
 ## Caliban gratis: Drop de Twitch o cuatro alertas

@@ -27,6 +27,8 @@ fontes:
     url: https://www.warframe.com/en/patch-notes/pc/45-0-0
   - titulo: Digital Extremes — Drop de Caliban e Alertas no The Game Awards
     url: https://www.warframe.com/en/news/warframe-ai-the-game-awards-2026
+  - titulo: "Digital Extremes — Tau: Hotfix 45.0.1"
+    url: https://www.warframe.com/uk/patch-notes/pc/45-0-1
 relacionados:
   - the-game-awards-2026
 ---
@@ -43,7 +45,7 @@ Se seu objetivo é Steel Path em Tau, desbloqueie primeiro o modo no Sistema de 
 
 ## Depois do lançamento, confira a missão antes de procurar Perita
 
-A atualização 45 saiu em 9 de dezembro. Se você busca Perita, priorize a missão principal de Tau. As notas de lançamento e o Devstream explicam que a visita ao local vem depois da missão. Use o anúncio das atividades como lista de próximos passos quando terminar a história.
+O que falta para você iniciar Tau e liberar Perita? Para iniciar a missão Tau pelo Códice, conclua as missões principais até o fim do Prólogo de Tau, incluindo os capítulos Lua, Vessel e Eris Mortem. No PC, a correção 45.0.1 também exige que você conclua a missão Rising Tide e instale o Reliquary Drive no Railjack. Se você comprou o Railjack no antigo Mercado, confira se cumpriu os dois requisitos antes de voltar ao Códice. Perita fica disponível após a conclusão da missão Tau.
 
 ## Caliban grátis: Twitch ou quatro Alertas
 

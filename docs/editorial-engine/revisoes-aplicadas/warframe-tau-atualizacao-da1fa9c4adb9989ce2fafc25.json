@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "slug": "warframe-tau-atualizacao",
+  "base": {
+    "pt-BR": "572cb37876272f9d23b3158826fbc4ff2d53f24daa5401d5b8034cd2207a8edf",
+    "en": "0055e8493b533ad1ba176f56ad09741ea88f263def3299573b6ffec9fe537ac4",
+    "es": "5a1f3abc1e82d7021bde07b55aab3d9fe14be12d4e42b79dce2ada9cf12c12f0"
+  },
+  "reason": "Conferido em 10 de dezembro de 2026, data editorial de Brasília. O guia explica que Perita abre após a missão Tau, mas omite o progresso exigido no Códice e os requisitos do Railjack explicitados pela correção de PC. A revisão permite ao jogador identificar o que falta para iniciar a missão.",
+  "evidence": [
+    {
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "title": "Digital Extremes — Update 45: Tau",
+      "claim": "A campanha principal até o Prólogo de Tau, inclusive, é pré-requisito para iniciar Tau pelo Códice. Concluir Tau libera Perita.",
+      "finding": "As notas de lançamento de PC, datadas de 9 de dezembro de 2026, enumeram Lua, Vessel e Eris Mortem na seção de pré-requisitos e confirmam Perita entre as regiões liberadas após a missão."
+    },
+    {
+      "url": "https://www.warframe.com/uk/patch-notes/pc/45-0-1",
+      "title": "Digital Extremes — Tau: Hotfix 45.0.1",
+      "claim": "No PC, a correção 45.0.1 passou a exigir explicitamente a conclusão de Rising Tide e a instalação do Reliquary Drive para iniciar Tau.",
+      "finding": "As notas de PC, datadas de 9 de dezembro de 2026, explicam que a antiga compra do Railjack permitia ter a nave sem fabricar Cephalon Cy ou instalar o dispositivo. A correção retirou da missão os jogadores travados nessa situação para que pudessem cumprir os requisitos. A página não informa o horário da publicação."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "before": "A atualização 45 saiu em 9 de dezembro. Se você busca Perita, priorize a missão principal de Tau. As notas de lançamento e o Devstream explicam que a visita ao local vem depois da missão. Use o anúncio das atividades como lista de próximos passos quando terminar a história.",
+      "after": "O que falta para você iniciar Tau e liberar Perita? Para iniciar a missão Tau pelo Códice, conclua as missões principais até o fim do Prólogo de Tau, incluindo os capítulos Lua, Vessel e Eris Mortem. No PC, a correção 45.0.1 também exige que você conclua a missão Rising Tide e instale o Reliquary Drive no Railjack. Se você comprou o Railjack no antigo Mercado, confira se cumpriu os dois requisitos antes de voltar ao Códice. Perita fica disponível após a conclusão da missão Tau."
+    },
+    "en": {
+      "before": "Update 45 went live on December 9. If you want to visit Perita, start with the main Tau quest. The release notes and Devstream place that visit after the quest. Use the activity overview to plan what comes next once you finish the story.",
+      "after": "What do you still need to do to start Tau and unlock Perita? To start the Tau quest from the Codex, finish the main quests through the end of the Prologue to Tau, including Lua, Vessel and Eris Mortem. On PC, Hotfix 45.0.1 also requires you to complete Rising Tide and install the Reliquary Drive on your Railjack. If you bought your Railjack when it was available in the Market, check that you meet both requirements before returning to the Codex. Perita becomes available after you complete the Tau quest."
+    },
+    "es": {
+      "before": "La actualización 45 salió el 9 de diciembre. Si quieres visitar Perita, empieza por la aventura principal de Tau. Las notas y el Devstream sitúan esa visita después de la aventura. Usa el resumen de actividades para decidir qué hacer una vez terminada la historia.",
+      "after": "¿Qué te falta para iniciar Tau y desbloquear Perita? Para iniciar la aventura Tau desde el Códice, completa las aventuras principales hasta el final del Prólogo de Tau, incluidos los capítulos Lua, Vessel y Eris Mortem. En PC, la corrección 45.0.1 también exige completar la aventura Rising Tide e instalar el Reliquary Drive en tu Railjack. Si compraste tu Railjack cuando estaba disponible en el Mercado, comprueba que cumples ambos requisitos antes de volver al Códice. Perita queda disponible al completar la aventura Tau."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "7607dac8b965af533a955d9f37fbdc92666e5652dff569b4112b0e3dbbfc648d"
+  }
+}

@@ -3,7 +3,7 @@ editorialId: warframe-tau-atualizacao
 slug: warframe-tau-update
 status: published
 reviewed: true
-sourceRevision: 50413b6b42d787435a0f4369578a5b0a761f92124ec3e9895e2c81c020f3a96d
+sourceRevision: c9c2afb09be51e6b8c64afa54d65de0e5ae452d1750137c284d7cd8d2afbd327
 title: "Warframe Tau update: December 9 and what’s confirmed"
 description: Check the Tau release date, Fornax, Perita, Brysko, Kullervo Prime and the Steel Path prerequisite.
 imageAlt: Ship and ruins beneath twin moons and a luminous star map.
@@ -21,7 +21,7 @@ Finish the main quest before planning activities on Perita. To play Tau on Steel
 
 ## After launch, check your quest progress before looking for Perita
 
-Update 45 went live on December 9. If you want to visit Perita, start with the main Tau quest. The release notes and Devstream place that visit after the quest. Use the activity overview to plan what comes next once you finish the story.
+What do you still need to do to start Tau and unlock Perita? To start the Tau quest from the Codex, finish the main quests through the end of the Prologue to Tau, including Lua, Vessel and Eris Mortem. On PC, Hotfix 45.0.1 also requires you to complete Rising Tide and install the Reliquary Drive on your Railjack. If you bought your Railjack when it was available in the Market, check that you meet both requirements before returning to the Codex. Perita becomes available after you complete the Tau quest.
 
 
 ## Free Caliban: Twitch Drop or four Alerts
