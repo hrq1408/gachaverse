@@ -33,6 +33,9 @@ const art = {
   trophy: ['#684921','#ffde8a','M-58-95H58v58a58 58 0 0 1-116 0zm0 10h-63v31a43 43 0 0 0 55 43m124-74h63v31a43 43 0 0 1-55 43M0 21v65m-58 19h116M-38 86h76'],
 } as const;
 const source = z.object({ title: text(160), url:z.url().refine(officialEditorialUrl) }).strict();
+const evidence = z.object({
+  claim: text(450), url: z.url().refine(officialEditorialUrl), finding: text(650),
+}).strict();
 const coverArt = z.discriminatedUnion('origin', [
   z.object({ origin: z.literal('original'), asset: slug, credit: text(160) }).strict(),
   z.object({ origin: z.literal('licensed'), asset: slug, credit: text(160),
@@ -41,13 +44,17 @@ const coverArt = z.discriminatedUnion('origin', [
 const packSchema = z.object({
   id:slug, subject:slug.optional(), importance:z.enum(['routine','notable','major']).optional(), game:z.enum(games.map(game=>game.slug)).optional(), category:z.enum(gamingCategories).optional(),
   kind:z.enum(['noticia','lancamento-gratuito','codigo','banner','evento']),
-  reviewed:z.literal(true), sources:z.array(source).min(2).max(6),
+  reviewed:z.literal(true), evidence:z.array(evidence).min(2).max(12).optional(), sources:z.array(source).min(2).max(6),
   reviewedOn:z.iso.date(), publishBy:z.iso.date(), version:text(22).optional(),
   cover:z.enum(['trade','quest','banner','release','trophy']), coverArt: coverArt.optional(), related:z.array(slug).min(1).max(4),
   locales:z.object({'pt-BR':local,en:local,es:local}).strict(),
 }).strict().refine(row=>row.id===row.locales['pt-BR'].slug&&row.reviewedOn<=row.publishBy)
   .refine(row=>!!row.game||!!row.category,'Pauta geral precisa de uma editoria')
-  .refine(row=>new Set(row.sources.map(source=>sourceKey(source.url))).size===row.sources.length,'Fontes duplicadas');
+  .refine(row=>new Set(row.sources.map(source=>sourceKey(source.url))).size===row.sources.length,'Fontes duplicadas')
+  .refine(row => !row.evidence || (
+    new Set(row.evidence.map(item => sourceKey(item.url))).size >= 2 &&
+    row.evidence.every(item => row.sources.some(source => sourceKey(source.url) === sourceKey(item.url)))
+  ), 'Evidências devem cobrir duas fontes distintas do pacote');
 
 type Pack = z.infer<typeof packSchema>;
 
@@ -156,6 +163,7 @@ async function main() {
     const file = process.argv[3];
     if (!file || (await stat(file)).size > 128_000) throw new Error('Arquivo do pacote inválido.');
     const candidate = packSchema.parse(JSON.parse(await readFile(file, 'utf8')));
+    if (!candidate.evidence) throw new Error('Informe as evidências factuais antes de enfileirar um novo pacote.');
     if (candidate.coverArt) await cover(candidate);
     if (candidate.reviewedOn !== today) throw new Error('O pacote precisa da data de revisão atual.');
     if ((await queue(today, new Set(), candidate)).length !== 1) throw new Error('Pacote duplicado ou fora da validade.');

@@ -29,7 +29,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/honkai-star-rail-guia-iniciantes/](https://gachaversehub.com/artigos/honkai-star-rail-guia-iniciantes/) | pt-BR | 0 / 1 / 0 | 0 | 355 / 6 | conferência factual pendente | 4 / 3 | sim / sim |
 | [/artigos/honkai-star-rail-jades-estelares/](https://gachaversehub.com/artigos/honkai-star-rail-jades-estelares/) | pt-BR | 0 / 1 / 2 | 0 | 381 / 6 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/artigos/honkai-star-rail-montar-equipes/](https://gachaversehub.com/artigos/honkai-star-rail-montar-equipes/) | pt-BR | 0 / 1 / 0 | 0 | 341 / 6 | conferência factual pendente | 4 / 1 | sim / sim |
-| [/artigos/honkai-star-rail-pity-50-50/](https://gachaversehub.com/artigos/honkai-star-rail-pity-50-50/) | pt-BR | 0 / 1 / 2 | 0 | 455 / 6 | conferência factual pendente | 4 / 4 | sim / sim |
+| [/artigos/honkai-star-rail-pity-50-50/](https://gachaversehub.com/artigos/honkai-star-rail-pity-50-50/) | pt-BR | 0 / 1 / 2 | 0 | 558 / 7 | conferência factual pendente | 5 / 4 | sim / sim |
 | [/artigos/honkai-star-rail-planejar-banners-f2p/](https://gachaversehub.com/artigos/honkai-star-rail-planejar-banners-f2p/) | pt-BR | 0 / 1 / 2 | 0 | 384 / 6 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/artigos/honkai-star-rail-poder-desbravamento/](https://gachaversehub.com/artigos/honkai-star-rail-poder-desbravamento/) | pt-BR | 0 / 1 / 0 | 0 | 325 / 6 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/honkai-star-rail-quebra-fraqueza/](https://gachaversehub.com/artigos/honkai-star-rail-quebra-fraqueza/) | pt-BR | 0 / 1 / 0 | 0 | 342 / 6 | conferência factual pendente | 5 / 3 | sim / sim |
@@ -49,8 +49,8 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/petit-planet-correcoes-dezembro/](https://gachaversehub.com/artigos/petit-planet-correcoes-dezembro/) | pt-BR | 0 / 0 / 1 | 0 | 139 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/artigos/petit-planet-erros-iniciantes/](https://gachaversehub.com/artigos/petit-planet-erros-iniciantes/) | pt-BR | 1 / 1 / 3 | 0 | 261 / 4 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/artigos/petit-planet-evoluir-expandir-planeta/](https://gachaversehub.com/artigos/petit-planet-evoluir-expandir-planeta/) | pt-BR | 1 / 0 / 2 | 0 | 223 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
-| [/artigos/petit-planet-guia-agricultura/](https://gachaversehub.com/artigos/petit-planet-guia-agricultura/) | pt-BR | 0 / 0 / 1 | 0 | 131 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
-| [/artigos/petit-planet-guia-culinaria/](https://gachaversehub.com/artigos/petit-planet-guia-culinaria/) | pt-BR | 0 / 0 / 2 | 0 | 127 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
+| [/artigos/petit-planet-guia-agricultura/](https://gachaversehub.com/artigos/petit-planet-guia-agricultura/) | pt-BR | 0 / 0 / 1 | 0 | 231 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
+| [/artigos/petit-planet-guia-culinaria/](https://gachaversehub.com/artigos/petit-planet-guia-culinaria/) | pt-BR | 1 / 0 / 2 | 0 | 223 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
 | [/artigos/petit-planet-guia-iniciantes/](https://gachaversehub.com/artigos/petit-planet-guia-iniciantes/) | pt-BR | 1 / 0 / 2 | 0 | 300 / 4 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/artigos/petit-planet-guia-pesca/](https://gachaversehub.com/artigos/petit-planet-guia-pesca/) | pt-BR | 0 / 0 / 1 | 0 | 145 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/artigos/petit-planet-missao-discord/](https://gachaversehub.com/artigos/petit-planet-missao-discord/) | pt-BR | 1 / 0 / 1 | 0 | 172 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
@@ -106,7 +106,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/honkai-star-rail-f2p-banner-planning/](https://gachaversehub.com/en/guides/honkai-star-rail-f2p-banner-planning/) | en | 1 / 1 / 2 | 0 | 427 / 7 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/en/guides/honkai-star-rail-free-astra-yao/](https://gachaversehub.com/en/guides/honkai-star-rail-free-astra-yao/) | en | 0 / 0 / 1 | 0 | 128 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/en/guides/honkai-star-rail-light-cones/](https://gachaversehub.com/en/guides/honkai-star-rail-light-cones/) | en | 0 / 1 / 1 | 0 | 310 / 6 | conferência factual pendente | 4 / 1 | sim / sim |
-| [/en/guides/honkai-star-rail-pity-and-guarantee/](https://gachaversehub.com/en/guides/honkai-star-rail-pity-and-guarantee/) | en | 0 / 1 / 2 | 0 | 350 / 5 | conferência factual pendente | 4 / 4 | sim / sim |
+| [/en/guides/honkai-star-rail-pity-and-guarantee/](https://gachaversehub.com/en/guides/honkai-star-rail-pity-and-guarantee/) | en | 0 / 1 / 2 | 0 | 441 / 6 | conferência factual pendente | 5 / 4 | sim / sim |
 | [/en/guides/honkai-star-rail-relics/](https://gachaversehub.com/en/guides/honkai-star-rail-relics/) | en | 0 / 1 / 2 | 0 | 445 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
 | [/en/guides/honkai-star-rail-stellar-jade/](https://gachaversehub.com/en/guides/honkai-star-rail-stellar-jade/) | en | 0 / 1 / 2 | 0 | 373 / 6 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/en/guides/honkai-star-rail-trailblaze-power/](https://gachaversehub.com/en/guides/honkai-star-rail-trailblaze-power/) | en | 1 / 1 / 0 | 0 | 361 / 7 | conferência factual pendente | 3 / 1 | sim / sim |
@@ -120,13 +120,13 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/petit-planet-beginner-mistakes/](https://gachaversehub.com/en/guides/petit-planet-beginner-mistakes/) | en | 1 / 1 / 3 | 0 | 229 / 4 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/en/guides/petit-planet-beginners-guide/](https://gachaversehub.com/en/guides/petit-planet-beginners-guide/) | en | 1 / 0 / 2 | 0 | 286 / 4 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/en/guides/petit-planet-cloud-waltz-unfallen-rain/](https://gachaversehub.com/en/guides/petit-planet-cloud-waltz-unfallen-rain/) | en | 1 / 1 / 3 | 0 | 302 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/en/guides/petit-planet-cooking-guide/](https://gachaversehub.com/en/guides/petit-planet-cooking-guide/) | en | 0 / 0 / 0 | 0 | 122 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
+| [/en/guides/petit-planet-cooking-guide/](https://gachaversehub.com/en/guides/petit-planet-cooking-guide/) | en | 1 / 0 / 0 | 0 | 214 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
 | [/en/guides/petit-planet-currencies-resources/](https://gachaversehub.com/en/guides/petit-planet-currencies-resources/) | en | 1 / 1 / 3 | 0 | 206 / 2 | conferência factual pendente | 4 / 3 | sim / sim |
 | [/en/guides/petit-planet-december-2026-codes/](https://gachaversehub.com/en/guides/petit-planet-december-2026-codes/) | en | 2 / 1 / 2 | 0 | 234 / 3 | conferência factual pendente | 6 / 6 | sim / sim |
 | [/en/guides/petit-planet-december-fixes/](https://gachaversehub.com/en/guides/petit-planet-december-fixes/) | en | 0 / 0 / 1 | 0 | 132 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/en/guides/petit-planet-discord-quest/](https://gachaversehub.com/en/guides/petit-planet-discord-quest/) | en | 1 / 0 / 0 | 0 | 150 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
 | [/en/guides/petit-planet-documented-neighbors/](https://gachaversehub.com/en/guides/petit-planet-documented-neighbors/) | en | 0 / 0 / 2 | 0 | 270 / 12 | conferência factual pendente | 3 / 3 | sim / sim |
-| [/en/guides/petit-planet-farming-guide/](https://gachaversehub.com/en/guides/petit-planet-farming-guide/) | en | 0 / 0 / 1 | 0 | 122 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
+| [/en/guides/petit-planet-farming-guide/](https://gachaversehub.com/en/guides/petit-planet-farming-guide/) | en | 0 / 0 / 1 | 0 | 223 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
 | [/en/guides/petit-planet-fishing-guide/](https://gachaversehub.com/en/guides/petit-planet-fishing-guide/) | en | 0 / 0 / 1 | 0 | 123 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/en/guides/petit-planet-free-archiboo/](https://gachaversehub.com/en/guides/petit-planet-free-archiboo/) | en | 1 / 0 / 0 | 0 | 116 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/petit-planet-free-starsea-calls/](https://gachaversehub.com/en/guides/petit-planet-free-starsea-calls/) | en | 1 / 1 / 3 | 0 | 298 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
@@ -185,7 +185,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/honkai-star-rail-guia-principiantes/](https://gachaversehub.com/es/guias/honkai-star-rail-guia-principiantes/) | es | 0 / 1 / 1 | 0 | 335 / 4 | conferência factual pendente | 4 / 3 | sim / sim |
 | [/es/guias/honkai-star-rail-jades-estelares/](https://gachaversehub.com/es/guias/honkai-star-rail-jades-estelares/) | es | 0 / 1 / 2 | 0 | 430 / 6 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/es/guias/honkai-star-rail-mejorar-personajes/](https://gachaversehub.com/es/guias/honkai-star-rail-mejorar-personajes/) | es | 0 / 0 / 0 | 0 | 382 / 7 | conferência factual pendente | 3 / 2 | sim / sim |
-| [/es/guias/honkai-star-rail-pity-y-garantia/](https://gachaversehub.com/es/guias/honkai-star-rail-pity-y-garantia/) | es | 0 / 1 / 2 | 0 | 346 / 5 | conferência factual pendente | 4 / 4 | sim / sim |
+| [/es/guias/honkai-star-rail-pity-y-garantia/](https://gachaversehub.com/es/guias/honkai-star-rail-pity-y-garantia/) | es | 0 / 1 / 2 | 0 | 450 / 6 | conferência factual pendente | 5 / 4 | sim / sim |
 | [/es/guias/honkai-star-rail-planificar-banners-f2p/](https://gachaversehub.com/es/guias/honkai-star-rail-planificar-banners-f2p/) | es | 1 / 1 / 2 | 0 | 449 / 7 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/es/guias/honkai-star-rail-poder-trazacaminos/](https://gachaversehub.com/es/guias/honkai-star-rail-poder-trazacaminos/) | es | 1 / 1 / 0 | 0 | 404 / 7 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/honkai-star-rail-reliquias/](https://gachaversehub.com/es/guias/honkai-star-rail-reliquias/) | es | 0 / 1 / 2 | 0 | 506 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
@@ -201,8 +201,8 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/petit-planet-codigos-diciembre-2026/](https://gachaversehub.com/es/guias/petit-planet-codigos-diciembre-2026/) | es | 2 / 1 / 2 | 0 | 260 / 3 | conferência factual pendente | 6 / 6 | sim / sim |
 | [/es/guias/petit-planet-correcciones-diciembre/](https://gachaversehub.com/es/guias/petit-planet-correcciones-diciembre/) | es | 0 / 0 / 1 | 0 | 143 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/es/guias/petit-planet-errores-principiantes/](https://gachaversehub.com/es/guias/petit-planet-errores-principiantes/) | es | 1 / 1 / 3 | 0 | 244 / 4 | conferência factual pendente | 4 / 2 | sim / sim |
-| [/es/guias/petit-planet-guia-agricultura/](https://gachaversehub.com/es/guias/petit-planet-guia-agricultura/) | es | 0 / 0 / 1 | 0 | 133 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
-| [/es/guias/petit-planet-guia-cocina/](https://gachaversehub.com/es/guias/petit-planet-guia-cocina/) | es | 0 / 0 / 0 | 0 | 128 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
+| [/es/guias/petit-planet-guia-agricultura/](https://gachaversehub.com/es/guias/petit-planet-guia-agricultura/) | es | 0 / 0 / 1 | 0 | 237 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
+| [/es/guias/petit-planet-guia-cocina/](https://gachaversehub.com/es/guias/petit-planet-guia-cocina/) | es | 1 / 0 / 0 | 0 | 224 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
 | [/es/guias/petit-planet-guia-pesca/](https://gachaversehub.com/es/guias/petit-planet-guia-pesca/) | es | 0 / 0 / 1 | 0 | 131 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/es/guias/petit-planet-guia-principiantes/](https://gachaversehub.com/es/guias/petit-planet-guia-principiantes/) | es | 1 / 0 / 2 | 0 | 295 / 4 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/es/guias/petit-planet-intentos-gratis/](https://gachaversehub.com/es/guias/petit-planet-intentos-gratis/) | es | 1 / 1 / 3 | 0 | 326 / 3 | conferência factual pendente | 3 / 2 | sim / sim |

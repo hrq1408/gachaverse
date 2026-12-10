@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-pity-50-50"
 slug: "honkai-star-rail-pity-and-guarantee"
 status: "published"
 reviewed: true
-sourceRevision: "57b3b7253f426be4ef5631742c3cd631cfa5567c9345abad4f286e7a4b855d51"
+sourceRevision: 47b3e83ff542f5c60061ba3210299fae5f95360521bbf26231ea3a94243e0806
 title: "Honkai: Star Rail pity and the 50/50 explained"
 description: "Learn how to count Warps, keep banner types separate, and budget for the worst case."
 imageAlt: "A character checks an illustrative Warp counter among glowing cards."
@@ -38,3 +38,9 @@ Standard, Character Event, and Light Cone Event Warps have separate counters. Re
 Open the history for the matching Warp type and count from the last 5-star. Recent results may take time to appear. Building pity ahead of a desired banner can spend an active guarantee on an early 5-star. Saving passes keeps the choice open. Avoid spending money to make up for resources already spent.
 
 Use the [pity calculator](/ferramentas/calculadora-pity/) and the [Honkai: Star Rail Warp calendar](/jogos/honkai-star-rail/calendario/) in Portuguese. The numbers on the cover are illustrative.
+
+## When the visible history is incomplete
+
+HoYoverse says new records can take up to an hour to appear. Regular records cover six months, while character and Light Cone collaboration records cover 24 months. Older records still count toward pity.
+
+Hypothetical example. If you see 12 character Warps without a five-star at the start of the visible history, 12 is only a lower bound. Avoid treating it as an exact count or assuming a guarantee. Record the Warp family and your previous five-star result before comparing plans in the calculator.

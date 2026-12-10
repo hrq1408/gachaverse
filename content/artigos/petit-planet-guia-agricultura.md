@@ -10,7 +10,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-10
 versao: "1.0"
 imagem: /images/artigos/petit-planet-guia-agricultura.webp
 textoAlternativo: Broto verde de duas folhas
@@ -22,12 +22,14 @@ fontes:
     url: https://gamewith.ai/petitplanet/en/articles/farming-guide
   - titulo: HoYoverse — Starmigo Market
     url: https://www.hoyolab.com/article/47694070
+  - titulo: HoYoverse — atividades de Petit Planet
+    url: https://planet.hoyoverse.com/en-us/news/detail/167317
 relacionados:
   - petit-planet-evoluir-expandir-planeta
   - petit-planet-guia-culinaria
 ---
 
-A agricultura começa quando a **Luca Arbor chega ao nível 2**. O Memo “Farming 101 With Yunguo” ensina a plantar e colher arroz. Faça a primeira colheita do tutorial antes de ocupar mais terreno.
+Segundo o guia de GameWith, a agricultura começa quando a **Luca Arbor chega ao nível 2**. O Memo “Farming 101 With Yunguo” ensina a plantar e colher arroz. Faça a primeira colheita do tutorial antes de ocupar mais terreno.
 
 ## Do plantio à colheita
 
@@ -36,3 +38,9 @@ Confira as sementes na loja de Glenn. Com a pá, abra o modo de agricultura de p
 ## Qual parte vender?
 
 Separe primeiro o que já tem destino, como arroz do Memo ou ingredientes de um prato. Compare o preço do excedente no Greenmarket. O Starmigo Market da HoYoverse também permite comparar preços entre planetas. Use o [Petit Planet Center](/ferramentas/petit-planet/) para planejar o próximo plantio.
+
+## Planeje a colheita a partir do próximo pedido
+
+Divida sua lista em três destinos: entregar, cozinhar e vender. Separe primeiro a quantidade exigida pelo pedido e pela receita. Venda apenas o excedente e compare os preços disponíveis no jogo.
+
+Exemplo hipotético: você tem nove unidades de um cultivo e vai usar quatro num pedido e três na cozinha. O excedente é de duas unidades. Antes de semear de novo, confira o tempo indicado pelo jogo e quanto espaço você consegue regar na próxima visita. Comece com um plantio menor se ainda não souber quando voltará.

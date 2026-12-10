@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-10
 imagem: /images/artigos/honkai-star-rail-pity-50-50.webp
 textoAlternativo: Personagem consulta um contador ilustrativo de Saltos entre cartas luminosas.
 legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. Os números e painéis são ilustrativos. Consulte os valores e prazos no jogo.
@@ -22,6 +22,8 @@ fontes:
   url: https://hsr.keqingmains.com/misc/beginner-guide/
 - titulo: Honkai Star Rail — aviso de Saltos da fase I da versão 4.3 (exemplo histórico)
   url: https://www.hoyolab.com/article/45275874
+- titulo: HoYoverse — histórico de Saltos
+  url: https://support.hoyoverse.com/hc/en-us/articles/50913754903577-How-can-I-check-my-Warp-history-and-why-aren-t-my-latest-pulls-showing-up
 relacionados:
 - honkai-star-rail-planejar-banners-f2p
 - honkai-star-rail-jades-estelares
@@ -64,3 +66,9 @@ Abra o menu de Saltos, acesse o histórico do tipo correspondente e conte os res
 Use a [calculadora de pity do GachaVerse](/ferramentas/calculadora-pity/) para conferir quantos Saltos sua reserva cobre.
 
 Consulte o [calendário de Saltos de Honkai: Star Rail](/jogos/honkai-star-rail/calendario/) para encontrar os anúncios oficiais e abrir o planejamento das famílias compatíveis.
+
+## Quando o histórico não basta
+
+A HoYoverse informa que registros novos podem demorar até uma hora para aparecer. O histórico comum exibe seis meses, enquanto o de Saltos de colaboração de personagem e de cone exibe 24 meses. A central de ajuda esclarece que Saltos mais antigos continuam contando para o pity.
+
+Exemplo hipotético. Se você vê 12 Saltos de personagem, sem um cinco estrelas no início do trecho, esses 12 formam apenas um mínimo observável. Evite usar esse número como contagem exata ou presumir a garantia. Registre a família e o resultado do último cinco estrelas antes de comparar planos na calculadora.

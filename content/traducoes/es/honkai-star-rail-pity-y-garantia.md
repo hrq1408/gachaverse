@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-pity-50-50"
 slug: "honkai-star-rail-pity-y-garantia"
 status: "published"
 reviewed: true
-sourceRevision: "57b3b7253f426be4ef5631742c3cd631cfa5567c9345abad4f286e7a4b855d51"
+sourceRevision: 47b3e83ff542f5c60061ba3210299fae5f95360521bbf26231ea3a94243e0806
 title: "Pity y 50/50 en Honkai: Star Rail: cómo funciona la garantía"
 description: "Aprende a contar Saltos, separar los banners y calcular una reserva para el peor caso."
 imageAlt: "Un personaje consulta un contador ilustrativo de Saltos entre cartas luminosas."
@@ -38,3 +38,9 @@ Los Saltos de personaje, cono de luz y permanente tienen contadores independient
 Abre el historial correcto y cuenta los resultados posteriores al último cinco estrellas. Los registros recientes pueden tardar en aparecer. Acumular pity antes del banner deseado puede gastar la garantía si consigues un cinco estrellas temprano. Guarda los pases para conservar esa decisión. Evita gastar dinero para recuperar recursos ya usados.
 
 Consulta la [calculadora de pity](/ferramentas/calculadora-pity/) y el [calendario de Saltos](/jogos/honkai-star-rail/calendario/) en portugués. Los números de la portada son ilustrativos.
+
+## Cuándo el historial visible está incompleto
+
+HoYoverse indica que los registros nuevos pueden tardar hasta una hora en aparecer. El historial habitual abarca seis meses y el de los Saltos de colaboración de personajes y conos de luz abarca 24 meses. Los registros más antiguos siguen contando para la garantía.
+
+Ejemplo hipotético. Si ves 12 Saltos de personaje y ningún resultado de cinco estrellas al principio del tramo, 12 es solo un mínimo observable. Evita usarlo como cifra exacta o dar por activa la garantía. Anota el tipo de Salto y el último resultado de cinco estrellas antes de comparar planes en la calculadora.

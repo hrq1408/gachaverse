@@ -10,7 +10,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-10
 versao: "1.0"
 imagem: /images/artigos/petit-planet-guia-culinaria.webp
 textoAlternativo: Tigela quente com vapor
@@ -22,12 +22,14 @@ fontes:
     url: https://gamewith.ai/petitplanet/en/articles/cooking-guide
   - titulo: Gameta — Cooking Counter and recipes
     url: https://gameta.gg/petit-planet/guides/how-to-cook/
+  - titulo: HoYoverse — atividades de Petit Planet
+    url: https://planet.hoyoverse.com/en-us/news/detail/167317
 relacionados:
   - petit-planet-guia-pesca
   - petit-planet-guia-agricultura
 ---
 
-Comece com o Memo **“First-Day Dinner”**. Mobai apresenta a bancada de cozinha, e dois cogumelos e uma panela bastam para a primeira sopa de cogumelos.
+Segundo os guias de GameWith e Gameta, comece com o Memo **“First-Day Dinner”**. Mobai apresenta a bancada de cozinha, e dois cogumelos e uma panela bastam para a primeira sopa de cogumelos.
 
 ## Receita conhecida ou descoberta
 
@@ -36,3 +38,9 @@ Para preparar um prato aprendido, abra a bancada, selecione o prato e confira o 
 ## Como evitar desperdício
 
 Guarde uma captura nova até conferir se ela é necessária para o Omnidex. Antes de cozinhar em lote, reserve os ingredientes de suas tarefas. Confira a proficiência do prato antes de repetir a mesma receita para subir a habilidade. Veja os guias de [pesca](/artigos/petit-planet-guia-pesca/) e [agricultura](/artigos/petit-planet-guia-agricultura/).
+
+## Escolha o que cozinhar de acordo com seu objetivo
+
+- **Terminar o Memo.** Use a receita aprendida de sopa e confira a panela antes de iniciar. Guarde os ingredientes separados até concluir a etapa.
+- **Descobrir um prato.** Experimente uma porção e compare categoria, utensílio e estoque. Se faltar um ingrediente, faça outra tarefa enquanto repõe o estoque.
+- **Cozinhar em lote.** Multiplique o custo de cada ingrediente pelas porções desejadas. Com seis cogumelos e dois reservados para outra tarefa, sobram quatro para duas sopas. Esse exemplo usa quantidades hipotéticas do inventário.
