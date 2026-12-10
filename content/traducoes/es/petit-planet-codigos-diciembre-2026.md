@@ -3,10 +3,10 @@ editorialId: "petit-planet-codigos-dezembro-2026"
 slug: "petit-planet-codigos-diciembre-2026"
 status: "published"
 reviewed: true
-sourceRevision: "f224106dc19341a6fe1737a735ef58c829477e469d48d51531685f125ecd838c"
+sourceRevision: 86546f8bf6c2b07a991ae8539453be2e8ea6cb25e72a69b3e481ab2e9e048151
 title: "Códigos de Petit Planet de diciembre de 2026"
 description: "Consulta los códigos de Petit Planet, las recompensas confirmadas, los plazos y cómo canjearlos en HoYoverse."
-imageAlt: "Ilustración editorial de un pequeño planeta con jardín, estanque e invernadero bajo las estrellas."
+imageAlt: Cupón verde de canje con líneas y una órbita.
 ---
 
 En la revisión del **8 de diciembre de 2026**, separamos los códigos anunciados oficialmente de los que todavía estamos comprobando. En el [centro de códigos de Petit Planet](/es/codigos/petit-planet/) puedes copiar cada código o abrir el canje oficial.

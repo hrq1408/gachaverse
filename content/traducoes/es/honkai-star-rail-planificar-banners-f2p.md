@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-planejar-banners-f2p"
 slug: "honkai-star-rail-planificar-banners-f2p"
 status: "published"
 reviewed: true
-sourceRevision: "0afc84a57fab7df775e05a32fda1d791ba6608f67470ce30493eb2ab985fc8a8"
+sourceRevision: 71be51b7ad820792e5259abdb4e3c43b6611b2bf7ce0167409a43211c0048205
 title: "Cómo planificar los banners de Honkai: Star Rail sin gastar dinero"
 description: "Fija un presupuesto de Saltos, compara las prioridades de tu cuenta y evita gastar Jade estelar por impulso."
 imageAlt: "Una viajera compara un calendario ficticio con una reserva ilustrativa de pases."
@@ -55,3 +55,9 @@ Ilustración editorial generada por IA para GachaVerse. Las cifras y los paneles
 - [HoYoverse — Garantías de los Saltos](https://support.hoyoverse.com/hc/en-us/articles/50913710696217-How-does-the-pity-system-work-for-different-banners-and-reruns)
 - [Prydwen — Sistemas del juego](https://www.prydwen.gg/star-rail/guides/game-systems)
 - [Prydwen — Modos de juego](https://www.prydwen.gg/star-rail/guides/game-modes)
+
+## Separa los pases del personaje y del cono de luz
+
+Ejemplo hipotético: llevas 40 Saltos en la familia habitual de personaje y tienes activa la garantía del destacado. Te faltan como máximo 50 Saltos. Con 60 pases especiales, te sobran 10. Si gastas 20 en el cono, solo quedan 40 para el personaje, diez por debajo del máximo necesario.
+
+HoYoverse documenta contadores independientes. Los pases gastados en el cono no avanzan la garantía del personaje. Calcula ambas reservas antes de gastar el margen y revisa las condiciones de los eventos especiales y de colaboración.

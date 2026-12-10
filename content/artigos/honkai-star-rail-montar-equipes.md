@@ -9,7 +9,7 @@ jogos:
 categoria: equipes
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-10
 imagem: /images/artigos/honkai-star-rail-montar-equipes.webp
 textoAlternativo: Quatro viajantes avaliam funções de combate em uma mesa holográfica.
 legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. A arte representa uma cena fictícia.
@@ -22,6 +22,8 @@ fontes:
   url: https://www.prydwen.gg/star-rail/guides/early-gearing
 - titulo: Prydwen — introdução
   url: https://www.prydwen.gg/star-rail/guides/introduction-to-the-game
+- titulo: KQM — ações e pontos de perícia
+  url: https://hsr.keqingmains.com/misc/beginner-guide/
 relacionados:
 - honkai-star-rail-quebra-fraqueza
 - honkai-star-rail-reliquias
@@ -59,3 +61,9 @@ Se o grupo cai cedo, melhore sobrevivência. Se falta dano apesar de sobreviver,
 ## Preciso de personagens limitados?
 
 Não há uma lista universal de unidades obrigatórias. Use os personagens que possui e compare o desempenho em uma mesma atividade. A escolha deve considerar suas habilidades atuais, recursos e preferências, não apenas a posição em uma tier list.
+
+## Faça as contas da primeira rotação
+
+Exemplo hipotético: com três pontos de perícia, um Ataque Básico que gere um ponto deixa quatro. Se as três ações seguintes consumirem um ponto cada, sobra um. Se o primeiro integrante também gastar um ponto, a quarta ação não pode repetir esse gasto sem outra fonte de pontos.
+
+Anote a ordem real das ações. Um suporte que age depois do atacante só pode gerar pontos para as ações seguintes. Compare as duas ordens antes de trocar equipamento ou tirar a proteção da equipe. Confira exceções na descrição de cada habilidade.

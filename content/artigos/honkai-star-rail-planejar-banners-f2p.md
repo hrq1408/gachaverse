@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-10
 imagem: /images/artigos/honkai-star-rail-planejar-banners-f2p.webp
 textoAlternativo: Uma viajante compara um calendário fictício e uma reserva ilustrativa de passes.
 legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. Os números e painéis são ilustrativos. Consulte os valores e prazos no jogo.
@@ -22,6 +22,8 @@ fontes:
   url: https://www.prydwen.gg/star-rail/guides/game-systems
 - titulo: Prydwen — modos
   url: https://www.prydwen.gg/star-rail/guides/game-modes
+- titulo: HoYoverse — garantia do cone de luz e contadores
+  url: https://support.hoyoverse.com/hc/en-us/articles/50913708153625-How-does-the-guarantee-system-work-for-the-Light-Cone-Event-Warp-and-does-my-pity-carry-over
 relacionados:
 - honkai-star-rail-pity-50-50
 - honkai-star-rail-jades-estelares
@@ -64,3 +66,9 @@ Defina o máximo de recursos que deseja utilizar antes do primeiro Salto. Se ati
 Use a [calculadora de pity do GachaVerse](/ferramentas/calculadora-pity/) para conferir quantos Saltos sua reserva cobre.
 
 Comece pelo [calendário de banners de Honkai: Star Rail](/jogos/honkai-star-rail/calendario/) para copiar o prazo anunciado para o seu planejamento.
+
+## Separe a reserva de personagem e a de cone
+
+Exemplo hipotético: você tem 40 Saltos na família comum de personagem e a garantia promocional ativa. Restam no máximo 50 Saltos para o destaque. Com 60 Passes Especiais, sua margem é de 10. Se usar 20 no cone, restam 40 para o personagem e você fica 10 abaixo do teto.
+
+A HoYoverse documenta contadores independentes. Passes usados no cone não adiantam o contador de personagem. Calcule o orçamento nas duas famílias antes de usar a margem. Confirme as condições de cada banner de colaboração ou evento especial.

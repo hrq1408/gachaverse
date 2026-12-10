@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-montar-equipes"
 slug: "honkai-star-rail-build-teams"
 status: "published"
 reviewed: true
-sourceRevision: "874cbce9803ba7d8f2906c188ee61afc01b77b8c135be61f6f0c3a6c902f09ae"
+sourceRevision: 3143665058991fceee30f7f35f0d29aa1121250a74d11e5b6dcf7699083cb1e8
 title: "How to build teams in Honkai: Star Rail with complementary roles"
 description: "Learn how to choose damage, support, and sustain characters and solve Skill Point problems."
 imageAlt: "Four travelers assess combat roles at a holographic table."
@@ -41,3 +41,9 @@ If the team goes down early, improve sustain. If the team survives but falls sho
 ## Do I need limited characters?
 
 There is no universal list of must-have characters. Use the characters you own and compare how they perform in the same activity. Weigh their current abilities, your resources, and your preferences alongside any tier-list rankings.
+
+## Count the points in your opening rotation
+
+Hypothetical example: starting with three Skill Points, a Basic ATK that generates one point leaves four. If each of the next three actions costs one point, one remains. If the first unit also spends a point, the fourth action cannot do the same without another source of points.
+
+Write down the actual action order. A support who acts after the damage dealer can only generate points for later actions. Compare both orders before replacing gear or dropping your sustain unit. Check each skill for exceptions.

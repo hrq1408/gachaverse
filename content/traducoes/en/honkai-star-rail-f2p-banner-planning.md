@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-planejar-banners-f2p"
 slug: "honkai-star-rail-f2p-banner-planning"
 status: "published"
 reviewed: true
-sourceRevision: "0afc84a57fab7df775e05a32fda1d791ba6608f67470ce30493eb2ab985fc8a8"
+sourceRevision: 71be51b7ad820792e5259abdb4e3c43b6611b2bf7ce0167409a43211c0048205
 title: "How to plan Honkai: Star Rail banners as a free-to-play player"
 description: "Set a Warp budget, compare your account priorities, and avoid spending Stellar Jade on impulse."
 imageAlt: "A traveler compares a fictional calendar with an illustrative stash of passes."
@@ -55,3 +55,9 @@ AI-generated editorial illustration for GachaVerse. The numbers and panels are i
 - [HoYoverse — Warp guarantees](https://support.hoyoverse.com/hc/en-us/articles/50913710696217-How-does-the-pity-system-work-for-different-banners-and-reruns)
 - [Prydwen — Game systems](https://www.prydwen.gg/star-rail/guides/game-systems)
 - [Prydwen — Game modes](https://www.prydwen.gg/star-rail/guides/game-modes)
+
+## Keep character and Light Cone reserves separate
+
+Hypothetical example: you have 40 Warps toward pity on a standard Character Event Warp family and a featured guarantee. You need at most 50 more Warps. With 60 Special Passes, you have a margin of 10. Spend 20 on a Light Cone and you would have 40 left for the character, ten below the worst-case budget.
+
+HoYoverse documents separate counters. Passes spent on the Light Cone do not advance character pity. Budget for both families before using your margin and verify the rules for collaboration or special banners.

@@ -3,7 +3,7 @@ editorialId: "genshin-impact-guia-iniciantes"
 slug: "genshin-impact-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: "05d25d2949b4be74290c7d8564a7d53db12de35a573fb78037065a578efa593b"
+sourceRevision: f823b951cf6a6d22aa780405be89729887d4ef39b65cf91ea20d028b8bf2ba65
 title: "¿Qué hacer primero en Genshin Impact?"
 description: "Sigue la historia, desbloquea los gachapones y descubre qué hacer si tu Rango de Aventura deja de subir."
 imageAlt: "Brújula geométrica dentro de un círculo verde."
@@ -27,3 +27,9 @@ Empieza por el personaje que más tiempo pasa en combate. Si tardas demasiado en
 Por ejemplo, si en un dominio pasas casi todo el combate persiguiendo al enemigo, cambia el orden de las habilidades o prueba un personaje que pueda alcanzarlo con más facilidad. Enfréntate de nuevo al mismo enemigo para comparar antes de gastar materiales.
 
 Al retomar la historia, elige una mejora concreta, como subir el nivel del arma de tu atacante principal. Antes de gastar recursos en un gachapón, consulta el [calendario de banners](/es/calendario/) y confirma el plazo en el juego para tu servidor.
+
+## Si llegas al Rango 5 y no ves los Deseos
+
+HoYoverse indica dos requisitos para habilitar la Tienda y los Deseos: alcanzar el Rango de Aventura 5 y completar la misión de Arconte de los Caballeros de Favonius. Si ya tienes el rango, revisa el prólogo en el diario antes de buscar un fallo en el menú.
+
+En límites posteriores, como los rangos 45 y 50, busca la misión de ascensión correspondiente. La EXP de Aventura acumulada se aplica tras completarla. Antes de subir el Nivel del Mundo, comprueba si tu equipo puede superar los combates y conseguir los materiales que necesita.

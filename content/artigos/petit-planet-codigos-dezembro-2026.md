@@ -9,9 +9,9 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: "2026-12-08"
-imagem: "/images/jogos/petit-planet.webp"
-textoAlternativo: "Ilustração editorial de um pequeno planeta com jardim, lago e estufa sob as estrelas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
+imagem: /images/artigos/petit-planet-codigos-dezembro-2026-editorial.webp
+textoAlternativo: Bilhete verde de resgate com linhas e uma órbita.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes: [{"titulo":"HoYoverse — programa oficial de pré-lançamento","url":"https://www.youtube.com/watch?v=APPc11eocMM"},{"titulo":"Petit Planet — anúncio oficial da contagem regressiva","url":"https://x.com/PetitPlanetGame/status/2126504562337173864"},{"titulo":"Espelho público do anúncio original de Petit Planet","url":"https://instalker.org/PetitPlanetGame/status/2126504562337173864"},{"titulo":"HoYoverse — página de resgate","url":"https://planet.hoyoverse.com/en-us/redeem"},{"titulo":"HoYoLAB — levantamento da comunidade","url":"https://www.hoyolab.com/article/47709183"},{"titulo":"Petit Planet Guide Wiki — apuração independente","url":"https://petitplanetwiki.net/codes/"}]
 relacionados: ["petit-planet-como-baixar","petit-planet-guia-iniciantes","petit-planet-recompensas-lancamento"]
 ---

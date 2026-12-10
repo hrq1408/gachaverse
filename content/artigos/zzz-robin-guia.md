@@ -8,11 +8,11 @@ jogos: [zenless-zone-zero]
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
-atualizacao: 2026-12-01
+atualizacao: 2026-12-10
 versao: "3.4"
-imagem: /images/jogos/zenless-zone-zero.webp
-textoAlternativo: "Ruas urbanas iluminadas com néon."
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: /images/artigos/zzz-robin-guia-editorial.webp
+textoAlternativo: Escudo roxo geométrico com uma linha sonora estilizada.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
   - titulo: "Comunicado oficial da HoYoverse"
     url: https://zenless.hoyoverse.com/m/en-us/news/167509
@@ -30,3 +30,7 @@ A cópia de login permite obter a agente sem gastar Buscas de Sinal. O canal Rad
 ## Preparação da equipe
 
 Teste Robin no estágio de audição antes de trocar Discos ou gastar materiais adicionais. A audição exige nível 8 na Interlaço e acesso aos eventos. Para uma equipe provisória, verifique primeiro quem ocupará o campo na maior parte do combate e se a entrada de Robin atende à necessidade de Defesa do grupo. A ordem de habilidades, atributos e alternativas de equipamento ficam para depois da confirmação de desempenho no jogo.
+
+## Antes de gastar Buscas de Sinal
+
+Se você quer apenas a primeira cópia, confira a recompensa de login da colaboração antes de usar o canal limitado. A janela de login cobre as versões 3.4 e 3.5. O prazo de 12/01/2027 às 14h59, no horário do servidor, vale para os canais e a audição anunciados na 3.4. Para acessar a audição, a HoYoverse pede nível 8 na Interlaço e a liberação dos eventos no interlúdio do prólogo.
