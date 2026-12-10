@@ -1,0 +1,101 @@
+{
+  "id": "fortnite-infinite-como-funciona-sequencia",
+  "subject": "fortnite",
+  "importance": "notable",
+  "category": "noticias",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-10",
+  "publishBy": "2026-12-13",
+  "cover": "quest",
+  "sources": [
+    {
+      "title": "Epic Games — Fortnite Infinite",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning"
+    },
+    {
+      "title": "Epic Games — Fortnite Infinite v44.00 update notes",
+      "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80?lang=en-US"
+    }
+  ],
+  "related": [
+    "the-game-awards-2026"
+  ],
+  "evidence": [
+    {
+      "claim": "A primeira vitória inicia a sequência e pode mudar o saque numa partida em andamento.",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "finding": "O anúncio descreve preservar equipamento e ativar armas de raridade Infinite para qualquer jogador encontrar."
+    },
+    {
+      "claim": "Voltar ao lobby preserva a sequência, e só partidas elegíveis aumentam a contagem.",
+      "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80?lang=en-US",
+      "finding": "As notas da versão 44.00 confirmam a opção de pausar, a entrada em partidas já iniciadas e a restrição das filas elegíveis."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "fortnite-infinite-como-funciona-sequencia",
+      "title": "Fortnite Infinite: como funciona a sequência e como pausar",
+      "description": "Entenda como iniciar e pausar uma sequência em Fortnite Infinite, o que acontece com seu equipamento e como jogar contra um Infinite.",
+      "alt": "Emblema geométrico original em uma órbita violeta.",
+      "intro": "Em Fortnite Infinite, uma vitória no Battle Royale pode iniciar uma sequência. A principal diferença aparece na partida seguinte: um Infinite entra com o equipamento usado na vitória em uma partida que já estava em andamento. Veja o que acontece ao continuar e quando vale pausar.",
+      "sections": [
+        {
+          "title": "Da primeira vitória à próxima partida",
+          "body": "Vença uma partida elegível de Battle Royale para se tornar um Infinite. Cada nova vitória elegível aumenta a sequência. A entrada de um Infinite muda o saque em Barrier Bay, e outros jogadores também podem encontrar as armas de raridade Infinite. Se você entra na partida como adversário, não precisa ter vencido a anterior para aproveitar esse saque."
+        },
+        {
+          "title": "Quando pausar a sequência",
+          "body": "Depois da vitória, escolha entre continuar e voltar ao lobby. Se seu grupo precisa fazer uma pausa, o lobby preserva a sequência para quando você entrar novamente em uma fila compatível. O resultado é diferente de ser eliminado durante a partida, o que normalmente encerra a sequência. As notas também descrevem itens Infinite Anchor que podem protegê-la."
+        },
+        {
+          "title": "Qual fila escolher quando você está aprendendo",
+          "body": "Confira o modo no lobby antes de jogar pela próxima vitória. A Epic anunciou Zero Build em primeira pessoa como modo por tempo limitado, e a contagem da sequência depende da fila elegível. Para explorar o mapa sem uma sequência em jogo, experimente o modo disponível que combina com seu objetivo; confira o menu antes de assumir que a contagem será compartilhada."
+        }
+      ]
+    },
+    "en": {
+      "slug": "fortnite-infinite-how-runs-work",
+      "title": "Fortnite Infinite: how Runs work and when to pause",
+      "description": "Learn how Fortnite Infinite Runs start, what happens to your loadout and how to pause your streak from the lobby.",
+      "alt": "Original geometric emblem in a violet orbit.",
+      "intro": "A Battle Royale win can start a Run in Fortnite Infinite. The change becomes obvious in the next match: an Infinite enters a match already underway with the loadout they won with. Here is how to carry on or take a break.",
+      "sections": [
+        {
+          "title": "From the first win to the next match",
+          "body": "Win an eligible Battle Royale match to become an Infinite. Further eligible wins extend your Run. An Infinite changes the loot available in Barrier Bay, including Infinite-rarity weapons that anyone can find. If you are facing an Infinite, you do not need a previous win to pick up that gear."
+        },
+        {
+          "title": "When to put the Run on hold",
+          "body": "After a win you can keep playing or return to the lobby. If your squad needs a break, going to the lobby preserves the Run until you queue again in a compatible playlist. This differs from getting eliminated during a match, which normally ends the Run. The update notes also describe Infinite Anchor items that can protect it."
+        },
+        {
+          "title": "Choosing a playlist while you learn",
+          "body": "Check the mode in the lobby before playing for your next win. Epic introduced first-person Zero Build as a limited-time mode, and Run progress depends on playlist eligibility. To learn the map without a streak on the line, choose the available mode that fits your goal and check the lobby before assuming progress carries between playlists."
+        }
+      ]
+    },
+    "es": {
+      "slug": "fortnite-infinite-como-funcionan-rachas",
+      "title": "Fortnite Infinite: cómo funcionan las rachas y cómo pausarlas",
+      "description": "Descubre cómo iniciar y pausar una racha en Fortnite Infinite, qué pasa con tu equipo y qué cambia al enfrentarte a un Infinite.",
+      "alt": "Emblema geométrico original en una órbita violeta.",
+      "intro": "Una victoria en Battle Royale puede iniciar una racha en Fortnite Infinite. La diferencia se nota en la partida siguiente: un Infinite entra en una partida ya empezada con el equipo que usó para ganar. Estas son las opciones para continuar o hacer una pausa.",
+      "sections": [
+        {
+          "title": "De la primera victoria a la siguiente partida",
+          "body": "Gana una partida de Battle Royale en una lista compatible para convertirte en Infinite. Cada nueva victoria válida amplía la racha. La llegada de un Infinite cambia el botín de Barrier Bay, incluidas armas de rareza Infinite que puede encontrar cualquiera. Si te enfrentas a un Infinite, puedes encontrar ese botín aunque no ganaras tu partida anterior."
+        },
+        {
+          "title": "Cuándo hacer una pausa",
+          "body": "Después de ganar, puedes seguir jugando o volver a la sala. Si tu escuadrón necesita descansar, volver a la sala conserva la racha para cuando vuelvas a entrar en una lista compatible. Si te eliminan durante una partida, la racha normalmente termina. Las notas también describen objetos Infinite Anchor que pueden protegerla."
+        },
+        {
+          "title": "Qué lista elegir si estás aprendiendo",
+          "body": "Comprueba el modo en la sala antes de buscar la siguiente victoria. Epic presentó Cero Construcción en primera persona como un modo temporal, y la racha depende de la lista elegible. Si quieres aprender el mapa sin arriesgar una racha, elige el modo disponible que mejor se ajuste a lo que buscas y comprueba el menú antes de dar por hecho que el progreso se comparte."
+        }
+      ]
+    }
+  }
+}
