@@ -3,7 +3,7 @@ editorialId: minecraft-deep-freeze-guia-iniciantes
 slug: minecraft-deep-freeze-beginners-guide
 status: published
 reviewed: true
-sourceRevision: 58ecb38d17222a3bc7b5847d470e038297cd5d7c1f106475a8975ff32b43b972
+sourceRevision: efca9d5985332f89caaacfead99053ba9ae4384137e2556ecabb739adc73ac17
 title: "Minecraft Deep Freeze: a beginner’s guide to the first night"
 description: Use your first day well, make shelter and see what the December 8
   Deep Freeze game drop adds.
@@ -19,3 +19,10 @@ In Survival, gather wood, make a crafting table and use your first pickaxe to co
 ## When to look for the new biome
 
 The announcement introduces ice caves with icicles, ice crystals and a Frostbite zombie variant that throws ice balls. Build a safe base first. If you want to try test versions in a world you already play, keep a backup. See the [release calendar](/en/releases/) for other confirmed dates.
+
+
+## Where to look for ice caves after the first night
+
+Deep Freeze is available in **Java Edition 26.4** and **Bedrock Edition 26.70**. Ice caves can generate below colder Overworld biomes. Instead of mining at random near your first shelter, seek out a colder region and note the entrance coordinates before descending.
+
+Bring torches and solid blocks to mark the route back and cross dangerous ground. Mojang documents brittle ice above crevasses and Frostbite ice balls that deal damage and knock you back. If you meet a Frostbite near an edge, back up onto solid ground before fighting so that knockback is less likely to send you into a fall.

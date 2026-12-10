@@ -134,7 +134,9 @@
   },
   {
     "slug": "minecraft-deep-freeze-guia-iniciantes",
-    "status": "pendente"
+    "status": "revisado",
+    "fase": 6,
+    "fonte": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4"
   },
   {
     "slug": "onde-resgatar-codigos",
