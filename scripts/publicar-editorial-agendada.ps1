@@ -135,7 +135,7 @@ explique qual informação a fonte sustenta. Revise datas, fuso, versão e elegi
 Nesta rodada priorize uma melhoria verificável de artigo existente antes de criar notícia.
 Busque no catálogo e no inventário $inventory. Para uma revisão retorne {"reviewExisting":{...}},
 com o objeto conforme revisionSchema de scripts/editorial-engine/revise-existing.ts.
-Copie os três hashes exatos do inventário. Edite apenas um parágrafo sem links por idioma.
+Copie os três hashes exatos do inventário. Edite apenas um parágrafo sem links por idioma. Cada campo after deve ter até 1400 caracteres e before, se usado, até 900. Mantenha after abaixo de 1300 para margem, sem omitir condições materiais.
 Use before somente para substituir um parágrafo exato; omita before para acrescentar texto.
 Confirme a mesma informação nos três idiomas e preserve números na mesma ordem.
 Priorize corrigir a proposta retida sobre a primeira vinculação de Genshin Impact no Xbox.
