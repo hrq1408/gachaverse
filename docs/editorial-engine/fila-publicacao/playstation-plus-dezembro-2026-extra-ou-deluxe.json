@@ -1,0 +1,94 @@
+{
+  "id": "playstation-plus-dezembro-2026-extra-ou-deluxe",
+  "subject": "playstation-plus-catalogo-dezembro-2026",
+  "category": "noticias",
+  "kind": "noticia",
+  "reviewed": true,
+  "evidence": [
+    {
+      "claim": "A Sony anunciou 15 de dezembro de 2026 como data geral para as novas entradas do catálogo, com exceções por mercado.",
+      "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+      "finding": "O anúncio de 9 de dezembro informa a data geral de 15 de dezembro e orienta a conferir a loja regional. A menção isolada a novembro na introdução diverge do título e da data explícita de disponibilização. O anúncio não informa horário de liberação nem fuso para converter para Brasília."
+    },
+    {
+      "claim": "Astro Bot e Dynasty Warriors: Origins estão anunciados para PS5. Mass Effect Legendary Edition está anunciado na edição de PS4.",
+      "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+      "finding": "O anúncio lista os três no Catálogo de Jogos e identifica a plataforma de cada edição. Para Mass Effect, a edição anunciada é a Legendary Edition de PS4. Ratchet & Clank e Tetris Forever aparecem na seção Premium do anúncio em inglês, ambos para PS4 e PS5."
+    },
+    {
+      "claim": "No Brasil, Extra e Deluxe incluem o Catálogo de Jogos. O Catálogo de Clássicos está no Deluxe.",
+      "url": "https://www.playstation.com/pt-br/ps-plus/",
+      "finding": "A comparação oficial dos planos brasileiros lista o Catálogo de Jogos em Extra e Deluxe, e o Catálogo de Clássicos apenas em Deluxe. O Essential não inclui esses catálogos. Para decidir sobre uma assinatura, o leitor pode comparar os benefícios dos planos e confirmar a oferta do título na loja da sua conta."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PlayStation.Blog — anúncio do Catálogo de Jogos de dezembro de 2026",
+      "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+    },
+    {
+      "title": "PlayStation Brasil — comparação oficial dos planos PlayStation Plus",
+      "url": "https://www.playstation.com/pt-br/ps-plus/"
+    }
+  ],
+  "reviewedOn": "2026-12-10",
+  "publishBy": "2026-12-15",
+  "cover": "release",
+  "related": [
+    "xbox-game-pass-dezembro-2026",
+    "steam-lancamentos-promocoes-dezembro-2026"
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "playstation-plus-dezembro-2026-extra-ou-deluxe",
+      "title": "PS Plus em dezembro de 2026: qual plano dá acesso aos jogos que você quer?",
+      "description": "Compare as edições de PS4 e PS5 anunciadas para dezembro e veja quando o Extra já atende ao que você quer jogar no Brasil.",
+      "alt": "Ilustração editorial de um foguete contornado sobre um fundo azul estrelado.",
+      "intro": "Vale mudar de plano para jogar Astro Bot ou os clássicos de dezembro? A Sony anunciou 15 de dezembro de 2026 como data geral de entrada dos jogos, com exceções por mercado. Até a conferência de 10 de dezembro, o anúncio não informava um horário de liberação para Brasília nem uma data de saída para os títulos citados.",
+      "sections": [
+        {
+          "title": "Confira a edição disponível para seu console",
+          "body": "Astro Bot e Dynasty Warriors: Origins foram anunciados para PS5 no Catálogo de Jogos. Mass Effect Legendary Edition aparece na edição de PS4. No Brasil, Extra e Deluxe incluem esse catálogo. Se você só tem PS4, comece por Mass Effect entre esses três e confirme a edição na PlayStation Store da sua conta no dia anunciado."
+        },
+        {
+          "title": "Compare os planos pelo jogo que motivaria a mudança",
+          "body": "Ratchet & Clank e Tetris Forever foram anunciados para PS4 e PS5 na faixa que a Sony chama de Premium no anúncio em inglês. No Brasil, o Deluxe é o plano que inclui o Catálogo de Clássicos. Exemplo hipotético: se você já assina o Extra e só quer Astro Bot no PS5, confira a entrada dele no seu catálogo antes de pagar por um plano superior. Se Ratchet & Clank for o motivo da mudança, confirme primeiro se o jogo aparece no Deluxe da sua região e compare o valor adicional com o que você pretende jogar."
+        }
+      ]
+    },
+    "en": {
+      "slug": "playstation-plus-december-2026-extra-or-deluxe",
+      "title": "PlayStation Plus in December 2026: Which tier has the games you want?",
+      "description": "Check the announced PS4 and PS5 editions and compare Extra and Deluxe before changing your PlayStation Plus plan in Brazil.",
+      "alt": "Editorial illustration of a rocket outline against a starry blue background.",
+      "intro": "Is changing tiers worth it for Astro Bot or December’s classics? Sony announced December 15, 2026 as the general rollout date, with exceptions by market. As of December 10, the announcement gave no Brasília release time or removal date for the games covered here.",
+      "sections": [
+        {
+          "title": "Check which edition is coming to your console",
+          "body": "Sony announced Astro Bot and Dynasty Warriors: Origins for PS5 in the Game Catalog. Mass Effect Legendary Edition is listed as the PS4 edition. In Brazil, both Extra and Deluxe include the Game Catalog. If you only have a PS4, start with Mass Effect among these three and verify the edition in your account’s PlayStation Store on the announced date."
+        },
+        {
+          "title": "Compare tiers based on the game you want to play",
+          "body": "Sony announced Ratchet & Clank and Tetris Forever for PS4 and PS5 under the tier it calls Premium in the English announcement. In Brazil, Deluxe includes the Classics Catalog. Hypothetical example: if you already have Extra and only want Astro Bot on PS5, check your catalog for it before paying for a higher tier. If Ratchet & Clank is your reason to upgrade, first verify that it appears under Deluxe in your region and weigh the extra cost against what you plan to play."
+        }
+      ]
+    },
+    "es": {
+      "slug": "playstation-plus-diciembre-2026-extra-o-deluxe",
+      "title": "PlayStation Plus en diciembre de 2026: ¿qué plan incluye los juegos que quieres?",
+      "description": "Consulta las ediciones anunciadas para PS4 y PS5 y compara Extra y Deluxe antes de cambiar tu suscripción en Brasil.",
+      "alt": "Ilustración editorial del contorno de un cohete sobre un fondo azul estrellado.",
+      "intro": "¿Vale la pena cambiar de plan para jugar a Astro Bot o a los clásicos de diciembre? Sony anunció el 15 de diciembre de 2026 como fecha general de incorporación, con excepciones según el mercado. Al 10 de diciembre, el anuncio no indicaba una hora de estreno para Brasilia ni una fecha de salida del catálogo para los títulos citados.",
+      "sections": [
+        {
+          "title": "Comprueba qué edición llega a tu consola",
+          "body": "Sony anunció Astro Bot y Dynasty Warriors: Origins para PS5 en el Catálogo de juegos. Mass Effect Legendary Edition figura en su edición de PS4. En Brasil, Extra y Deluxe incluyen ese catálogo. Si solo tienes PS4, empieza por Mass Effect entre estos tres títulos y comprueba la edición en la PlayStation Store de tu cuenta en la fecha anunciada."
+        },
+        {
+          "title": "Compara los planes según el juego que te interesa",
+          "body": "Sony anunció Ratchet & Clank y Tetris Forever para PS4 y PS5 en el nivel que denomina Premium en el anuncio en inglés. En Brasil, Deluxe incluye el Catálogo de clásicos. Ejemplo hipotético: si ya tienes Extra y solo quieres jugar a Astro Bot en PS5, comprueba si aparece en tu catálogo antes de pagar por un plan superior. Si Ratchet & Clank es el motivo del cambio, confirma primero que el juego figure en Deluxe en tu región y valora el coste adicional según lo que quieras jugar."
+        }
+      ]
+    }
+  }
+}
