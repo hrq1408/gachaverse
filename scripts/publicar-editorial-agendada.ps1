@@ -120,30 +120,7 @@ Retorne null somente quando não houver pauta útil nem afirmação verificável
     if ($reviewResult.Contains('reviewExisting')) {
         $phase = 'REVISAO_CATALOGO'
         $review = $reviewResult.reviewExisting
-        if ($reviewResult.Count -ne 1 -or $review.slug -cnotmatch '^[a-z0-9]+(-[a-z0-9]+)*
-    & pnpm exec tsx scripts/editorial-engine/publish-daily.ts --validate-pack $output
-    if ($LASTEXITCODE) { throw 'Pacote rejeitado.' }
-    $pack = Get-Content -LiteralPath $output -Raw | ConvertFrom-Json
-    if ($SemPush) { Log "[VALIDADO] $($pack.id) sem push."; exit 0 }
-    Git fetch origin main
-    if ((Git rev-parse origin/main) -ne $base -or (Git status --porcelain)) { throw 'O checkout ou a main mudou durante a redação.' }
-
-    $phase = 'FILA'
-    $target = "docs/editorial-engine/fila-publicacao/$($pack.id).json"
-    [IO.File]::Copy($output, (Join-Path (Get-Location).Path $target), $false)
-    Git add -- $target
-    Git diff --cached --check
-    Git commit -m "Enfileira pauta editorial $($pack.id)" -- $target
-    $commit = Git rev-parse HEAD
-    $helper = 'credential.helper=!"' + ($gh -replace '\\','/') + '" auth git-credential'
-    Git -c 'credential.helper=' -c $helper push origin HEAD:refs/heads/main
-    Log "[FILA_ENVIADA] Pacote=$($pack.id) commit=$commit."
-} catch {
-    Log "[FALHA] Etapa=$phase linha=$($_.InvocationInfo.ScriptLineNumber) tipo=$($_.Exception.GetType().Name)."
-    Write-Error -ErrorRecord $_ -ErrorAction Continue
-    exit 1
-} finally { if ($lock) { $lock.Dispose() } }
- -or
+        if ($reviewResult.Count -ne 1 -or $review.slug -cnotmatch '^[a-z0-9]+(-[a-z0-9]+)*$' -or
             !(Test-Path -LiteralPath "content/artigos/$($review.slug).md" -PathType Leaf) -or
             $review.evidence -isnot [array] -or $review.evidence.Count -lt 1 -or $review.evidence.Count -gt 12 -or
             (Get-Item -LiteralPath $output).Length -gt 32768) { throw 'Revisão de catálogo inválida.' }
