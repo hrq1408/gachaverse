@@ -1,4 +1,4 @@
-import { dailyEditorialSlots } from './daily-budget';
+import { editorialSlots } from './daily-budget';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -100,7 +100,7 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
   const entries = await Promise.all((await readdir(queueDir)).filter(file=>file.endsWith('.json')).sort()
     .map(async file=>packSchema.parse(JSON.parse(await readFile(join(queueDir,file),'utf8')))));
   const queued = new Set(entries.map(entry => entry.id));
-  const slots = await dailyEditorialSlots(today, articles.filter(row => row.publicacao === today && queued.has(row.slug)).map(row => row.slug));
+  const slots = editorialSlots(articles.filter(row => row.publicacao === today && queued.has(row.slug)).map(row => row.slug));
   if (!slots) {
     if (proposed) throw new Error('Limite editorial diário alcançado.');
     return [];
@@ -191,7 +191,7 @@ async function main() {
     ?'encerrado':Date.parse(row.startsAt)>now.getTime()?'programado':'aberto'}));
   const knownPetitCodes = new Set(redemptionCodes.filter(row => row.game === 'petit-planet').map(row => row.code.toUpperCase()));
   video.petitPlanetCodes = video.petitPlanetCodes.filter(candidate => !knownPetitCodes.has(candidate.code.toUpperCase()));
-  const report={trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames},
+  const report={collection:{date:today,slot:process.env.EDITORIAL_COLLECTION_SLOT ?? 'avulsa'},trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames},
     selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),published:[] as string[]};
   if(process.argv.includes('--publish')){
     await publish(selected,today);

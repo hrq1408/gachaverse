@@ -4,10 +4,17 @@ on:
   schedule:
     - cron: '0 9 * * *'
       timezone: America/Sao_Paulo
-    - cron: '0 14,20 * * *'
+    - cron: '0 14 * * *'
+      timezone: America/Sao_Paulo
+    - cron: '0 20 * * *'
       timezone: America/Sao_Paulo
   workflow_dispatch:
     inputs:
+      collection_slot:
+        description: Janela de coleta em Brasília
+        type: choice
+        options: ['09', '14', '20']
+        default: '09'
       dry_run:
         description: Apenas coletar e selecionar pautas
         type: boolean
@@ -35,6 +42,7 @@ jobs:
       actions: write
     env:
       SITE_URL: https://gachaversehub.com
+      EDITORIAL_COLLECTION_SLOT: ${{ github.event_name == 'schedule' && (github.event.schedule == '0 9 * * *' && '09' || github.event.schedule == '0 14 * * *' && '14' || '20') || (github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.collection_slot) || 'avulsa' }}
       NEXT_PUBLIC_TRACKER_RELEASED: 'true'
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
@@ -57,7 +65,7 @@ jobs:
         run: bash scripts/fetch-editorial-youtube.sh "$RUNNER_TEMP/editorial-youtube"
       - name: Consultar tendências e preparar conteúdo revisado
         env:
-          DRY_RUN: ${{ inputs.dry_run || (github.event_name == 'schedule' && github.event.schedule == '0 14,20 * * *') }}
+          DRY_RUN: ${{ inputs.dry_run || (github.event_name == 'schedule' && github.event.schedule != '0 9 * * *') }}
         run: |
           if [[ "$DRY_RUN" == true ]]; then
             pnpm exec tsx scripts/editorial-engine/publish-daily.ts
@@ -72,7 +80,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: editorial-diario-publico
+          name: editorial-diario-publico-${{ env.EDITORIAL_COLLECTION_SLOT }}
           path: ${{ runner.temp }}/editorial-diario/relatorio.json
           retention-days: 7
           if-no-files-found: error

@@ -1,4 +1,4 @@
-import { dailyEditorialSlots } from './daily-budget';
+import { dailyRevisionSlots, editorialSlots } from './daily-budget';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { mkdir, readFile, readdir, writeFile, stat } from 'node:fs/promises';
@@ -149,6 +149,13 @@ async function main() {
     console.log(JSON.stringify(rows.map(row => revised.has(row.slug) ? { ...row, status: 'revisado', fase: 4 } : row), null, 2));
     return;
   }
+  if (mode === '--budget') {
+    const date = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo', dateStyle: 'short' }).format();
+    const queued = new Set(await readdir('docs/editorial-engine/fila-publicacao'));
+    const articlesToday = articles.filter(row => row.publicacao === date && queued.has(row.slug + '.json'));
+    console.log(JSON.stringify({ articles: editorialSlots(articlesToday.map(row => row.slug)), revisions: await dailyRevisionSlots(date) }));
+    return;
+  }
   if (mode === '--inventory') {
     const inventory = articles.flatMap(article => {
       try {
@@ -172,11 +179,7 @@ async function main() {
   const original = Object.fromEntries(languages.map(lang => [lang, readFileSync(files[lang], 'utf8')]));
   const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo', dateStyle: 'short' }).format();
   const { next, digest } = prepareRevision(revision, original, today);
-  if (mode === '--apply') {
-    const queued = new Set((await readdir('docs/editorial-engine/fila-publicacao')).filter(name => name.endsWith('.json')));
-    const automatedTopics = articles.filter(row => row.publicacao === today && queued.has(row.slug + '.json')).map(row => row.slug);
-    if (!(await dailyEditorialSlots(today, automatedTopics))) throw new Error('Limite editorial diário alcançado.');
-  }
+  if (mode === '--apply' && !(await dailyRevisionSlots(today))) throw new Error('Limite diário de revisões alcançado.');
   const receipt = join(receipts, revision.slug + '-' + digest + '.json').replaceAll('\\', '/');
   if (await stat(receipt).then(() => true, error => {
     if (error.code === 'ENOENT') return false;

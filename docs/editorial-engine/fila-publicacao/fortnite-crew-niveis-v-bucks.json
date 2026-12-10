@@ -1,0 +1,101 @@
+{
+  "id": "fortnite-crew-niveis-v-bucks",
+  "subject": "fortnite",
+  "importance": "notable",
+  "category": "noticias",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-10",
+  "publishBy": "2026-12-16",
+  "cover": "trade",
+  "sources": [
+    {
+      "title": "Epic Games — Fortnite Crew: mudanças de dezembro",
+      "url": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5"
+    },
+    {
+      "title": "Suporte da Epic — níveis, reativação e XP",
+      "url": "https://www.epicgames.com/help/c-34254770/c-39884448/what-is-changing-in-fortnite-crew-on-december-5-2026-a19484226"
+    }
+  ],
+  "related": [
+    "fortnite-infinite-como-funciona-sequencia"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5",
+      "claim": "Há quatro níveis de V-Bucks e dezembro encerra os Crew Packs.",
+      "finding": "O anúncio apresenta níveis por meses consecutivos, continuidade dos passes e o último pacote."
+    },
+    {
+      "url": "https://www.epicgames.com/help/c-34254770/c-39884448/what-is-changing-in-fortnite-crew-on-december-5-2026-a19484226",
+      "claim": "Reativação transitória e bônus de XP têm regras específicas.",
+      "finding": "O suporte confirma o corte de 31/12 às 23h59 ET, o período contínuo mais recente e o bônus de grupo sem acumular."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "fortnite-crew-niveis-v-bucks",
+      "title": "Fortnite Crew: tabela de V-Bucks e regras para reativar em dezembro",
+      "description": "Compare os níveis Core, Bronze, Silver e Gold do Fortnite Crew e confira o prazo para aproveitar a regra de reativação.",
+      "alt": "Ilustração geométrica original de uma vitrine em órbita verde.",
+      "intro": "O Fortnite Crew mudou em 5 de dezembro de 2026. Agora a quantidade mensal de V-Bucks depende do tempo consecutivo de assinatura. Confira qual nível se aplica antes de reativar ou renovar.",
+      "sections": [
+        {
+          "title": "Quanto cada nível entrega",
+          "body": "| Nível | Meses consecutivos | V-Bucks por mês |\n| --- | --- | --- |\n| Core | 1–2 | 1.000 |\n| Bronze | 3–5 | 1.200 |\n| Silver | 6–11 | 1.400 |\n| Gold | 12+ | 1.600 |\n\nAbra a aba Crew no jogo para conferir a sua faixa. Como exemplo, a diferença entre Bronze e Core é de 200 V-Bucks no mês. O nível Gold exige pelo menos 12 meses consecutivos, então compare a faixa atual com o que realmente pretende usar."
+        },
+        {
+          "title": "Vale reativar agora?",
+          "body": "A regra de transição vale de 6 de dezembro até 31 de dezembro às 23h59 no leste dos EUA (1º de janeiro às 01h59 de Brasília). Nessa janela, a Epic considera o período contínuo mais recente dos últimos 12 meses. Quem teve três meses consecutivos nesse período pode voltar no Bronze. Depois do corte, períodos anteriores deixam de contar para a reativação e o retorno começa no Core."
+        },
+        {
+          "title": "Passe, pacotes e bônus de grupo",
+          "body": "Os passes Battle, Music, LEGO e Rocket Pass Premium continuam incluídos. O Passe OG terminou em 5 de dezembro e dezembro tem o último Crew Pack. Os estilos legados de pacotes que você possui são liberados em dezembro mesmo sem assinatura ativa. O assinante ganha 20% a mais de XP em Fortnite; colegas sem Crew recebem 10% quando jogam com ele. Ter mais assinantes no grupo não multiplica esse bônus."
+        }
+      ]
+    },
+    "en": {
+      "slug": "fortnite-crew-vbucks-tiers",
+      "title": "Fortnite Crew V-Bucks tiers and December resubscription rules",
+      "description": "Compare Fortnite Crew’s four monthly V-Bucks tiers and see how the December resubscription window affects your starting tier.",
+      "alt": "Original geometric storefront in a green orbit.",
+      "intro": "Fortnite Crew changed on December 5, 2026. Your monthly V-Bucks now depend on how long you have been subscribed without a break. Check your tier before you resubscribe or renew.",
+      "sections": [
+        {
+          "title": "Monthly V-Bucks by tier",
+          "body": "| Tier | Consecutive months | Monthly V-Bucks |\n| --- | --- | --- |\n| Core | 1–2 | 1,000 |\n| Bronze | 3–5 | 1,200 |\n| Silver | 6–11 | 1,400 |\n| Gold | 12+ | 1,600 |\n\nOpen the in-game Crew tab to check your tier. For example, Bronze pays 200 more V-Bucks per month than Core. Gold takes at least 12 consecutive months, so compare your current benefit with what you expect to use."
+        },
+        {
+          "title": "When past subscription time counts",
+          "body": "The transition window runs from December 6 until December 31 at 11:59 p.m. ET. During that window, your starting tier reflects your most recent uninterrupted subscription period in the previous 12 months. For example, a recent three-month stretch may put you in Bronze. After the cutoff, previous subscription periods do not count toward resubscribing and you start in Core."
+        },
+        {
+          "title": "Passes, packs and party XP",
+          "body": "The Battle Pass, Music Pass, LEGO Pass and Rocket Pass Premium remain included. The OG Pass ended on December 5, and December brings the final Crew Pack. Legacy Styles for packs you already own are granted in December even without an active subscription. Crew members get 20% extra Fortnite XP; teammates without Crew get 10% while playing with a subscriber. Extra subscribers do not stack the party bonus."
+        }
+      ]
+    },
+    "es": {
+      "slug": "fortnite-crew-niveles-pavos",
+      "title": "Club de Fortnite: niveles de paVos y reactivación en diciembre",
+      "description": "Compara los cuatro niveles mensuales de paVos del Club de Fortnite y comprueba el plazo para recuperar tu nivel al reactivar.",
+      "alt": "Ilustración geométrica original de un escaparate en una órbita verde.",
+      "intro": "El Club de Fortnite cambió el 5 de diciembre de 2026. Ahora los paVos mensuales dependen del tiempo que lleves pagando sin interrupciones. Comprueba tu nivel antes de reactivar o renovar.",
+      "sections": [
+        {
+          "title": "PaVos mensuales por nivel",
+          "body": "| Nivel | Meses consecutivos | paVos por mes |\n| --- | --- | --- |\n| Core | 1–2 | 1.000 |\n| Bronze | 3–5 | 1.200 |\n| Silver | 6–11 | 1.400 |\n| Gold | 12+ | 1.600 |\n\nAbre la pestaña Club del juego para comprobar tu nivel. Por ejemplo, Bronze da 200 paVos más al mes que Core. Gold requiere al menos 12 meses consecutivos, así que compara tu nivel actual con lo que realmente vayas a usar."
+        },
+        {
+          "title": "Cuándo cuenta la suscripción anterior",
+          "body": "La transición va del 6 de diciembre hasta el 31 de diciembre a las 23:59 ET (1 de enero a las 05:59 en la España peninsular). Durante ese plazo cuenta tu periodo continuo más reciente de los últimos 12 meses. Por ejemplo, tres meses seguidos recientes pueden situarte en Bronze. Después del plazo, los periodos anteriores no cuentan y la reactivación empieza en Core."
+        },
+        {
+          "title": "Pases, lotes y XP de grupo",
+          "body": "El pase de batalla, el pase musical, el pase LEGO y Rocket Pass Premium siguen incluidos. El pase de Orígenes terminó el 5 de diciembre y el último lote del Club llega en diciembre. Los estilos de legado de los lotes que ya tienes se entregan en diciembre aunque no tengas una suscripción activa. El miembro recibe un 20% más de XP de Fortnite; los compañeros sin Club reciben un 10% cuando juegan con él. Los bonos de grupo no se acumulan."
+        }
+      ]
+    }
+  }
+}
