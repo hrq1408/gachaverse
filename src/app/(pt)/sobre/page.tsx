@@ -7,11 +7,11 @@ export const metadata = pageMetadata('Sobre', description, '/sobre/');
 
 export default function About() {
   return <InstitutionalPage as="div" eyebrow="Sobre o portal" title="GachaVerse" description={description}>
-      <p>O GachaVerse é um portal independente em português do Brasil. A cobertura começa com Honkai: Star Rail, Genshin Impact, Zenless Zone Zero e Wuthering Waves.</p>
+      <p>O GachaVerse é um portal independente de jogos, com guias e ferramentas de gacha em português, inglês e espanhol.</p>
       <h2>Critérios editoriais</h2>
-      <p>Os guias de resgate apontam para canais oficiais. Para publicar uma build ou tier list, a equipe editorial deve informar a versão analisada, o contexto de uso e as fontes consultadas.</p>
+      <p>A assinatura Equipe editorial do GachaVerse identifica o trabalho coletivo. Buscamos anúncios, documentação do jogo e canais oficiais para verificar datas, recompensas e mecânicas. Se uma informação só tiver confirmação parcial, indicamos o que falta. Em builds, informamos o contexto e as limitações da análise. Exemplos hipotéticos são identificados no texto.</p>
       <h2>Correções</h2>
-      <p>Qualquer leitor pode apontar um link quebrado, um código vencido ou uma instrução desatualizada. Indique a página e a referência na <Link href="/contato/">área de contato</Link>.</p>
+      <p>Qualquer leitor pode apontar um link quebrado, um código vencido ou uma instrução desatualizada. Indique a página, o trecho e a referência. Quando uma correção muda uma orientação importante, registre a mudança e a data no artigo. Envie o relato pela <Link href="/contato/">área de contato</Link>.</p>
       <h2>Publicidade</h2>
       <p>Os espaços publicitários permanecem desativados enquanto o portal aguarda aprovação do Google AdSense.</p>
     </InstitutionalPage>;

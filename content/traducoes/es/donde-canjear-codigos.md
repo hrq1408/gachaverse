@@ -3,7 +3,7 @@ editorialId: "onde-resgatar-codigos"
 slug: "donde-canjear-codigos"
 status: "published"
 reviewed: true
-sourceRevision: "1f70155956e383aeeefd4d3a93e8f7e1268859d3463cc55a3e5e6785a407449e"
+sourceRevision: cce83719ac954e6cfc5f7e216ada80bd600229cc24daccf178439364f150e464
 title: "Dónde canjear códigos de los cuatro juegos"
 description: "Encuentra los sitios oficiales de canje de HoYoverse, la ruta del menú de Wuthering Waves y qué revisar si un código falla."
 imageAlt: "Un explorador está frente a un portal morado y cian."
@@ -28,3 +28,14 @@ Kuro Games indica que abras los ajustes del juego, entres en «Otros» y selecci
 Si el juego o la página de canje rechazan un código, compara los caracteres con el anuncio original y comprueba el plazo y las condiciones. Si el canje se confirmó en Wuthering Waves, revisa primero el buzón del juego. Canjea códigos únicamente en el sitio oficial o en el menú del juego.
 
 La [central de códigos](/es/codigos/) reúne las fuentes y los plazos confirmados. Si estás guardando recursos para un evento, consulta también el [calendario de banners](/es/calendario/).
+
+## Qué revisar si falla el canje
+
+| Mensaje o situación | Qué comprobar primero |
+| --- | --- |
+| La página no reconoce el código | Compáralo con el anuncio. Revisa espacios sobrantes y caracteres parecidos. |
+| El aviso indica que ha vencido | Comprueba la fecha y la zona horaria del anuncio. Si solo aparece una fecha, no presupongas que dura hasta medianoche en tu zona. |
+| El aviso indica que ya se usó | Revisa la cuenta y el servidor. Márcalo como usado en la central solo después de comprobarlo. |
+| Se confirma el canje, pero no encuentras la recompensa | Comprueba el lugar de entrega indicado en el juego y la cuenta elegida. En Wuthering Waves, empieza por el buzón del juego. |
+
+Ejemplo hipotético. Si el anuncio indica las 23:59 en UTC+8, el plazo termina a las 15:59 UTC del mismo día. Usa la zona horaria que especifica el anuncio.

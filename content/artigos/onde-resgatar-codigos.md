@@ -8,7 +8,7 @@ jogos: [honkai-star-rail, genshin-impact, zenless-zone-zero, wuthering-waves]
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-25
-atualizacao: 2026-11-25
+atualizacao: 2026-12-10
 imagem: /portal.webp
 textoAlternativo: Explorador diante de um portal roxo e ciano
 fontes:
@@ -43,3 +43,14 @@ Se o jogo ou o portal recusar o código, compare os caracteres com a publicaçã
 A [Central de Códigos](/conteudo/codigos/) reúne as fontes e os prazos que puderam ser confirmados.
 
 Se você está guardando recursos para um evento, use também o [calendário de banners dos quatro jogos](/conteudo/calendario/) para conferir as janelas anunciadas.
+
+## Diagnóstico quando o código falha
+
+| Mensagem ou situação | O que conferir primeiro |
+| --- | --- |
+| O portal não reconhece o código | Compare com o anúncio. Ao colar, confira espaços nas extremidades e caracteres parecidos. |
+| O aviso diz que o código expirou | Confira a data e o fuso da publicação original. Se o anúncio der apenas uma data, não presuma que vale até meia-noite no seu fuso. |
+| O aviso indica uso anterior | Confirme a conta e o servidor usados na tentativa. Marque como usado na Central apenas depois de verificar. |
+| A tela confirma o resgate, mas a recompensa não aparece | Confira o destino indicado no jogo e a conta selecionada. Em Wuthering Waves, comece pela caixa de correio do jogo. |
+
+Exemplo hipotético. Se um anúncio informa 23h59 em UTC+8, isso corresponde a 12h59 do mesmo dia em Brasília (UTC−3). Às 13h em Brasília, esse prazo já terminou. Use o fuso escrito no anúncio.

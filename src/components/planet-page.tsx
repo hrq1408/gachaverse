@@ -1,3 +1,4 @@
+import { ToolMethodology } from '@/components/tool-methodology';
 import Image from 'next/image';
 import Link from 'next/link';
 import { gameEvents, petitLaunch } from '@/content/petit-planet';
@@ -47,6 +48,7 @@ export function PlanetPage({ locale }: { locale: Locale }) {
       </div><Image src={petitLaunch.cover} alt="" width={640} height={360} />
     </header>
     <PlanetCenter locale={locale} />
+    <ToolMethodology tool="planet" locale={locale} />
     <PlanetNeighbors locale={locale} />
     <PlanetOffers locale={locale} />
     <EventNotices locale={locale} game="petit-planet" />

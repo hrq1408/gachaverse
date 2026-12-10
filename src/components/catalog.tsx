@@ -1,3 +1,4 @@
+import { ToolMethodology } from '@/components/tool-methodology';
 import { ArticleCard } from './article';
 import { RedemptionCenter } from './redemption-center';
 import Link from 'next/link';
@@ -38,7 +39,7 @@ export function SectionContent({ section, game, locale = 'pt-BR' }: {
 }) {
   if (section.slug === 'codigos') {
     const codes = game ? redemptionCodes.filter(entry => entry.game === game.slug) : redemptionCodes;
-    return <RedemptionCenter key={game?.slug ?? 'central'} entries={codes} game={game} snapshot={redemptionSnapshot} locale={locale} />;
+    return <><RedemptionCenter key={game?.slug ?? 'central'} entries={codes} game={game} snapshot={redemptionSnapshot} locale={locale} />{!game && <ToolMethodology tool="codes" locale={locale} />}</>;
   }
   const entries = locale === 'pt-BR' ? findArticles(section, game) : [];
   const schedule = section.slug === 'calendario' ? gameBanners(game) : [];

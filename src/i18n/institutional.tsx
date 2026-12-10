@@ -104,7 +104,7 @@ export function InstitutionalContent({ page, locale }: { page: Institution; loca
     </>;
   }
   if (page === 'about') return <>
-    <p>{c.about[0]}</p><h2>{h.criteria}</h2><p>{c.about[1]}</p>
+    <p>{en ? "GachaVerse is an independent gaming portal with gacha guides and tools in Portuguese, English and Spanish." : "GachaVerse es un portal independiente de videojuegos con guías y herramientas gacha en portugués, inglés y español."}</p><h2>{h.criteria}</h2><p>{en ? "The GachaVerse editorial team byline identifies collective work. We use official notices and documentation to check dates, rewards and mechanics. We label hypothetical examples and identify gaps in the evidence. When a correction changes important guidance, the article should record the change and its date." : "La firma del equipo editorial de GachaVerse identifica un trabajo colectivo. Usamos comunicados y documentación oficial para comprobar fechas, recompensas y mecánicas. Identificamos los ejemplos hipotéticos y las lagunas en las fuentes. Si una corrección cambia una recomendación importante, el artículo debe registrar el cambio y su fecha."}</p>
     <h2>{h.corrections}</h2><p>{en ? 'Report broken links, expired codes, or outdated instructions with the page and a source.' : 'Indica la página y la fuente al avisar de enlaces rotos, códigos vencidos o instrucciones desactualizadas.'} {contact}.</p>
     <h2>{h.advertising}</h2><p>{en ? 'Advertising placements stay disabled while the portal awaits Google AdSense approval.' : 'Los espacios publicitarios siguen desactivados mientras el portal espera la aprobación de Google AdSense.'}</p>
   </>;
