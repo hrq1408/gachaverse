@@ -22,9 +22,9 @@ const proposal = {
       title: 'HoYoverse — recuperação de progresso', claim: 'Confira o vínculo.', finding: 'A central explica que métodos de acesso distintos podem levar a contas diferentes.' },
   ],
   edits: {
-    'pt-BR': { after: 'Compare os vínculos mantendo a sessão original aberta antes de iniciar a recuperação.' },
-    en: { after: 'Compare your account links with the original session open before starting recovery.' },
-    es: { after: 'Compara las vinculaciones con la sesión original abierta antes de iniciar la recuperación.' },
+    'pt-BR': { after: 'Compare os vínculos em Configurações > Conta antes de iniciar a recuperação.' },
+    en: { after: 'Compare your account links in Settings > Account before starting recovery.' },
+    es: { after: 'Compara las vinculaciones en Ajustes > Cuenta antes de iniciar la recuperación.' },
   },
 };
 const date = '2026-12-10';

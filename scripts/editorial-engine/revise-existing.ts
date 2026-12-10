@@ -43,7 +43,7 @@ function paragraph(value: string) {
   const tokens = markdown.parse(value, {});
   if (tokens.length !== 3 || tokens[0].type !== 'paragraph_open' || !tokens[1].children?.every(
     token => ['text', 'em_open', 'em_close', 'strong_open', 'strong_close'].includes(token.type),
-  ) || /[<>]/.test(value)) throw new Error('A edição deve conter apenas um parágrafo sem links, imagens ou HTML.');
+  ) || /</.test(value)) throw new Error('A edição deve conter apenas um parágrafo sem links, imagens ou HTML.');
   return (tokens[1].children ?? []).map(token => token.content).join('').normalize('NFKC').replace(/\s+/g, ' ').trim();
 }
 export function revisionDigest(revision: Revision) {
