@@ -3,7 +3,7 @@ editorialId: zzz-alvorada-guia
 slug: zzz-alvorada-guia
 status: published
 reviewed: true
-sourceRevision: "a4a0e87d79a8a3e62e225470999de0c521d85a01b1fe32b5849f48f3fc583c12"
+sourceRevision: 47431591a9b9b1dcb9b8859d5ad897abc8e71f27d389dc9a8c0df4ba1d3b2025
 title: "Sunbringer in Zenless Zone Zero: provisional build planning"
 description: "Check the announced W-Engine, specialty and audition before committing build resources."
 imageAlt: "Urban streets lit by neon."
@@ -17,4 +17,4 @@ Dragonfire Mirage is the announced Armorer W-Engine. For a budget plan, keep you
 
 ## Audition, skills and teams
 
-The audition requires Inter-Knot Lv. 8 and unlocked events. Use it to learn when Sunbringer enters the field, what changes her rotation and what conditions appear on the skill descriptions. Compare allied roles before committing to a team. Skill priorities and final teams are pending post-launch review. [Version coverage](https://gachaversehub.com/en/guides/zenless-zone-zero-3-4-pre-download/).
+The audition requires Inter-Knot Lv. 8 and the Events feature, unlocked during the Main Story Prologue intermission. The announced trial ends on January 12, 2027 at 14:59 server time. Check the in-game timer before planning your trial. Use it to learn when Sunbringer enters the field, what changes her rotation and what conditions appear on the skill descriptions. Compare allied roles before committing to a team. Skill priorities and final teams are pending post-launch review. [Version coverage](https://gachaversehub.com/en/guides/zenless-zone-zero-3-4-pre-download/).

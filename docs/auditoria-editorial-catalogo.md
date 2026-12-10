@@ -80,7 +80,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/zenless-zone-zero-montar-equipe/](https://gachaversehub.com/artigos/zenless-zone-zero-montar-equipe/) | pt-BR | 1 / 0 / 1 | 0 | 242 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/zenless-zone-zero-policromos/](https://gachaversehub.com/artigos/zenless-zone-zero-policromos/) | pt-BR | 0 / 1 / 3 | 0 | 241 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/zenless-zone-zero-w-engines-discos/](https://gachaversehub.com/artigos/zenless-zone-zero-w-engines-discos/) | pt-BR | 0 / 1 / 1 | 0 | 245 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/zzz-alvorada-guia/](https://gachaversehub.com/artigos/zzz-alvorada-guia/) | pt-BR | 0 / 0 / 1 | 0 | 177 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/artigos/zzz-alvorada-guia/](https://gachaversehub.com/artigos/zzz-alvorada-guia/) | pt-BR | 0 / 0 / 1 | 0 | 212 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/zzz-kafka-colaboracao/](https://gachaversehub.com/artigos/zzz-kafka-colaboracao/) | pt-BR | 0 / 0 / 2 | 0 | 120 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/zzz-robin-guia/](https://gachaversehub.com/artigos/zzz-robin-guia/) | pt-BR | 0 / 0 / 1 | 0 | 179 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/best-gacha-games-2027/](https://gachaversehub.com/en/guides/best-gacha-games-2027/) | en | 0 / 1 / 2 | 0 | 188 / 2 | conferência factual pendente | 5 / 5 | sim / sim |
@@ -157,7 +157,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/zenless-zone-zero-signal-search-pity/](https://gachaversehub.com/en/guides/zenless-zone-zero-signal-search-pity/) | en | 1 / 0 / 1 | 0 | 195 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/en/guides/zenless-zone-zero-team-building/](https://gachaversehub.com/en/guides/zenless-zone-zero-team-building/) | en | 1 / 0 / 1 | 0 | 255 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/zenless-zone-zero-w-engines-drive-discs/](https://gachaversehub.com/en/guides/zenless-zone-zero-w-engines-drive-discs/) | en | 0 / 1 / 1 | 0 | 249 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/en/guides/zzz-alvorada-guia/](https://gachaversehub.com/en/guides/zzz-alvorada-guia/) | en | 0 / 0 / 0 | 0 | 155 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/en/guides/zzz-alvorada-guia/](https://gachaversehub.com/en/guides/zzz-alvorada-guia/) | en | 0 / 0 / 0 | 0 | 185 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/en/guides/zzz-kafka-colaboracao/](https://gachaversehub.com/en/guides/zzz-kafka-colaboracao/) | en | 0 / 0 / 1 | 0 | 113 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/en/guides/zzz-robin-guia/](https://gachaversehub.com/en/guides/zzz-robin-guia/) | en | 0 / 0 / 1 | 0 | 146 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/como-descargar-petit-planet/](https://gachaversehub.com/es/guias/como-descargar-petit-planet/) | es | 0 / 1 / 1 | 0 | 215 / 3 | conferência factual pendente | 4 / 3 | sim / sim |
@@ -234,7 +234,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/zenless-zone-zero-peliculas-gratis/](https://gachaversehub.com/es/guias/zenless-zone-zero-peliculas-gratis/) | es | 0 / 1 / 3 | 0 | 269 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/zenless-zone-zero-pity-canales/](https://gachaversehub.com/es/guias/zenless-zone-zero-pity-canales/) | es | 1 / 0 / 1 | 0 | 192 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/es/guias/zenless-zone-zero-recompensas-cavidad-cero/](https://gachaversehub.com/es/guias/zenless-zone-zero-recompensas-cavidad-cero/) | es | 1 / 1 / 2 | 0 | 321 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
-| [/es/guias/zzz-alvorada-guia/](https://gachaversehub.com/es/guias/zzz-alvorada-guia/) | es | 0 / 0 / 0 | 0 | 166 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/es/guias/zzz-alvorada-guia/](https://gachaversehub.com/es/guias/zzz-alvorada-guia/) | es | 0 / 0 / 0 | 0 | 207 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/zzz-kafka-colaboracao/](https://gachaversehub.com/es/guias/zzz-kafka-colaboracao/) | es | 0 / 0 / 1 | 0 | 123 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/zzz-robin-guia/](https://gachaversehub.com/es/guias/zzz-robin-guia/) | es | 0 / 0 / 1 | 0 | 164 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 
