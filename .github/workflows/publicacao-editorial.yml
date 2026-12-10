@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '0 9 * * *'
       timezone: America/Sao_Paulo
+    - cron: '0 14,20 * * *'
+      timezone: America/Sao_Paulo
   workflow_dispatch:
     inputs:
       dry_run:
@@ -55,7 +57,7 @@ jobs:
         run: bash scripts/fetch-editorial-youtube.sh "$RUNNER_TEMP/editorial-youtube"
       - name: Consultar tendências e preparar conteúdo revisado
         env:
-          DRY_RUN: ${{ inputs.dry_run }}
+          DRY_RUN: ${{ inputs.dry_run || (github.event_name == 'schedule' && github.event.schedule == '0 14,20 * * *') }}
         run: |
           if [[ "$DRY_RUN" == true ]]; then
             pnpm exec tsx scripts/editorial-engine/publish-daily.ts

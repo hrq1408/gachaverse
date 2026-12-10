@@ -25,6 +25,8 @@ fontes:
     url: https://www.warframe.com/en/tau/events
   - titulo: Digital Extremes — notas da atualização 45
     url: https://www.warframe.com/en/patch-notes/pc/45-0-0
+  - titulo: Digital Extremes — Drop de Caliban e Alertas no The Game Awards
+    url: https://www.warframe.com/en/news/warframe-ai-the-game-awards-2026
 relacionados:
   - the-game-awards-2026
 ---
@@ -42,3 +44,9 @@ Se seu objetivo é Steel Path em Tau, desbloqueie primeiro o modo no Sistema de 
 ## Depois do lançamento, confira a missão antes de procurar Perita
 
 A atualização 45 saiu em 9 de dezembro. Se você busca Perita, priorize a missão principal de Tau. As notas de lançamento e o Devstream explicam que a visita ao local vem depois da missão. Use o anúncio das atividades como lista de próximos passos quando terminar a história.
+
+## Caliban grátis: Twitch ou quatro Alertas
+
+Em 10 de dezembro, a transmissão começa às **21h30 de Brasília** (19h30 no horário do leste dos EUA). Vincule sua conta Warframe à Twitch antes de assistir. A Digital Extremes pede **30 minutos** de audiência na Twitch para o Drop que dá **Caliban e um espaço de Warframe**. Se a prioridade é a recompensa, abra a Twitch: assistir por outra plataforma não atende à instrução do anúncio.
+
+Perdeu a transmissão? Entre **11 e 18 de dezembro**, a alternativa anunciada são quatro Alertas no jogo, com Sistemas, Neuróptica, Chassi e Diagrama de Caliban. A recompensa publicada para os Alertas são as peças e o diagrama. Consulte os Alertas no cliente para conferir horários e requisitos; o anúncio não confirma um espaço extra por esse caminho.

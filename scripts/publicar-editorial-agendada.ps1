@@ -115,7 +115,10 @@ com o objeto conforme revisionSchema de scripts/editorial-engine/revise-existing
 Copie os três hashes exatos do inventário. Edite apenas um parágrafo sem links por idioma.
 Use before somente para substituir um parágrafo exato; omita before para acrescentar texto.
 Confirme a mesma informação nos três idiomas e preserve números na mesma ordem.
-Dê preferência a uma lacuna prática verificável no guia de cross-save de Genshin Impact, se houver.
+Priorize corrigir a proposta retida sobre a primeira vinculação de Genshin Impact no Xbox.
+Abra o FAQ oficial móvel https://genshin.hoyoverse.com/m/en/news/detail/126848 e confira a seção de vinculação no primeiro login. Se a página abrir sem texto, procure o mesmo FAQ pelo identificador 126848 e confira a versão oficial https://genshin.hoyoverse.com/en/news/detail/126848.
+Confira também https://support.hoyoverse.com/hc/en-us/articles/50333937637529-Why-is-my-game-progress-missing-on-Xbox-and-how-do-I-link-the-correct-account para recuperação.
+Verifique a conta Microsoft elegível, o aceite dos termos, a janela de vinculação e o que ocorre ao ignorá-la. Separe a primeira vinculação da recuperação de uma conta incorreta. Não deduza que o progresso foi apagado. Registre a evidência específica de cada afirmação.
 Em caso de fontes conflitantes ou alteração de imagem com direitos incertos, retorne
 {"reviewBlocked":{"slug":"slug-do-artigo","reason":"motivo que exige conferência humana"}}.
 Quando não houver melhoria ou pauta verificável, retorne null. Não copie dados privados no resultado.

@@ -1,3 +1,4 @@
+import { dailyEditorialSlots } from './daily-budget';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -98,6 +99,12 @@ async function create(file: string, value: string | Buffer) {
 async function queue(today: string, trending: Set<string>, proposed?: Pack) {
   const entries = await Promise.all((await readdir(queueDir)).filter(file=>file.endsWith('.json')).sort()
     .map(async file=>packSchema.parse(JSON.parse(await readFile(join(queueDir,file),'utf8')))));
+  const queued = new Set(entries.map(entry => entry.id));
+  const slots = await dailyEditorialSlots(today, articles.filter(row => row.publicacao === today && queued.has(row.slug)).map(row => row.slug));
+  if (!slots) {
+    if (proposed) throw new Error('Limite editorial diário alcançado.');
+    return [];
+  }
   if(new Set(entries.map(entry=>entry.id)).size!==entries.length) throw new Error('Pauta duplicada na fila.');
   if (proposed) {
     const conflict = entries.some(entry => entry.id === proposed.id ||
@@ -123,7 +130,7 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
     }
     selected.push(entry);
     publishedSources.add(primary);
-    if(selected.length===3) break;
+    if(selected.length===Math.min(3, slots)) break;
   }
   return selected;
 }
