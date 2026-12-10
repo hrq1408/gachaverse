@@ -1,0 +1,87 @@
+{
+  "id": "warframe-tennobaum-2026",
+  "subject": "warframe",
+  "importance": "notable",
+  "category": "eventos",
+  "kind": "evento",
+  "reviewed": true,
+  "reviewedOn": "2026-12-10",
+  "publishBy": "2027-01-05",
+  "cover": "trade",
+  "related": ["warframe-tau-atualizacao"],
+  "sources": [
+    {
+      "title": "Digital Extremes — Tennobaum 2026",
+      "url": "https://www.warframe.com/pt-br/tennobaum"
+    },
+    {
+      "title": "Digital Extremes — calendário de eventos de Tau",
+      "url": "https://www.warframe.com/pt-br/tau/events"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "O Tennobaum 2026 vai de 1º de dezembro de 2026 a 6 de janeiro de 2027 e apoia a Humane Society London & Middlesex.",
+      "url": "https://www.warframe.com/pt-br/tau/events",
+      "finding": "O calendário oficial confirma as datas e informa que os presentes no jogo ajudam a desbloquear recompensas comunitárias e a ampliar a doação da Digital Extremes."
+    },
+    {
+      "claim": "A página da campanha explica como enviar presentes e prevê a entrega de recompensas comunitárias em 6 de janeiro.",
+      "url": "https://www.warframe.com/pt-br/tennobaum",
+      "finding": "O guia indica a opção de presente no Mercado e exige Maestria 2 e autenticação em dois fatores TennoGuard. A skin do Solstício para Thornbak e o glifo comunitário de Brysko estão entre os itens previstos para a caixa de entrada do jogo em 6 de janeiro."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "warframe-tennobaum-2026",
+      "title": "Tennobaum 2026 em Warframe tem presentes e recompensas comunitárias até janeiro",
+      "description": "Veja como enviar presentes no Tennobaum de Warframe e quando receber as recompensas comunitárias na caixa de entrada do jogo.",
+      "alt": "Ilustração de uma loja estilizada em verde sobre um fundo escuro com estrelas.",
+      "intro": "O Tennobaum de Warframe está em andamento. A campanha começou em 1º de dezembro de 2026 e vai até 6 de janeiro de 2027. Os presentes enviados no jogo ajudam a desbloquear recompensas gratuitas para a comunidade e a ampliar a doação da Digital Extremes à Humane Society London & Middlesex.",
+      "sections": [
+        {
+          "title": "Como enviar um presente",
+          "body": "Escolha um item no Mercado do jogo, selecione a opção de presente ao lado do botão de compra e indique o destinatário. Para enviar presentes, você precisa ter pelo menos Maestria 2 e ativar a autenticação em dois fatores TennoGuard. O jogo desconta as Platinas após a entrega."
+        },
+        {
+          "title": "Quando chegam as recompensas",
+          "body": "Os presentes contam para metas coletivas. A Digital Extremes prevê enviar as recompensas desbloqueadas em 6 de janeiro pela caixa de entrada do jogo. Entre os itens anunciados estão a skin do Solstício para Thornbak e o glifo comunitário do Tennobaum de Brysko."
+        }
+      ]
+    },
+    "en": {
+      "slug": "warframe-tennobaum-2026-gifting-rewards",
+      "title": "Warframe Tennobaum 2026 gifting event runs through January",
+      "description": "Find out how to send gifts during Warframe’s Tennobaum and when community rewards arrive in your in-game inbox.",
+      "alt": "Illustration of a stylized green storefront against a dark, starry background.",
+      "intro": "Warframe’s Tennobaum is underway. The campaign began on December 1, 2026, and runs through January 6, 2027. In-game gifts help unlock free rewards for the community and increase Digital Extremes’ donation to Humane Society London & Middlesex.",
+      "sections": [
+        {
+          "title": "How to send a gift",
+          "body": "Choose an item in the in-game Market, select the gift option next to the purchase button, and pick a recipient. Sending gifts requires at least Mastery Rank 2 and TennoGuard two-factor authentication. The game deducts Platinum after the gift is delivered."
+        },
+        {
+          "title": "When rewards arrive",
+          "body": "Gifts count toward community milestones. Digital Extremes plans to send unlocked rewards to the in-game inbox on January 6. The announced items include the Thornbak Solstice Skin and the Community Tennobaum Brysko Glyph."
+        }
+      ]
+    },
+    "es": {
+      "slug": "warframe-tennobaum-2026-regalos-recompensas",
+      "title": "Tennobaum 2026 de Warframe trae regalos y recompensas comunitarias hasta enero",
+      "description": "Descubre cómo enviar regalos en el Tennobaum de Warframe y cuándo llegarán las recompensas comunitarias a tu bandeja de entrada.",
+      "alt": "Ilustración de una tienda estilizada en verde sobre un fondo oscuro con estrellas.",
+      "intro": "El Tennobaum de Warframe ya está en marcha. La campaña comenzó el 1 de diciembre de 2026 y se extiende hasta el 6 de enero de 2027. Los regalos dentro del juego ayudan a desbloquear recompensas gratuitas para la comunidad y a aumentar la donación de Digital Extremes a Humane Society London & Middlesex.",
+      "sections": [
+        {
+          "title": "Cómo enviar un regalo",
+          "body": "Elige un artículo en el Mercado del juego, selecciona la opción de regalo junto al botón de compra e indica quién lo recibirá. Para enviar regalos necesitas al menos el rango de maestría 2 y la autenticación de dos factores TennoGuard. El juego descuenta el platino después de entregar el regalo."
+        },
+        {
+          "title": "Cuándo llegan las recompensas",
+          "body": "Los regalos cuentan para las metas de la comunidad. Digital Extremes prevé enviar las recompensas desbloqueadas el 6 de enero a la bandeja de entrada del juego. Entre los artículos anunciados figuran el diseño Solsticio de Thornbak y el glifo Brysko Tennobaum de la comunidad."
+        }
+      ]
+    }
+  }
+}
