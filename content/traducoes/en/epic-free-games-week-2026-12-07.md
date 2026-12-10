@@ -3,16 +3,15 @@ editorialId: epic-jogos-gratuitos-semana-2026-12-07
 slug: epic-free-games-week-2026-12-07
 status: published
 reviewed: true
-sourceRevision: 1438353217cb17b27c9165487c9d975cd6425fb91b66bb58c50270cc629450cb
-title: "Epic free games this week: how to claim Strange Antiquities"
-description: See when Strange Antiquities leaves Epic’s giveaway, how to add it
-  to your library and what Epic has revealed about the next offer.
+sourceRevision: c82e3ffda8f79eba87a7d12b56129cf9d20d9f5b6d7753767c670a118accb357
+title: "Strange Antiquities on Epic: giveaway ended December 10"
+description: Find Strange Antiquities in your Epic library if you claimed it, and learn how to check upcoming giveaways.
 imageAlt: Gift emblem against a violet background
 ---
 
-**Strange Antiquities** is free to claim on the Epic Games Store from **December 3 to December 10, 2026**. The offer ends at **16:00 UTC / 11 a.m. EST / 8 a.m. PST** on December 10.
+The **Strange Antiquities** giveaway ran **December 3–10, 2026** and ended at **11 a.m. ET** (16:00 UTC). If you completed the order during the giveaway, check the library of the account you used to claim it. There is no need to order it again.
 
-## Add the game before the deadline
+## How claiming the game worked
 
 Open the [Epic free games page](https://store.epicgames.com/en-US/free-games), sign in, select the game and check that the total is zero before completing the order. Verify it is in your library. You can download it later. The deadline applies to claiming this free-to-keep offer.
 
@@ -20,6 +19,6 @@ Open the [Epic free games page](https://store.epicgames.com/en-US/free-games), s
 
 You examine objects at an occult antiques shop and work out what they are from clues. It suits players who enjoy reading descriptions and connecting details at their own pace. Check the store listing for system requirements and supported languages.
 
-## What happens after this giveaway
+## How to check the next offer
 
-Epic showed a mystery game for the next slot when we checked. The title remains unconfirmed until Epic reveals it. Compare other offers and access types in the [free-games center](/en/free-games/).
+The [Epic Holiday Sale](https://store.epicgames.com/news/epic-games-holiday-sale-2026-buyers-guide?lang=en-US) runs through January 7 at 11 a.m. ET. The end of the sale and the deadline for each giveaway are separate. Open the [official free games page](https://store.epicgames.com/en-US/free-games), then check the countdown and edition on the offer card before ordering. Discounted games, demos and free base games have different terms. Compare access types in the [free games center](/en/free-games/).
