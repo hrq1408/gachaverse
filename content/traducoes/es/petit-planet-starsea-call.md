@@ -1,12 +1,12 @@
 ---
-editorialId: "petit-planet-starsea-call"
-slug: "petit-planet-starsea-call"
-status: "published"
+editorialId: petit-planet-starsea-call
+slug: petit-planet-starsea-call
+status: published
 reviewed: true
-sourceRevision: "179cda074f602ee8afede714caeb2402612c8357167835d405e52993bdd3f3c9"
+sourceRevision: 0bf771050d7f08604038dee10e58655bac3e3df07cdfec9e7006ab2c1e50dd91
 title: "Starsea Call en Petit Planet: silbatos, atuendos y muebles"
-description: "Distingue los Sea Whistles de los Curio Sea Whistles, consigue silbatos gratis y consulta los plazos de Starsea Call."
-imageAlt: "Exposición imaginaria de muebles y atuendos bajo una cúpula estrellada."
+description: Distingue los Sea Whistles de los Curio Sea Whistles, consigue silbatos gratis y consulta los plazos de Starsea Call.
+imageAlt: Exposición imaginaria de muebles y atuendos bajo una cúpula estrellada.
 ---
 
 Antes de gastar un silbato en **Starsea Call**, comprueba el nombre completo del objeto y decide qué quieres conseguir. Los eventos de lanzamiento de Petit Planet reparten dos tipos de silbatos, cada uno con un uso distinto.
@@ -50,3 +50,7 @@ Si vuelve a salir una pieza Dreamseeker que ya desbloqueaste, se convierte en **
 ## Por dónde empezar sin gastar
 
 Elige tu objetivo, abre la selección y comprueba qué silbato pide. Empieza por los [silbatos gratis](/artigos/petit-planet-tentativas-gratuitas/) de los eventos de lanzamiento. En Seasonal Picks, compara los [dos atuendos de canje](/artigos/petit-planet-cloud-waltz-unfallen-rain/) antes de gastar. Si buscas Floradise, revisa el coste y la garantía de esa selección de muebles. Puedes convertir directamente el plazo en UTC+8. Para los plazos en hora del servidor, usa el reloj indicado en el juego.
+
+## Qué confirma el panel oficial para Galactic Dreamseeker
+
+El panel en inglés indica un 7% de probabilidad base de obtener una pieza del conjunto y un 13,5654% global con la garantía. En un máximo de 10 Starsea Calls se garantiza una pieza del conjunto. El panel también indica que la selección no garantiza objetos individuales. Si buscas una pieza concreta, compara su coste en Curio Cloth antes de gastar más silbatos. Estas cifras corresponden a Galactic Dreamseeker. Revisa la pestaña correspondiente para otras selecciones.

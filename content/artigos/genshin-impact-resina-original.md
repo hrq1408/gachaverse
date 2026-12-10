@@ -3,8 +3,7 @@ status: publicado
 revisado: true
 titulo: Onde gastar Resina Original no começo de Genshin Impact?
 slug: genshin-impact-resina-original
-descricao: Defina a prioridade de Resina Original entre chefes, domínios e
-  Flores da Linha Ley conforme o próximo avanço da sua equipe.
+descricao: Defina a prioridade de Resina Original entre chefes, domínios e Flores da Linha Ley conforme o próximo avanço da sua equipe.
 jogos:
   - genshin-impact
 categoria: artigos
@@ -21,7 +20,7 @@ relacionados:
   - genshin-impact-evoluir-personagens-talentos
   - genshin-impact-artefatos-iniciantes
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-10
 ---
 
 Gaste Resina Original na atividade que resolve o próximo bloqueio da equipe. Abra o item que falta na tela de evolução e veja a origem antes de entrar no domínio. Essa checagem é especialmente útil quando o material muda conforme o dia.
@@ -44,3 +43,7 @@ Separe o que pode ser coletado hoje do que precisa esperar. Se o livro de talent
 A ordem muda quando há uma restrição de dia. Se o domínio da arma estiver aberto hoje e o chefe puder ser feito amanhã, resolva o domínio primeiro. Antes de reivindicar a recompensa, verifique se os materiais exibidos são os do item que você quer melhorar.
 
 O [hub de Genshin Impact](/jogos/genshin-impact/) reúne o acesso ao calendário e aos códigos.
+
+## Faça a conta do tempo antes de deixar a sessão
+
+Com a regeneração de 1 unidade a cada 8 minutos, duas horas correspondem a até 15 unidades. Se falta espaço para apenas 7 antes do limite mostrado no jogo, você só tem espaço para essas 7. Use a atividade de maior prioridade antes de sair se puder recolher uma recompensa útil.

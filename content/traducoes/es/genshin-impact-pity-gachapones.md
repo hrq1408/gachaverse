@@ -1,12 +1,12 @@
 ---
-editorialId: "genshin-impact-pity-oracoes"
-slug: "genshin-impact-pity-gachapones"
-status: "published"
+editorialId: genshin-impact-pity-oracoes
+slug: genshin-impact-pity-gachapones
+status: published
 reviewed: true
-sourceRevision: "7e962da091110100a7ba0b1d3630f7dacc8a71a1ddf6293106ede5aef5e7ed48"
-title: "¿Se conserva el pity entre banners de Genshin Impact?"
-description: "Comprueba qué comparten los Gachapones promocionales de personaje y qué cambia con las armas."
-imageAlt: "Dos trayectos geométricos se cruzan dentro de un círculo."
+sourceRevision: 2bfe37de224a02964ce3fcb7f0eb0d65868aa4ec46d0b61fb505c0d1ffa645c3
+title: ¿Se conserva el pity entre banners de Genshin Impact?
+description: Comprueba qué comparten los Gachapones promocionales de personaje y qué cambia con las armas.
+imageAlt: Dos trayectos geométricos se cruzan dentro de un círculo.
 ---
 
 Los dos Gachapones promocionales de personaje comparten el contador y la garantía. El de armas mantiene su propia cuenta. Abre el historial de la categoría correcta y cuenta los intentos después del último resultado de cinco estrellas.
@@ -26,3 +26,7 @@ El Centro de ayuda de HoYoverse indica un máximo de 90 intentos para el próxim
 Tras 52 intentos desde el último cinco estrellas del Gachapón promocional de personaje, faltan como máximo 38 para el siguiente de esa categoría. Cambiar entre los dos banners simultáneos de personaje conserva la cuenta. Pasar al de armas no traslada esos intentos.
 
 Comprueba el nombre completo del evento en **Detalles**. Revisa por separado los formatos especiales, como el Gachapón recopilatorio (Chronicled Wish). Consulta el [calendario de Genshin Impact en portugués](/jogos/genshin-impact/calendario/) para comparar banners. La [calculadora de GachaVerse](/ferramentas/calculadora-pity/) usa las reglas de Honkai: Star Rail.
+
+## Si no aparecen los últimos Deseos
+
+HoYoverse indica que el historial puede tardar hasta una hora en actualizarse. Si tienes 52 Deseos registrados y realizaste 10 más, súmalos solo si todavía no aparecen y ninguno dio un resultado de cinco estrellas. En ese ejemplo hipotético, 62 Deseos dejan hasta 28 para el próximo personaje de cinco estrellas.

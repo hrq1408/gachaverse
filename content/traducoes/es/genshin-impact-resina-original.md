@@ -1,12 +1,12 @@
 ---
-editorialId: "genshin-impact-resina-original"
-slug: "genshin-impact-resina-original"
-status: "published"
+editorialId: genshin-impact-resina-original
+slug: genshin-impact-resina-original
+status: published
 reviewed: true
-sourceRevision: "fee8fbc9d61156626d31ca51c163f0fea2e8f626300db21e1008a71d13cb3314"
-title: "En qué gastar la Resina original en Genshin Impact"
-description: "Dedica la resina al material que necesitas para la próxima mejora de personaje, arma o talento."
-imageAlt: "Una gota trazada dentro de un círculo verde."
+sourceRevision: f58017043c3a5421b4273b88738e24bfc7095f9b452708e40b9679781a917bb3
+title: En qué gastar la Resina original en Genshin Impact
+description: Dedica la resina al material que necesitas para la próxima mejora de personaje, arma o talento.
+imageAlt: Una gota trazada dentro de un círculo verde.
 ---
 
 Gasta la Resina original en la actividad que resuelva el siguiente bloqueo de tu equipo. Abre la ficha del material que te falta y comprueba su origen antes de entrar en un dominio. Los materiales de algunos dominios cambian según el día.
@@ -25,3 +25,7 @@ Gasta la Resina original en la actividad que resuelva el siguiente bloqueo de tu
 Si el libro de talento aparece mañana, dedica la sesión de hoy a un material de jefe disponible o a reunir objetos del mapa que no exigen resina. Compara el coste de la recompensa y la cantidad que te falta antes de decidir cuándo parar.
 
 Por ejemplo, un arma puede necesitar un material de dominio y un objeto de enemigo común. Haz el dominio el día correcto y planea por separado la ruta de enemigos. Retira de la lista los materiales que ya tengas. Consulta la [página de Genshin Impact](/es/juegos/genshin-impact/) para más guías.
+
+## Calcula el tiempo antes de salir
+
+A razón de 1 unidad cada 8 minutos, dos horas pueden recuperar hasta 15 de Resina. Si el límite del juego deja espacio para 7, solo caben esas 7. Antes de salir, haz la actividad prioritaria si puedes recoger una recompensa que necesitas.

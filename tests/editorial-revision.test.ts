@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { prepareRevision } from '../scripts/editorial-engine/revise-existing';
+import { prepareRevision, readRevisionVerdict } from '../scripts/editorial-engine/revise-existing';
 
 const slug = 'genshin-impact-cross-save';
 const documents = {
@@ -61,4 +61,14 @@ test('rejeita tradução ausente, fontes insuficientes ou conflitantes, e númer
   assert.throws(() => prepareRevision({
     ...proposal, edits: { ...proposal.edits, es: { after: 'Compara 2 vinculaciones antes de iniciar la recuperación.' } },
   }, documents, date), /correspondência factual/);
+});
+
+test('retenção exige diagnóstico específico e hash do pacote revisado', () => {
+  const sha256 = 'a'.repeat(64);
+  const hold = { decision: 'hold', sha256, category: 'fonte-insuficiente',
+    reason: 'O anúncio não comprova o prazo.', claim: 'A data da recompensa.',
+    evidenceNeeded: 'Comunicado oficial com o prazo e o fuso.' };
+  assert.deepEqual(readRevisionVerdict(hold, sha256), hold);
+  assert.throws(() => readRevisionVerdict({ decision: 'hold', sha256 }, sha256));
+  assert.throws(() => readRevisionVerdict(hold, 'b'.repeat(64)), /outro pacote/);
 });

@@ -20,6 +20,21 @@ const evidence = z.object({
   url: z.url().refine(officialEditorialUrl), title: text(140), claim: text(500), finding: text(550),
 }).strict();
 const hashRule = z.string().regex(/^[a-f0-9]{64}$/);
+const verdictSchema = z.discriminatedUnion('decision', [
+  z.object({ decision: z.literal('approve'), sha256: hashRule }).strict(),
+  z.object({
+    decision: z.literal('hold'), sha256: hashRule,
+    category: z.enum(['conflito-factual', 'fonte-insuficiente', 'direitos-incertos', 'contribuicao-insuficiente']),
+    reason: text(500), claim: text(500), evidenceNeeded: text(500),
+  }).strict(),
+]);
+
+export function readRevisionVerdict(input: unknown, expectedHash: string) {
+  const verdict = verdictSchema.parse(input);
+  if (verdict.sha256 !== expectedHash.toLowerCase()) throw new Error('Parecer factual de outro pacote.');
+  return verdict;
+}
+
 const edit = z.object({
   before: text(900).optional(), after: text(1400),
 }).strict();
@@ -143,6 +158,12 @@ async function main() {
     await writeFile(file, JSON.stringify(inventory, null, 2));
     return;
   }
+  if (mode === '--verdict') {
+    const raw = await readFile(file);
+    const result = readRevisionVerdict(JSON.parse(await readFile(approval, 'utf8')), createHash('sha256').update(raw).digest('hex'));
+    console.log(JSON.stringify(result));
+    return;
+  }
   if (!['--validate', '--apply'].includes(mode) || !file || (await stat(file)).size > 48_000) throw new Error('Arquivo de revisão inválido.');
   const raw = await readFile(file);
   const revision = revisionSchema.parse(JSON.parse(raw.toString('utf8')).reviewExisting);
@@ -156,11 +177,8 @@ async function main() {
     throw error;
   })) throw new Error('Revisão já registrada.');
   if (mode === '--apply') {
-    const decision = z.object({ decision: z.literal('approve'), sha256: z.string() }).strict()
-      .parse(JSON.parse(await readFile(approval, 'utf8')));
-    if (decision.sha256.toLowerCase() !== createHash('sha256').update(raw).digest('hex')) {
-      throw new Error('Parecer factual de outro pacote.');
-    }
+    const decision = readRevisionVerdict(JSON.parse(await readFile(approval, 'utf8')), createHash('sha256').update(raw).digest('hex'));
+    if (decision.decision !== 'approve') throw new Error('A revisão está retida para conferência humana.');
     const written: Language[] = [];
     try {
       await mkdir(dirname(receipt), { recursive: true });

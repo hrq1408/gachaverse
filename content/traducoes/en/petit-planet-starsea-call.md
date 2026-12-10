@@ -1,12 +1,12 @@
 ---
-editorialId: "petit-planet-starsea-call"
-slug: "petit-planet-starsea-call"
-status: "published"
+editorialId: petit-planet-starsea-call
+slug: petit-planet-starsea-call
+status: published
 reviewed: true
-sourceRevision: "179cda074f602ee8afede714caeb2402612c8357167835d405e52993bdd3f3c9"
+sourceRevision: 0bf771050d7f08604038dee10e58655bac3e3df07cdfec9e7006ab2c1e50dd91
 title: "Petit Planet Starsea Call: whistles, outfits, and furniture"
-description: "Learn what Sea Whistles and Curio Sea Whistles do, how to earn free whistles, and which Starsea Call deadlines to check."
-imageAlt: "Imaginary display of furniture and clothing under a starry dome."
+description: Learn what Sea Whistles and Curio Sea Whistles do, how to earn free whistles, and which Starsea Call deadlines to check.
+imageAlt: Imaginary display of furniture and clothing under a starry dome.
 ---
 
 Before spending a whistle in **Starsea Call**, check the full item name and decide what you want to get. Petit Planet's launch events give out two types of whistle, each with its own use.
@@ -50,3 +50,7 @@ A Dreamseeker item you've already unlocked converts to **Curio Cloth** when draw
 ## Where to start for free
 
 Choose a target, open its offer and check which whistle it uses. Collect [free whistles](/artigos/petit-planet-tentativas-gratuitas/) from the launch events first. For Seasonal Picks, compare the [two redeemable outfits](/artigos/petit-planet-cloud-waltz-unfallen-rain/) before spending. If you want Floradise, check the furniture offer's own prices and guarantee. The UTC+8 deadline can be converted directly. For deadlines marked server time, follow the clock shown in your game.
+
+## What the official panel confirms for Galactic Dreamseeker
+
+The English panel lists a 7% base chance of getting a piece of the set and a 13.5654% overall rate including the guarantee. Within 10 Starsea Calls you are guaranteed a piece of the set. The panel also says this selection has no individual item guarantee. If you want one specific item, compare its Curio Cloth redemption cost before using more whistles. These numbers apply to Galactic Dreamseeker. Check the matching tab for other selections.

@@ -15,11 +15,11 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/genshin-impact-evoluir-personagens-talentos/](https://gachaversehub.com/artigos/genshin-impact-evoluir-personagens-talentos/) | pt-BR | 0 / 1 / 2 | 0 | 260 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/genshin-impact-gemas-essenciais/](https://gachaversehub.com/artigos/genshin-impact-gemas-essenciais/) | pt-BR | 0 / 1 / 3 | 0 | 287 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/genshin-impact-guia-iniciantes/](https://gachaversehub.com/artigos/genshin-impact-guia-iniciantes/) | pt-BR | 0 / 1 / 1 | 0 | 400 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/genshin-impact-pity-oracoes/](https://gachaversehub.com/artigos/genshin-impact-pity-oracoes/) | pt-BR | 0 / 1 / 2 | 0 | 269 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
+| [/artigos/genshin-impact-pity-oracoes/](https://gachaversehub.com/artigos/genshin-impact-pity-oracoes/) | pt-BR | 0 / 1 / 2 | 0 | 338 / 3 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/artigos/genshin-impact-planejar-oracoes-f2p/](https://gachaversehub.com/artigos/genshin-impact-planejar-oracoes-f2p/) | pt-BR | 0 / 1 / 3 | 0 | 260 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/artigos/genshin-impact-primeira-equipe/](https://gachaversehub.com/artigos/genshin-impact-primeira-equipe/) | pt-BR | 0 / 1 / 1 | 0 | 254 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/genshin-impact-reacoes-elementais/](https://gachaversehub.com/artigos/genshin-impact-reacoes-elementais/) | pt-BR | 1 / 0 / 1 | 0 | 210 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/genshin-impact-resina-original/](https://gachaversehub.com/artigos/genshin-impact-resina-original/) | pt-BR | 0 / 1 / 1 | 0 | 267 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/artigos/genshin-impact-resina-original/](https://gachaversehub.com/artigos/genshin-impact-resina-original/) | pt-BR | 0 / 1 / 1 | 0 | 328 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/genshin-miliastra-moments-to-treasure/](https://gachaversehub.com/artigos/genshin-miliastra-moments-to-treasure/) | pt-BR | 1 / 0 / 1 | 0 | 221 / 3 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/artigos/genshin-starlight-voyage-composicao/](https://gachaversehub.com/artigos/genshin-starlight-voyage-composicao/) | pt-BR | 1 / 0 / 1 | 0 | 180 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/artigos/honkai-star-rail-4-8-transmissao/](https://gachaversehub.com/artigos/honkai-star-rail-4-8-transmissao/) | pt-BR | 0 / 0 / 1 | 0 | 193 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
@@ -43,7 +43,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/petit-planet-amizade-presentes/](https://gachaversehub.com/artigos/petit-planet-amizade-presentes/) | pt-BR | 1 / 0 / 2 | 0 | 185 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/artigos/petit-planet-archiboo-gratis/](https://gachaversehub.com/artigos/petit-planet-archiboo-gratis/) | pt-BR | 1 / 0 / 1 | 0 | 131 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/petit-planet-cloud-waltz-unfallen-rain/](https://gachaversehub.com/artigos/petit-planet-cloud-waltz-unfallen-rain/) | pt-BR | 1 / 1 / 3 | 0 | 327 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/petit-planet-codigos-dezembro-2026/](https://gachaversehub.com/artigos/petit-planet-codigos-dezembro-2026/) | pt-BR | 2 / 1 / 2 | 0 | 243 / 3 | conferência factual pendente | 6 / 6 | sim / sim |
+| [/artigos/petit-planet-codigos-dezembro-2026/](https://gachaversehub.com/artigos/petit-planet-codigos-dezembro-2026/) | pt-BR | 2 / 1 / 2 | 0 | 301 / 4 | conferência factual pendente | 7 / 6 | sim / sim |
 | [/artigos/petit-planet-como-baixar/](https://gachaversehub.com/artigos/petit-planet-como-baixar/) | pt-BR | 0 / 1 / 1 | 0 | 261 / 3 | conferência factual pendente | 4 / 3 | sim / sim |
 | [/artigos/petit-planet-convidar-vizinhos/](https://gachaversehub.com/artigos/petit-planet-convidar-vizinhos/) | pt-BR | 1 / 1 / 2 | 0 | 224 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
 | [/artigos/petit-planet-correcoes-dezembro/](https://gachaversehub.com/artigos/petit-planet-correcoes-dezembro/) | pt-BR | 0 / 0 / 1 | 0 | 139 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
@@ -56,15 +56,17 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/petit-planet-missao-discord/](https://gachaversehub.com/artigos/petit-planet-missao-discord/) | pt-BR | 1 / 0 / 1 | 0 | 172 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
 | [/artigos/petit-planet-moedas-recursos/](https://gachaversehub.com/artigos/petit-planet-moedas-recursos/) | pt-BR | 1 / 1 / 3 | 0 | 232 / 2 | conferência factual pendente | 4 / 3 | sim / sim |
 | [/artigos/petit-planet-recompensas-lancamento/](https://gachaversehub.com/artigos/petit-planet-recompensas-lancamento/) | pt-BR | 1 / 0 / 1 | 0 | 298 / 4 | conferência factual pendente | 6 / 3 | sim / sim |
-| [/artigos/petit-planet-season-of-snowfall/](https://gachaversehub.com/artigos/petit-planet-season-of-snowfall/) | pt-BR | 0 / 0 / 1 | 0 | 140 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/artigos/petit-planet-season-of-snowfall/](https://gachaversehub.com/artigos/petit-planet-season-of-snowfall/) | pt-BR | 0 / 0 / 1 | 0 | 250 / 3 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/artigos/petit-planet-starmigo-market/](https://gachaversehub.com/artigos/petit-planet-starmigo-market/) | pt-BR | 1 / 0 / 2 | 0 | 201 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/petit-planet-starsea-call/](https://gachaversehub.com/artigos/petit-planet-starsea-call/) | pt-BR | 0 / 2 / 4 | 0 | 664 / 6 | conferência factual pendente | 5 / 1 | sim / sim |
+| [/artigos/petit-planet-starsea-call/](https://gachaversehub.com/artigos/petit-planet-starsea-call/) | pt-BR | 0 / 2 / 4 | 0 | 750 / 7 | conferência factual pendente | 6 / 2 | sim / sim |
 | [/artigos/petit-planet-tentativas-gratuitas/](https://gachaversehub.com/artigos/petit-planet-tentativas-gratuitas/) | pt-BR | 1 / 1 / 3 | 0 | 336 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/artigos/petit-planet-vizinhos-documentados/](https://gachaversehub.com/artigos/petit-planet-vizinhos-documentados/) | pt-BR | 0 / 0 / 2 | 0 | 307 / 12 | conferência factual pendente | 3 / 3 | sim / sim |
+| [/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe/](https://gachaversehub.com/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe/) | pt-BR | 0 / 0 / 0 | 0 | 225 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/artigos/steam-lancamentos-promocoes-dezembro-2026/](https://gachaversehub.com/artigos/steam-lancamentos-promocoes-dezembro-2026/) | pt-BR | 0 / 1 / 1 | 0 | 208 / 2 | conferência factual pendente | 5 / 2 | sim / sim |
 | [/artigos/the-game-awards-2026/](https://gachaversehub.com/artigos/the-game-awards-2026/) | pt-BR | 0 / 0 / 1 | 0 | 214 / 3 | conferência factual pendente | 5 / 3 | sim / sim |
+| [/artigos/warframe-kullervo-prime-codigo-captura/](https://gachaversehub.com/artigos/warframe-kullervo-prime-codigo-captura/) | pt-BR | 0 / 0 / 1 | 0 | 109 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/warframe-prime-time-505-xenoflora/](https://gachaversehub.com/artigos/warframe-prime-time-505-xenoflora/) | pt-BR | 0 / 0 / 0 | 0 | 140 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/warframe-tau-atualizacao/](https://gachaversehub.com/artigos/warframe-tau-atualizacao/) | pt-BR | 0 / 0 / 1 | 0 | 171 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/artigos/warframe-tau-atualizacao/](https://gachaversehub.com/artigos/warframe-tau-atualizacao/) | pt-BR | 0 / 0 / 1 | 0 | 230 / 3 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/artigos/warframe-tennobaum-2026/](https://gachaversehub.com/artigos/warframe-tennobaum-2026/) | pt-BR | 0 / 0 / 0 | 0 | 149 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/wuthering-waves-3-8-eventos-dezembro/](https://gachaversehub.com/artigos/wuthering-waves-3-8-eventos-dezembro/) | pt-BR | 0 / 1 / 1 | 0 | 362 / 4 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/artigos/wuthering-waves-astrites/](https://gachaversehub.com/artigos/wuthering-waves-astrites/) | pt-BR | 0 / 1 / 3 | 0 | 239 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
@@ -95,10 +97,10 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/genshin-impact-elemental-reactions/](https://gachaversehub.com/en/guides/genshin-impact-elemental-reactions/) | en | 1 / 0 / 1 | 0 | 180 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/genshin-impact-f2p-wish-budget/](https://gachaversehub.com/en/guides/genshin-impact-f2p-wish-budget/) | en | 0 / 1 / 2 | 0 | 203 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/en/guides/genshin-impact-first-team/](https://gachaversehub.com/en/guides/genshin-impact-first-team/) | en | 0 / 1 / 1 | 0 | 198 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/en/guides/genshin-impact-original-resin/](https://gachaversehub.com/en/guides/genshin-impact-original-resin/) | en | 0 / 1 / 1 | 0 | 201 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/en/guides/genshin-impact-original-resin/](https://gachaversehub.com/en/guides/genshin-impact-original-resin/) | en | 0 / 1 / 1 | 0 | 249 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/genshin-impact-primogem-sources/](https://gachaversehub.com/en/guides/genshin-impact-primogem-sources/) | en | 0 / 1 / 3 | 0 | 162 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/genshin-impact-weapon-upgrades/](https://gachaversehub.com/en/guides/genshin-impact-weapon-upgrades/) | en | 0 / 1 / 1 | 0 | 188 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
-| [/en/guides/genshin-impact-wish-pity/](https://gachaversehub.com/en/guides/genshin-impact-wish-pity/) | en | 0 / 1 / 2 | 0 | 229 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
+| [/en/guides/genshin-impact-wish-pity/](https://gachaversehub.com/en/guides/genshin-impact-wish-pity/) | en | 0 / 1 / 2 | 0 | 291 / 3 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/en/guides/genshin-miliastra-moments-to-treasure/](https://gachaversehub.com/en/guides/genshin-miliastra-moments-to-treasure/) | en | 1 / 0 / 1 | 0 | 186 / 3 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/en/guides/genshin-starlight-voyage-composicao/](https://gachaversehub.com/en/guides/genshin-starlight-voyage-composicao/) | en | 1 / 0 / 0 | 0 | 143 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/en/guides/honkai-star-rail-4-8-livestream/](https://gachaversehub.com/en/guides/honkai-star-rail-4-8-livestream/) | en | 0 / 0 / 1 | 0 | 156 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
@@ -123,7 +125,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/petit-planet-cloud-waltz-unfallen-rain/](https://gachaversehub.com/en/guides/petit-planet-cloud-waltz-unfallen-rain/) | en | 1 / 1 / 3 | 0 | 302 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/petit-planet-cooking-guide/](https://gachaversehub.com/en/guides/petit-planet-cooking-guide/) | en | 1 / 0 / 0 | 0 | 214 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
 | [/en/guides/petit-planet-currencies-resources/](https://gachaversehub.com/en/guides/petit-planet-currencies-resources/) | en | 1 / 1 / 3 | 0 | 206 / 2 | conferência factual pendente | 4 / 3 | sim / sim |
-| [/en/guides/petit-planet-december-2026-codes/](https://gachaversehub.com/en/guides/petit-planet-december-2026-codes/) | en | 2 / 1 / 2 | 0 | 234 / 3 | conferência factual pendente | 6 / 6 | sim / sim |
+| [/en/guides/petit-planet-december-2026-codes/](https://gachaversehub.com/en/guides/petit-planet-december-2026-codes/) | en | 2 / 1 / 2 | 0 | 286 / 4 | conferência factual pendente | 7 / 6 | sim / sim |
 | [/en/guides/petit-planet-december-fixes/](https://gachaversehub.com/en/guides/petit-planet-december-fixes/) | en | 0 / 0 / 1 | 0 | 132 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/en/guides/petit-planet-discord-quest/](https://gachaversehub.com/en/guides/petit-planet-discord-quest/) | en | 1 / 0 / 0 | 0 | 150 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
 | [/en/guides/petit-planet-documented-neighbors/](https://gachaversehub.com/en/guides/petit-planet-documented-neighbors/) | en | 0 / 0 / 2 | 0 | 270 / 12 | conferência factual pendente | 3 / 3 | sim / sim |
@@ -135,13 +137,15 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/petit-planet-grow-expand-planet/](https://gachaversehub.com/en/guides/petit-planet-grow-expand-planet/) | en | 1 / 0 / 2 | 0 | 207 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/en/guides/petit-planet-invite-neighbors/](https://gachaversehub.com/en/guides/petit-planet-invite-neighbors/) | en | 1 / 1 / 2 | 0 | 194 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
 | [/en/guides/petit-planet-launch-rewards/](https://gachaversehub.com/en/guides/petit-planet-launch-rewards/) | en | 1 / 0 / 1 | 0 | 245 / 4 | conferência factual pendente | 6 / 3 | sim / sim |
-| [/en/guides/petit-planet-season-of-snowfall/](https://gachaversehub.com/en/guides/petit-planet-season-of-snowfall/) | en | 0 / 0 / 1 | 0 | 126 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/en/guides/petit-planet-season-of-snowfall/](https://gachaversehub.com/en/guides/petit-planet-season-of-snowfall/) | en | 0 / 0 / 1 | 0 | 216 / 3 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/en/guides/petit-planet-starmigo-market/](https://gachaversehub.com/en/guides/petit-planet-starmigo-market/) | en | 1 / 0 / 1 | 0 | 178 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/en/guides/petit-planet-starsea-call/](https://gachaversehub.com/en/guides/petit-planet-starsea-call/) | en | 0 / 2 / 4 | 0 | 583 / 6 | conferência factual pendente | 5 / 1 | sim / sim |
+| [/en/guides/petit-planet-starsea-call/](https://gachaversehub.com/en/guides/petit-planet-starsea-call/) | en | 0 / 2 / 4 | 0 | 666 / 7 | conferência factual pendente | 6 / 2 | sim / sim |
+| [/en/guides/playstation-plus-december-2026-extra-or-deluxe/](https://gachaversehub.com/en/guides/playstation-plus-december-2026-extra-or-deluxe/) | en | 0 / 0 / 0 | 0 | 204 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/en/guides/steam-december-2026-releases-sales/](https://gachaversehub.com/en/guides/steam-december-2026-releases-sales/) | en | 0 / 1 / 1 | 0 | 170 / 2 | conferência factual pendente | 5 / 2 | sim / sim |
 | [/en/guides/the-game-awards-2026/](https://gachaversehub.com/en/guides/the-game-awards-2026/) | en | 0 / 0 / 1 | 0 | 164 / 3 | conferência factual pendente | 5 / 3 | sim / sim |
+| [/en/guides/warframe-kullervo-prime-captura-code/](https://gachaversehub.com/en/guides/warframe-kullervo-prime-captura-code/) | en | 0 / 0 / 0 | 0 | 89 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/warframe-prime-time-505-xenoflora-badge/](https://gachaversehub.com/en/guides/warframe-prime-time-505-xenoflora-badge/) | en | 0 / 0 / 0 | 0 | 117 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/en/guides/warframe-tau-update/](https://gachaversehub.com/en/guides/warframe-tau-update/) | en | 0 / 0 / 1 | 0 | 145 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/en/guides/warframe-tau-update/](https://gachaversehub.com/en/guides/warframe-tau-update/) | en | 0 / 0 / 1 | 0 | 199 / 3 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/en/guides/warframe-tennobaum-2026-gifting-rewards/](https://gachaversehub.com/en/guides/warframe-tennobaum-2026-gifting-rewards/) | en | 0 / 0 / 0 | 0 | 122 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/where-to-redeem-codes/](https://gachaversehub.com/en/guides/where-to-redeem-codes/) | en | 1 / 1 / 2 | 0 | 296 / 4 | conferência factual pendente | 4 / 4 | sim / sim |
 | [/en/guides/wuthering-waves-3-8-december-events/](https://gachaversehub.com/en/guides/wuthering-waves-3-8-december-events/) | en | 0 / 1 / 1 | 0 | 339 / 4 | conferência factual pendente | 4 / 1 | sim / sim |
@@ -173,11 +177,11 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/genshin-impact-guia-principiantes/](https://gachaversehub.com/es/guias/genshin-impact-guia-principiantes/) | es | 0 / 1 / 1 | 0 | 367 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/genshin-impact-mejorar-armas/](https://gachaversehub.com/es/guias/genshin-impact-mejorar-armas/) | es | 0 / 1 / 1 | 0 | 206 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/es/guias/genshin-impact-mejorar-personajes-talentos/](https://gachaversehub.com/es/guias/genshin-impact-mejorar-personajes-talentos/) | es | 0 / 1 / 1 | 0 | 200 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/es/guias/genshin-impact-pity-gachapones/](https://gachaversehub.com/es/guias/genshin-impact-pity-gachapones/) | es | 0 / 1 / 2 | 0 | 233 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
+| [/es/guias/genshin-impact-pity-gachapones/](https://gachaversehub.com/es/guias/genshin-impact-pity-gachapones/) | es | 0 / 1 / 2 | 0 | 290 / 3 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/es/guias/genshin-impact-planificar-gachapones-gratis/](https://gachaversehub.com/es/guias/genshin-impact-planificar-gachapones-gratis/) | es | 0 / 1 / 2 | 0 | 207 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/es/guias/genshin-impact-primer-equipo/](https://gachaversehub.com/es/guias/genshin-impact-primer-equipo/) | es | 0 / 1 / 1 | 0 | 198 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/genshin-impact-reacciones-elementales/](https://gachaversehub.com/es/guias/genshin-impact-reacciones-elementales/) | es | 1 / 0 / 1 | 0 | 198 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/es/guias/genshin-impact-resina-original/](https://gachaversehub.com/es/guias/genshin-impact-resina-original/) | es | 0 / 1 / 1 | 0 | 224 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/es/guias/genshin-impact-resina-original/](https://gachaversehub.com/es/guias/genshin-impact-resina-original/) | es | 0 / 1 / 1 | 0 | 273 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/genshin-miliastra-moments-to-treasure-guia/](https://gachaversehub.com/es/guias/genshin-miliastra-moments-to-treasure-guia/) | es | 1 / 0 / 1 | 0 | 194 / 3 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/es/guias/genshin-starlight-voyage-composicao/](https://gachaversehub.com/es/guias/genshin-starlight-voyage-composicao/) | es | 1 / 0 / 0 | 0 | 156 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/es/guias/honkai-star-rail-4-8-directo/](https://gachaversehub.com/es/guias/honkai-star-rail-4-8-directo/) | es | 0 / 0 / 1 | 0 | 164 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
@@ -200,7 +204,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/petit-planet-amistad-regalos/](https://gachaversehub.com/es/guias/petit-planet-amistad-regalos/) | es | 1 / 0 / 2 | 0 | 176 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/es/guias/petit-planet-archiboo-gratis/](https://gachaversehub.com/es/guias/petit-planet-archiboo-gratis/) | es | 1 / 0 / 0 | 0 | 130 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/petit-planet-cloud-waltz-unfallen-rain/](https://gachaversehub.com/es/guias/petit-planet-cloud-waltz-unfallen-rain/) | es | 1 / 1 / 3 | 0 | 324 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/es/guias/petit-planet-codigos-diciembre-2026/](https://gachaversehub.com/es/guias/petit-planet-codigos-diciembre-2026/) | es | 2 / 1 / 2 | 0 | 260 / 3 | conferência factual pendente | 6 / 6 | sim / sim |
+| [/es/guias/petit-planet-codigos-diciembre-2026/](https://gachaversehub.com/es/guias/petit-planet-codigos-diciembre-2026/) | es | 2 / 1 / 2 | 0 | 314 / 4 | conferência factual pendente | 7 / 6 | sim / sim |
 | [/es/guias/petit-planet-correcciones-diciembre/](https://gachaversehub.com/es/guias/petit-planet-correcciones-diciembre/) | es | 0 / 0 / 1 | 0 | 143 / 2 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/es/guias/petit-planet-errores-principiantes/](https://gachaversehub.com/es/guias/petit-planet-errores-principiantes/) | es | 1 / 1 / 3 | 0 | 244 / 4 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/es/guias/petit-planet-guia-agricultura/](https://gachaversehub.com/es/guias/petit-planet-guia-agricultura/) | es | 0 / 0 / 1 | 0 | 237 / 3 | conferência factual pendente | 4 / 4 | sim / sim |
@@ -213,14 +217,16 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/petit-planet-mision-discord/](https://gachaversehub.com/es/guias/petit-planet-mision-discord/) | es | 1 / 0 / 0 | 0 | 161 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
 | [/es/guias/petit-planet-monedas-recursos/](https://gachaversehub.com/es/guias/petit-planet-monedas-recursos/) | es | 1 / 1 / 3 | 0 | 229 / 2 | conferência factual pendente | 4 / 3 | sim / sim |
 | [/es/guias/petit-planet-recompensas-lanzamiento/](https://gachaversehub.com/es/guias/petit-planet-recompensas-lanzamiento/) | es | 1 / 0 / 1 | 0 | 251 / 4 | conferência factual pendente | 6 / 3 | sim / sim |
-| [/es/guias/petit-planet-season-of-snowfall/](https://gachaversehub.com/es/guias/petit-planet-season-of-snowfall/) | es | 0 / 0 / 1 | 0 | 149 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/es/guias/petit-planet-season-of-snowfall/](https://gachaversehub.com/es/guias/petit-planet-season-of-snowfall/) | es | 0 / 0 / 1 | 0 | 243 / 3 | conferência factual pendente | 4 / 2 | sim / sim |
 | [/es/guias/petit-planet-starmigo-market/](https://gachaversehub.com/es/guias/petit-planet-starmigo-market/) | es | 1 / 0 / 1 | 0 | 181 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/es/guias/petit-planet-starsea-call/](https://gachaversehub.com/es/guias/petit-planet-starsea-call/) | es | 0 / 2 / 4 | 0 | 669 / 6 | conferência factual pendente | 5 / 1 | sim / sim |
+| [/es/guias/petit-planet-starsea-call/](https://gachaversehub.com/es/guias/petit-planet-starsea-call/) | es | 0 / 2 / 4 | 0 | 753 / 7 | conferência factual pendente | 6 / 2 | sim / sim |
 | [/es/guias/petit-planet-vecinos-documentados/](https://gachaversehub.com/es/guias/petit-planet-vecinos-documentados/) | es | 0 / 0 / 2 | 0 | 301 / 12 | conferência factual pendente | 3 / 3 | sim / sim |
+| [/es/guias/playstation-plus-diciembre-2026-extra-o-deluxe/](https://gachaversehub.com/es/guias/playstation-plus-diciembre-2026-extra-o-deluxe/) | es | 0 / 0 / 0 | 0 | 223 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/es/guias/steam-lanzamientos-ofertas-diciembre-2026/](https://gachaversehub.com/es/guias/steam-lanzamientos-ofertas-diciembre-2026/) | es | 0 / 1 / 1 | 0 | 179 / 2 | conferência factual pendente | 5 / 2 | sim / sim |
 | [/es/guias/the-game-awards-2026/](https://gachaversehub.com/es/guias/the-game-awards-2026/) | es | 0 / 0 / 1 | 0 | 171 / 3 | conferência factual pendente | 5 / 3 | sim / sim |
+| [/es/guias/warframe-codigo-kullervo-prime-captura/](https://gachaversehub.com/es/guias/warframe-codigo-kullervo-prime-captura/) | es | 0 / 0 / 0 | 0 | 102 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/warframe-prime-time-505-insignia-xenoflora/](https://gachaversehub.com/es/guias/warframe-prime-time-505-insignia-xenoflora/) | es | 0 / 0 / 0 | 0 | 153 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/es/guias/warframe-tau-actualizacion/](https://gachaversehub.com/es/guias/warframe-tau-actualizacion/) | es | 0 / 0 / 1 | 0 | 145 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/es/guias/warframe-tau-actualizacion/](https://gachaversehub.com/es/guias/warframe-tau-actualizacion/) | es | 0 / 0 / 1 | 0 | 200 / 3 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/es/guias/warframe-tennobaum-2026-regalos-recompensas/](https://gachaversehub.com/es/guias/warframe-tennobaum-2026-regalos-recompensas/) | es | 0 / 0 / 0 | 0 | 157 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/wuthering-waves-3-8-eventos-diciembre/](https://gachaversehub.com/es/guias/wuthering-waves-3-8-eventos-diciembre/) | es | 0 / 1 / 1 | 0 | 372 / 4 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/es/guias/wuthering-waves-astritas-gratis/](https://gachaversehub.com/es/guias/wuthering-waves-astritas-gratis/) | es | 0 / 1 / 3 | 0 | 267 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
@@ -241,4 +247,4 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/zzz-kafka-colaboracao/](https://gachaversehub.com/es/guias/zzz-kafka-colaboracao/) | es | 0 / 0 / 1 | 0 | 123 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/zzz-robin-guia/](https://gachaversehub.com/es/guias/zzz-robin-guia/) | es | 0 / 0 / 1 | 0 | 248 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
 
-Total auditado por sinais automatizados: 234.
+Total auditado por sinais automatizados: 240.

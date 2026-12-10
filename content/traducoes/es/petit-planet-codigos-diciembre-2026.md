@@ -1,11 +1,11 @@
 ---
-editorialId: "petit-planet-codigos-dezembro-2026"
-slug: "petit-planet-codigos-diciembre-2026"
-status: "published"
+editorialId: petit-planet-codigos-dezembro-2026
+slug: petit-planet-codigos-diciembre-2026
+status: published
 reviewed: true
-sourceRevision: 86546f8bf6c2b07a991ae8539453be2e8ea6cb25e72a69b3e481ab2e9e048151
-title: "Códigos de Petit Planet de diciembre de 2026"
-description: "Consulta los códigos de Petit Planet, las recompensas confirmadas, los plazos y cómo canjearlos en HoYoverse."
+sourceRevision: 0bae42bbf01782586221505c7d409afc2ffd7c8b24ff418e41e87c0ef6e7cec7
+title: Códigos de Petit Planet de diciembre de 2026
+description: Consulta los códigos de Petit Planet, las recompensas confirmadas, los plazos y cómo canjearlos en HoYoverse.
 imageAlt: Cupón verde de canje con líneas y una órbita.
 ---
 
@@ -32,3 +32,7 @@ En UTC, los plazos son el 3 de enero a las 02:00 y el 24 de febrero a las 15:59,
 3. Cuando el canje se confirme, recoge los objetos en el **buzón PuffPost**. El anuncio de PTPL1204 indica que el mensaje caduca a los 30 días.
 
 La pantalla de canje confirma si tu cuenta cumple las condiciones. Si rechaza el código, comprueba el servidor, los caracteres, el plazo y si ya lo habías usado. Consulta también el [centro general de canje](/es/codigos/).
+
+## Comprueba por separado el plazo del código y del correo
+
+La campaña oficial de PTPL1204 da 30 días para recoger el mensaje con los objetos. Es un plazo del buzón, separado del periodo para introducir el código. Si ya lo canjeaste, revisa primero la PuffPost Box. Los códigos en revisión todavía requieren confirmación individual.

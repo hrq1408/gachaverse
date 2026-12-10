@@ -1,19 +1,35 @@
 ---
-status: "publicado"
+status: publicado
 revisado: true
 titulo: "Starsea Call em Petit Planet: apitos, trajes e decorações"
-slug: "petit-planet-starsea-call"
-descricao: "Entenda a diferença entre Sea Whistle e Curio Sea Whistle, como obter apitos grátis e quais prazos conferir antes de usar cada um."
-jogos: ["petit-planet"]
-categoria: "artigos"
-autor: "Equipe editorial do GachaVerse"
-publicacao: "2026-12-04"
-atualizacao: "2026-12-04"
-imagem: "/images/artigos/petit-planet-guia-starsea.webp"
-textoAlternativo: "Vitrine imaginária de móveis e trajes sob uma cúpula estrelada."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
-fontes: [{"titulo":"Petit Planet — Planet Growth Rewards","url":"https://www.hoyolab.com/article/47645520"},{"titulo":"Petit Planet — Seven Cups of Tea Beneath the Boughs","url":"https://www.hoyolab.com/article/47645530"},{"titulo":"Petit Planet — First Sprouts, Changing Skies","url":"https://www.hoyolab.com/article/47632239"},{"titulo":"Petit Planet — Astral Dreamseeker e Galactic Dreamseeker","url":"https://www.hoyolab.com/article/47645566"},{"titulo":"Petit Planet — comunicado de Floradise","url":"https://www.hoyolab.com/article/47645561"}]
-relacionados: ["petit-planet-recompensas-lancamento","petit-planet-guia-iniciantes","petit-planet-codigos-dezembro-2026"]
+slug: petit-planet-starsea-call
+descricao: Entenda a diferença entre Sea Whistle e Curio Sea Whistle, como obter apitos grátis e quais prazos conferir antes de usar cada um.
+jogos:
+  - petit-planet
+categoria: artigos
+autor: Equipe editorial do GachaVerse
+publicacao: 2026-12-04
+atualizacao: 2026-12-10
+imagem: /images/artigos/petit-planet-guia-starsea.webp
+textoAlternativo: Vitrine imaginária de móveis e trajes sob uma cúpula estrelada.
+legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+fontes:
+  - titulo: Petit Planet — Planet Growth Rewards
+    url: https://www.hoyolab.com/article/47645520
+  - titulo: Petit Planet — Seven Cups of Tea Beneath the Boughs
+    url: https://www.hoyolab.com/article/47645530
+  - titulo: Petit Planet — First Sprouts, Changing Skies
+    url: https://www.hoyolab.com/article/47632239
+  - titulo: Petit Planet — Astral Dreamseeker e Galactic Dreamseeker
+    url: https://www.hoyolab.com/article/47645566
+  - titulo: Petit Planet — comunicado de Floradise
+    url: https://www.hoyolab.com/article/47645561
+  - titulo: Petit Planet — tabela oficial de probabilidades de Starsea Call
+    url: https://planet.hoyoverse.com/en-us/home?gacha=1
+relacionados:
+  - petit-planet-recompensas-lancamento
+  - petit-planet-guia-iniciantes
+  - petit-planet-codigos-dezembro-2026
 ---
 
 Antes de gastar um apito em **Starsea Call**, confira o nome completo do item e decida o que você procura. Os eventos de lançamento de Petit Planet distribuem dois tipos de apito. Cada um tem uma finalidade diferente.
@@ -57,3 +73,7 @@ Quando uma peça Dreamseeker já desbloqueada sair novamente no sorteio, ela vir
 ## Por onde começar sem gastar
 
 Veja o que você quer obter, abra a seleção correta e confira o apito pedido. Comece pelos [apitos gratuitos](/artigos/petit-planet-tentativas-gratuitas/) dos eventos de lançamento. Para Seasonal Picks, compare os dois [trajes de resgate](/artigos/petit-planet-cloud-waltz-unfallen-rain/) antes de usar seus recursos. Se o alvo for Floradise, use as regras da seleção de móveis para conferir custo e garantia. O prazo em UTC+8 permite conversão direta. Nos três prazos marcados como horário do servidor, siga o relógio indicado no seu jogo.
+
+## O que o painel oficial confirma para Galactic Dreamseeker
+
+O painel inglês informa taxa base de 7% para obter uma peça do conjunto e taxa agregada de 13,5654% quando inclui a garantia. Em até 10 Starsea Calls sai uma peça do conjunto. O painel também informa que a seleção não garante uma peça individual. Se você quer um item específico, compare o custo de troca por Curio Cloth antes de usar mais apitos. Esses números são de Galactic Dreamseeker. Consulte a aba correspondente para outras seleções.

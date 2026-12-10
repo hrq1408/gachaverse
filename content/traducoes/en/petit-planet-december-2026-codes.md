@@ -1,11 +1,11 @@
 ---
-editorialId: "petit-planet-codigos-dezembro-2026"
-slug: "petit-planet-december-2026-codes"
-status: "published"
+editorialId: petit-planet-codigos-dezembro-2026
+slug: petit-planet-december-2026-codes
+status: published
 reviewed: true
-sourceRevision: 86546f8bf6c2b07a991ae8539453be2e8ea6cb25e72a69b3e481ab2e9e048151
-title: "Petit Planet codes for December 2026"
-description: "Check Petit Planet redemption codes, confirmed rewards, deadlines and how to redeem on the HoYoverse site."
+sourceRevision: 0bae42bbf01782586221505c7d409afc2ffd7c8b24ff418e41e87c0ef6e7cec7
+title: Petit Planet codes for December 2026
+description: Check Petit Planet redemption codes, confirmed rewards, deadlines and how to redeem on the HoYoverse site.
 imageAlt: Green redemption ticket with lines and an orbit.
 ---
 
@@ -32,3 +32,7 @@ Those deadlines are January 3 at 02:00 UTC and February 24 at 15:59 UTC, respect
 3. Once the code is accepted, collect the items from your **PuffPost Box**. The PTPL1204 announcement gives you 30 days to claim the mail.
 
 The redemption screen confirms eligibility for your account. If it rejects a code, check the server, spelling, deadline and whether you have already used it. See also the [all-games code tracker](/en/codes/).
+
+## Check the code and mailbox deadlines separately
+
+The official PTPL1204 campaign gives you 30 days to collect the message containing the items. This is a mailbox deadline, separate from the window for entering the code. If you already redeemed it, check the PuffPost Box first. Codes under review still require individual confirmation.

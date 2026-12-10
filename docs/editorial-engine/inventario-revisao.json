@@ -38,7 +38,9 @@
   },
   {
     "slug": "genshin-impact-pity-oracoes",
-    "status": "pendente"
+    "status": "revisado",
+    "fase": 5,
+    "fonte": "https://support.hoyoverse.com/hc/en-us/articles/50333940684953-How-does-the-Wish-guarantee-system-work"
   },
   {
     "slug": "genshin-impact-planejar-oracoes-f2p",
@@ -54,7 +56,9 @@
   },
   {
     "slug": "genshin-impact-resina-original",
-    "status": "pendente"
+    "status": "revisado",
+    "fase": 5,
+    "fonte": "https://support.hoyoverse.com/hc/en-us/articles/50333934832537-Effective-Resin-Management"
   },
   {
     "slug": "genshin-miliastra-moments-to-treasure",
@@ -209,7 +213,9 @@
   },
   {
     "slug": "petit-planet-season-of-snowfall",
-    "status": "pendente"
+    "status": "revisado",
+    "fase": 5,
+    "fonte": "https://planet.hoyoverse.com/en-us/home/news/168255"
   },
   {
     "slug": "petit-planet-starmigo-market",
@@ -217,8 +223,9 @@
   },
   {
     "slug": "petit-planet-starsea-call",
-    "status": "bloqueado",
-    "motivo": "A página pública de probabilidades alternou entre o aviso de evento e uma resposta sem a tabela completa. A ampliação das taxas por seleção requer conferir o texto oficial integral e sua vigência."
+    "status": "revisado",
+    "fase": 5,
+    "fonte": "https://planet.hoyoverse.com/en-us/home?gacha=1"
   },
   {
     "slug": "petit-planet-tentativas-gratuitas",
@@ -242,7 +249,9 @@
   },
   {
     "slug": "warframe-tau-atualizacao",
-    "status": "pendente"
+    "status": "revisado",
+    "fase": 5,
+    "fonte": "https://www.warframe.com/en/patch-notes/pc/45-0-0"
   },
   {
     "slug": "wuthering-waves-3-8-eventos-dezembro",
