@@ -107,12 +107,14 @@ const browser = await chromium.launch({ channel: 'chrome' });
 try {
   const page = await browser.newPage();
   const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 15000 });
-  if (response?.status() !== 200 || page.url() !== url) throw new Error('FAQ indisponível.');
+  const finalUrl = page.url();
+  const desktopUrl = 'https://genshin.hoyoverse.com/en/news/detail/126848';
+  if (response?.status() !== 200 || ![url, desktopUrl].includes(finalUrl)) throw new Error('FAQ indisponível.');
   const marker = 'The pop-up window prompting you to link your accounts only appears';
   await page.getByText(marker, { exact: false }).first().waitFor({ timeout: 7000 });
   const match = (await page.locator('body').innerText()).split(/\n+/).find(line => line.includes(marker));
   if (!match || match.length > 1200 || !match.includes('If you skip the pop-up')) throw new Error('Trecho não localizado.');
-  console.log(JSON.stringify({ url, status: 200, checkedAt: new Date().toISOString(), text: match }));
+  console.log(JSON.stringify({ url, finalUrl, status: 200, checkedAt: new Date().toISOString(), text: match }));
 } finally { await browser.close(); }
 '@ | & node --input-type=module 2>$null
     if ($LASTEXITCODE -eq 0 -and $faqResult) { $faqResult | Set-Content -LiteralPath $faqEvidence -Encoding utf8 }
