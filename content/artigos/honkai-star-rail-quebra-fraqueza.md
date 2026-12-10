@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: '2026-11-25'
-imagem: /images/artigos/honkai-star-rail-quebra-fraqueza.webp
-textoAlternativo: Um golpe rompe uma barreira cristalina sob uma barra de Tenacidade ilustrativa.
-legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. A arte representa uma cena fictícia.
+imagem: /images/artigos/honkai-star-rail-quebra-fraqueza-sem-texto.webp
+textoAlternativo: Escudo com uma rachadura central.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
 - titulo: Prydwen — elementos
   url: https://www.prydwen.gg/star-rail/guides/elements

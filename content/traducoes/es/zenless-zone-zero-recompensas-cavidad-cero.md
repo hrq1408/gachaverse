@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-hollow-zero-recompensas"
 slug: "zenless-zone-zero-recompensas-cavidad-cero"
 status: "published"
 reviewed: true
-sourceRevision: "5e82763a6a2838136fa038ecd86fbb81b4e74615bfce2f688e7f5425221e48b8"
+sourceRevision: eb9fc6788d539eedbf71a3aad857fa70c0ba8c9052770b556ebf4d0e16bedbb7
 title: "Recompensas de Cavidad Cero en Zenless Zone Zero: qué reclamar cada semana"
 description: "Distingue las recompensas semanales de Cavidad Cero del progreso de Películas y revisa qué te falta reclamar con esta lista."
 imageAlt: "Un escáner portátil y una marca luminosa de verificación en un andén subterráneo."
@@ -32,3 +32,5 @@ Si piensas volver a jugar después del próximo reinicio, recoge primero las rec
 ## Qué hacer si venció el plazo
 
 El Centro de ayuda de HoYoverse indica que las recompensas semanales de Cavidad Cero que hayan caducado no se vuelven a emitir. Si una recompensa aún parece disponible, comprueba si pertenece al ciclo actual o a otro tipo de progreso. Consulta la [guía de Películas en portugués](/artigos/zenless-zone-zero-policromos/) para ver otras fuentes y la [página de códigos en portugués](/jogos/zenless-zone-zero/codigos/) para los canjes anunciados por separado.
+
+Si solo tienes unos minutos antes del reinicio, abre primero la pantalla de recompensas semanales. Reclama una tarea completada antes de iniciar otra partida. Una entrada pendiente de Policromos en el progreso de recompensas sirve para orientar la próxima partida, mientras que la recompensa semanal disponible se reclama por separado.

@@ -3,10 +3,10 @@ editorialId: "onde-resgatar-codigos"
 slug: "where-to-redeem-codes"
 status: "published"
 reviewed: true
-sourceRevision: cce83719ac954e6cfc5f7e216ada80bd600229cc24daccf178439364f150e464
+sourceRevision: cbbf28bf58c7f1bc43b47441fcc4b2a54bcca0d48d268ba25d80c53d850ad885
 title: "Where to redeem codes for all four games"
 description: "Find official code redemption pages for three HoYoverse games, the Wuthering Waves menu path, and what to check if a code fails."
-imageAlt: "An explorer stands in front of a purple and cyan portal."
+imageAlt: Two digital tickets, one with a check mark.
 ---
 
 ## Redeem codes on HoYoverse’s websites

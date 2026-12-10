@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-evoluir-personagens"
 slug: "honkai-star-rail-mejorar-personajes"
 status: "published"
 reviewed: true
-sourceRevision: "cdbcac8e8768234be48dae49f3f0ff99f4ca7e72d29b2b55918e79c20cad91db"
+sourceRevision: 8458b1a9dfbb95325ec8a6349025120c3f2c627608249cddc3d0530172c7a436
 title: "Cómo mejorar personajes en Honkai: Star Rail sin desperdiciar materiales"
 description: "Planifica los niveles, la ascensión, los Rastros y el equipo según la función de cada personaje."
-imageAlt: "Un personaje frente a una proyección de niveles y materiales de mejora."
+imageAlt: Escalones con una flecha de progreso.
 ---
 
 Mejorar un personaje implica más que subir su nivel. Muchos personajes usan los mismos materiales, así que conviene fijar objetivos de mejora y comprobar los resultados antes de gastar más.

@@ -17,11 +17,13 @@ fontes:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
   - titulo: Evolução por etapas de Eco
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1647
+  - titulo: Kuro Games — filtros da mochila de Ecos
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
 relacionados:
   - wuthering-waves-montar-equipe
   - wuthering-waves-guia-iniciantes
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-10
 ---
 
 Compare o custo mostrado na ficha do Eco, o atributo principal e a condição do Efeito Sonata. Faça a comparação no ressonador que usará a peça. O mesmo Eco pode funcionar bem em um personagem e resolver pouco em outro.
@@ -40,3 +42,7 @@ Um Efeito Sonata citado pela Kuro beneficia o ressonador que entra quando a habi
 O conjunto Pact of Neonlight Leap é um exemplo oficial de efeito ligado à saída e à entrada de ressonadores. Na comparação da sua equipe, confira tanto quem dispara o efeito quanto a ordem de troca que entrega o benefício.
 
 O anúncio de atualizações também descreve a evolução por etapas de Eco. Use o recurso disponível no cliente para interromper o investimento quando a peça deixar de atender ao objetivo. Consulte o [hub de Wuthering Waves](/jogos/wuthering-waves/) para guias e ferramentas futuras.
+
+## Antes de descartar em lote
+
+As notas oficiais da Kuro informam que mudar os filtros na gestão em lote limpa a seleção atual e que a ordenação padrão passou a ser por raridade. Depois de ajustar a busca, selecione as peças de novo e revise os atributos das selecionadas. Se você procura uma peça que caiba em determinado custo e ofereça o atributo necessário, a raridade sozinha não resolve a decisão.

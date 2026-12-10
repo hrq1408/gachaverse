@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-hollow-zero-recompensas"
 slug: "zenless-zone-zero-hollow-zero-rewards"
 status: "published"
 reviewed: true
-sourceRevision: "5e82763a6a2838136fa038ecd86fbb81b4e74615bfce2f688e7f5425221e48b8"
+sourceRevision: eb9fc6788d539eedbf71a3aad857fa70c0ba8c9052770b556ebf4d0e16bedbb7
 title: "Hollow Zero rewards in Zenless Zone Zero: what to claim each week"
 description: "Tell weekly Hollow Zero rewards apart from Polychrome progress and use a checklist to claim what you have already earned."
 imageAlt: "A handheld scanner and glowing check mark on an underground platform."
@@ -32,3 +32,5 @@ If you will only play again after the next reset, claim completed weekly rewards
 ## What if the deadline has passed?
 
 The HoYoverse Help Center says expired weekly Hollow Zero rewards cannot be reissued. If a reward still looks available, check whether it belongs to the current week or appears in a different progress category. The Portuguese [Polychrome guide](/artigos/zenless-zone-zero-policromos/) covers other sources and the [codes page](/jogos/zenless-zone-zero/codigos/) covers separate promotions.
+
+If you only have a few minutes before the reset, start on the weekly rewards screen. Claim an objective you have already finished before starting a new run. An outstanding Polychrome entry in Reward Progress gives you something to investigate, while the available weekly claim still needs its own action.

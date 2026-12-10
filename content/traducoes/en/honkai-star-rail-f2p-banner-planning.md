@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-planejar-banners-f2p"
 slug: "honkai-star-rail-f2p-banner-planning"
 status: "published"
 reviewed: true
-sourceRevision: 71be51b7ad820792e5259abdb4e3c43b6611b2bf7ce0167409a43211c0048205
+sourceRevision: 71b02ee9b30badf7b719e4e80ea3e4df6e3017e47f82cb509d2b4ff598b6310c
 title: "How to plan Honkai: Star Rail banners as a free-to-play player"
 description: "Set a Warp budget, compare your account priorities, and avoid spending Stellar Jade on impulse."
-imageAlt: "A traveler compares a fictional calendar with an illustrative stash of passes."
+imageAlt: Calendar with marked dates.
 ---
 
 Playing without spending money means making choices. How often you play is up to you. To plan for banners, start by identifying the character you really want and how much you can save before the event ends. Give yourself room to skip releases.

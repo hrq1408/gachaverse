@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-poder-desbravamento"
 slug: "honkai-star-rail-trailblaze-power"
 status: "published"
 reviewed: true
-sourceRevision: "fcb83ba15a2b592cdd23bf0e17e81092e9a08dccdc30296af4549f2883fa3876"
+sourceRevision: c23519392b92a7982b94e607cfb42e5e3d6620c82522393b8b2b5ef8d19fcd8a
 title: "Where to spend Trailblaze Power in Honkai: Star Rail"
 description: "Choose farming activities based on the materials you’re missing and avoid wasting energy."
-imageAlt: "A vial of energy connects to material icons on a panel."
+imageAlt: Stylized lightning bolt.
 ---
 
 Trailblaze Power is the energy you use to claim rewards from various activities. Where to spend it depends on which upgrade is holding back your account’s progress. Priorities vary from player to player.

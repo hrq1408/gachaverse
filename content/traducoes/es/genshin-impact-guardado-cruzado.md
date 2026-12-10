@@ -3,7 +3,7 @@ editorialId: "genshin-impact-cross-save"
 slug: "genshin-impact-guardado-cruzado"
 status: "published"
 reviewed: true
-sourceRevision: "37a07866d123afc166450823e077829ef8383eba74c60214c7913e552cd46b72"
+sourceRevision: c587c2d537f0fa049dfd2fcb68632c61f1a395ea920b52fa2d5f114845772942
 title: "Guardado cruzado en Genshin Impact: conserva tu progreso al cambiar de dispositivo"
 description: "Lleva tu progreso de Genshin Impact a otro dispositivo, vincula tu cuenta de PlayStation y comprueba el servidor si el juego empieza desde cero."
 imageAlt: "Un monitor y un teléfono unidos por un puente luminoso violeta."

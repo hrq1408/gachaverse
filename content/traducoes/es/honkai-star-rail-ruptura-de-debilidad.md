@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-quebra-fraqueza"
 slug: "honkai-star-rail-ruptura-de-debilidad"
 status: "published"
 reviewed: true
-sourceRevision: "dcafd6ebf2750a79b9e6edb0782befc7a8a478beed02be5a32dcefd5d492e3c5"
+sourceRevision: a8cbcdf2e052a0020a8853a0e8ef7a2af1c089fbdd74053ff8da40c6644288cc
 title: "Cómo funciona la Ruptura de Debilidad en Honkai: Star Rail y cómo aprovecharla"
 description: "Entiende la barra de Firmeza, los siete elementos y cuándo conviene reducir la Firmeza de los enemigos."
-imageAlt: "Un golpe rompe una barrera cristalina bajo una barra de Firmeza ilustrativa."
+imageAlt: Escudo con una grieta central.
 ---
 
 En Honkai: Star Rail, infligir daño y reducir la Firmeza de un enemigo son dos mecánicas de combate relacionadas. Saber cuándo provocar una Ruptura de Debilidad puede ayudarte a controlar el combate y encontrar mejores oportunidades para atacar.

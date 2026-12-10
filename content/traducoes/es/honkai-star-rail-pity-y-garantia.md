@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-pity-50-50"
 slug: "honkai-star-rail-pity-y-garantia"
 status: "published"
 reviewed: true
-sourceRevision: 47b3e83ff542f5c60061ba3210299fae5f95360521bbf26231ea3a94243e0806
+sourceRevision: eee142c13c0efe46fe06c23b9bfddae1b225a5db5690477fd75b115a11564e81
 title: "Pity y 50/50 en Honkai: Star Rail: cómo funciona la garantía"
 description: "Aprende a contar Saltos, separar los banners y calcular una reserva para el peor caso."
-imageAlt: "Un personaje consulta un contador ilustrativo de Saltos entre cartas luminosas."
+imageAlt: Trayectoria ascendente con una flecha y una línea de referencia.
 ---
 
 Pity es el término de la comunidad para el límite de Saltos sin un resultado de cinco estrellas. Sirve para planificar recursos, aunque no permite predecir un Salto concreto.

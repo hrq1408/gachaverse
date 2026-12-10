@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-relics"
 status: "published"
 reviewed: true
-sourceRevision: "514f228c6785f7538d570cbe9975f847e9c0b224a7904addae266fb024d8810c"
+sourceRevision: 8d11b574c2ba0cbe3f9b4fdadec6f699e2499406b14590a7779c6b8a827fc374
 title: "Honkai: Star Rail Relics: stats, sets, and Customized Synthesis"
 description: "Compare Relic stats and set effects, and learn when to spend Self-Modeling Resin on Customized Synthesis in Honkai: Star Rail."
 imageAlt: "A lilac crystal suspended inside a glowing calibration ring."
@@ -40,8 +40,10 @@ Imagine a support character who needs to act before an ally, but your best avail
 
 For other progression needs, see the Portuguese guides to [Trailblaze Power](/artigos/honkai-star-rail-poder-desbravamento/) and [character upgrades](/artigos/honkai-star-rail-evoluir-personagens/).
 
-## Double Planar Ornament rewards through December 7
+## An example from the December Planar Fissure
 
-Version 4.7's Planar Fissure ends on **December 7, 2026 at 03:59 server time**. Unlock Planar Ornaments to participate, then claim Immersion Rewards or perform Ornament Extraction. Spending an Immersifier or Trailblaze Power uses a double-reward opportunity and adds rewards to the normal drops.
+Version 4.7's Planar Fissure ended on **December 7, 2026 at 03:59 server time**. Unlock Planar Ornaments to participate, then claim Immersion Rewards or perform Ornament Extraction. Spending an Immersifier or Trailblaze Power uses a double-reward opportunity and adds rewards to the normal drops.
 
 Check the limited count on the event screen. It does not reset during the event, and the notice does not specify its numerical limit. Prioritize the set that addresses the biggest gap in your team. The event increases eligible rewards without changing the individual stats rolled on a piece.
+
+The November–December window has ended. Use it as an example when checking the next edition: confirm what qualifies and whether the reward counter resets before spending Trailblaze Power.

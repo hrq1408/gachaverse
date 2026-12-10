@@ -3,7 +3,7 @@ editorialId: "genshin-impact-cross-save"
 slug: "genshin-impact-cross-save"
 status: "published"
 reviewed: true
-sourceRevision: "37a07866d123afc166450823e077829ef8383eba74c60214c7913e552cd46b72"
+sourceRevision: c587c2d537f0fa049dfd2fcb68632c61f1a395ea920b52fa2d5f114845772942
 title: "Genshin Impact cross-save: keep your progress on a new device"
 description: "Move your Genshin Impact progress to another device, link your PlayStation account, and check your server if the game starts over."
 imageAlt: "A monitor and a phone connected by a glowing purple bridge."

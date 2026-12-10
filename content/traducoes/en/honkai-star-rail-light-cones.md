@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-cones-de-luz"
 slug: "honkai-star-rail-light-cones"
 status: "published"
 reviewed: true
-sourceRevision: "9acf8ec434c8dc14c0a6546746348d2ec6ac25fe8252451dcba093563c8b85f6"
+sourceRevision: eeedfe251afdf15f331cdd6a783f9556f1fdc3957012f7b7e206cad4cb54a35e
 title: "Honkai: Star Rail Light Cones: how to choose and upgrade them"
 description: "Check Path compatibility, passive effects, stats, and Superimposition before investing in a Light Cone in Honkai: Star Rail."
-imageAlt: "A character comparing glowing cards on a display."
+imageAlt: Card with a four-pointed star.
 ---
 
 Light Cones strengthen characters, but rarity alone does not determine their value. Look at the passive effect and how it fits the character's abilities.

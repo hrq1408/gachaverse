@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-cones-de-luz"
 slug: "honkai-star-rail-conos-de-luz"
 status: "published"
 reviewed: true
-sourceRevision: "9acf8ec434c8dc14c0a6546746348d2ec6ac25fe8252451dcba093563c8b85f6"
+sourceRevision: eeedfe251afdf15f331cdd6a783f9556f1fdc3957012f7b7e206cad4cb54a35e
 title: "Conos de luz en Honkai: Star Rail: cómo elegirlos y mejorarlos"
 description: "Revisa la Vía, la habilidad pasiva, los atributos y la Superposición antes de invertir en un cono de luz de Honkai: Star Rail."
-imageAlt: "Un personaje compara cartas luminosas en un panel."
+imageAlt: Carta con una estrella de cuatro puntas.
 ---
 
 Los conos de luz fortalecen a los personajes. La rareza por sí sola no determina su utilidad. Compara el efecto pasivo y cómo encaja con las habilidades del personaje.

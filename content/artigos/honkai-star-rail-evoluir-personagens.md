@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: '2026-11-25'
-imagem: /images/artigos/honkai-star-rail-evoluir-personagens.webp
-textoAlternativo: Personagem diante de uma projeção de níveis e materiais de evolução.
-legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. Os números e painéis são ilustrativos. Consulte os valores e prazos no jogo.
+imagem: /images/artigos/honkai-star-rail-evoluir-personagens-sem-texto.webp
+textoAlternativo: Escada com uma seta de progressão.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
 - titulo: Prydwen — evolução
   url: https://www.prydwen.gg/star-rail/guides/character-progression

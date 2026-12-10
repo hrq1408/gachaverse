@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-guia-iniciantes"
 slug: "honkai-star-rail-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: "f87e896e2b12fb3a7f0ba0245e59a48091a66cc4c6a4a2bdacdb3e6d96853401"
+sourceRevision: bf9b6e5eed67eacb9b212183cf3e7c764a62b1d5aa2258b01e12239839ea1ae6
 title: "Honkai: Star Rail para principiantes: primeros pasos"
 description: "Arma tu primer equipo, invierte bien los materiales y avanza en la historia sin gastar dinero."
-imageAlt: "Una persona observa una ciudad futurista con un planeta sobre ella."
+imageAlt: Brújula dentro de un polígono.
 ---
 
 Las primeras sesiones presentan varios tipos de equipo, monedas y actividades. Elige un objetivo cada vez. Puedes disfrutar de la historia con los personajes y el equipo que ya tienes.

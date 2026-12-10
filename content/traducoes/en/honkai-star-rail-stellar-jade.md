@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-jades-estelares"
 slug: "honkai-star-rail-stellar-jade"
 status: "published"
 reviewed: true
-sourceRevision: "fc15c529505849439dac094ecd627308bd10fe381493d9ca9d70e083f76f1e9e"
+sourceRevision: bd338f200e7f474cfb7477b17b6c146710368b87338e5f67a144e6b1d569a689
 title: "How to get Stellar Jade in Honkai: Star Rail"
 description: "Find free sources of Stellar Jade and learn how to track your rewards without relying on purchases."
-imageAlt: "A glowing crystal appears above a rewards panel."
+imageAlt: Glowing faceted gem.
 ---
 
 Stellar Jade is an important resource if you're looking to get characters or Light Cones. Plan around the sources actually available to your account, since the amount you can earn each month varies.

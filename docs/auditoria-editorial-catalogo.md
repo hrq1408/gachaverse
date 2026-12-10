@@ -33,7 +33,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/honkai-star-rail-planejar-banners-f2p/](https://gachaversehub.com/artigos/honkai-star-rail-planejar-banners-f2p/) | pt-BR | 0 / 1 / 2 | 0 | 480 / 7 | conferência factual pendente | 5 / 2 | sim / sim |
 | [/artigos/honkai-star-rail-poder-desbravamento/](https://gachaversehub.com/artigos/honkai-star-rail-poder-desbravamento/) | pt-BR | 0 / 1 / 0 | 0 | 325 / 6 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/honkai-star-rail-quebra-fraqueza/](https://gachaversehub.com/artigos/honkai-star-rail-quebra-fraqueza/) | pt-BR | 0 / 1 / 0 | 0 | 342 / 6 | conferência factual pendente | 5 / 3 | sim / sim |
-| [/artigos/honkai-star-rail-reliquias/](https://gachaversehub.com/artigos/honkai-star-rail-reliquias/) | pt-BR | 0 / 1 / 2 | 0 | 556 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
+| [/artigos/honkai-star-rail-reliquias/](https://gachaversehub.com/artigos/honkai-star-rail-reliquias/) | pt-BR | 0 / 1 / 2 | 0 | 599 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
 | [/artigos/hsr-4-7-banners-fase-2/](https://gachaversehub.com/artigos/hsr-4-7-banners-fase-2/) | pt-BR | 0 / 1 / 4 | 0 | 139 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/artigos/marathon-symbiosis-acesso-aberto/](https://gachaversehub.com/artigos/marathon-symbiosis-acesso-aberto/) | pt-BR | 0 / 0 / 1 | 0 | 159 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
 | [/artigos/melhores-jogos-gacha-2027/](https://gachaversehub.com/artigos/melhores-jogos-gacha-2027/) | pt-BR | 0 / 1 / 2 | 0 | 212 / 2 | conferência factual pendente | 5 / 5 | sim / sim |
@@ -65,10 +65,11 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/the-game-awards-2026/](https://gachaversehub.com/artigos/the-game-awards-2026/) | pt-BR | 0 / 0 / 1 | 0 | 214 / 3 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/artigos/warframe-prime-time-505-xenoflora/](https://gachaversehub.com/artigos/warframe-prime-time-505-xenoflora/) | pt-BR | 0 / 0 / 0 | 0 | 140 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/warframe-tau-atualizacao/](https://gachaversehub.com/artigos/warframe-tau-atualizacao/) | pt-BR | 0 / 0 / 1 | 0 | 171 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/artigos/warframe-tennobaum-2026/](https://gachaversehub.com/artigos/warframe-tennobaum-2026/) | pt-BR | 0 / 0 / 0 | 0 | 149 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/wuthering-waves-3-8-eventos-dezembro/](https://gachaversehub.com/artigos/wuthering-waves-3-8-eventos-dezembro/) | pt-BR | 0 / 1 / 1 | 0 | 362 / 4 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/artigos/wuthering-waves-astrites/](https://gachaversehub.com/artigos/wuthering-waves-astrites/) | pt-BR | 0 / 1 / 3 | 0 | 239 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/wuthering-waves-banners-garantias/](https://gachaversehub.com/artigos/wuthering-waves-banners-garantias/) | pt-BR | 0 / 1 / 1 | 0 | 233 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/wuthering-waves-escolher-ecos/](https://gachaversehub.com/artigos/wuthering-waves-escolher-ecos/) | pt-BR | 1 / 0 / 1 | 0 | 235 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/artigos/wuthering-waves-escolher-ecos/](https://gachaversehub.com/artigos/wuthering-waves-escolher-ecos/) | pt-BR | 1 / 0 / 1 | 0 | 306 / 3 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/wuthering-waves-guia-iniciantes/](https://gachaversehub.com/artigos/wuthering-waves-guia-iniciantes/) | pt-BR | 0 / 1 / 3 | 0 | 353 / 3 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/wuthering-waves-montar-equipe/](https://gachaversehub.com/artigos/wuthering-waves-montar-equipe/) | pt-BR | 1 / 0 / 1 | 0 | 263 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/wuthering-waves-yangyang-suisui-hiyuki/](https://gachaversehub.com/artigos/wuthering-waves-yangyang-suisui-hiyuki/) | pt-BR | 0 / 1 / 1 | 0 | 152 / 2 | conferência factual pendente | 4 / 3 | sim / sim |
@@ -76,7 +77,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/artigos/zenless-zone-zero-3-4-pre-download/](https://gachaversehub.com/artigos/zenless-zone-zero-3-4-pre-download/) | pt-BR | 0 / 2 / 5 | 0 | 550 / 5 | conferência factual pendente | 5 / 2 | sim / sim |
 | [/artigos/zenless-zone-zero-canais-garantia/](https://gachaversehub.com/artigos/zenless-zone-zero-canais-garantia/) | pt-BR | 1 / 0 / 1 | 0 | 235 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/artigos/zenless-zone-zero-guia-iniciantes/](https://gachaversehub.com/artigos/zenless-zone-zero-guia-iniciantes/) | pt-BR | 0 / 1 / 3 | 0 | 265 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/artigos/zenless-zone-zero-hollow-zero-recompensas/](https://gachaversehub.com/artigos/zenless-zone-zero-hollow-zero-recompensas/) | pt-BR | 1 / 1 / 2 | 0 | 337 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
+| [/artigos/zenless-zone-zero-hollow-zero-recompensas/](https://gachaversehub.com/artigos/zenless-zone-zero-hollow-zero-recompensas/) | pt-BR | 1 / 1 / 2 | 0 | 386 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/artigos/zenless-zone-zero-montar-equipe/](https://gachaversehub.com/artigos/zenless-zone-zero-montar-equipe/) | pt-BR | 1 / 0 / 1 | 0 | 242 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/artigos/zenless-zone-zero-policromos/](https://gachaversehub.com/artigos/zenless-zone-zero-policromos/) | pt-BR | 0 / 1 / 3 | 0 | 241 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/artigos/zenless-zone-zero-w-engines-discos/](https://gachaversehub.com/artigos/zenless-zone-zero-w-engines-discos/) | pt-BR | 0 / 1 / 1 | 0 | 245 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
@@ -107,7 +108,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/honkai-star-rail-free-astra-yao/](https://gachaversehub.com/en/guides/honkai-star-rail-free-astra-yao/) | en | 0 / 0 / 1 | 0 | 128 / 2 | conferência factual pendente | 2 / 2 | sim / sim |
 | [/en/guides/honkai-star-rail-light-cones/](https://gachaversehub.com/en/guides/honkai-star-rail-light-cones/) | en | 0 / 1 / 1 | 0 | 310 / 6 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/en/guides/honkai-star-rail-pity-and-guarantee/](https://gachaversehub.com/en/guides/honkai-star-rail-pity-and-guarantee/) | en | 0 / 1 / 2 | 0 | 441 / 6 | conferência factual pendente | 5 / 4 | sim / sim |
-| [/en/guides/honkai-star-rail-relics/](https://gachaversehub.com/en/guides/honkai-star-rail-relics/) | en | 0 / 1 / 2 | 0 | 445 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
+| [/en/guides/honkai-star-rail-relics/](https://gachaversehub.com/en/guides/honkai-star-rail-relics/) | en | 0 / 1 / 2 | 0 | 474 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
 | [/en/guides/honkai-star-rail-stellar-jade/](https://gachaversehub.com/en/guides/honkai-star-rail-stellar-jade/) | en | 0 / 1 / 2 | 0 | 373 / 6 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/en/guides/honkai-star-rail-trailblaze-power/](https://gachaversehub.com/en/guides/honkai-star-rail-trailblaze-power/) | en | 1 / 1 / 0 | 0 | 361 / 7 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/en/guides/honkai-star-rail-upgrade-characters/](https://gachaversehub.com/en/guides/honkai-star-rail-upgrade-characters/) | en | 0 / 0 / 0 | 0 | 361 / 7 | conferência factual pendente | 3 / 2 | sim / sim |
@@ -141,10 +142,11 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/the-game-awards-2026/](https://gachaversehub.com/en/guides/the-game-awards-2026/) | en | 0 / 0 / 1 | 0 | 164 / 3 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/en/guides/warframe-prime-time-505-xenoflora-badge/](https://gachaversehub.com/en/guides/warframe-prime-time-505-xenoflora-badge/) | en | 0 / 0 / 0 | 0 | 117 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/warframe-tau-update/](https://gachaversehub.com/en/guides/warframe-tau-update/) | en | 0 / 0 / 1 | 0 | 145 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/en/guides/warframe-tennobaum-2026-gifting-rewards/](https://gachaversehub.com/en/guides/warframe-tennobaum-2026-gifting-rewards/) | en | 0 / 0 / 0 | 0 | 122 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/where-to-redeem-codes/](https://gachaversehub.com/en/guides/where-to-redeem-codes/) | en | 1 / 1 / 2 | 0 | 296 / 4 | conferência factual pendente | 4 / 4 | sim / sim |
 | [/en/guides/wuthering-waves-3-8-december-events/](https://gachaversehub.com/en/guides/wuthering-waves-3-8-december-events/) | en | 0 / 1 / 1 | 0 | 339 / 4 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/en/guides/wuthering-waves-beginner-guide/](https://gachaversehub.com/en/guides/wuthering-waves-beginner-guide/) | en | 0 / 1 / 3 | 0 | 306 / 3 | conferência factual pendente | 3 / 1 | sim / sim |
-| [/en/guides/wuthering-waves-choosing-echoes/](https://gachaversehub.com/en/guides/wuthering-waves-choosing-echoes/) | en | 1 / 0 / 1 | 0 | 224 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/en/guides/wuthering-waves-choosing-echoes/](https://gachaversehub.com/en/guides/wuthering-waves-choosing-echoes/) | en | 1 / 0 / 1 | 0 | 280 / 3 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/en/guides/wuthering-waves-convene-pity/](https://gachaversehub.com/en/guides/wuthering-waves-convene-pity/) | en | 0 / 1 / 1 | 0 | 214 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/wuthering-waves-free-astrite/](https://gachaversehub.com/en/guides/wuthering-waves-free-astrite/) | en | 0 / 1 / 3 | 0 | 257 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/wuthering-waves-team-building/](https://gachaversehub.com/en/guides/wuthering-waves-team-building/) | en | 1 / 0 / 1 | 0 | 261 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
@@ -153,7 +155,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/en/guides/zenless-zone-zero-3-4-pre-download/](https://gachaversehub.com/en/guides/zenless-zone-zero-3-4-pre-download/) | en | 0 / 2 / 2 | 0 | 473 / 5 | conferência factual pendente | 5 / 2 | sim / sim |
 | [/en/guides/zenless-zone-zero-beginner-guide/](https://gachaversehub.com/en/guides/zenless-zone-zero-beginner-guide/) | en | 0 / 1 / 3 | 0 | 205 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/zenless-zone-zero-free-polychrome/](https://gachaversehub.com/en/guides/zenless-zone-zero-free-polychrome/) | en | 0 / 1 / 3 | 0 | 245 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
-| [/en/guides/zenless-zone-zero-hollow-zero-rewards/](https://gachaversehub.com/en/guides/zenless-zone-zero-hollow-zero-rewards/) | en | 1 / 1 / 2 | 0 | 281 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
+| [/en/guides/zenless-zone-zero-hollow-zero-rewards/](https://gachaversehub.com/en/guides/zenless-zone-zero-hollow-zero-rewards/) | en | 1 / 1 / 2 | 0 | 331 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/en/guides/zenless-zone-zero-signal-search-pity/](https://gachaversehub.com/en/guides/zenless-zone-zero-signal-search-pity/) | en | 1 / 0 / 1 | 0 | 195 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/en/guides/zenless-zone-zero-team-building/](https://gachaversehub.com/en/guides/zenless-zone-zero-team-building/) | en | 1 / 0 / 1 | 0 | 255 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/en/guides/zenless-zone-zero-w-engines-drive-discs/](https://gachaversehub.com/en/guides/zenless-zone-zero-w-engines-drive-discs/) | en | 0 / 1 / 1 | 0 | 249 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
@@ -188,7 +190,7 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/honkai-star-rail-pity-y-garantia/](https://gachaversehub.com/es/guias/honkai-star-rail-pity-y-garantia/) | es | 0 / 1 / 2 | 0 | 450 / 6 | conferência factual pendente | 5 / 4 | sim / sim |
 | [/es/guias/honkai-star-rail-planificar-banners-f2p/](https://gachaversehub.com/es/guias/honkai-star-rail-planificar-banners-f2p/) | es | 1 / 1 / 2 | 0 | 543 / 8 | conferência factual pendente | 5 / 2 | sim / sim |
 | [/es/guias/honkai-star-rail-poder-trazacaminos/](https://gachaversehub.com/es/guias/honkai-star-rail-poder-trazacaminos/) | es | 1 / 1 / 0 | 0 | 404 / 7 | conferência factual pendente | 3 / 1 | sim / sim |
-| [/es/guias/honkai-star-rail-reliquias/](https://gachaversehub.com/es/guias/honkai-star-rail-reliquias/) | es | 0 / 1 / 2 | 0 | 506 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
+| [/es/guias/honkai-star-rail-reliquias/](https://gachaversehub.com/es/guias/honkai-star-rail-reliquias/) | es | 0 / 1 / 2 | 0 | 535 / 6 | conferência factual pendente | 7 / 5 | sim / sim |
 | [/es/guias/honkai-star-rail-ruptura-de-debilidad/](https://gachaversehub.com/es/guias/honkai-star-rail-ruptura-de-debilidad/) | es | 1 / 1 / 0 | 0 | 424 / 7 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/es/guias/hsr-4-7-banners-fase-2/](https://gachaversehub.com/es/guias/hsr-4-7-banners-fase-2/) | es | 0 / 1 / 1 | 0 | 126 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
 | [/es/guias/marathon-symbiosis-acceso-abierto/](https://gachaversehub.com/es/guias/marathon-symbiosis-acceso-abierto/) | es | 0 / 0 / 1 | 0 | 135 / 2 | conferência factual pendente | 3 / 3 | sim / sim |
@@ -219,9 +221,10 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/the-game-awards-2026/](https://gachaversehub.com/es/guias/the-game-awards-2026/) | es | 0 / 0 / 1 | 0 | 171 / 3 | conferência factual pendente | 5 / 3 | sim / sim |
 | [/es/guias/warframe-prime-time-505-insignia-xenoflora/](https://gachaversehub.com/es/guias/warframe-prime-time-505-insignia-xenoflora/) | es | 0 / 0 / 0 | 0 | 153 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/warframe-tau-actualizacion/](https://gachaversehub.com/es/guias/warframe-tau-actualizacion/) | es | 0 / 0 / 1 | 0 | 145 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
+| [/es/guias/warframe-tennobaum-2026-regalos-recompensas/](https://gachaversehub.com/es/guias/warframe-tennobaum-2026-regalos-recompensas/) | es | 0 / 0 / 0 | 0 | 157 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/wuthering-waves-3-8-eventos-diciembre/](https://gachaversehub.com/es/guias/wuthering-waves-3-8-eventos-diciembre/) | es | 0 / 1 / 1 | 0 | 372 / 4 | conferência factual pendente | 4 / 1 | sim / sim |
 | [/es/guias/wuthering-waves-astritas-gratis/](https://gachaversehub.com/es/guias/wuthering-waves-astritas-gratis/) | es | 0 / 1 / 3 | 0 | 267 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
-| [/es/guias/wuthering-waves-elegir-ecos/](https://gachaversehub.com/es/guias/wuthering-waves-elegir-ecos/) | es | 1 / 0 / 1 | 0 | 249 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
+| [/es/guias/wuthering-waves-elegir-ecos/](https://gachaversehub.com/es/guias/wuthering-waves-elegir-ecos/) | es | 1 / 0 / 1 | 0 | 319 / 3 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/wuthering-waves-formar-equipo/](https://gachaversehub.com/es/guias/wuthering-waves-formar-equipo/) | es | 1 / 0 / 1 | 0 | 281 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/wuthering-waves-guia-principiantes/](https://gachaversehub.com/es/guias/wuthering-waves-guia-principiantes/) | es | 0 / 1 / 3 | 0 | 319 / 3 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/wuthering-waves-pity-convocatorias/](https://gachaversehub.com/es/guias/wuthering-waves-pity-convocatorias/) | es | 0 / 1 / 1 | 0 | 220 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
@@ -233,9 +236,9 @@ Utilidade = listas, tabelas e links internos. Profundidade = termos e subtítulo
 | [/es/guias/zenless-zone-zero-guia-principiantes/](https://gachaversehub.com/es/guias/zenless-zone-zero-guia-principiantes/) | es | 0 / 1 / 3 | 0 | 217 / 2 | conferência factual pendente | 2 / 1 | sim / sim |
 | [/es/guias/zenless-zone-zero-peliculas-gratis/](https://gachaversehub.com/es/guias/zenless-zone-zero-peliculas-gratis/) | es | 0 / 1 / 3 | 0 | 269 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/zenless-zone-zero-pity-canales/](https://gachaversehub.com/es/guias/zenless-zone-zero-pity-canales/) | es | 1 / 0 / 1 | 0 | 192 / 2 | conferência factual pendente | 1 / 1 | sim / sim |
-| [/es/guias/zenless-zone-zero-recompensas-cavidad-cero/](https://gachaversehub.com/es/guias/zenless-zone-zero-recompensas-cavidad-cero/) | es | 1 / 1 / 2 | 0 | 321 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
+| [/es/guias/zenless-zone-zero-recompensas-cavidad-cero/](https://gachaversehub.com/es/guias/zenless-zone-zero-recompensas-cavidad-cero/) | es | 1 / 1 / 2 | 0 | 371 / 3 | conferência factual pendente | 3 / 2 | sim / sim |
 | [/es/guias/zzz-alvorada-guia/](https://gachaversehub.com/es/guias/zzz-alvorada-guia/) | es | 0 / 0 / 0 | 0 | 207 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/zzz-kafka-colaboracao/](https://gachaversehub.com/es/guias/zzz-kafka-colaboracao/) | es | 0 / 0 / 1 | 0 | 123 / 2 | conferência factual pendente | 3 / 1 | sim / sim |
 | [/es/guias/zzz-robin-guia/](https://gachaversehub.com/es/guias/zzz-robin-guia/) | es | 0 / 0 / 1 | 0 | 248 / 3 | conferência factual pendente | 2 / 1 | sim / sim |
 
-Total auditado por sinais automatizados: 231.
+Total auditado por sinais automatizados: 234.

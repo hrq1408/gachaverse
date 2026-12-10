@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: 2026-12-10
-imagem: /images/artigos/honkai-star-rail-pity-50-50.webp
-textoAlternativo: Personagem consulta um contador ilustrativo de Saltos entre cartas luminosas.
-legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. Os números e painéis são ilustrativos. Consulte os valores e prazos no jogo.
+imagem: /images/artigos/honkai-star-rail-pity-50-50-sem-texto.webp
+textoAlternativo: Trajeto ascendente com uma seta e uma linha de referência.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
 - titulo: HoYoverse — garantias de Saltos
   url: https://support.hoyoverse.com/hc/en-us/articles/50913710696217-How-does-the-pity-system-work-for-different-banners-and-reruns

@@ -3,10 +3,10 @@ editorialId: "onde-resgatar-codigos"
 slug: "donde-canjear-codigos"
 status: "published"
 reviewed: true
-sourceRevision: cce83719ac954e6cfc5f7e216ada80bd600229cc24daccf178439364f150e464
+sourceRevision: cbbf28bf58c7f1bc43b47441fcc4b2a54bcca0d48d268ba25d80c53d850ad885
 title: "Dónde canjear códigos de los cuatro juegos"
 description: "Encuentra los sitios oficiales de canje de HoYoverse, la ruta del menú de Wuthering Waves y qué revisar si un código falla."
-imageAlt: "Un explorador está frente a un portal morado y cian."
+imageAlt: Dos cupones digitales, uno con una marca de confirmación.
 ---
 
 ## Canjea códigos en las páginas de HoYoverse

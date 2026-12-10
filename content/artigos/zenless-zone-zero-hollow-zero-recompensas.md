@@ -9,8 +9,8 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
-imagem: /images/artigos/zenless-zone-zero-hollow-zero-recompensas.jpg
+atualizacao: 2026-12-10
+imagem: /images/artigos/zenless-zone-zero-hollow-zero-recompensas-web.webp
 textoAlternativo: Um scanner portátil e um símbolo de checklist iluminados em uma estação subterrânea.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
 fontes:
@@ -48,3 +48,5 @@ Por exemplo, se você pretende jogar novamente só depois do próximo reset, rec
 ## E se o prazo já passou?
 
 Segundo a Central de Ajuda da HoYoverse, recompensas semanais expiradas da Hollow Zero não são reemitidas. Se houver uma recompensa que parece disponível, volte à tela semanal e confira se pertence ao ciclo atual ou se aparece em outro progresso. Use o [guia de Policromos](/artigos/zenless-zone-zero-policromos/) para comparar outras fontes e a [página de códigos](/jogos/zenless-zone-zero/codigos/) para verificar resgates divulgados separadamente.
+
+Se só puder jogar por alguns minutos antes da renovação, comece pela tela de recompensas semanais. Recolha uma tarefa já concluída antes de abrir outra partida. Uma entrada de Policromos que ainda aparece em Reward Progress indica algo a investigar, sem substituir o resgate semanal que já está disponível.

@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: 2026-12-10
-imagem: /images/artigos/honkai-star-rail-planejar-banners-f2p.webp
-textoAlternativo: Uma viajante compara um calendário fictício e uma reserva ilustrativa de passes.
-legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. Os números e painéis são ilustrativos. Consulte os valores e prazos no jogo.
+imagem: /images/artigos/honkai-star-rail-planejar-banners-f2p-sem-texto.webp
+textoAlternativo: Calendário com datas marcadas.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
 - titulo: Prydwen — sistema de Saltos
   url: https://www.prydwen.gg/star-rail/guides/gacha-system

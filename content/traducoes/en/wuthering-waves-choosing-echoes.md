@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-escolher-ecos"
 slug: "wuthering-waves-choosing-echoes"
 status: "published"
 reviewed: true
-sourceRevision: "1d735431428b3f1bad65c03a21dcdb89250d8ca73244a98136bea4f093e400b8"
+sourceRevision: 40285644aa4887457dc0f6e496b47265358e2aa3427f4c04d912eb5a61269bac
 title: "How to choose Echoes in Wuthering Waves: cost, stats, and Sonata Effects"
 description: "Compare Echo Cost, main stats, and Sonata Effects before spending upgrade materials in Wuthering Waves."
 imageAlt: "Two faceted outlines in a blue circle."
@@ -25,3 +25,7 @@ One Sonata Effect documented by Kuro benefits the incoming Resonator when the ou
 Pact of Neonlight Leap is an official example of a set that depends on the outgoing and incoming Resonators. When comparing options, check both who triggers the effect and whether your switch order delivers it to the intended character.
 
 The update notes also describe staged Echo upgrades. Use the options available in the game to stop investing when the piece stops meeting your goal. See the [Wuthering Waves hub in Portuguese](/jogos/wuthering-waves/) for related resources.
+
+## Before discarding in bulk
+
+Kuro’s official notes say that changing Batch Management filters clears the current selection and that Echoes are sorted by rarity by default. After adjusting the filters, select your pieces again and check their stats. Rarity alone will not identify a piece that fits both your cost budget and the stat you need.

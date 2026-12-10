@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-reliquias"
 status: "published"
 reviewed: true
-sourceRevision: "514f228c6785f7538d570cbe9975f847e9c0b224a7904addae266fb024d8810c"
+sourceRevision: 8d11b574c2ba0cbe3f9b4fdadec6f699e2499406b14590a7779c6b8a827fc374
 title: "Reliquias en Honkai: Star Rail: atributos, conjuntos y síntesis personalizada"
 description: "Compara atributos y conjuntos de Reliquias y decide cuándo usar resina en la síntesis personalizada de Honkai: Star Rail."
 imageAlt: "Un cristal lila suspendido dentro de un anillo luminoso de calibración."
@@ -40,8 +40,10 @@ Imagina que un personaje de apoyo necesita actuar antes que un aliado, pero tu m
 
 Consulta en portugués las guías de [Poder trazacaminos](/artigos/honkai-star-rail-poder-desbravamento/) y [mejora de personajes](/artigos/honkai-star-rail-evoluir-personagens/) para resolver otras carencias del equipo.
 
-## Recompensas dobles de ornamentos planares hasta el 7 de diciembre
+## Un ejemplo de la Fisura Planar de diciembre
 
-El evento de recompensas dobles de la versión 4.7 termina el **7 de diciembre de 2026 a las 03:59, hora del servidor**. Desbloquea los ornamentos planares y recoge recompensas de inmersión o realiza la extracción de ornamentos. Usar un inmersificador o Poder trazacaminos consume una oportunidad de recompensa doble y añade recompensas a las habituales.
+El evento de recompensas dobles de la versión 4.7 terminó el **7 de diciembre de 2026 a las 03:59, hora del servidor**. Desbloquea los ornamentos planares y recoge recompensas de inmersión o realiza la extracción de ornamentos. Usar un inmersificador o Poder trazacaminos consume una oportunidad de recompensa doble y añade recompensas a las habituales.
 
 Consulta el límite en la pantalla del evento. El contador no se reinicia y el anuncio no indica la cifra. Prioriza el conjunto que resuelva la mayor carencia de tu equipo. El evento aumenta las recompensas elegibles sin modificar los atributos que salen en cada pieza.
+
+El evento de noviembre a diciembre ya terminó. Úsalo como ejemplo para revisar la próxima edición: comprueba qué recompensas cuentan y si el contador se reinicia antes de gastar Poder trazacaminos.

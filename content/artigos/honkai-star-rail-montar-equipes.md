@@ -10,9 +10,9 @@ categoria: equipes
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: 2026-12-10
-imagem: /images/artigos/honkai-star-rail-montar-equipes.webp
-textoAlternativo: Quatro viajantes avaliam funções de combate em uma mesa holográfica.
-legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. A arte representa uma cena fictícia.
+imagem: /images/artigos/honkai-star-rail-montar-equipes-sem-texto.webp
+textoAlternativo: Três posições ligadas por um triângulo.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
 - titulo: Prydwen — combate e exploração
   url: https://www.prydwen.gg/star-rail/guides/combat-and-exploration

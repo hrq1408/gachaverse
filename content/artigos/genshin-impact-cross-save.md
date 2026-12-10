@@ -10,7 +10,7 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-26
 atualizacao: 2026-11-26
-imagem: /images/artigos/genshin-impact-cross-save.jpg
+imagem: /images/artigos/genshin-impact-cross-save-web.webp
 textoAlternativo: Uma tela e um celular unidos por uma ponte luminosa violeta.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
 fontes:

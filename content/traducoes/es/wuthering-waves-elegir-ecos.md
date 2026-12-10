@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-escolher-ecos"
 slug: "wuthering-waves-elegir-ecos"
 status: "published"
 reviewed: true
-sourceRevision: "1d735431428b3f1bad65c03a21dcdb89250d8ca73244a98136bea4f093e400b8"
+sourceRevision: 40285644aa4887457dc0f6e496b47265358e2aa3427f4c04d912eb5a61269bac
 title: "Cómo elegir Ecos en Wuthering Waves por coste, atributos y efecto de Sonata"
 description: "Compara el coste, el atributo principal y el efecto de Sonata antes de usar materiales de mejora en Wuthering Waves."
 imageAlt: "Dos siluetas facetadas dentro de un círculo azul."
@@ -25,3 +25,7 @@ Un efecto de Sonata que describe Kuro beneficia al Resonador que entra cuando el
 El conjunto que la fuente oficial en inglés llama Pact of Neonlight Leap ilustra cómo influyen los Resonadores que salen y entran. Comprueba quién activa el efecto y qué orden de cambios hace que lo reciba el personaje previsto.
 
 Las notas de actualización también describen la mejora de Ecos por etapas. Usa las opciones disponibles en el juego para dejar de invertir si la pieza ya no cumple su objetivo. En el [portal de Wuthering Waves en portugués](/jogos/wuthering-waves/) encontrarás otros recursos.
+
+## Antes de descartar en lote
+
+Las notas oficiales de Kuro indican que cambiar los filtros de gestión por lotes borra la selección actual y que los Ecos se ordenan por rareza de forma predeterminada. Después de ajustar los filtros, vuelve a seleccionar las piezas y revisa sus atributos. La rareza por sí sola no identifica una pieza que encaje en tu límite de coste y tenga el atributo que necesitas.

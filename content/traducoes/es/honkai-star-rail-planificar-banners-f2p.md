@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-planejar-banners-f2p"
 slug: "honkai-star-rail-planificar-banners-f2p"
 status: "published"
 reviewed: true
-sourceRevision: 71be51b7ad820792e5259abdb4e3c43b6611b2bf7ce0167409a43211c0048205
+sourceRevision: 71b02ee9b30badf7b719e4e80ea3e4df6e3017e47f82cb509d2b4ff598b6310c
 title: "Cómo planificar los banners de Honkai: Star Rail sin gastar dinero"
 description: "Fija un presupuesto de Saltos, compara las prioridades de tu cuenta y evita gastar Jade estelar por impulso."
-imageAlt: "Una viajera compara un calendario ficticio con una reserva ilustrativa de pases."
+imageAlt: Calendario con fechas marcadas.
 ---
 
 Jugar sin gastar dinero implica tomar decisiones. Tú eliges con qué frecuencia jugar. Para planificar los banners, empieza por identificar qué personaje quieres de verdad y cuánto puedes ahorrar antes de que termine el evento. Date margen para dejar pasar algunos lanzamientos.

@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: '2026-11-25'
-imagem: /images/artigos/honkai-star-rail-cones-de-luz.webp
-textoAlternativo: Uma personagem compara cartas luminosas dispostas em um painel.
-legendaImagem: Ilustração editorial gerada por IA para o GachaVerse. A arte representa uma cena fictícia.
+imagem: /images/artigos/honkai-star-rail-cones-de-luz-sem-texto.webp
+textoAlternativo: Carta com uma estrela de quatro pontas.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
 - titulo: Prydwen — cones de luz
   url: https://www.prydwen.gg/star-rail/guides/light-cones

@@ -9,8 +9,8 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-25
-atualizacao: 2026-11-30
-imagem: /images/artigos/honkai-star-rail-reliquias-editorial.jpg
+atualizacao: 2026-12-10
+imagem: /images/artigos/honkai-star-rail-reliquias-editorial-web.webp
 textoAlternativo: Um cristal lilás suspenso no centro de um anel luminoso de calibração.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
 fontes:
@@ -64,8 +64,10 @@ Imagine um suporte que precisa agir antes de um aliado, mas a sua melhor peça d
 
 Se você ainda está coletando materiais para a equipe, use o [guia de Poder de Desbravamento](/artigos/honkai-star-rail-poder-desbravamento/) para planejar o gasto e o [guia de evolução de personagens](/artigos/honkai-star-rail-evoluir-personagens/) para identificar outros gargalos.
 
-## Ornamentos Planares em dobro até 7 de dezembro
+## Ornamentos Planares em dobro: como ler o anúncio
 
-A Fenda Planar anunciada para a versão 4.7 termina em **7 de dezembro de 2026 às 3h59**, no horário do servidor. Desbloqueie os Ornamentos Planares para participar. Durante o evento, recolha Recompensas de Imersão ou faça a Extração de Ornamentos. Ao usar um Imersificador ou Poder de Desbravamento, uma chance de recompensa dobrada acrescenta um lote ao resgate normal.
+A Fenda Planar da versão 4.7 terminou em **7 de dezembro de 2026 às 3h59**, no horário do servidor. Desbloqueie os Ornamentos Planares para participar. Durante o evento, recolha Recompensas de Imersão ou faça a Extração de Ornamentos. Ao usar um Imersificador ou Poder de Desbravamento, uma chance de recompensa dobrada acrescenta um lote ao resgate normal.
 
 O limite está na tela do evento e o contador **não reinicia durante o período**. A produtora não informa a quantidade no anúncio consultado. Confira o saldo antes de confirmar o resgate. Priorize o conjunto que resolve a maior lacuna da sua equipe e guarde recursos para outras atividades se já tiver peças funcionais. O evento dobra recompensas elegíveis de Ornamentos, sem alterar os atributos sorteados de cada peça.
+
+A janela de novembro a dezembro já encerrou. Use este exemplo para conferir se a próxima edição tem o mesmo tipo de resgate e se a contagem reinicia. Confirme a janela e o saldo na tela do evento atual antes de gastar Poder de Desbravamento.

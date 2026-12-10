@@ -9,8 +9,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-25
 atualizacao: 2026-12-10
-imagem: /portal.webp
-textoAlternativo: Explorador diante de um portal roxo e ciano
+imagem: /images/artigos/onde-resgatar-codigos-web.webp
+textoAlternativo: Dois bilhetes digitais, um deles com uma marca de confirmação.
+legendaImagem: Ilustração geométrica original do GachaVerse.
 fontes:
   - titulo: "Honkai: Star Rail"
     url: https://hsr.hoyoverse.com/gift
