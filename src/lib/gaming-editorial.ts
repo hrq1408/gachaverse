@@ -21,7 +21,7 @@ export const gamingCategories = Object.keys(gamingDesks) as GamingCategory[];
 export const isGamingCategory = (value: string): value is GamingCategory => Object.hasOwn(gamingDesks,value);
 
 const officialHosts = new Set([
-  'www.hoyolab.com','www.hoyoverse.com','planet.hoyoverse.com','genshin.hoyoverse.com','zenless.hoyoverse.com',
+  'www.hoyolab.com','www.hoyoverse.com','support.hoyoverse.com','planet.hoyoverse.com','genshin.hoyoverse.com','zenless.hoyoverse.com',
   'wutheringwaves.kurogames.com','hsr.hoyoverse.com','discord.com','support.discord.com','www.youtube.com',
   'store.steampowered.com','steamcommunity.com','partner.steamgames.com','store.epicgames.com','www.epicgames.com',
   'www.nintendo.com','www.nintendo.co.jp','www.playstation.com','blog.playstation.com','www.xbox.com','news.xbox.com',

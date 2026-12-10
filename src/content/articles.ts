@@ -48,8 +48,8 @@ const markdown = new MarkdownIt({ html: false });
 type Heading = { id: string; title: string; level: number };
 export type Article = z.infer<typeof schema> & { html: string; headings: Heading[] };
 
-function readArticle(file: string, publicDir: string): Article | undefined {
-  const source = readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+export function readArticleMarkdown(raw: string, publicDir: string): Article | undefined {
+  const source = raw.replace(/\r\n/g, '\n');
   const match = /^---\n([\s\S]*?)\n---(?:\n|$)/.exec(source);
   if (!match) throw new Error('Front matter YAML ausente');
   const data = parse(match[1]);
@@ -79,7 +79,7 @@ export function loadArticles(directory = join(process.cwd(), 'content/artigos'),
   const slugs = new Set<string>();
   for (const filename of readdirSync(directory).filter((name) => name.endsWith('.md'))) {
     try {
-      const article = readArticle(join(directory, filename), publicDir);
+      const article = readArticleMarkdown(readFileSync(join(directory, filename), 'utf8'), publicDir);
       if (!article) continue;
       if (slugs.has(article.slug)) throw new Error('Slug publicado duplicado');
       slugs.add(article.slug);
