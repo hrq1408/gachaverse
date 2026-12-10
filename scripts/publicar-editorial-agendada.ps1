@@ -51,6 +51,7 @@ try {
     if (!$Janela) { Log '[FORA_DA_JANELA]'; exit 0 }
     $consumed = Join-Path $root "coleta-$today-$Janela.json"
     if (!$SomenteColeta -and (Test-Path -LiteralPath $consumed)) { Log "[JANELA_CONSUMIDA] Data=$today janela=$Janela."; exit 0 }
+    $opensAt = [datetimeoffset]::new($localNow.Year, $localNow.Month, $localNow.Day, [int]$Janela, 0, 0, $localNow.Offset)
     $name = "editorial-diario-publico-$Janela"
     $artifact = $null
     for ($attempt = 1; $attempt -le $Tentativas; $attempt++) {
@@ -58,7 +59,8 @@ try {
         $eligibleRuns = $runs.workflow_runs | Where-Object {
             $_.workflow_id -eq $workflow.id -and $_.status -ceq 'completed' -and $_.conclusion -ceq 'success' -and
             $_.head_branch -ceq 'main' -and $_.head_repository.full_name -ceq $repo -and
-            $_.event -cin @('schedule','workflow_dispatch') -and (Dia ([datetimeoffset]$_.created_at)) -eq $today
+            $_.event -cin @('schedule','workflow_dispatch') -and (Dia ([datetimeoffset]$_.created_at)) -eq $today -and
+            ($SomenteColeta -or [datetimeoffset]$_.created_at -ge $opensAt)
         }
         foreach ($run in $eligibleRuns) {
             $meta = Gh api "repos/$repo/actions/runs/$($run.id)/artifacts" | ConvertFrom-Json
