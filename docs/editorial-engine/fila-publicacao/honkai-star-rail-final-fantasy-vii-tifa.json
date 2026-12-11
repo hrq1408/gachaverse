@@ -1,0 +1,90 @@
+{
+  "id": "honkai-star-rail-final-fantasy-vii-tifa",
+  "subject": "honkai-star-rail",
+  "cover": "banner",
+  "related": [
+    "the-game-awards-2026"
+  ],
+  "reviewed": true,
+  "category": "noticias",
+  "kind": "noticia",
+  "importance": "major",
+  "reviewedOn": "2026-12-11",
+  "publishBy": "2026-12-14",
+  "game": "honkai-star-rail",
+  "sources": [
+    {
+      "title": "Square Enix — colaboración anunciada",
+      "url": "https://press.na.square-enix.com/THE-GAME-AWARDS-2026-NEW-FINAL-FANTASY-VII-REVELATION-TRAILER-AND-COLL"
+    },
+    {
+      "title": "Square Enix — trailer de Revelation",
+      "url": "https://www.youtube.com/watch?v=T5qF29xPdNY"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://press.na.square-enix.com/THE-GAME-AWARDS-2026-NEW-FINAL-FANTASY-VII-REVELATION-TRAILER-AND-COLL",
+      "claim": "Tifa Lockhart integra a colaboração prevista para o terceiro trimestre de 2027.",
+      "finding": "O comunicado separa a colaboração de Honkai: Star Rail do lançamento de Revelation."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=T5qF29xPdNY",
+      "claim": "Revelation recebeu trailer próprio no período da cerimônia.",
+      "finding": "O vídeo identifica o jogo da Square Enix, separado da colaboração."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "honkai-star-rail-final-fantasy-vii-tifa",
+      "title": "Honkai: Star Rail x Final Fantasy VII: Tifa e janela do crossover",
+      "description": "Confira a janela anunciada para Tifa Lockhart em Honkai: Star Rail e o que ainda falta saber sobre a colaboração.",
+      "alt": "Estandarte geométrico em órbita magenta.",
+      "intro": "A Square Enix confirmou durante o The Game Awards 2026 que Tifa Lockhart estará na colaboração entre Honkai: Star Rail e a série Final Fantasy VII Remake. O crossover está previsto para o terceiro trimestre de 2027, entre julho e setembro.",
+      "sections": [
+        {
+          "title": "Três datas que não devem ser misturadas",
+          "body": "Final Fantasy VII Revelation sai em 8 de abril de 2027. A participação de Tifa em Street Fighter 6 está prevista para 26 de janeiro. O anúncio de Honkai: Star Rail informa apenas o trimestre, sem um dia definido."
+        },
+        {
+          "title": "O que ainda falta confirmar",
+          "body": "A presença de Tifa não esclarece como obtê-la. O comunicado não detalha Caminho, elemento, raridade, banner, distribuição gratuita ou regras de garantia. Para planejar Jades Estelares, espere a HoYoverse publicar as regras específicas. A [central de Honkai: Star Rail](/jogos/honkai-star-rail/) reúne os guias do jogo."
+        }
+      ]
+    },
+    "en": {
+      "slug": "honkai-star-rail-final-fantasy-vii-tifa",
+      "title": "Honkai: Star Rail x Final Fantasy VII: Tifa and crossover window",
+      "description": "See Tifa Lockhart’s announced crossover window in Honkai: Star Rail and what remains unknown about obtaining her.",
+      "alt": "Geometric banner in a magenta orbit.",
+      "intro": "Square Enix confirmed at The Game Awards 2026 that Tifa Lockhart features in the collaboration between Honkai: Star Rail and the Final Fantasy VII Remake series. The crossover is planned for Q3 2027, from July through September.",
+      "sections": [
+        {
+          "title": "Separate dates for three releases",
+          "body": "Final Fantasy VII Revelation launches April 8, 2027. Tifa’s Street Fighter 6 arrival is scheduled for January 26. The Honkai: Star Rail announcement gives only a quarter, with no day specified."
+        },
+        {
+          "title": "What players should wait to learn",
+          "body": "Tifa’s appearance does not establish how players will obtain her. The announcement gives no Path, element, rarity, banner, giveaway, or guarantee rules. Wait for HoYoverse to publish the relevant terms before budgeting Stellar Jade. The related Game Awards guide covers where to watch the ceremony."
+        }
+      ]
+    },
+    "es": {
+      "slug": "honkai-star-rail-final-fantasy-vii-tifa",
+      "title": "Honkai: Star Rail x Final Fantasy VII: Tifa y ventana del cruce",
+      "description": "Consulta la ventana anunciada para Tifa Lockhart y qué detalles siguen pendientes en Honkai: Star Rail.",
+      "alt": "Estandarte geométrico en una órbita magenta.",
+      "intro": "Square Enix confirmó en The Game Awards 2026 que Tifa Lockhart formará parte de la colaboración entre Honkai: Star Rail y la serie Final Fantasy VII Remake. El cruce está previsto para el tercer trimestre de 2027, de julio a septiembre.",
+      "sections": [
+        {
+          "title": "Tres calendarios diferentes",
+          "body": "Final Fantasy VII Revelation se lanza el 8 de abril de 2027. La llegada de Tifa a Street Fighter 6 está prevista para el 26 de enero. Para Honkai: Star Rail, el anuncio solo señala el trimestre y deja pendiente el día exacto."
+        },
+        {
+          "title": "Qué queda por aclarar",
+          "body": "La aparición de Tifa no indica cómo se conseguirá. El comunicado no detalla Vía, elemento, rareza, Salto, entrega gratuita ni garantía. Espera a que HoYoverse publique las reglas antes de reservar Jade estelar. La guía de la gala enlazada conserva la información sobre la retransmisión."
+        }
+      ]
+    }
+  }
+}

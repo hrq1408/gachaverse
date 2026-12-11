@@ -1,0 +1,110 @@
+{
+  "id": "the-game-awards-2026-vencedores-gta-vi",
+  "subject": "the-game-awards",
+  "cover": "trophy",
+  "related": [
+    "the-game-awards-2026"
+  ],
+  "reviewed": true,
+  "category": "noticias",
+  "kind": "noticia",
+  "importance": "major",
+  "reviewedOn": "2026-12-11",
+  "publishBy": "2026-12-14",
+  "sources": [
+    {
+      "title": "The Game Awards — Jogo do Ano",
+      "url": "https://thegameawards.com/categories/game-of-the-year?nid=cG9zdDoxODA0"
+    },
+    {
+      "title": "Epic Games Store — resultados",
+      "url": "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list"
+    },
+    {
+      "title": "The Game Awards — Players’ Voice",
+      "url": "https://thegameawards.com/brackets/players-voice?pubDate=20251208"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://thegameawards.com/categories/game-of-the-year?nid=cG9zdDoxODA0",
+      "claim": "GTA VI venceu o GOTY.",
+      "finding": "A organização identifica GTA VI como vencedor da categoria."
+    },
+    {
+      "url": "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list",
+      "claim": "GTA VI recebeu oito prêmios associados ao jogo e à sua atuação.",
+      "finding": "O balanço da Epic contabiliza oito e lista os demais resultados."
+    },
+    {
+      "url": "https://thegameawards.com/brackets/players-voice?pubDate=20251208",
+      "claim": "GTA VI venceu o voto popular.",
+      "finding": "A chave oficial mostra GTA VI como vencedor."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "the-game-awards-2026-vencedores-gta-vi",
+      "title": "The Game Awards 2026: GTA VI é GOTY e soma oito prêmios",
+      "description": "Veja quem venceu o GOTY de 2026 e consulte os resultados por categoria, de RPG e mobile a acessibilidade.",
+      "alt": "Troféu geométrico em uma órbita dourada.",
+      "intro": "Grand Theft Auto VI venceu o prêmio de Jogo do Ano na cerimônia de 10 de dezembro, em Los Angeles. O balanço da Epic registra oito prêmios ligados ao jogo, incluindo o de atuação de Manni L. Perez e o voto do público.",
+      "sections": [
+        {
+          "title": "Onde GTA VI venceu",
+          "body": "Além do GOTY, GTA VI levou direção, narrativa, trilha e música, design de áudio e ação e aventura. Manni L. Perez venceu atuação pelo jogo. Players’ Voice foi um resultado separado da escolha principal, decidido pelo público."
+        },
+        {
+          "title": "Resultados por categoria",
+          "body": "| Categoria | Resultado |\n| --- | --- |\n| Direção | Grand Theft Auto VI |\n| Narrativa | Grand Theft Auto VI |\n| Trilha e música | Grand Theft Auto VI |\n| Design de áudio | Grand Theft Auto VI |\n| Atuação | Manni L. Perez (Grand Theft Auto VI) |\n| Ação e aventura | Grand Theft Auto VI |\n| Voto popular | Grand Theft Auto VI |\n| Direção de arte | The Legend of Zelda: Ocarina of Time |\n| Impacto | Big Walk |\n| Jogo em evolução | The Witcher 3: Wild Hunt |\n| Suporte à comunidade | Crimson Desert |\n| Independente | Mina the Hollower |\n| Estreia independente | Orbitals |\n| Mobile | Where Winds Meet |\n| VR/AR | Little Nightmares VR: Altered Echoes |\n| Ação | Phantom Blade Zero |\n| RPG | The Blood of Dawnwalker |\n| Luta | Marvel Tōkon: Fighting Souls |\n| Família | Pokémon Pokopia |\n| Simulação e estratégia | Pokémon Pokopia |\n| Esportes e corrida | Star Wars: Galactic Racer |\n| Multijogador | Big Walk |\n| Adaptação | Resident Evil |\n| Mais aguardado | The Witcher 4 |\n| Inovação em acessibilidade | Marvel’s Wolverine |\n| Criador de conteúdo | iShowSpeed |\n| Mod | A Dream of Silence: Revamped |\n| Jogo de esports | League of Legends |\n| Atleta de esports | Yatoro |\n| Equipe de esports | Team Vitality |"
+        },
+        {
+          "title": "Como ler os resultados",
+          "body": "Melhor RPG foi para The Blood of Dawnwalker, mobile para Where Winds Meet e acessibilidade para Marvel’s Wolverine. The Witcher 4 venceu como mais aguardado, uma categoria sobre expectativa. O guia da cerimônia continua no [arquivo de transmissão](/artigos/the-game-awards-2026/)."
+        }
+      ]
+    },
+    "en": {
+      "slug": "the-game-awards-2026-winners-gta-vi",
+      "title": "The Game Awards 2026 winners: GTA VI takes Game of the Year",
+      "description": "See the 2026 Game of the Year result and the winners for RPG, mobile, accessibility and other categories.",
+      "alt": "Geometric trophy in a golden orbit.",
+      "intro": "Grand Theft Auto VI won Game of the Year at the December 10 ceremony in Los Angeles. Epic’s tally credits the game with eight awards, including Manni L. Perez’s performance prize and the public vote.",
+      "sections": [
+        {
+          "title": "Where GTA VI won",
+          "body": "The game also took direction, narrative, score and music, audio design, and action/adventure. Manni L. Perez won for her performance in the game. Players’ Voice was a separate public vote from the main award."
+        },
+        {
+          "title": "Winners by category",
+          "body": "| Category | Winner |\n| --- | --- |\n| Game Direction | Grand Theft Auto VI |\n| Narrative | Grand Theft Auto VI |\n| Score and Music | Grand Theft Auto VI |\n| Audio Design | Grand Theft Auto VI |\n| Performance | Manni L. Perez (Grand Theft Auto VI) |\n| Action/Adventure | Grand Theft Auto VI |\n| Players’ Voice | Grand Theft Auto VI |\n| Art Direction | The Legend of Zelda: Ocarina of Time |\n| Games for Impact | Big Walk |\n| Ongoing Game | The Witcher 3: Wild Hunt |\n| Community Support | Crimson Desert |\n| Independent | Mina the Hollower |\n| Debut Indie | Orbitals |\n| Mobile | Where Winds Meet |\n| VR/AR | Little Nightmares VR: Altered Echoes |\n| Action | Phantom Blade Zero |\n| RPG | The Blood of Dawnwalker |\n| Fighting | Marvel Tōkon: Fighting Souls |\n| Family | Pokémon Pokopia |\n| Sim/Strategy | Pokémon Pokopia |\n| Sports/Racing | Star Wars: Galactic Racer |\n| Multiplayer | Big Walk |\n| Adaptation | Resident Evil |\n| Most Anticipated | The Witcher 4 |\n| Innovation in Accessibility | Marvel’s Wolverine |\n| Content Creator | iShowSpeed |\n| Mod | A Dream of Silence: Revamped |\n| Esports Game | League of Legends |\n| Esports Athlete | Yatoro |\n| Esports Team | Team Vitality |"
+        },
+        {
+          "title": "Reading the results",
+          "body": "The Blood of Dawnwalker won RPG, Where Winds Meet took mobile, and Marvel’s Wolverine won for accessibility. The Witcher 4 was Most Anticipated, which recognizes interest in an upcoming release. Find the replay information in the [original viewing guide](/en/guides/the-game-awards-2026/)."
+        }
+      ]
+    },
+    "es": {
+      "slug": "the-game-awards-2026-ganadores-gta-vi",
+      "title": "Ganadores de The Game Awards 2026: GTA VI consigue el GOTY",
+      "description": "Descubre qué ganó GTA VI y consulta los resultados de rol, móviles, accesibilidad y las demás categorías.",
+      "alt": "Trofeo geométrico en una órbita dorada.",
+      "intro": "Grand Theft Auto VI ganó el premio al Juego del Año en la ceremonia del 10 de diciembre en Los Ángeles. El recuento de Epic incluye ocho galardones, entre ellos el de interpretación para Manni L. Perez y el voto del público.",
+      "sections": [
+        {
+          "title": "Dónde ganó GTA VI",
+          "body": "También obtuvo los premios de dirección, narrativa, música, diseño de audio y acción y aventura. Manni L. Perez ganó por su interpretación en el juego. Players’ Voice fue una votación pública separada del premio principal."
+        },
+        {
+          "title": "Ganadores por categoría",
+          "body": "| Categoría | Ganador |\n| --- | --- |\n| Dirección | Grand Theft Auto VI |\n| Narrativa | Grand Theft Auto VI |\n| Banda sonora y música | Grand Theft Auto VI |\n| Diseño de audio | Grand Theft Auto VI |\n| Interpretación | Manni L. Perez (Grand Theft Auto VI) |\n| Acción y aventura | Grand Theft Auto VI |\n| Voto del público | Grand Theft Auto VI |\n| Dirección artística | The Legend of Zelda: Ocarina of Time |\n| Impacto | Big Walk |\n| Juego en evolución | The Witcher 3: Wild Hunt |\n| Apoyo a la comunidad | Crimson Desert |\n| Independiente | Mina the Hollower |\n| Debut independiente | Orbitals |\n| Móvil | Where Winds Meet |\n| RV/RA | Little Nightmares VR: Altered Echoes |\n| Acción | Phantom Blade Zero |\n| Rol | The Blood of Dawnwalker |\n| Lucha | Marvel Tōkon: Fighting Souls |\n| Familiar | Pokémon Pokopia |\n| Simulación y estrategia | Pokémon Pokopia |\n| Deportes y carreras | Star Wars: Galactic Racer |\n| Multijugador | Big Walk |\n| Adaptación | Resident Evil |\n| Más esperado | The Witcher 4 |\n| Innovación en accesibilidad | Marvel’s Wolverine |\n| Creador de contenido | iShowSpeed |\n| Mod | A Dream of Silence: Revamped |\n| Juego de esports | League of Legends |\n| Atleta de esports | Yatoro |\n| Equipo de esports | Team Vitality |"
+        },
+        {
+          "title": "Cómo interpretar los premios",
+          "body": "The Blood of Dawnwalker ganó en rol, Where Winds Meet en móviles y Marvel’s Wolverine en accesibilidad. The Witcher 4 fue el más esperado, una distinción para un próximo lanzamiento. Consulta también la guía de la transmisión enlazada en esta cobertura."
+        }
+      ]
+    }
+  }
+}

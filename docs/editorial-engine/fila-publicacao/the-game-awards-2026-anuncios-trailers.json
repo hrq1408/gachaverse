@@ -1,0 +1,128 @@
+{
+  "id": "the-game-awards-2026-anuncios-trailers",
+  "subject": "the-game-awards",
+  "cover": "release",
+  "related": [
+    "the-game-awards-2026"
+  ],
+  "reviewed": true,
+  "category": "noticias",
+  "kind": "noticia",
+  "importance": "major",
+  "reviewedOn": "2026-12-11",
+  "publishBy": "2026-12-14",
+  "sources": [
+    {
+      "title": "Epic Games Store — seleção oficial",
+      "url": "https://store.epicgames.com/events/the-game-awards/?lang=en-US"
+    },
+    {
+      "title": "Disney — anúncios e Marvel Rivals",
+      "url": "https://thewaltdisneycompany.com/news/game-awards-kingdom-hearts-star-wars/"
+    },
+    {
+      "title": "PlayStation — Metro 2039",
+      "url": "https://blog.playstation.com/2026/09/03/metro-2039-launches-february-4-2027-ps5-pro-gameplay-revealed"
+    },
+    {
+      "title": "PlayStation Blog — destaques da cerimônia",
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+    },
+    {
+      "title": "Arknights: Endfield — trailer oficial",
+      "url": "https://www.youtube.com/watch?v=7xexUq5np-8"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://store.epicgames.com/events/the-game-awards/?lang=en-US",
+      "claim": "A vitrine reúne trailers da cerimônia.",
+      "finding": "A página apresenta Kingdom Hearts IV e Metro 2039 na seleção."
+    },
+    {
+      "url": "https://thewaltdisneycompany.com/news/game-awards-kingdom-hearts-star-wars/",
+      "claim": "Dracula chega em 11 de dezembro e Doom abre a temporada 12 em 8 de janeiro.",
+      "finding": "O comunicado diferencia as duas temporadas e confirma a Haunted Mansion em Kingdom Hearts IV."
+    },
+    {
+      "url": "https://blog.playstation.com/2026/09/03/metro-2039-launches-february-4-2027-ps5-pro-gameplay-revealed",
+      "claim": "Metro 2039 tem lançamento anunciado para 4 de fevereiro de 2027.",
+      "finding": "A equipe confirmou a data no PlayStation Blog."
+    },
+    {
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+      "claim": "The Witcher IV e o remake de BioShock têm janela de 2028.",
+      "finding": "O resumo lista os dois em 2028 e deixa Memento Mori sem data."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7xexUq5np-8",
+      "claim": "O trailer confirma conteúdo da versão 2.0.",
+      "finding": "O anúncio oficial associa a prévia ao próximo capítulo."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "the-game-awards-2026-anuncios-trailers",
+      "title": "The Game Awards 2026: trailers, anúncios e datas confirmadas",
+      "description": "Confira as novidades de Kingdom Hearts IV, The Witcher 4, EXODUS, Metro 2039, BioShock, Marvel Rivals e Endfield.",
+      "alt": "Foguete geométrico em órbita azul.",
+      "intro": "O pós-evento de 10 de dezembro trouxe trailers, estreias de temporada e prévias de jogos. Antes de marcar o calendário, vale separar as datas confirmadas dos títulos que apareceram apenas em vídeo.",
+      "sections": [
+        {
+          "title": "Datas para anotar",
+          "body": "Marvel Rivals recebe Dracula na temporada 11.5 em 11 de dezembro. A temporada 12, The Emperor Returns, começa em 8 de janeiro de 2027 e gira em torno de Doctor Doom. Metro 2039 teve novo trailer na cerimônia; seu lançamento já anunciado é 4 de fevereiro de 2027."
+        },
+        {
+          "title": "O que os trailers mostraram",
+          "body": "Kingdom Hearts IV revelou um mundo inspirado na Haunted Mansion da Disney, com Sora enfrentando o Hatbox Ghost. The Witcher 4 mostrou o trailer cinematográfico World on the Brink e tem janela de 2028; EXODUS apresentou Who Lives Forever. A marca BioShock apareceu em dois vídeos distintos, um para o remake do primeiro BioShock e outro para BioShock Memento Mori. O remake está previsto para 2028; Memento Mori segue sem data. Para esses trailers, consulte as próximas comunicações das produtoras antes de tratar uma janela como data fechada."
+        },
+        {
+          "title": "Endfield 2.0",
+          "body": "O trailer oficial de Arknights: Endfield confirmou um novo capítulo para a versão 2.0. Use o anúncio para reconhecer a atualização; ele não serve como calendário de banners nem como promessa de recompensas. Consulte o [guia do evento](/artigos/the-game-awards-2026/) para a transmissão."
+        }
+      ]
+    },
+    "en": {
+      "slug": "the-game-awards-2026-announcements-trailers",
+      "title": "The Game Awards 2026: major trailers, reveals and confirmed dates",
+      "description": "Catch up on Kingdom Hearts IV, The Witcher 4, EXODUS, Metro 2039, BioShock, Marvel Rivals and Endfield.",
+      "alt": "Geometric rocket in a blue orbit.",
+      "intro": "The December 10 showcase mixed trailers for upcoming games with updates that players can put on a calendar now. Here is what to watch and which dates belong to confirmed releases.",
+      "sections": [
+        {
+          "title": "Dates worth saving",
+          "body": "Marvel Rivals adds Dracula in Season 11.5 on December 11. Season 12, The Emperor Returns, opens on January 8, 2027 with a Doctor Doom storyline. Metro 2039 aired a new trailer; its previously announced release date is February 4, 2027."
+        },
+        {
+          "title": "What the trailers showed",
+          "body": "Kingdom Hearts IV revealed a Haunted Mansion-inspired world and a confrontation between Sora and the Hatbox Ghost. The Witcher 4 aired the cinematic World on the Brink and is listed for 2028, and EXODUS showed Who Lives Forever. BioShock appeared in two separate videos for a remake of the original game and BioShock Memento Mori. The remake is slated for 2028; Memento Mori has no release date. Treat a showcase reveal as a preview and check the publisher before acting on a release date."
+        },
+        {
+          "title": "Endfield 2.0",
+          "body": "The official Arknights: Endfield trailer teased a new chapter for Version 2.0. It gives you a name to follow in future patch notes, with banner schedules and rewards still outside the scope of this announcement. Find the ceremony in the original GachaVerse viewing guide."
+        }
+      ]
+    },
+    "es": {
+      "slug": "the-game-awards-2026-anuncios-trailers",
+      "title": "The Game Awards 2026: anuncios, tráilers y fechas confirmadas",
+      "description": "Repasa lo mostrado de Kingdom Hearts IV, The Witcher 4, EXODUS, Metro 2039, BioShock, Marvel Rivals y Endfield.",
+      "alt": "Cohete geométrico en una órbita azul.",
+      "intro": "La gala del 10 de diciembre combinó avances de próximos juegos y actualizaciones que ya se pueden anotar en el calendario. Estas son las novedades de cada anuncio.",
+      "sections": [
+        {
+          "title": "Fechas para apuntar",
+          "body": "Marvel Rivals incorpora a Drácula el 11 de diciembre en la temporada 11.5. La temporada 12, The Emperor Returns, empieza el 8 de enero de 2027 y se centra en Doctor Doom. Metro 2039 mostró un nuevo tráiler; su fecha anunciada anteriormente es el 4 de febrero de 2027."
+        },
+        {
+          "title": "Qué mostraron los tráilers",
+          "body": "Kingdom Hearts IV mostró un mundo inspirado en Haunted Mansion, donde Sora se enfrenta al Hatbox Ghost. The Witcher 4 presentó el avance cinematográfico World on the Brink y tiene 2028 como ventana y EXODUS mostró Who Lives Forever. BioShock tuvo dos vídeos distintos, del remake original y de BioShock Memento Mori. El remake está previsto para 2028; Memento Mori sigue sin fecha. Consulta a las editoras para confirmar fechas de lanzamiento antes de añadirlas al calendario."
+        },
+        {
+          "title": "Endfield 2.0",
+          "body": "El tráiler oficial de Arknights: Endfield adelantó un nuevo capítulo de la versión 2.0. El anuncio permite identificar la actualización, pero deja fuera el calendario de banners y las recompensas. La guía de la gala conserva la información sobre la retransmisión."
+        }
+      ]
+    }
+  }
+}
