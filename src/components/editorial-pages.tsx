@@ -1,3 +1,4 @@
+import { GameTopUps } from '@/features/partners/partner-offers';
 import { endfieldCopy, endfieldOperators, endfieldSource, endfieldTrailer, endfieldRosterSource, endfieldCombatSource } from '@/content/endfield';
 import { buildCharacters, characterPath } from '@/features/build-lab/catalog';
 import Link from 'next/link';
@@ -63,6 +64,7 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
     </>}
     {publishedSections(game).length > 0 && <h2 className="mb-4 text-xl font-bold">{c.available}</h2>}
     <div className="card-grid">{publishedSections(game).map(section => <SectionCard key={section.slug} section={section} game={game} locale={locale} />)}</div>
+    <GameTopUps game={game.slug} name={game.name} locale={locale} />
     <AdSlot placement="game" locale={locale} />
     {guides.length > 0 && <><section id="guias" className="mt-8">
       <h2 className="mb-4 text-xl font-bold">{c.guides} {game.name}</h2>

@@ -117,7 +117,12 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
   const publishedSources = new Set(articles.flatMap(row=>row.fontes.slice(0,1).map(source=>sourceKey(source.url))));
   const selected: Pack[]=[];
   const priority=(row: Pack)=>row.game&&trending.has(row.game)?1:0;
-  for(const entry of entries.sort((a,b)=>priority(b)-priority(a) || a.publishBy.localeCompare(b.publishBy))) {
+  // Conteúdo próprio primeiro: jogos do catálogo (com calculadora, códigos e calendário) antes da pauta gamer geral,
+  // e códigos e banners antes de notícias.
+  const catalog=(row: Pack)=>row.game?0:1;
+  const kindOrder: Record<Pack['kind'],number>={codigo:0,banner:1,evento:2,noticia:3,'lancamento-gratuito':4};
+  for(const entry of entries.sort((a,b)=>priority(b)-priority(a) || catalog(a)-catalog(b) ||
+    kindOrder[a.kind]-kindOrder[b.kind] || a.publishBy.localeCompare(b.publishBy))) {
     const pt = entry.locales['pt-BR'];
     if(files.has(entry.id+'.md') || entry.reviewedOn>today || entry.publishBy<today) continue;
     if(!entry.related.every(id=>articles.some(article=>article.slug===id))) throw new Error('Pauta com artigo relacionado ausente: '+entry.id);
@@ -130,7 +135,7 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
     }
     selected.push(entry);
     publishedSources.add(primary);
-    if(selected.length===Math.min(3, slots)) break;
+    if(selected.length===slots) break;
   }
   return selected;
 }

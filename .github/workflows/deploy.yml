@@ -94,6 +94,12 @@ jobs:
           NEXT_PUBLIC_ADSENSE_APPROVED: ${{ vars.ADSENSE_APPROVED == 'true' }}
           NEXT_PUBLIC_ADSENSE_AUTO_ADS: ${{ vars.ADSENSE_APPROVED == 'true' || vars.NEW_DOMAIN_ADS_APPROVED == 'true' }}
           NEXT_PUBLIC_GA_MEASUREMENT_ID: G-LRJH89WQR7
+          # Afiliados e apoio (docs/afiliados-e-apoio.md). Ficam desligados até as variáveis *_ENABLED valerem true.
+          NEXT_PUBLIC_PARTNER_OFFERS_ENABLED: ${{ vars.PARTNER_OFFERS_ENABLED == 'true' }}
+          NEXT_PUBLIC_PARTNER_OFFERS: ${{ vars.PARTNER_OFFERS }}
+          NEXT_PUBLIC_SUPPORT_ENABLED: ${{ vars.SUPPORT_ENABLED == 'true' }}
+          NEXT_PUBLIC_SUPPORT_URL: ${{ vars.SUPPORT_URL }}
+          NEXT_PUBLIC_SUPPORT_PIX_KEY: ${{ vars.SUPPORT_PIX_KEY }}
         run: pnpm build
       - name: Restaurar chunks do deploy anterior
         uses: actions/cache/restore@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5

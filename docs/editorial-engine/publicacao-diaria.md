@@ -16,7 +16,7 @@ Em `fila-publicacao/`, use um pacote JSON por pauta. Copie um dos exemplos publi
 
 Uma pauta gamer geral omite `game` e define `category` com `noticias`, `tendencias`, `jogos-gratuitos`, `lancamentos` ou `eventos`. Os pacotes gacha existentes continuam válidos. O relatório consulta páginas públicas de Steam, Steamworks, Epic Games Store, Nintendo, PlayStation, Xbox e The Game Awards, sem autenticação ou tentativas de contornar HTTP 403. Os resultados são sinais de descoberta. Preços, fusos e mudanças de disponibilidade só entram no calendário após conferência editorial. Registre campanhas no catálogo compartilhado de datas indicando se o acesso é permanente, grátis para manter, uma demo ou um fim de semana gratuito.
 
-O gerador aceita somente pacotes versionados e revisados. Ele bloqueia reutilização de slug e de fonte principal, verifica similaridade de título no mesmo jogo, gera uma capa WebP original sem ativos de terceiros e usa a data efetiva da publicação. O lote tem até três pautas. Os hashes editoriais preservam a correspondência entre original e traduções.
+O gerador aceita somente pacotes versionados e revisados. Ele bloqueia reutilização de slug e de fonte principal, verifica similaridade de título no mesmo jogo, gera uma capa WebP original sem ativos de terceiros e usa a data efetiva da publicação. O limite é de uma matéria nova por dia de Brasília, contando as pautas da fila já publicadas na data. Na escolha, a fila prioriza jogos em alta, depois os jogos do catálogo (que têm calculadora, códigos e calendário) antes da pauta gamer geral, e códigos e banners antes de notícias. Os hashes editoriais preservam a correspondência entre original e traduções.
 
 ## Publicação e recuperação
 

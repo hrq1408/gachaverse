@@ -1,3 +1,4 @@
+import { SupportFooterLink } from '@/features/support/support-callout';
 import { CookiePreferencesButton } from './consent';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -55,6 +56,7 @@ export function Footer({ locale = 'pt-BR' }: { locale?: Locale }) {
         <Link href={toolPath('privacy', locale)}>{copy.privacy}</Link>
         <Link href={toolPath('advertising', locale)}>{footer.advertising}</Link>
         <Link href={toolPath('advertise', locale)}>{footer.advertise}</Link>
+        <SupportFooterLink locale={locale} />
         <a href={feedPath(locale)}>{copy.rss}</a>
         <Link href={toolPath('contact', locale)}>{copy.contact}</Link>
         <CookiePreferencesButton locale={locale} />

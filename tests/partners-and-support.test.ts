@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { offersFor, readOfferConfig, visibleOffers } from '../src/features/partners/catalog';
+import { readSupportConfig } from '../src/features/support/config';
+
+const topUp = {
+  id: 'nuuvem-genshin', title: 'Cristais Gênesis', partner: 'Nuuvem', description: 'Ativação no jogo com Pix.',
+  url: 'https://example.com/afiliado', relationship: 'afiliado', category: 'recarga', game: 'genshin-impact',
+  authorizationUrl: 'https://example.com/autorizacao', approved: true,
+};
+
+test('recargas pertencem a um jogo do catálogo e saem da configuração do build', () => {
+  assert.deepEqual(readOfferConfig(undefined), []);
+  assert.deepEqual(readOfferConfig('  '), []);
+  assert.throws(() => readOfferConfig('[{'), /JSON válido/);
+  const offers = visibleOffers(true, readOfferConfig(JSON.stringify([topUp])));
+  assert.equal(offersFor(offers, { game: 'genshin-impact', locale: 'pt-BR' }).length, 1);
+  assert.equal(offersFor(offers, { game: 'genshin-impact', locale: 'en' }).length, 0);
+  assert.equal(offersFor(offers, { game: 'honkai-star-rail', locale: 'pt-BR' }).length, 0);
+  assert.equal(offersFor(offers, { locale: 'pt-BR' }).length, 0);
+  assert.equal(offersFor(visibleOffers(true, [{ ...topUp, locales: ['pt-BR', 'en'] }]), { game: 'genshin-impact', locale: 'en' }).length, 1);
+  assert.throws(() => visibleOffers(true, [{ ...topUp, game: undefined }]), /jogo/);
+  assert.throws(() => visibleOffers(true, [{ ...topUp, game: 'jogo-inexistente' }]));
+});
+
+test('o apoio só aparece ligado e aceita apenas HTTPS e a chave aleatória do Pix', () => {
+  assert.equal(readSupportConfig({ enabled: 'false', url: 'https://apoia.se/gachaverse' }), null);
+  assert.deepEqual(readSupportConfig({ enabled: 'true', url: 'https://apoia.se/gachaverse' }),
+    { url: 'https://apoia.se/gachaverse', platform: 'Apoia.se', pixKey: undefined });
+  assert.equal(readSupportConfig({ enabled: 'true', url: 'https://ko-fi.com/gachaverse' })?.platform, 'Ko-fi');
+  const pixKey = '123e4567-e89b-42d3-a456-426614174000';
+  assert.equal(readSupportConfig({ enabled: 'true', pixKey: pixKey.toUpperCase() })?.pixKey, pixKey);
+  assert.throws(() => readSupportConfig({ enabled: 'true', pixKey: '12345678901' }), /chave aleatória/);
+  assert.throws(() => readSupportConfig({ enabled: 'true', pixKey: 'pessoa@example.com' }), /chave aleatória/);
+  assert.throws(() => readSupportConfig({ enabled: 'true', url: 'http://apoia.se/gachaverse' }));
+  assert.throws(() => readSupportConfig({ enabled: 'true' }), /SUPPORT_URL ou SUPPORT_PIX_KEY/);
+});

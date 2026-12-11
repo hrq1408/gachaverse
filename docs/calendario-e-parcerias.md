@@ -10,8 +10,8 @@ A integração de pity usa somente famílias de Honkai: Star Rail cobertas pelo 
 
 ## Ofertas de parceiros
 
-O catálogo de `src/features/partners/catalog.ts` começa vazio. A chave de build `NEXT_PUBLIC_PARTNER_OFFERS_ENABLED=true` e a aprovação por registro são necessárias para inserir uma oferta no portal. A chave não está configurada no workflow.
+As ofertas vêm da variável de repositório `PARTNER_OFFERS` (JSON) e só aparecem com `PARTNER_OFFERS_ENABLED=true` e `approved: true` em cada registro. O deploy repassa as duas ao build. Uma recarga indica o jogo e aparece na página do jogo e na página de códigos dele. O passo a passo está em [afiliados-e-apoio.md](afiliados-e-apoio.md).
 
 Antes de aprovar, confira o destino HTTPS, o nome real do parceiro, a relação comercial, as condições apresentadas ao visitante e a elegibilidade por região. Uma recarga exige comprovação pública do publicador para o comerciante e o jogo. A propriedade `authorizationUrl` registra a evidência. A checagem técnica valida a presença da URL e a revisão editorial verifica a autorização.
 
-O componente exibe a identificação comercial junto ao link e usa `rel="sponsored noopener"`. O evento `commercial_offer_click` exige consentimento de audiência e envia o ID público da oferta e o tipo de relação comercial, junto do contexto de navegação já usado pelo Analytics. O recurso não depende do AdSense e não é importado pelo tracker.
+O componente exibe a identificação comercial junto ao link e usa `rel="sponsored nofollow noopener"`. O evento `commercial_offer_click` exige consentimento de audiência e envia o ID público da oferta e o tipo de relação comercial, junto do contexto de navegação já usado pelo Analytics. O recurso não depende do AdSense e não é importado pelo tracker.
