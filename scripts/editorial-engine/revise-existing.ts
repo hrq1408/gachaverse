@@ -10,6 +10,7 @@ import { articles, readArticleMarkdown } from '../../src/content/articles';
 import { officialEditorialUrl } from '../../src/lib/gaming-editorial';
 import { publishedTranslations, readTranslation, sourceRevision } from '../../src/i18n/articles';
 import { sourceKey } from './daily';
+import { articleWords, indexingDecision, minimumNewArticleWords } from '../../src/lib/editorial-quality';
 
 const languages = ['pt-BR', 'en', 'es'] as const;
 type Language = typeof languages[number];
@@ -160,9 +161,15 @@ async function main() {
     const inventory = articles.flatMap(article => {
       try {
         const files = paths(article.slug);
-        return [{ slug: article.slug, files, base: Object.fromEntries(languages.map(lang => [lang, hash(readFileSync(files[lang], 'utf8'))])) }];
+        const decision = indexingDecision(article, 'pt-BR');
+        const words = articleWords(article.html, 'pt-BR');
+        return [{ slug: article.slug, files, base: Object.fromEntries(languages.map(lang => [lang, hash(readFileSync(files[lang], 'utf8'))])),
+          words, indexado: decision.index, ...(!decision.index && { motivo: decision.reason }),
+          expandir: decision.index ? words < minimumNewArticleWords : decision.reason === 'curta' }];
       } catch { return []; }
     });
+    // Matérias fora do índice por serem curtas vêm primeiro: expandi-las devolve a página ao Google.
+    inventory.sort((a, b) => Number(b.expandir) - Number(a.expandir) || a.words - b.words);
     await writeFile(file, JSON.stringify(inventory, null, 2));
     return;
   }

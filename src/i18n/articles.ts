@@ -9,6 +9,7 @@ import { publicPaths } from '@/content/editorial';
 import { games } from '@/content/catalog';
 import { guidesPath, languageAlternates, translatedLocales, type TranslationLocale } from './locales';
 import { gameHubPath, legacyToolAlternates, toolPages, toolPath } from './tools';
+import { indexingDecision } from '@/lib/editorial-quality';
 
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const text = z.string().trim().min(1);
@@ -67,7 +68,10 @@ export function readTranslation(raw: string, locale: TranslationLocale, collecti
   const stale = meta.sourceRevision !== sourceRevision(source);
   const article: Article = { ...source, slug: meta.slug, titulo: meta.title, descricao: meta.description,
     textoAlternativo: meta.imageAlt, headings, html: markdown.renderer.render(tokens, markdown.options, {}) };
-  return { ...meta, locale, source, article, stale, indexable: meta.status === 'published' && meta.reviewed };
+  const indexable = meta.status === 'published' && meta.reviewed;
+  // Publicada e revisada, mas só entra no índice se o original e a própria tradução passarem no critério.
+  const searchIndexable = indexable && indexingDecision(source, 'pt-BR').index && indexingDecision(article, locale).index;
+  return { ...meta, locale, source, article, stale, indexable, searchIndexable };
 }
 
 export type Translation = ReturnType<typeof readTranslation>;
@@ -89,6 +93,35 @@ export function loadTranslations(root = join(process.cwd(), 'content/traducoes')
 export const translations = loadTranslations();
 export const publishedTranslations = translations.filter(entry => entry.indexable);
 export const reviewTranslations = process.env.I18N_REVIEW_BUILD === 'true';
+
+const portugueseSearchIndex = new Map(articles.map(article => [article.slug, indexingDecision(article, 'pt-BR')]));
+
+/** Original em português que pode ir ao índice: completo e dentro do prazo de utilidade. */
+export function searchIndexableArticle(slug: string) {
+  return portugueseSearchIndex.get(slug)?.index ?? false;
+}
+
+/** Alternativas hreflang só entre versões indexáveis; vazio quando o original sai do índice. */
+export function searchAlternates(editorialId: string, entries = publishedTranslations) {
+  if (!searchIndexableArticle(editorialId)) return {};
+  return articleAlternates(editorialId, entries.filter(entry => entry.searchIndexable));
+}
+
+/** Matérias públicas que ficam fora do índice, com o motivo, para o sitemap e a auditoria. */
+export function noindexedArticles(entries = publishedTranslations) {
+  return [
+    ...articles.flatMap(article => {
+      const decision = portugueseSearchIndex.get(article.slug)!;
+      return decision.index ? [] : [{ path: '/artigos/' + article.slug + '/', locale: 'pt-BR', editorialId: article.slug,
+        reason: decision.reason, words: decision.words }];
+    }),
+    ...entries.filter(entry => !entry.searchIndexable).map(entry => {
+      const decision = indexingDecision(entry.article, entry.locale);
+      return { path: translationPath(entry), locale: entry.locale, editorialId: entry.editorialId,
+        reason: decision.index ? 'original' as const : decision.reason, words: decision.index ? undefined : decision.words };
+    }),
+  ];
+}
 
 export function articleAlternates(editorialId: string, entries = publishedTranslations) {
   const paths: Partial<Record<'pt-BR' | TranslationLocale, string>> = { 'pt-BR': '/artigos/' + editorialId + '/' };

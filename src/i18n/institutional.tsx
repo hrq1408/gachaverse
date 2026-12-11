@@ -1,6 +1,7 @@
 import { adsterraCopy, adsterraPrivacy } from '@/features/advertising/adsterra';
 import Link from 'next/link';
 import { configuredAutoAdsSource } from '@/features/advertising/config';
+import { contactEmail } from '@/features/contact/config';
 import type { TranslationLocale } from './locales';
 import { toolPath, type ToolPage } from './tools';
 
@@ -112,6 +113,8 @@ export function InstitutionalContent({ page, locale }: { page: Institution; loca
   </>;
   if (page === 'contact') return <>
     <h2>{h.contact}</h2>
+    {contactEmail && <p>{en ? 'For corrections, privacy, partnerships or advertising, email ' : 'Para correcciones, privacidad, alianzas o publicidad, escribe a '}
+      <a href={'mailto:' + contactEmail}>{contactEmail}</a>{en ? '. Only the GachaVerse team reads it.' : '. Solo lo lee el equipo de GachaVerse.'}</p>}
     {c.contact.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
     <p><a href="https://github.com/hrq1408/gachaverse/issues">{c.github}</a></p>
   </>;

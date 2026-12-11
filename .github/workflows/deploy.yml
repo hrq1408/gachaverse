@@ -100,6 +100,8 @@ jobs:
           NEXT_PUBLIC_SUPPORT_ENABLED: ${{ vars.SUPPORT_ENABLED == 'true' }}
           NEXT_PUBLIC_SUPPORT_URL: ${{ vars.SUPPORT_URL }}
           NEXT_PUBLIC_SUPPORT_PIX_KEY: ${{ vars.SUPPORT_PIX_KEY }}
+          # E-mail público de contato (página Contato). Vazio mantém só o canal do GitHub.
+          NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
         run: pnpm build
       - name: Restaurar chunks do deploy anterior
         uses: actions/cache/restore@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5

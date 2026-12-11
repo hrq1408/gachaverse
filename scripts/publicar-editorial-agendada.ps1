@@ -131,6 +131,8 @@ Para cada pacote novo, preencha evidence com claim, url e finding. Use URLs de s
 explique qual informação a fonte sustenta. Revise datas, fuso, versão e elegibilidade.
 Vagas hoje: novas=$($slots.articles); revisões=$($slots.revisions). Ignore modalidades sem vaga. Priorize uma correção objetiva em artigo existente quando a coleta não trouxer notícia útil.
 Para a matéria nova, prefira os jogos do catálogo (Honkai: Star Rail, Genshin Impact, Zenless Zone Zero, Wuthering Waves, Petit Planet, Arknights: Endfield) e temas ligados às ferramentas próprias do site: códigos, banners, calendário e pity. Use pauta gamer geral só quando não houver nada útil desses jogos.
+Para uma revisão, comece pelos itens do inventário com expandir=true (ficam fora do índice do Google ou perto do piso de palavras): acrescente um trecho útil e verificado, como um passo a passo, uma tabela ou um exemplo, sem repetir o que a matéria já diz. Matérias com motivo=encerrada não precisam de revisão.
+Pacotes novos precisam de pelo menos 350 palavras por idioma; se a pauta não render isso com fatos verificados, retorne null.
 Busque no catálogo e no inventário $inventory. Para uma revisão retorne {"reviewExisting":{...}},
 com o objeto conforme revisionSchema de scripts/editorial-engine/revise-existing.ts.
 Copie os três hashes exatos do inventário. Edite apenas um parágrafo sem links por idioma. Cada campo after deve ter até 1400 caracteres e before, se usado, até 900. Mantenha after abaixo de 1300 para margem, sem omitir condições materiais.

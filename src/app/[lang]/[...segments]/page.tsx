@@ -1,7 +1,7 @@
 import { endfieldCopy } from '@/content/endfield';
 import { EditorialArticle, EditorialGame, EditorialIndex } from '@/components/editorial-pages';
 import { notFound } from 'next/navigation';
-import { articleAlternates, publishedTranslations, reviewTranslations, translationPath, translations } from '@/i18n/articles';
+import { publishedTranslations, searchAlternates, reviewTranslations, translationPath, translations } from '@/i18n/articles';
 import { guidesPath, guidesSegment, isTranslationLocale } from '@/i18n/locales';
 import { editorialMessages, messages } from '@/i18n/messages';
 import { articleSeoTitle, guideAlternates, localizedMetadata, localizedNewsAlternates } from '@/i18n/seo';
@@ -57,8 +57,8 @@ export async function generateMetadata({ params }: Props) {
       toolPath(tool, lang) + (game ? game.slug + '/' : ''), tool !== 'search',
       tool === 'search' ? {} : game ? codeGameAlternates(game.slug) : toolAlternates(tool));
   }
-  if (entry) return localizedMetadata(lang, articleSeoTitle(entry.editorialId, entry.article.titulo, lang), entry.article.descricao, translationPath(entry), entry.indexable,
-    entry.indexable ? articleAlternates(entry.editorialId) : {}, entry);
+  if (entry) return localizedMetadata(lang, articleSeoTitle(entry.editorialId, entry.article.titulo, lang), entry.article.descricao, translationPath(entry), entry.searchIndexable,
+    entry.searchIndexable ? searchAlternates(entry.editorialId) : {}, entry);
   const index = publishedTranslations.some(row => row.locale === lang);
   return localizedMetadata(lang, messages[lang].guides, editorialMessages[lang].guideDescription, guidesPath(lang), index,
     index ? guideAlternates() : {});

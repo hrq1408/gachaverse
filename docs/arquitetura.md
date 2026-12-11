@@ -32,6 +32,18 @@ Cada artigo ocupa um arquivo Markdown em **content/artigos/**. A coleção é de
 
 As listagens vazias recebem `noindex` e ficam fora do sitemap. Com `SITE_URL` configurado, o Next.js publica canônicas, Open Graph, Twitter Cards, sitemap e robots.txt. Sem a variável, o sitemap é vazio e o site emite `noindex`.
 
+## Indexação editorial
+
+Cada matéria passa por `src/lib/editorial-quality.ts` no build. Ela fica fora do índice quando o texto tem menos de 250 palavras, ou quando um banner ou uma oferta grátis terminou há mais de 30 dias. A página continua no ar para quem navega pelo site, com `noindex,follow`, e sai do sitemap, do hreflang e do IndexNow. A tradução acompanha o original e passa pelo mesmo piso no próprio idioma. Quando a matéria é expandida, ela volta ao índice no build seguinte, sem mudar a URL.
+
+A lista atual fica em [indexacao-fora-do-indice.md](indexacao-fora-do-indice.md); gere de novo com `pnpm exec tsx scripts/audit-indexing.ts > docs/indexacao-fora-do-indice.md`. O inventário de revisões da redação automática põe primeiro as matérias curtas (`expandir: true`), e pacotes novos precisam de 350 palavras por idioma.
+
+O motivo é a política do Google sobre conteúdo de baixo valor e em escala: notas curtas em três idiomas multiplicam páginas sem responder a uma dúvida sozinhas.
+
+## Contato
+
+A variável `CONTACT_EMAIL` do repositório (Settings, Secrets and variables, Actions, Variables) mostra um e-mail nas páginas de Contato em português, inglês e espanhol. Use um endereço do próprio site, não um e-mail pessoal. Sem a variável, o contato continua só pelo GitHub Issues.
+
 ## Publicidade
 
 O layout global inclui a metatag google-adsense-account no HTML estático para verificação de propriedade. O componente `AdBanner` mantém os espaços inline e leaderboard desativados até a aprovação. A configuração dos anúncios automáticos pertence ao painel do AdSense.
