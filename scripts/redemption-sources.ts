@@ -6,6 +6,7 @@ export const officialChannels = {
   'zenless-zone-zero': 'UC2SpC8rL9LaeQriE4YNdyzA',
   'wuthering-waves': 'UC0Bi5KMcECRVYis5Gb_ZYZQ',
   'petit-planet': 'UC5Qv07LfJfNHQGDfSjalw2Q',
+  'arknights-endfield': 'UCowPaVRBzg8CE6K4CB6LJfw',
 } as const;
 type GameSlug = keyof typeof officialChannels;
 type Evidence = { game: GameSlug; code: string; source: string; reward?: number; expiresAt?: string };
@@ -17,6 +18,7 @@ const currencies = {
   'zenless-zone-zero': /polychromes?|policromos?/i,
   'wuthering-waves': /astrites?/i,
   'petit-planet': /curio sea whistles?/i,
+  'arknights-endfield': /oroberyl/i,
 };
 
 function amount(game: GameSlug, line: string) {

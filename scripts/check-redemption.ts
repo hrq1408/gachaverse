@@ -27,12 +27,14 @@ async function main() {
     }
   }
   const candidates = compareEvidence(feedCheck?.evidence ?? [], redemptionCodes, now);
-  const calendar = reviewBanners(banners, feedCheck?.announcements ?? [], now, bannerAnnouncements);
-  const recentlyExpired = rows.filter(({ entry, status }) => status === 'expirado' &&
+  const codesOnly = process.argv.includes('--codes-only');
+  const calendar = codesOnly ? { candidates: [], expired: [], uncovered: [] } :
+    reviewBanners(banners, feedCheck?.announcements ?? [], now, bannerAnnouncements);
+  const recentlyExpired = (codesOnly ? [] : rows).filter(({ entry, status }) => status === 'expirado' &&
     entry.expiresAt && entry.expiresAt.slice(0, 10) >= entry.verifiedOn)
     .map(({ entry }) => ({ game: entry.game, code: entry.code, expiresAt: entry.expiresAt }));
   if (feedCheck && !verifyApi && process.env.REDEMPTION_PROPOSAL &&
-      !feedCheck.failures.length && (candidates.length || recentlyExpired.length || calendar.candidates.length || calendar.expired.length)) {
+      (candidates.length || recentlyExpired.length || calendar.candidates.length || calendar.expired.length)) {
     await writeFile(process.env.REDEMPTION_PROPOSAL, JSON.stringify({ candidates, recentlyExpired, calendar }, null, 2) + '\n');
   }
   console.log([
@@ -44,11 +46,13 @@ async function main() {
     format('Revisar após ' + reviewIntervalDays + ' dias', review),
     format('Candidatos vindos dos canais oficiais', candidates.map(entry =>
       `- ${entry.game} / ${entry.code} · ${entry.notes.join(', ')} · ${entry.source}`)),
-    format('Banners encerrados', calendar.expired.map(entry => `- ${entry.game} / ${entry.id} · ${entry.end} ${entry.endTime}`)),
+    ...(!codesOnly ? [format('Banners encerrados', calendar.expired.map(entry => `- ${entry.game} / ${entry.id} · ${entry.end} ${entry.endTime}`)),
     format('Jogos sem janela pendente', calendar.uncovered.map(game => '- ' + game)),
     format('Versões a conferir nos anúncios de banners', calendar.candidates.map(entry =>
-      `- ${entry.game} / ${entry.version} / ${entry.event} · ${entry.sources.join(' · ')}`)),
-    ...(feedCheck?.failures.length ? ['Feeds indisponíveis: ' + feedCheck.failures.join(', ') + '. Propostas automáticas suspensas nesta execução.'] : []),
+      `- ${entry.game} / ${entry.version} / ${entry.event} · ${entry.sources.join(' · ')}`))] : []),
+    ...(feedCheck ? [format('Cobertura da coleta', Object.keys(officialChannels).map(game =>
+      '- ' + game + ': ' + (feedCheck.failures.some(failure => failure === game) ? 'fonte indisponível' :
+        feedCheck.evidence.some(evidence => evidence.game === game) ? 'códigos encontrados nas fontes' : 'fonte acessível, sem códigos identificados')))] : []),
     'Relatório de leitura. Nenhum código ou banner foi publicado, alterado ou testado em conta.',
   ].join('\n\n'));
 }

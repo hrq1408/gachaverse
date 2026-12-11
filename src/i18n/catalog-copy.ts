@@ -16,6 +16,23 @@ export const localizedBannerName = (value: string, locale: Locale) => bannerName
 
 const rewards: Record<string, readonly [string, string]> = {
   'Curio Sea Whistles': ['Curio Sea Whistles', 'Curio Sea Whistles'],
+  "Apitos do Mar de Curios": ["Curio Sea Whistles", "Curio Sea Whistles"],
+  "Minérios de Refinamento Místico": ["Mystic Enhancement Ore", "Minerales de refinamiento místico"],
+  "Éteres Refinados": ["Refined Aether", "Éter refinado"],
+  "Créditos de Concha": ["Shell Credits", "Créditos caparazón"],
+  'Quartz': ['Quartz', 'Cuarzo'],
+  'Premium Resonance Potions': ['Premium Resonance Potions', 'Pociones de resonancia prémium'],
+  'Advanced Revival Inhalers': ['Advanced Revival Inhalers', 'Inhaladores de reanimación avanzados'],
+  'Medium Revival Inhalers': ['Medium Revival Inhalers', 'Inhaladores de reanimación medianos'],
+  'Medium Energy Bags': ['Medium Energy Bags', 'Bolsas de energía medianas'],
+  'Premium Enclosure Tank III': ['Premium Enclosure Tank III', 'Tanques de hábitat prémium III'],
+  'Premium Tuners': ['Premium Tuners', 'Sintonizadores prémium'],
+  'Advanced Sealed Tubes': ['Advanced Sealed Tubes', 'Tubos sellados avanzados'],
+  'Oroberyl': ['Oroberyl', 'Oroberyl'],
+  'T-Creds': ['T-Creds', 'Créditos T'],
+  'Intermediate Combat Records': ['Intermediate Combat Records', 'Registros de combate intermedios'],
+  'Advanced Combat Records': ['Advanced Combat Records', 'Registros de combate avanzados'],
+  'Arms INSP Kits': ['Arms INSP Kits', 'Kits de inspección de armas'],
   'quartzo': ['Quartz', 'Cuarzo'],
   'pedras': ['Stone', 'Piedra'],
   'Dough': ['Dough', 'Dough'],
@@ -81,6 +98,14 @@ const rewards: Record<string, readonly [string, string]> = {
   ]
 };
 const notes: Record<string, readonly [string, string]> = {
+  "Servidor América relatado por fonte secundária.": [
+    "A secondary source reports availability on the America server.",
+    "Una fuente secundaria informa disponibilidad en el servidor de América.",
+  ],
+  "As fontes divergem sobre a validade. Restrição a PC relatada.": [
+    "Sources disagree on availability and report a PC restriction.",
+    "Las fuentes discrepan sobre la vigencia e indican una restricción a PC.",
+  ],
   'Recompensas relatadas por guias independentes. Prazo e resgate ainda aguardam conferência na fonte primária.': [
     'Rewards reported by independent guides. The deadline and redemption still need primary-source confirmation.',
     'Las recompensas proceden de guías independientes. El plazo y el canje están pendientes de confirmación en la fuente primaria.',

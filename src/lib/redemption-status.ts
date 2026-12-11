@@ -5,7 +5,7 @@ export type CodeStatus = 'no-prazo' | 'sem-prazo' | 'expirado' | 'revisao';
 
 export function codeStatus(entry: RedemptionCode, now: number): CodeStatus {
   if (entry.expiresAt && Date.parse(entry.expiresAt) <= now) return 'expirado';
-  if (entry.needsReview || now - Date.parse(entry.verifiedOn) >= reviewIntervalDays * day) return 'revisao';
+  if (entry.needsReview || (!entry.expiresAt && now - Date.parse(entry.verifiedOn) >= reviewIntervalDays * day)) return 'revisao';
   return entry.expiresAt ? 'no-prazo' : 'sem-prazo';
 }
 

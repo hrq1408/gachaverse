@@ -1,0 +1,7 @@
+# Conferência de códigos de resgate
+
+A coleta usa os feeds Atom dos canais oficiais dos seis jogos. Se um feed falhar, a YouTube Data API existente consulta o canal com o secret do repositório. Uma fonte acessível sem códigos identificados e uma falha de coleta têm indicadores distintos. Códigos em imagens, na fala de transmissões ou em redes sem fonte automatizada autorizada exigem conferência editorial.
+
+O workflow de códigos roda no minuto 17 de cada hora, sujeito à fila do GitHub Actions. Às 12h17 UTC permanece a execução conjunta que pode propor alterações no PR editorial com calendário e Build Lab. As demais execuções coletam apenas códigos e disponibilizam o artifact público codigos-revisao-horaria quando encontram alterações candidatas. Cada execução faz no máximo 13 consultas da API YouTube em caso de indisponibilidade dos seis feeds. Nenhuma delas altera o catálogo ou a data da última conferência por falha, ausência ou repetição de uma fonte.
+
+O catálogo mostra os registros disponíveis, em verificação e expirados em todos os idiomas. Prazo oficial documentado prevalece até o vencimento, salvo pendência explícita. Candidatos editoriais sem confirmação de vigência ou com informações conflitantes permanecem em verificação. A conferência registra a data de leitura das fontes. A disponibilidade para uma conta específica depende do resgate oficial, do servidor e de eventuais restrições da campanha.

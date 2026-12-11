@@ -15,10 +15,11 @@ on:
       - 'scripts/editorial-intelligence/youtube-snapshot.ts'
   schedule:
     - cron: '17 12 * * *'
+    - cron: '17 0-11,13-23 * * *'
   workflow_dispatch:
     inputs:
       verify_api:
-        description: 'Testar YouTube Data API nos cinco canais e gerar apenas relatório'
+        description: 'Testar YouTube Data API nos seis canais e gerar apenas relatório'
         type: boolean
         default: true
 
@@ -42,17 +43,33 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - name: Validar catálogo e publicar relatório de revisão
         env:
+          HOURLY_CODES_ONLY: ${{ github.event.schedule == '17 0-11,13-23 * * *' }}
           YOUTUBE_DATA_API_KEY: ${{ secrets.YOUTUBE_DATA_API_KEY }}
-          EDITORIAL_YOUTUBE_SNAPSHOT_OUT: ${{ github.repository == 'hrq1408/gachaverse' && github.ref == 'refs/heads/main' && format('{0}/youtube-publico.json', runner.temp) || '' }}
+          EDITORIAL_YOUTUBE_SNAPSHOT_OUT: ${{ github.event.schedule != '17 0-11,13-23 * * *' && github.repository == 'hrq1408/gachaverse' && github.ref == 'refs/heads/main' && format('{0}/youtube-publico.json', runner.temp) || '' }}
         run: |
           set -o pipefail
           if [[ "${{ inputs.verify_api }}" == "true" ]]; then
             pnpm exec tsx scripts/check-redemption.ts --verify-api | tee -a "$GITHUB_STEP_SUMMARY"
+          elif [[ "$HOURLY_CODES_ONLY" == "true" ]]; then
+            REDEMPTION_PROPOSAL="$RUNNER_TEMP/codigos-horario.json" pnpm exec tsx scripts/check-redemption.ts --feeds --codes-only | tee -a "$GITHUB_STEP_SUMMARY"
           elif [[ "$GITHUB_EVENT_NAME" == "push" && -n "$YOUTUBE_DATA_API_KEY" ]]; then
             REDEMPTION_PROPOSAL="$RUNNER_TEMP/codigos.json" pnpm exec tsx scripts/check-redemption.ts --require-api | tee -a "$GITHUB_STEP_SUMMARY"
           else
             REDEMPTION_PROPOSAL="$RUNNER_TEMP/codigos.json" pnpm exec tsx scripts/check-redemption.ts --feeds | tee -a "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Verificar se há novos candidatos na coleta horária
+        if: github.event.schedule == '17 0-11,13-23 * * *'
+        id: hourly_review
+        run: |
+          if [[ -s "$RUNNER_TEMP/codigos-horario.json" ]]; then
+            echo 'available=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.hourly_review.outputs.available == 'true'
+        with:
+          name: codigos-revisao-horaria
+          path: ${{ runner.temp }}/codigos-horario.json
+          retention-days: 3
       - name: Registrar pendências do Build Lab
         run: pnpm exec tsx scripts/check-build-lab.ts "$RUNNER_TEMP/youtube-publico.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Compartilhar somente metadados públicos do YouTube
@@ -71,7 +88,7 @@ jobs:
           retention-days: 3
           if-no-files-found: error
       - name: Abrir ou atualizar proposta editorial
-        if: github.ref == 'refs/heads/main' && !inputs.verify_api
+        if: github.ref == 'refs/heads/main' && !inputs.verify_api && github.event.schedule != '17 0-11,13-23 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

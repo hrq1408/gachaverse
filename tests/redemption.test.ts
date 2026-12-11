@@ -20,6 +20,9 @@ test('diferencia prazo desconhecido, prazo vigente, vencimento e revisão', () =
   assert.equal(codeStatus(entry, now), 'sem-prazo');
   assert.equal(codeStatus(entry, Date.parse('2026-12-03T00:00:00Z')), 'revisao');
   assert.equal(codeStatus(timeLimited, now), 'no-prazo');
+  const longDeadline = { ...timeLimited, expiresAt: '2026-12-13T16:00:00Z' };
+  assert.equal(codeStatus(longDeadline, Date.parse('2026-12-11T20:00:00Z')), 'no-prazo');
+  assert.equal(codeStatus({ ...longDeadline, needsReview: true }, now), 'revisao');
   assert.equal(codeStatus(timeLimited, Date.parse(timeLimited.expiresAt)), 'expirado');
 });
 

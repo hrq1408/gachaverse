@@ -38,7 +38,11 @@ test('Petit Planet indexa hub, central e traduções aprovadas e diferencia os c
   assert.deepEqual(unconfirmed.rewards, []);
   assert.equal(codeStatus(countdown, Date.parse('2026-12-08T12:00:00Z')), 'no-prazo');
   assert.equal(countdown.expiresAt, '2027-02-24T23:59:00+08:00');
-  assert.equal(redemptionCodes.filter(row => row.game === 'petit-planet').length, 13);
+  const winterGift = redemptionCodes.find(row => row.code === 'PTPLCOZYGIFT')!;
+  assert.equal(codeStatus(winterGift, Date.parse('2026-12-11T21:00:00Z')), 'no-prazo');
+  assert.equal(codeStatus(winterGift, Date.parse('2027-01-05T15:59:00Z')), 'expirado');
+  const community = redemptionCodes.find(row => row.code === 'PTPL1204LIFE3')!;
+  assert.equal(codeStatus(community, Date.parse('2026-12-11T21:00:00Z')), 'revisao');
 });
 
 test('a coleção preserva registros antigos e encontra notas com ou sem acentos', () => {

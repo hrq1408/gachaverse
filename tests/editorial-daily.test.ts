@@ -35,7 +35,7 @@ test('identificadores oficiais deduplicam compartilhamentos, idiomas e parâmetr
     ['codigo','banner','lancamento-gratuito','evento','noticia']);
 });
 
-test('o relatório compartilhado distribui 60 vídeos entre os cinco canais sem falhar por excesso', () => {
+test('o relatório compartilhado distribui 60 vídeos entre os seis canais sem falhar por excesso', () => {
   const now=new Date('2026-12-07T12:00:00Z');
   const games=Object.keys(officialChannels) as OfficialVideo['game'][];
   const videos=games.flatMap(game=>Array.from({length:15},(_,index)=>({
@@ -44,7 +44,7 @@ test('o relatório compartilhado distribui 60 vídeos entre os cinco canais sem 
   })));
   const snapshot=publicYoutubeSnapshot(videos,[],now);
   assert.equal(readYoutubeSnapshot(snapshot,now)?.announcements.length,60);
-  assert.deepEqual(games.map(game=>snapshot.videos.filter(video=>video.game===game).length),games.map(()=>12));
+  assert.deepEqual(games.map(game=>snapshot.videos.filter(video=>video.game===game).length),games.map(()=>10));
   assert.equal(readYoutubeSnapshot(publicYoutubeSnapshot([],games,now),now)?.failures.length,games.length);
   assert(snapshot.videos.every(video=>!('description' in video)));
 });

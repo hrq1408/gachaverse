@@ -26,20 +26,21 @@
       "10 Experiências do Aventureiro",
       "5 Minérios de Refinamento Fino"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
       {
-        "title": "GameWith — lista de 26/11",
-        "url": "https://gamewith.jp/genshin/article/show/231856",
+        "title": "Timesaver",
+        "url": "https://timesaver.gg/blog/genshin-impact-codes-october-2026",
         "type": "editorial"
       },
       {
-        "title": "HoYoLAB — apuração da comunidade",
-        "url": "https://www.hoyolab.com/article/47469796",
-        "type": "comunidade"
+        "title": "GamerTag Mythras",
+        "url": "https://gamertagmythras.com/blog/genshin-impact/genshin-impact-codes",
+        "type": "editorial"
       }
     ],
-    "publishedOn": "2026-11-25"
+    "publishedOn": "2026-11-25",
+    "needsReview": true
   },
   {
     "game": "genshin-impact",
@@ -255,10 +256,9 @@
     "game": "honkai-star-rail",
     "code": "CREATIONNYMPH",
     "rewards": [
-      "60 Jades Estelares",
-      "1 Combustível"
+      "Jades Estelares"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
       {
         "title": "Pocket Tactics",
@@ -270,7 +270,8 @@
         "url": "https://gamecodely.com/hsr-codes",
         "type": "editorial"
       }
-    ]
+    ],
+    "needsReview": true
   },
   {
     "game": "honkai-star-rail",
@@ -279,7 +280,7 @@
       "60 Jades Estelares",
       "1 Combustível"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
       {
         "title": "Pocket Tactics",
@@ -291,7 +292,8 @@
         "url": "https://gamecodely.com/hsr-codes",
         "type": "editorial"
       }
-    ]
+    ],
+    "needsReview": true
   },
   {
     "game": "honkai-star-rail",
@@ -346,10 +348,9 @@
     "game": "honkai-star-rail",
     "code": "OMEGA",
     "rewards": [
-      "60 Jades Estelares",
-      "1 Combustível"
+      "Jades Estelares"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
       {
         "title": "Pocket Tactics",
@@ -361,7 +362,8 @@
         "url": "https://gamecodely.com/hsr-codes",
         "type": "editorial"
       }
-    ]
+    ],
+    "needsReview": true
   },
   {
     "game": "honkai-star-rail",
@@ -412,21 +414,24 @@
     "code": "WUTHERINGGIFT",
     "rewards": [
       "50 Astrites",
-      "2 Poções de Ressonância Premium"
+      "2 Premium Resonance Potions",
+      "2 Medium Revival Inhalers",
+      "2 Medium Energy Bags",
+      "10.000 Créditos de Concha"
     ],
     "sources": [
       {
-        "title": "Pocket Tactics — lista de novembro",
+        "title": "Pocket Tactics",
         "url": "https://www.pockettactics.com/wuthering-waves/codes",
         "type": "editorial"
       },
       {
-        "title": "Timesaver — conferência de novembro",
-        "url": "https://timesaver.gg/blog/wuthering-waves-livestream-codes",
+        "title": "TheTechBasket",
+        "url": "https://www.thetechbasket.com/wuthering-waves-codes/",
         "type": "editorial"
       }
     ],
-    "verifiedOn": "2026-11-26"
+    "verifiedOn": "2026-12-11"
   },
   {
     "game": "zenless-zone-zero",
@@ -456,8 +461,18 @@
       "20 Policromos",
       "2.222 Dennies"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
+      {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      },
       {
         "title": "Icy Veins",
         "url": "https://www.icy-veins.com/zenless-zone-zero/redemption-codes",
@@ -474,7 +489,8 @@
         "type": "comunidade"
       }
     ],
-    "publishedOn": "2026-11-22"
+    "publishedOn": "2026-11-22",
+    "needsReview": true
   },
   {
     "game": "zenless-zone-zero",
@@ -504,8 +520,18 @@
       "20 Policromos",
       "2.222 Dennies"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
+      {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      },
       {
         "title": "Icy Veins",
         "url": "https://www.icy-veins.com/zenless-zone-zero/redemption-codes",
@@ -522,7 +548,8 @@
         "type": "comunidade"
       }
     ],
-    "publishedOn": "2026-11-22"
+    "publishedOn": "2026-11-22",
+    "needsReview": true
   },
   {
     "game": "zenless-zone-zero",
@@ -552,8 +579,18 @@
       "20 Policromos",
       "2.222 Dennies"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
+      {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      },
       {
         "title": "Icy Veins",
         "url": "https://www.icy-veins.com/zenless-zone-zero/redemption-codes",
@@ -570,7 +607,8 @@
         "type": "comunidade"
       }
     ],
-    "publishedOn": "2026-11-22"
+    "publishedOn": "2026-11-22",
+    "needsReview": true
   },
   {
     "game": "zenless-zone-zero",
@@ -602,6 +640,16 @@
     ],
     "sources": [
       {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      },
+      {
         "title": "Icy Veins — lista de novembro",
         "url": "https://www.icy-veins.com/zenless-zone-zero/redemption-codes",
         "type": "editorial"
@@ -612,7 +660,8 @@
         "type": "comunidade"
       }
     ],
-    "verifiedOn": "2026-11-26"
+    "verifiedOn": "2026-12-11",
+    "needsReview": true
   },
   {
     "game": "zenless-zone-zero",
@@ -621,8 +670,18 @@
       "60 Policromos",
       "6.666 Dennies"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
+      {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      },
       {
         "title": "Icy Veins",
         "url": "https://www.icy-veins.com/zenless-zone-zero/redemption-codes",
@@ -639,7 +698,8 @@
         "type": "comunidade"
       }
     ],
-    "publishedOn": "2026-11-20"
+    "publishedOn": "2026-11-20",
+    "needsReview": true
   },
   {
     "game": "zenless-zone-zero",
@@ -647,8 +707,18 @@
     "rewards": [
       "50 Policromos"
     ],
-    "verifiedOn": "2026-11-26",
+    "verifiedOn": "2026-12-11",
     "sources": [
+      {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      },
       {
         "title": "HoYoverse — código no resumo oficial da versão 3.4",
         "url": "https://zenless.hoyoverse.com/m/en-us/news/167509",
@@ -670,7 +740,8 @@
         "type": "comunidade"
       }
     ],
-    "publishedOn": "2026-11-20"
+    "publishedOn": "2026-11-20",
+    "needsReview": true
   },
   {
     "game": "petit-planet",
@@ -1065,6 +1136,492 @@
         "title": "GRYPHLINE — campanha da lista de desejos Steam",
         "url": "https://endfield.gryphline.com/en-us/news/3838",
         "type": "oficial"
+      }
+    ]
+  },
+  {
+    "game": "genshin-impact",
+    "code": "GS73XIABBB",
+    "rewards": [
+      "30.000 Mora",
+      "3 Lições do Herói",
+      "5 Minérios de Refinamento Místico"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Timesaver",
+        "url": "https://timesaver.gg/blog/genshin-impact-codes-october-2026",
+        "type": "editorial"
+      },
+      {
+        "title": "GamerTag Mythras",
+        "url": "https://gamertagmythras.com/blog/genshin-impact/genshin-impact-codes",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true,
+    "publishedOn": "2026-12-09"
+  },
+  {
+    "game": "genshin-impact",
+    "code": "GS73XOQOTQ",
+    "rewards": [
+      "30.000 Mora",
+      "3 Lições do Herói",
+      "5 Minérios de Refinamento Místico"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "GamerTag Mythras",
+        "url": "https://gamertagmythras.com/blog/genshin-impact/genshin-impact-codes",
+        "type": "editorial"
+      },
+      {
+        "title": "AAYYY",
+        "url": "https://www.aayyy.com/genshin-impact/codes",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true
+  },
+  {
+    "game": "genshin-impact",
+    "code": "ANASTASYA",
+    "rewards": [
+      "20.000 Mora",
+      "2 Lições do Herói",
+      "2 Minérios de Refinamento Místico"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Dexerto",
+        "url": "https://www.dexerto.com/genshin-impact/genshin-impact-codes-redeem-primogems-mora-1428686/",
+        "type": "editorial"
+      },
+      {
+        "title": "AAYYY",
+        "url": "https://www.aayyy.com/genshin-impact/codes",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true
+  },
+  {
+    "game": "genshin-impact",
+    "code": "BDDXLL2RKD9S",
+    "rewards": [
+      "60 Gemas Essenciais",
+      "5 Experiências do Aventureiro"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Dexerto",
+        "url": "https://www.dexerto.com/genshin-impact/genshin-impact-codes-redeem-primogems-mora-1428686/",
+        "type": "editorial"
+      },
+      {
+        "title": "Timesaver",
+        "url": "https://timesaver.gg/blog/genshin-impact-codes-october-2026",
+        "type": "editorial"
+      },
+      {
+        "title": "GameWith",
+        "url": "https://gamewith.net/genshin-impact/article/show/22737",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true
+  },
+  {
+    "game": "honkai-star-rail",
+    "code": "HT4DV8SBYFTB",
+    "rewards": [
+      "100 Jades Estelares",
+      "50.000 Créditos"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Honkai: Star Rail — programa 4.8",
+        "url": "https://www.hoyolab.com/article/47758481",
+        "type": "oficial"
+      },
+      {
+        "title": "GachaFans — recompensas da 4.8",
+        "url": "https://gachafans.com/hsr/news/version-4-8-special-program-recap-codes",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2026-12-13T16:00:00Z"
+  },
+  {
+    "game": "honkai-star-rail",
+    "code": "7SLDDQTSZESF",
+    "rewards": [
+      "100 Jades Estelares",
+      "5 Guias do Viajante"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Honkai: Star Rail — programa 4.8",
+        "url": "https://www.hoyolab.com/article/47758481",
+        "type": "oficial"
+      },
+      {
+        "title": "GachaFans — recompensas da 4.8",
+        "url": "https://gachafans.com/hsr/news/version-4-8-special-program-recap-codes",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2026-12-13T16:00:00Z"
+  },
+  {
+    "game": "honkai-star-rail",
+    "code": "4A5DU8BBHXT3",
+    "rewards": [
+      "100 Jades Estelares",
+      "4 Éteres Refinados"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Honkai: Star Rail — programa 4.8",
+        "url": "https://www.hoyolab.com/article/47758481",
+        "type": "oficial"
+      },
+      {
+        "title": "GachaFans — recompensas da 4.8",
+        "url": "https://gachafans.com/hsr/news/version-4-8-special-program-recap-codes",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2026-12-13T16:00:00Z"
+  },
+  {
+    "game": "wuthering-waves",
+    "code": "NEWFEDERATION",
+    "rewards": [
+      "100 Astrites",
+      "3 Premium Resonance Potions",
+      "2 Advanced Revival Inhalers"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Kuro Games — transmissão 4.0",
+        "url": "https://www.youtube.com/watch?v=Kb8wSnPD7FE",
+        "type": "oficial"
+      },
+      {
+        "title": "Kuro Games — códigos e prazo no Japão",
+        "url": "https://x.com/WW_JP_Official/status/2131374208462868847",
+        "type": "oficial"
+      },
+      {
+        "title": "GachaFans — recompensas da 4.0",
+        "url": "https://gachafans.com/wuwa/news/version-4-0-preview-broadcast-recap-codes",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2026-12-13T16:00:00Z"
+  },
+  {
+    "game": "wuthering-waves",
+    "code": "CHAPTEROFTHEYEAR",
+    "rewards": [
+      "100 Astrites",
+      "2 Premium Enclosure Tank III",
+      "40.000 Créditos de Concha"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Kuro Games — transmissão 4.0",
+        "url": "https://www.youtube.com/watch?v=Kb8wSnPD7FE",
+        "type": "oficial"
+      },
+      {
+        "title": "Kuro Games — códigos e prazo no Japão",
+        "url": "https://x.com/WW_JP_Official/status/2131374208462868847",
+        "type": "oficial"
+      },
+      {
+        "title": "GachaFans — recompensas da 4.0",
+        "url": "https://gachafans.com/wuwa/news/version-4-0-preview-broadcast-recap-codes",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2026-12-13T16:00:00Z"
+  },
+  {
+    "game": "wuthering-waves",
+    "code": "MECHREADY",
+    "rewards": [
+      "100 Astrites",
+      "20 Premium Tuners",
+      "5 Advanced Sealed Tubes"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Kuro Games — transmissão 4.0",
+        "url": "https://www.youtube.com/watch?v=Kb8wSnPD7FE",
+        "type": "oficial"
+      },
+      {
+        "title": "Kuro Games — códigos e prazo no Japão",
+        "url": "https://x.com/WW_JP_Official/status/2131374208462868847",
+        "type": "oficial"
+      },
+      {
+        "title": "GachaFans — recompensas da 4.0",
+        "url": "https://gachafans.com/wuwa/news/version-4-0-preview-broadcast-recap-codes",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2026-12-13T16:00:00Z"
+  },
+  {
+    "game": "zenless-zone-zero",
+    "code": "RETURN2ZZZ",
+    "rewards": [
+      "60 Policromos",
+      "6.666 Dennies"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Gachage",
+        "url": "https://gachage.win/zzz/codes/",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true,
+    "publishedOn": "2026-12-04"
+  },
+  {
+    "game": "zenless-zone-zero",
+    "code": "SUNBRINGERCOMBAT34",
+    "rewards": [
+      "50 Policromos"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "ZenlessCodes",
+        "url": "https://zenlesscodes.com/",
+        "type": "editorial"
+      },
+      {
+        "title": "LevelRig",
+        "url": "https://levelrig.com/guides/zenless-zone-zero-codes",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true,
+    "publishedOn": "2026-12-05",
+    "editorialNote": "Servidor América relatado por fonte secundária."
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPLCOZYGIFT",
+    "rewards": [
+      "5 Apitos do Mar de Curios"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "HoYoverse — presente de inverno",
+        "url": "https://x.com/PetitPlanetGame/status/2131380983488266746",
+        "type": "oficial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2027-01-05T23:59:00+08:00"
+  },
+  {
+    "game": "petit-planet",
+    "code": "8BPTGJZNWM8Z",
+    "rewards": [
+      "50 Dough"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "HoYoverse — chuva de meteoros",
+        "url": "https://x.com/PetitPlanetGame/status/2131343238246085017",
+        "type": "oficial"
+      },
+      {
+        "title": "Petit Planet Wiki",
+        "url": "https://petitplanet.wiki/Redemption_Code",
+        "type": "comunidade"
+      },
+      {
+        "title": "Gachafeed",
+        "url": "https://gachafeed.moe/petitplanet/codes/",
+        "type": "editorial"
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "expiresAt": "2026-12-17T23:59:00+08:00"
+  },
+  {
+    "game": "petit-planet",
+    "code": "PTPL1204LIFE3",
+    "rewards": [
+      "3 Quartz"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Petit Planet Wiki",
+        "url": "https://petitplanet.wiki/Redemption_Code",
+        "type": "comunidade"
+      },
+      {
+        "title": "Petit Planet DB",
+        "url": "https://petitplanetdb.wiki/codes",
+        "type": "comunidade"
+      }
+    ],
+    "needsReview": true
+  },
+  {
+    "game": "arknights-endfield",
+    "code": "ENDFIELDGIFT",
+    "rewards": [
+      "150 Oroberyl",
+      "10.000 T-Creds",
+      "20 Intermediate Combat Records",
+      "20 Arms INSP Kits"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Dexerto",
+        "url": "https://www.dexerto.com/wikis/arknights-endfield/arknights-endfield-codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Endfield Wiki",
+        "url": "https://endfieldgame.wiki/codes/active-codes/",
+        "type": "comunidade"
+      },
+      {
+        "title": "GachaFans",
+        "url": "https://gachafans.com/endfield/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Gachafeed — disponibilidade não corroborada",
+        "url": "https://gachafeed.moe/endfield/codes/",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true
+  },
+  {
+    "game": "arknights-endfield",
+    "code": "ENDFIELD4PC",
+    "rewards": [
+      "13.000 T-Creds",
+      "2 Advanced Combat Records",
+      "2 Arms INSP Kits"
+    ],
+    "verifiedOn": "2026-12-11",
+    "sources": [
+      {
+        "title": "Dexerto",
+        "url": "https://www.dexerto.com/wikis/arknights-endfield/arknights-endfield-codes/",
+        "type": "editorial"
+      },
+      {
+        "title": "Endfield Wiki",
+        "url": "https://endfieldgame.wiki/codes/active-codes/",
+        "type": "comunidade"
+      },
+      {
+        "title": "GachaFans",
+        "url": "https://gachafans.com/endfield/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Talos Ledger",
+        "url": "https://talos-ledger.pages.dev/codes/",
+        "type": "comunidade"
+      },
+      {
+        "title": "Gachafeed — disponibilidade não corroborada",
+        "url": "https://gachafeed.moe/endfield/codes/",
+        "type": "editorial"
+      }
+    ],
+    "needsReview": true,
+    "editorialNote": "As fontes divergem sobre a validade. Restrição a PC relatada."
+  },
+  {
+    "game": "honkai-star-rail",
+    "code": "REDVELVETFR1",
+    "rewards": [
+      "60 Jades Estelares"
+    ],
+    "verifiedOn": "2026-12-11",
+    "publishedOn": "2026-12-11",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "Pocket Tactics",
+        "url": "https://www.pockettactics.com/honkai-star-rail/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Animon Life — HoYoFair",
+        "url": "https://www.animonlifeofficial.com/animon-hub/honkai-star-rail-codes",
+        "type": "editorial"
+      }
+    ]
+  },
+  {
+    "game": "honkai-star-rail",
+    "code": "2026HYFXOXO",
+    "rewards": [
+      "60 Jades Estelares"
+    ],
+    "verifiedOn": "2026-12-11",
+    "publishedOn": "2026-12-11",
+    "needsReview": true,
+    "sources": [
+      {
+        "title": "Pocket Tactics",
+        "url": "https://www.pockettactics.com/honkai-star-rail/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Animon Life — HoYoFair",
+        "url": "https://www.animonlifeofficial.com/animon-hub/honkai-star-rail-codes",
+        "type": "editorial"
       }
     ]
   }

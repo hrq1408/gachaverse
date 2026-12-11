@@ -28,7 +28,7 @@ export const games = [
   {
     slug: 'arknights-endfield', name: 'Arknights: Endfield', mark: 'AEF', theme: 'endfield',
     studio: 'GRYPHLINE', official: 'https://endfield.gryphline.com/en-us/',
-    redemption: 'https://endfield.gryphline.com/en-us/news/1329',
+    redemption: 'https://endfield.gryphline.com/en-us/news/3838',
   },
 ] as const;
 
