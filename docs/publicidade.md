@@ -12,7 +12,9 @@ A opção no rodapé não escreve sinais TCF ou GPP. Depois da autorização loc
 
 ## Liberação e rollback
 
-O workflow só arma a tag quando a variável de repositório ADSENSE_RELEASE_VERIFIED for true. Ela fornece os valores de NEXT_PUBLIC_ADS_ENABLED, NEXT_PUBLIC_ADSENSE_AUTO_ADS e NEXT_PUBLIC_ADSENSE_CMP_VERIFIED no build do portal. NEXT_PUBLIC_ADSENSE_CLIENT_ID identifica o editor pela configuração versionada. Os padrões locais estão desativados. A variável atesta a revisão real e não deve ser criada antes de confirmar os fluxos.
+Depois que o painel do AdSense mostrar o site como Pronto, configure a variável de repositório ADSENSE_APPROVED=true em Settings → Secrets and variables → Actions → Variables e execute o deploy. Ela seleciona o AdSense como provedor, liga NEXT_PUBLIC_ADS_ENABLED, NEXT_PUBLIC_ADSENSE_APPROVED e NEXT_PUBLIC_ADSENSE_AUTO_ADS e desliga o Adsterra, que é mutuamente exclusivo. ADS_EMERGENCY_OFF=true desliga qualquer provedor no próximo deploy. NEXT_PUBLIC_ADSENSE_CLIENT_ID identifica o editor pela configuração versionada. Os padrões locais continuam desativados.
+
+Com publicidade ativa, o primeiro aviso de privacidade descreve a medição e os anúncios. Aceitar tudo autoriza os dois, Recusar nega os dois e Personalizar mantém as escolhas separadas. A verificação regional do Worker continua limitando a veiculação ao Brasil.
 
 Em homologação, desative a veiculação de Auto ads no painel antes de usar a tag real. Confira o aviso europeu, a mensagem e o opt-out dos EUA, aceite e recusa no Brasil, links de revisão, revogação e as requisições por região em desktop e mobile. O Google documenta a prévia de mensagem com o parâmetro fc, que pressupõe mensagem publicada e tag presente. Confirme no painel a política de privacidade vinculada e revise exclusões da calculadora, migração e controles, a densidade e os formatos sobrepostos. Se for preciso desativar a integração, desligue Auto ads no painel e rode o workflow com a variável ausente ou false.
 

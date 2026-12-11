@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { publicPaths } from '@/content/editorial';
+import { articles, publicPaths } from '@/content/editorial';
 import { site } from '@/lib/site';
 import { articleAlternates } from '@/i18n/articles';
 import { guideAlternates, homeAlternates, internationalSitemapPaths, localizedNewsAlternates } from '@/i18n/seo';
@@ -11,9 +11,12 @@ export const dynamic = 'force-static';
 export default function sitemap(): MetadataRoute.Sitemap {
   const origin = site.url;
   if (!origin) return [];
+  const updated = new Map(articles.map(article => [`/artigos/${article.slug}/`, article.atualizacao]));
   function row(path: string, languages: Alternates = {}) {
+    const lastModified = updated.get(path);
     return {
       url: new URL(path, origin).href,
+      ...(lastModified && { lastModified }),
       ...((languages.en || languages.es) && { alternates: { languages: Object.fromEntries(
         Object.entries(languages).map(([locale, href]) => [locale, new URL(href, origin).href]),
       ) } }),

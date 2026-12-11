@@ -11,6 +11,8 @@ export const messages = {
     policy: 'Política de privacidade', allowAnalytics: 'Permitir medição de audiência', allowAds: 'Permitir publicidade do Google',
     adNotice: 'Esta opção se aplica à publicidade no Brasil. Se você autorizar, o Google AdSense pode usar cookies, dados do dispositivo e informações da visita para exibir e medir anúncios, inclusive personalizados. Você pode retirar a autorização neste painel.',
     google: 'Como o Google usa esses dados', saveError: 'O navegador não permitiu salvar a alteração de publicidade.',
+    consentBodyAds: 'Com sua permissão, usamos o Google Analytics para saber quais jogos e guias recebem visitas e exibimos anúncios que mantêm o portal gratuito. Os anúncios podem usar cookies e dados do dispositivo para exibir e medir publicidade. Aceitar tudo autoriza os dois. Em Personalizar, você escolhe cada um. Sua escolha pode ser alterada no rodapé.',
+    acceptAll: 'Aceitar tudo',
     save: 'Salvar preferências', accept: 'Aceitar', decline: 'Recusar', customize: 'Personalizar',
   },
   en: {
@@ -23,6 +25,8 @@ export const messages = {
     policy: 'Privacy policy', allowAnalytics: 'Allow audience measurement', allowAds: 'Allow Google advertising',
     adNotice: 'This option applies to advertising in Brazil. If you allow it, Google AdSense may use cookies, device data and visit information to show and measure ads, including personalized ads. You can withdraw permission here.',
     google: 'How Google uses this information', saveError: 'Your browser did not save the advertising preference.',
+    consentBodyAds: 'With your permission, we use Google Analytics to understand which games and guides people visit, and we show ads that keep the site free. Ads may use cookies and device data to show and measure advertising. Accept all allows both. Under Customize, you can choose each one. You can change your choice in the footer.',
+    acceptAll: 'Accept all',
     save: 'Save preferences', accept: 'Accept', decline: 'Decline', customize: 'Customize',
   },
   es: {
@@ -35,6 +39,8 @@ export const messages = {
     policy: 'Política de privacidad', allowAnalytics: 'Permitir la medición de audiencia', allowAds: 'Permitir publicidad de Google',
     adNotice: 'Esta opción se aplica a la publicidad en Brasil. Si la autorizas, Google AdSense puede usar cookies, datos del dispositivo e información de la visita para mostrar y medir anuncios, incluidos anuncios personalizados. Puedes retirar el permiso en este panel.',
     google: 'Cómo usa Google esta información', saveError: 'El navegador no pudo guardar la preferencia de publicidad.',
+    consentBodyAds: 'Con tu permiso, usamos Google Analytics para saber qué juegos y guías reciben visitas y mostramos anuncios que mantienen el portal gratuito. Los anuncios pueden usar cookies y datos del dispositivo para mostrar y medir publicidad. Aceptar todo autoriza ambos. En Personalizar, eliges cada uno. Puedes cambiar tu elección en el pie de página.',
+    acceptAll: 'Aceptar todo',
     save: 'Guardar preferencias', accept: 'Aceptar', decline: 'Rechazar', customize: 'Personalizar',
   },
 } satisfies Record<Locale, Record<string, string>>;
