@@ -27,7 +27,7 @@ const officialHosts = new Set([
   'www.nintendo.com','www.nintendo.co.jp','www.playstation.com','blog.playstation.com','www.xbox.com','news.xbox.com',
   'thegameawards.com','www.thegameawards.com','press.na.square-enix.com','thewaltdisneycompany.com','pathofexile2.com','www.pathofexile.com','www.pathofexile2.com',
   'www.bungie.net','press.bungie.com','www.warframe.com','forums.warframe.com','www.minecraft.net','help.minecraft.net','www.microsoft.com',
-  'www.rockstargames.com','www.roblox.com','www.fortnite.com','communities.epicgames.com',
+  'www.rockstargames.com','www.marvelrivals.com','endfield.gryphline.com','store.playstation.com','www.roblox.com','www.fortnite.com','communities.epicgames.com',
 ]);
 
 export function secureEditorialUrl(raw: string) {

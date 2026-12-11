@@ -20,7 +20,7 @@ import s from './meta-console.module.css';
 const sections = ['overview', 'characters', 'team', 'builds', 'materials', 'updates'] as const;
 const icons = [LayoutDashboard, Users, Crosshair, Shield, Boxes, History];
 const defaultGame = 'zenless-zone-zero';
-const combatGames = games.filter(game => game.slug !== 'petit-planet');
+const combatGames = games.filter(game => game.slug !== 'petit-planet' && game.slug !== 'arknights-endfield');
 const subscribe = (update: () => void) => {
   window.addEventListener('hashchange', update);
   return () => window.removeEventListener('hashchange', update);

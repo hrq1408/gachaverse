@@ -25,6 +25,7 @@ const steps: Record<Game['slug'], string> = {
   'genshin-impact': 'Entre na sua conta HoYoverse, escolha o servidor e confira o apelido antes de colar o código. Recolha a recompensa no correio do jogo.',
   'zenless-zone-zero': 'Conclua a missão do prólogo que libera o resgate. No site oficial, entre na sua conta e selecione o servidor. No jogo, use Menu, Mais e Código de resgate.',
   'wuthering-waves': 'Dentro do jogo, abra Configurações, Outros e Código de resgate. Digite o código, confirme e confira o correio.',
+  'arknights-endfield': 'No jogo, abra Protocol Synchronizer, Settings, Platform & Account e Exchange Code.',
   'petit-planet': 'No jogo, abra Configurações, Conta e Código de resgate. Depois, recolha a recompensa na PuffPost Box.',
 };
 
@@ -35,6 +36,7 @@ const localizedSteps = {
     'genshin-impact': 'Sign in to your HoYoverse Account, choose your server, and check your nickname. Paste the code and claim the reward from in-game mail.',
     'zenless-zone-zero': 'Finish the prologue mission that unlocks redemption. Sign in and choose your server on the official site, or use Menu, More, and Redemption Code in the game.',
     'wuthering-waves': 'In the game, open Settings, Other, and Redemption Code. Enter the code, confirm, and check your mail.',
+    'arknights-endfield': 'In the game, open Protocol Synchronizer, Settings, Platform & Account, and Exchange Code.',
     'petit-planet': 'In the game, open Settings, Account, and Redemption Code. Collect the reward from the PuffPost Box.',
   },
   es: {
@@ -42,6 +44,7 @@ const localizedSteps = {
     'genshin-impact': 'Inicia sesión en HoYoverse, elige el servidor y verifica tu nombre. Introduce el código y recoge la recompensa en el correo del juego.',
     'zenless-zone-zero': 'Completa la misión del prólogo que desbloquea el canje. Inicia sesión y elige el servidor en el sitio oficial, o usa las opciones de canje del menú del juego.',
     'wuthering-waves': 'Dentro del juego, abre los ajustes y busca la opción de canje en la sección de otras opciones. Introduce el código y revisa el correo.',
+    'arknights-endfield': 'Abre Protocol Synchronizer, Settings, Platform & Account y Exchange Code en el juego.',
     'petit-planet': 'Abre Ajustes, Cuenta y Código de canje en el juego. Después, recoge la recompensa en el buzón PuffPost.',
   },
 };

@@ -1,3 +1,4 @@
+import { endfieldCopy, endfieldOperators, endfieldSource, endfieldTrailer, endfieldRosterSource, endfieldCombatSource } from '@/content/endfield';
 import { buildCharacters, characterPath } from '@/features/build-lab/catalog';
 import Link from 'next/link';
 import { AdBanner } from '@/components/ad-banner';
@@ -47,17 +48,48 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
       gamePlatform:['PC','Android','iOS'], publisher:{ '@type':'Organization', name:game.studio },
       genre:'Life simulation',
     }) }} />}
-    <PageHeading eyebrow={game.studio} title={game.name} description={game.slug === 'petit-planet' ? petitLaunch.descriptions[locale] : c.description} />
+    <PageHeading eyebrow={game.studio} title={game.name} description={game.slug === 'petit-planet' ? petitLaunch.descriptions[locale] : game.slug === 'arknights-endfield' ? endfieldCopy[locale].intro : c.description} />
     <a className="button secondary official" href={game.official}>{c.official}</a>
     <Link className="button secondary official ml-2" href={codes}>{c.redeem}</Link>
     {game.slug === 'petit-planet' && <Link className="button primary official ml-2" href={toolPath('planet', locale)}>{planetCenterLabel(locale)}</Link>}
-    <h2 className="mb-4 text-xl font-bold">{c.available}</h2>
+    {game.slug === 'arknights-endfield' && <>
+      {site.url && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
+        '@context':'https://schema.org', '@type':'VideoGame', name:game.name, inLanguage:locale,
+        url:new URL(gameHubPath(game.slug,locale),site.url).href, sameAs:game.official,
+        image:new URL('/images/jogos/arknights-endfield.webp',site.url).href,
+        publisher:{ '@type':'Organization', name:game.studio }, genre:'Action RPG',
+      }) }} />}
+      <EndfieldOverview locale={locale} />
+    </>}
+    {publishedSections(game).length > 0 && <h2 className="mb-4 text-xl font-bold">{c.available}</h2>}
     <div className="card-grid">{publishedSections(game).map(section => <SectionCard key={section.slug} section={section} game={game} locale={locale} />)}</div>
     <AdSlot placement="game" locale={locale} />
     {guides.length > 0 && <><section id="guias" className="mt-8">
       <h2 className="mb-4 text-xl font-bold">{c.guides} {game.name}</h2>
       <div className="editorial-grid">{guides.map(article => <ArticleCard key={article.slug} article={article} locale={locale} />)}</div>
     </section></>}
+  </div>;
+}
+
+function EndfieldOverview({ locale }: { locale: Locale }) {
+  const c = endfieldCopy[locale];
+  return <div className="content-stack editorial-stack my-6">
+    <section className="panel">
+      <h2>{c.operators}</h2>
+      <ul className="card-grid">{endfieldOperators.map(operator => <li className="section-card" key={operator.name}>
+        <strong>{operator.name}</strong>
+        {operator.rarity && <p>{c.rarity} · {operator.rarity} ★</p>}
+        {operator.equipment && <p>{c.equipment}: {operator.equipment}</p>}
+      </li>)}</ul>
+      <p><a href={endfieldRosterSource}>{c.operators} · GRYPHLINE</a></p>
+      <p><a href={endfieldSource}>{c.source}</a></p>
+      <p><a href={endfieldCombatSource}>{c.combat}</a></p>
+    </section>
+    <section className="panel"><h2>{c.recruitment}</h2><p>{c.kay}</p><p>{c.mimino}</p>
+      <p>{c.next} <a href={endfieldTrailer}>{c.trailer}</a></p>
+      <Link href={localizedArticlePath('the-game-awards-2026-anuncios-trailers', locale)}>The Game Awards 2026</Link>
+    </section>
+    <section className="panel"><h2>{c.codes}</h2><p>{c.codeNote}</p></section>
   </div>;
 }
 

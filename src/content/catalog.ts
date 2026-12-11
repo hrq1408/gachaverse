@@ -25,6 +25,11 @@ export const games = [
     studio: 'HoYoverse', official: 'https://planet.hoyoverse.com/pt-pt/',
     redemption: 'https://planet.hoyoverse.com/en-us/redeem',
   },
+  {
+    slug: 'arknights-endfield', name: 'Arknights: Endfield', mark: 'AEF', theme: 'endfield',
+    studio: 'GRYPHLINE', official: 'https://endfield.gryphline.com/en-us/',
+    redemption: 'https://endfield.gryphline.com/en-us/news/1329',
+  },
 ] as const;
 
 export const sections = [

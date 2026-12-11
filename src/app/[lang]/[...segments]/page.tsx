@@ -1,3 +1,4 @@
+import { endfieldCopy } from '@/content/endfield';
 import { EditorialArticle, EditorialGame, EditorialIndex } from '@/components/editorial-pages';
 import { notFound } from 'next/navigation';
 import { articleAlternates, publishedTranslations, reviewTranslations, translationPath, translations } from '@/i18n/articles';
@@ -46,7 +47,7 @@ async function resolveRoute(params: Props['params']) {
 
 export async function generateMetadata({ params }: Props) {
   const { lang, entry, tool, game, hub } = await resolveRoute(params);
-  if (hub) return localizedMetadata(lang, hub.name, hub.slug === 'petit-planet' ? petitLaunch.descriptions[lang] :
+  if (hub) return localizedMetadata(lang, hub.name, hub.slug === 'petit-planet' ? petitLaunch.descriptions[lang] : hub.slug === 'arknights-endfield' ? endfieldCopy[lang].intro :
     hubDescription(lang, hub.name), gameHubPath(hub.slug, lang), true, gameHubAlternates(hub.slug));
   if (tool) {
     const [title, description] = toolTitles[lang][tool];

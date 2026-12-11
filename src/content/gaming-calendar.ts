@@ -4,15 +4,35 @@ import { officialEditorialUrl } from '@/lib/gaming-editorial';
 const base = z.object({
   article: z.string().regex(/^[a-z0-9-]+$/), title: z.string().min(1), platform: z.string().min(1),
   source: z.url().refine(officialEditorialUrl), startsAt: z.union([z.iso.date(), z.iso.datetime({offset:true})]),
+  verifiedOn: z.iso.date().optional(),
+  genre: z.enum(['action','rpg','simulation']).optional(),
+  access: z.enum(['free','paid']).optional(),
+  precision: z.enum(['month','year']).optional(),
   endsAt: z.union([z.iso.date(),z.iso.datetime({offset:true})]).optional(),
 });
 
 export const accessKinds = ['permanent','keep','demo','weekend','trial'] as const;
-export const freeGameSchema = base.extend({ kind:z.enum(accessKinds) }).strict()
+export const freeGameSchema = base.extend({ kind:z.enum(accessKinds), stores:z.record(z.string(), z.url().refine(officialEditorialUrl)).optional() }).strict()
   .refine(row=> !row.endsAt || Date.parse(row.endsAt)>Date.parse(row.startsAt))
   .refine(row=>['keep','weekend','trial'].includes(row.kind) ? !!row.endsAt : row.kind !== 'permanent' || !row.endsAt);
 
 const dates = [
+  { article:'the-game-awards-2026-anuncios-trailers', title:'Arknights: Endfield · Workers’ Guards: Roll Call', platform:'Arknights: Endfield',
+    source:'https://endfield.gryphline.com/en-us/news/0740', startsAt:'2026-12-16', kind:'event', access:'free' },
+  { article:'the-game-awards-2026-anuncios-trailers', title:'Metro 2039', platform:'Steam · Epic Games Store · PS5 · Xbox Series',
+    source:'https://blog.playstation.com/2026/09/03/metro-2039-launches-february-4-2027-ps5-pro-gameplay-revealed',
+    startsAt:'2027-02-04', kind:'release', genre:'action', access:'paid' },
+  { article:'the-game-awards-2026-anuncios-trailers', title:'EXODUS', platform:'PS5',
+    source:'https://blog.playstation.com/2026/08/25/gamescom-opening-night-live-highlights-19-games-coming-to-playstation/',
+    startsAt:'2027-04-07', kind:'release', genre:'rpg', access:'paid' },
+  { article:'honkai-star-rail-final-fantasy-vii-tifa', title:'Final Fantasy VII Revelation', platform:'Steam · Epic Games Store · PS5 · Xbox Series · Nintendo Switch 2',
+    source:'https://press.na.square-enix.com/THE-GAME-AWARDS-2026-NEW-FINAL-FANTASY-VII-REVELATION-TRAILER-AND-COLL',
+    startsAt:'2027-04-08', kind:'release', genre:'rpg', access:'paid' },
+  { article:'the-game-awards-2026-anuncios-trailers', title:'The Witcher IV', platform:'PS5',
+    source:'https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/',
+    startsAt:'2028-01-01', precision:'year', kind:'release', genre:'rpg' },
+  { article:'the-game-awards-2026-anuncios-trailers', title:'Marvel Rivals · The Emperor Returns', platform:'Marvel Rivals',
+    source:'https://thewaltdisneycompany.com/news/game-awards-kingdom-hearts-star-wars/', startsAt:'2027-01-08', kind:'update', genre:'action', access:'free' },
   { article:'minecraft-deep-freeze-guia-iniciantes',title:'Minecraft · Deep Freeze',platform:'Minecraft',
     source:'https://www.minecraft.net/en-us/article/deep-freeze-official-release-date',startsAt:'2026-12-08',kind:'release' },
   { article:'warframe-tau-atualizacao',title:'Warframe · Tau',platform:'Warframe',
@@ -30,9 +50,23 @@ const dates = [
     startsAt:'2026-12-17T10:00:00-08:00',endsAt:'2027-01-04T10:00:00-08:00',kind:'sale' },
 ];
 
-export const gamingCalendar = z.array(base.extend({kind:z.enum(['event','release','sale'])}).strict()
+export const gamingCalendar = z.array(base.extend({kind:z.enum(['event','release','sale','update'])}).strict()
   .refine(row=>!row.endsAt || Date.parse(row.endsAt)>Date.parse(row.startsAt))).parse(dates);
 export const freeGameCalendar = z.array(freeGameSchema).parse([
+  { article:'epic-jogos-gratuitos-semana-2026-12-07', title:'Skull and Bones Deluxe Edition', platform:'Epic Games Store',
+    source:'https://store.epicgames.com/p/skull-and-bones--deluxe-edition', startsAt:'2026-12-10T16:00:00Z', endsAt:'2026-12-17T16:00:00Z', verifiedOn:'2026-12-11', kind:'keep' },
+  { article:'the-game-awards-2026-anuncios-trailers', title:'Arknights: Endfield', platform:'Steam · Epic Games Store',
+    stores:{Steam:'https://store.steampowered.com/app/4732690/'},
+    source:'https://store.epicgames.com/p/arknightsendfield-f0f167', startsAt:'2026-12-11', verifiedOn:'2026-12-11', kind:'permanent' },
+  { article:'warframe-tau-atualizacao', title:'Warframe', platform:'Steam',
+    source:'https://store.steampowered.com/app/230410/Warframe', startsAt:'2026-12-11', verifiedOn:'2026-12-11', kind:'permanent' },
+  { article:'fortnite-infinite-como-funciona-sequencia', title:'Fortnite', platform:'PlayStation · Xbox',
+    source:'https://www.playstation.com/en-us/games/fortnite/', startsAt:'2026-12-11', verifiedOn:'2026-12-11', kind:'permanent',
+    stores:{Xbox:'https://www.xbox.com/en-US/games/store/fortnite/BT5P2X999VH2'} },
+  { article:'the-game-awards-2026-anuncios-trailers', title:'Pokémon UNITE', platform:'Nintendo Switch',
+    source:'https://www.nintendo.com/us/store/products/pokemon-unite-switch/', startsAt:'2026-12-11', verifiedOn:'2026-12-11', kind:'permanent' },
+  { article:'steam-lancamentos-promocoes-dezembro-2026', title:'Ember and Blade Demo', platform:'Steam',
+    source:'https://store.steampowered.com/app/3758770/', startsAt:'2026-12-11', verifiedOn:'2026-12-11', kind:'demo' },
   { article:'marathon-symbiosis-acesso-aberto',title:'Marathon · Open Play Week',platform:'Steam · PS5 · Xbox Series',
     source:'https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up',
     startsAt:'2026-12-08',endsAt:'2026-12-15',kind:'trial' },

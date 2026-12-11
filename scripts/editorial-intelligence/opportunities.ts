@@ -16,6 +16,7 @@ export function overlap(a: string, b: string) {
 export function gameFor(query: string) {
   const text = ' ' + normalize(query) + ' ';
   const aliases = {
+  'arknights-endfield': ['endfield', 'arknights'],
     'honkai-star-rail': ['hsr', 'star rail'], 'genshin-impact': ['genshin'],
     'zenless-zone-zero': ['zzz', 'zenless'], 'wuthering-waves': ['wuwa'],
     'petit-planet': ['starsea call'],

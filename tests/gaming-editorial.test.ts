@@ -29,7 +29,7 @@ test('editorias gerais têm rotas trilíngues e publicam matérias sem jogo fict
 });
 
 test('distingue acesso permanente, oferta para manter, demo e fim de semana no calendário',()=>{
-  const launch=gamingCalendar.find(item=>item.kind==='release')!;
+  const launch=gamingCalendar.find(item=>item.title==='Minecraft · Deep Freeze')!;
   assert(freeGameSchema.safeParse({...launch,kind:'permanent'}).success);
   assert(freeGameSchema.safeParse({...launch,kind:'demo'}).success);
   assert(!freeGameSchema.safeParse({...launch,kind:'keep'}).success);

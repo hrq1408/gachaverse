@@ -1,3 +1,4 @@
+import { ScheduleGrid } from './gaming-schedule';
 import Link from 'next/link';
 import { ArticleCard } from './article';
 import { SectionPage } from './page-frames';
@@ -9,11 +10,11 @@ import { selectEditorialNews } from '@/lib/editorial-news';
 import { localizedArticlePath, localizedArticles } from '@/i18n/visual-content';
 
 const copy = {
-  'pt-BR': { browse:'Editorias de games', free:'Jogos gratuitos da semana', all:'Ver todos', source:'Fonte oficial',
+  'pt-BR': { browse:'Editorias de games', free:'Jogos gratuitos disponíveis', all:'Ver todos', source:'Fonte oficial',
     kinds:{keep:'Grátis para manter',permanent:'Free-to-play permanente',demo:'Demonstração',weekend:'Fim de semana gratuito',trial:'Teste temporário', event:'Evento',release:'Lançamento',sale:'Promoção'} },
-  en: { browse:'Gaming coverage', free:'Free games this week', all:'View all', source:'Official source',
+  en: { browse:'Gaming coverage', free:'Free games available', all:'View all', source:'Official source',
     kinds:{keep:'Free to keep',permanent:'Free-to-play',demo:'Demo',weekend:'Free weekend',trial:'Limited-time trial',event:'Event',release:'Release',sale:'Sale'} },
-  es: { browse:'Secciones de videojuegos', free:'Juegos gratis de la semana', all:'Ver todo', source:'Fuente oficial',
+  es: { browse:'Secciones de videojuegos', free:'Juegos gratis disponibles', all:'Ver todo', source:'Fuente oficial',
     kinds:{keep:'Gratis para conservar',permanent:'Free-to-play',demo:'Demo',weekend:'Fin de semana gratis',trial:'Prueba temporal',event:'Evento',release:'Lanzamiento',sale:'Oferta'} },
 } as const;
 
@@ -31,24 +32,13 @@ export function GamingDeskLinks({ locale, current }: { locale: Locale; current?:
   </nav>;
 }
 
-function ScheduleCards({ category, locale, heading: Heading = 'h3' }: {
-  category: GamingCategory; locale: Locale; heading?: 'h2' | 'h3';
-}) {
-  const entries=category==='jogos-gratuitos'?freeGameCalendar:
-    category==='eventos'?gamingCalendar.filter(row=>row.kind==='event'):
-      category==='lancamentos'?gamingCalendar.filter(row=>row.kind!=='event'):[];
-  if(!entries.length) return null;
-  const fmt=new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'});
-  const day=new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeZone:'UTC'});
-  return <ul className="card-grid">
-    {entries.map(row=><li className="section-card" key={row.title}>
-      <p className="eyebrow">{copy[locale].kinds[row.kind]} · {row.platform}</p>
-      <Heading>{row.title}</Heading>
-      <p><time dateTime={row.startsAt}>{(row.startsAt.length===10?day:fmt).format(new Date(row.startsAt))}</time>{row.endsAt&&
-        <> – <time dateTime={row.endsAt}>{(row.endsAt.length===10?day:fmt).format(new Date(row.endsAt))}</time></>}{row.startsAt.length>10?' UTC':''}</p>
-      <a href={row.source}>{copy[locale].source}<span className="sr-only"> · {row.title}</span></a>
-    </li>)}
-  </ul>;
+const scheduleSnapshot = Date.now();
+
+function ScheduleCards({ category, locale, compact = false }: {category: GamingCategory; locale: Locale; compact?: boolean}) {
+ const free = category === 'jogos-gratuitos';
+ const entries = free ? freeGameCalendar : category === 'eventos' ? gamingCalendar.filter(row=>row.kind==='event')
+   : category === 'lancamentos' ? gamingCalendar.filter(row=>row.kind!=='event') : [];
+ return entries.length ? <ScheduleGrid entries={entries} locale={locale} free={free} compact={compact} snapshot={scheduleSnapshot} /> : null;
 }
 
 export function GamingDesk({ category, locale }: { category: GamingCategory; locale: Locale }) {
@@ -56,7 +46,7 @@ export function GamingDesk({ category, locale }: { category: GamingCategory; loc
   return <SectionPage eyebrow="GachaVerse" title={title} description={description} editorial>
     <GamingDeskLinks locale={locale} current={category} />
     <div className="content-stack editorial-stack">
-      <ScheduleCards category={category} locale={locale} heading="h2" />
+      <ScheduleCards category={category} locale={locale} />
       <div className="editorial-grid">
         {deskEntries(category,locale).map(article=><ArticleCard key={article.slug} article={article} locale={locale}
           href={localizedArticlePath(article.slug,locale)} level={2} />)}
@@ -74,7 +64,7 @@ export function GamingHighlights({ locale }: { locale: Locale }) {
         <Link href={toolPath(gamingDesks[category].tool,locale)}>{copy[locale].all}
           <span className="sr-only"> · {gamingDesks[category][locale][0]}</span></Link>
       </div>
-      <ScheduleCards category={category} locale={locale} />
+      <ScheduleCards category={category} locale={locale} compact />
     </section>)}
   </>;
 }

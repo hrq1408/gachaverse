@@ -1048,5 +1048,24 @@
         "type": "oficial"
       }
     ]
+  },
+  {
+    "game": "arknights-endfield",
+    "code": "ENDFIELDSTEAM",
+    "rewards": [
+      "8.000 T-Creds",
+      "2 Elementary Cognitive Carriers",
+      "2 Arms INSP Sets",
+      "1 Special Commemorative Portrait Frame"
+    ],
+    "verifiedOn": "2026-12-11",
+    "expiresAt": "2026-11-25T15:59:59Z",
+    "sources": [
+      {
+        "title": "GRYPHLINE — campanha da lista de desejos Steam",
+        "url": "https://endfield.gryphline.com/en-us/news/3838",
+        "type": "oficial"
+      }
+    ]
   }
 ]

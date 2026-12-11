@@ -5,7 +5,7 @@ import { activeCodes } from '../src/content/redemption';
 import { articles, contentPath, publicPaths } from '../src/content/editorial';
 
 test('every game has a distinct hub, distinct sections and HTTPS official sources', () => {
-  assert.equal(games.length, 5);
+  assert.equal(games.length, 6);
   assert.equal(new Set(games.map(gamePath)).size, games.length);
   for (const game of games) {
     assert.equal(new Set(sections.map((section) => sectionPath(section, game))).size, sections.length);

@@ -1,0 +1,111 @@
+{
+  "id": "arknights-endfield-versao-2-0-o-que-muda",
+  "subject": "arknights-endfield",
+  "cover": "banner",
+  "category": "noticias",
+  "kind": "noticia",
+  "importance": "notable",
+  "reviewed": true,
+  "reviewedOn": "2026-12-11",
+  "publishBy": "2026-12-15",
+  "related": [
+    "the-game-awards-2026-anuncios-trailers"
+  ],
+  "game": "arknights-endfield",
+  "sources": [
+    {
+      "title": "GRYPHLINE — trailer da versão 2.0",
+      "url": "https://www.youtube.com/watch?v=7xexUq5np-8"
+    },
+    {
+      "title": "GRYPHLINE — comunicado de desenvolvimento",
+      "url": "https://endfield.gryphline.com/en-us/news/7011"
+    },
+    {
+      "title": "GRYPHLINE — notas da versão atual",
+      "url": "https://endfield.gryphline.com/en-us/news/0740"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.youtube.com/watch?v=7xexUq5np-8",
+      "claim": "A versão 2.0 foi apresentada no The Game Awards.",
+      "finding": "O trailer oficial apresenta a volta a Rhodes Island."
+    },
+    {
+      "url": "https://endfield.gryphline.com/en-us/news/7011",
+      "claim": "O acesso antecipado a Gypsosia depende de Break the Siege.",
+      "finding": "O comunicado explica a condição e a convivência de missões."
+    },
+    {
+      "url": "https://endfield.gryphline.com/en-us/news/0740",
+      "claim": "O jogo tem atividades vigentes com prazos próprios.",
+      "finding": "As notas de World o’Shrooms confirmam os prazos em horário de servidor."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "arknights-endfield-versao-2-0-o-que-muda",
+      "title": "Arknights: Endfield 2.0: como se preparar para o próximo capítulo",
+      "description": "Saiba o que a GRYPHLINE mostrou de Endfield 2.0 e como preparar seu progresso sem perder os eventos da versão atual.",
+      "alt": "Estandarte geométrico magenta em órbita.",
+      "intro": "A GRYPHLINE mostrou o próximo capítulo de Arknights: Endfield no The Game Awards. Antes de mudar seu planejamento de recrutamento, separe o que o trailer antecipou das atividades que têm regras publicadas.",
+      "sections": [
+        {
+          "title": "O que o trailer confirmou",
+          "body": "A prévia apresenta a versão 2.0 e o retorno a Rhodes Island. O vídeo não dá, por si só, horários de manutenção ou detalhes de recrutamento. Consulte as notas quando o estúdio publicar a programação."
+        },
+        {
+          "title": "Onde avançar agora",
+          "body": "O comunicado de desenvolvimento descreve o futuro desbloqueio antecipado da missão de Gypsosia pelo menu de eventos após Break the Siege. As missões de capítulos diferentes podem coexistir. Terminar esse requisito é uma preparação objetiva; consulte o diário de missões se ainda não chegou a esse ponto."
+        },
+        {
+          "title": "O que tem prazo na versão atual",
+          "body": "As notas de World o’Shrooms colocam o banner em destaque de Kay até 23 de dezembro às 11h59, no horário do servidor. Workers’ Guards: Roll Call começa dia 16 às 12h no mesmo referencial. Confira a tela do seu servidor antes de deixar essas atividades para o último dia."
+        }
+      ]
+    },
+    "en": {
+      "slug": "arknights-endfield-version-2-0-preparation",
+      "title": "Arknights: Endfield 2.0: how to prepare for the next chapter",
+      "description": "See what the Endfield 2.0 trailer confirmed and which quest and event deadlines to check in the current version.",
+      "alt": "Geometric magenta banner in orbit.",
+      "intro": "GRYPHLINE showed the next Arknights: Endfield chapter at The Game Awards. Before changing your recruitment plans, sort confirmed current events from upcoming features.",
+      "sections": [
+        {
+          "title": "What the trailer confirmed",
+          "body": "The preview identifies Version 2.0 and a return to Rhodes Island. It provides no maintenance time or pull schedule by itself. Check the full patch notes when GRYPHLINE posts them."
+        },
+        {
+          "title": "Where to make progress now",
+          "body": "The developer update describes planned early access to the Gypsosia main mission through the Events screen after Break the Siege. Quests from different chapters can coexist. Check your quest journal to see whether you have met the prerequisite."
+        },
+        {
+          "title": "Which current events have deadlines",
+          "body": "The World o’Shrooms notes list Kay’s featured banner through December 23 at 11:59 a.m. server time and Workers’ Guards: Roll Call starting December 16 at noon server time. Check your server’s in-game display before leaving either activity to the last day."
+        }
+      ]
+    },
+    "es": {
+      "slug": "arknights-endfield-version-2-0-preparacion",
+      "title": "Arknights: Endfield 2.0: cómo prepararte para el próximo capítulo",
+      "description": "Descubre qué confirma el avance de Endfield 2.0 y qué requisitos y plazos conviene comprobar en la versión actual.",
+      "alt": "Estandarte geométrico magenta en órbita.",
+      "intro": "GRYPHLINE mostró el próximo capítulo de Arknights: Endfield en The Game Awards. Antes de cambiar tus planes de reclutamiento, distingue los eventos vigentes de las funciones anunciadas.",
+      "sections": [
+        {
+          "title": "Qué presenta el tráiler",
+          "body": "El avance muestra la versión 2.0 y el regreso a Rhodes Island. El vídeo por sí solo no fija horas de mantenimiento ni un calendario de reclutamiento. Consulta las notas cuando se publiquen."
+        },
+        {
+          "title": "Dónde avanzar mientras tanto",
+          "body": "El comunicado de desarrollo detalla el futuro acceso anticipado a Gypsosia desde Eventos tras completar Break the Siege. Las misiones de capítulos distintos pueden coexistir. Consulta el diario de misiones para comprobar el requisito."
+        },
+        {
+          "title": "Qué actividades tienen plazo",
+          "body": "Las notas de World o’Shrooms indican que el reclutamiento destacado de Kay termina el 23 de diciembre a las 11:59 y que Workers’ Guards: Roll Call comienza el 16 de diciembre a las 12:00, hora del servidor. Comprueba el horario del juego antes de dejarlo para el último día."
+        }
+      ]
+    }
+  }
+}

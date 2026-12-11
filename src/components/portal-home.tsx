@@ -1,3 +1,4 @@
+import { localizedArticlePath } from '@/i18n/visual-content';
 import { ArticleCard } from '@/components/article';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Calculator, CalendarDays, ChartNoAxesColumnIncreasing, Gamepad2, Gift } from 'lucide-react';
@@ -86,7 +87,9 @@ export function PortalHome({ locale }: { locale: Locale }) {
     .filter(entry => isRecent(entry, now) && ['no-prazo', 'sem-prazo'].includes(codeStatus(entry, now)))
     .sort((a, b) => (b.publishedOn ?? '').localeCompare(a.publishedOn ?? ''))
     .slice(0, 4);
-  const { highlights, feed: news } = selectHeadlines(entries, editorialDay());
+  const today = editorialDay();
+  const { highlights, feed: news } = selectHeadlines(entries, today);
+  const currentNews = news.filter(article => article.publicacao === today);
   const [lead, ...secondary] = highlights;
   const guides = entries.filter(article => !isEditorialNews(article) && article.categoria === 'artigos').slice(0, 6);
   const editorial = ({
@@ -117,9 +120,16 @@ export function PortalHome({ locale }: { locale: Locale }) {
       {news.length > 0 && <section aria-labelledby="home-latest-heading">
         <div className="section-heading"><h2 id="home-latest-heading">{editorial.latest}</h2><Link href={newsHref}>{editorial.all}</Link></div>
         <GamingDeskLinks locale={locale} />
-        <div className="news-feed-grid home-news-grid" data-editorial-feed>{news.slice(0, 6).map(article =>
+        <div className="news-feed-grid home-news-grid" data-editorial-feed>{(currentNews.length ? currentNews : news).slice(0, 6).map(article =>
           <ArticleCard key={article.slug} article={article} locale={locale} variant="compact" />)}</div>
       </section>}
+      <section>
+        <div className="section-heading"><h2>{locale === 'pt-BR' ? 'Em alta na redação' : locale === 'es' ? 'Destacados de la redacción' : 'Editor’s picks'}</h2>
+          <Link href={toolPath('trends', locale)}>{locale === 'pt-BR' ? 'Ver editoria' : locale === 'es' ? 'Ver sección' : 'View coverage'}</Link></div>
+        <ul className="actions">{['the-game-awards-2026-vencedores-gta-vi','the-game-awards-2026-anuncios-trailers','honkai-star-rail-final-fantasy-vii-tifa'].map((slug,index) =>
+          <li key={slug}><Link className="button secondary" href={localizedArticlePath(slug,locale)}>{['The Game Awards · GOTY','The Game Awards · Trailers','Honkai: Star Rail × Final Fantasy VII'][index]}</Link></li>)}</ul>
+      </section>
+      <GamingHighlights locale={locale} />
       <section id="jogos">
         <div className="section-heading"><h2>{c.games}</h2><Link href={gameDirectoryPath(locale)}>{c.allGames}</Link></div>
         <div className="card-grid games-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>
@@ -148,7 +158,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
         <div className="home-shortcuts">{shortcuts.slice(2, 6).map(({ title, href, icon: Icon }) =>
           <Link className="shortcut" key={href} href={href}><span className="shortcut-icon"><Icon size={22} aria-hidden="true" /></span>{title}</Link>)}</div>
       </section>
-      <GamingHighlights locale={locale} />
+
     </div>
   </>;
 }

@@ -6,6 +6,7 @@ const sources = {
   'genshin-impact': 'https://genshin.hoyoverse.com/pt/news/detail/167370',
   'zenless-zone-zero': 'https://zenless.hoyoverse.com/m/en-us/news/167269',
   'wuthering-waves': 'https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754',
+  'arknights-endfield': 'https://endfield.gryphline.com/en-us/news/0740',
   'petit-planet': 'https://planet.hoyoverse.com/en-us/',
 } as const;
 
