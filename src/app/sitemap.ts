@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { articles, publicPaths } from '@/content/editorial';
 import { site } from '@/lib/site';
-import { articleAlternates } from '@/i18n/articles';
+import { noindexedArticles, searchAlternates } from '@/i18n/articles';
 import { guideAlternates, homeAlternates, internationalSitemapPaths, localizedNewsAlternates } from '@/i18n/seo';
 import type { Alternates } from '@/i18n/locales';
 import { legacyToolAlternates } from '@/i18n/tools';
@@ -22,10 +22,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ) } }),
     };
   }
+  // Matérias curtas ou encerradas continuam no ar com noindex e não entram aqui.
+  const outside = new Set(noindexedArticles().map(row => row.path));
   return [
-    ...publicPaths().map(path => row(path, path === '/' ? homeAlternates : path === '/conteudo/artigos/' ? guideAlternates()
+    ...publicPaths().filter(path => !outside.has(path)).map(path => row(path, path === '/' ? homeAlternates : path === '/conteudo/artigos/' ? guideAlternates()
       : path === '/noticias/' ? localizedNewsAlternates()
-      : path.startsWith('/artigos/') ? articleAlternates(path.split('/')[2]) : legacyToolAlternates(path))),
-    ...internationalSitemapPaths().map(({ path, languages }) => row(path, languages)),
+      : path.startsWith('/artigos/') ? searchAlternates(path.split('/')[2]) : legacyToolAlternates(path))),
+    ...internationalSitemapPaths().filter(({ path }) => !outside.has(path)).map(({ path, languages }) => row(path, languages)),
   ];
 }

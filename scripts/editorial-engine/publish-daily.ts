@@ -16,6 +16,7 @@ import { codeStatus } from '../../src/lib/redemption-status';
 import { similar } from './draft';
 import { collectTrends, discoverVideos, monitorStorefronts, normalize, sourceKey } from './daily';
 import { gamingCategories, officialEditorialUrl } from '../../src/lib/gaming-editorial';
+import { minimumNewArticleWords, textWords } from '../../src/lib/editorial-quality';
 
 const queueDir = 'docs/editorial-engine/fila-publicacao';
 const locales = ['pt-BR','en','es'] as const;
@@ -58,6 +59,11 @@ const packSchema = z.object({
   ), 'Evidências devem cobrir duas fontes distintas do pacote');
 
 type Pack = z.infer<typeof packSchema>;
+
+function packWords(copy: Pack['locales']['en'], locale: string) {
+  const prose = [copy.intro, ...copy.sections.map(section => section.body)].join('\n').replace(/\]\([^)]*\)/g, ']');
+  return textWords(prose, locale);
+}
 
 async function cover(pack: Pack) {
   if (pack.coverArt) {
@@ -176,6 +182,8 @@ async function main() {
     if (!file || (await stat(file)).size > 128_000) throw new Error('Arquivo do pacote inválido.');
     const candidate = packSchema.parse(JSON.parse(await readFile(file, 'utf8')));
     if (!candidate.evidence) throw new Error('Informe as evidências factuais antes de enfileirar um novo pacote.');
+    const short = locales.filter(lang => packWords(candidate.locales[lang], lang) < minimumNewArticleWords);
+    if (short.length) throw new Error('Matéria curta em ' + short.join(', ') + ': cada idioma precisa de ' + minimumNewArticleWords + ' palavras ou mais.');
     if (candidate.coverArt) await cover(candidate);
     if (candidate.reviewedOn !== today) throw new Error('O pacote precisa da data de revisão atual.');
     if ((await queue(today, new Set(), candidate)).length !== 1) throw new Error('Pacote duplicado ou fora da validade.');

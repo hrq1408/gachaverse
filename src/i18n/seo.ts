@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata, site } from '@/lib/site';
-import { articleAlternates, publishedTranslations, translationPath, type Translation } from './articles';
+import { publishedTranslations, searchAlternates, translationPath, type Translation } from './articles';
 import { feedPath, guidesPath, homePath, languageAlternates, translatedLocales, type Alternates, type TranslationLocale } from './locales';
 import { editorialMessages } from './messages';
 import { games } from '@/content/catalog';
@@ -66,7 +66,7 @@ export function internationalSitemapPaths() {
     ...translatedLocales.map(locale => ({ path: homePath(locale), languages: homeAlternates })),
     ...translatedLocales.filter(locale => publishedTranslations.some(entry => entry.locale === locale))
       .map(locale => ({ path: guidesPath(locale), languages: guideAlternates() })),
-    ...publishedTranslations.map(entry => ({ path: translationPath(entry), languages: articleAlternates(entry.editorialId) })),
+    ...publishedTranslations.map(entry => ({ path: translationPath(entry), languages: searchAlternates(entry.editorialId) })),
     ...translatedLocales.flatMap(locale => toolPages.filter(page => page !== 'search' && page !== 'news')
       .map(page => ({ path: toolPath(page, locale), languages: toolAlternates(page) }))),
     ...translatedLocales.filter(locale => localizedNewsAlternates()[locale])

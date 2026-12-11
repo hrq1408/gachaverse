@@ -2,7 +2,7 @@ import { EditorialArticle } from '@/components/editorial-pages';
 import { notFound } from 'next/navigation';
 import { articles, contentPath } from '@/content/editorial';
 import { pageMetadata } from '@/lib/site';
-import { articleAlternates } from '@/i18n/articles';
+import { searchAlternates, searchIndexableArticle } from '@/i18n/articles';
 import { articleSeoTitle, withLanguages } from '@/i18n/seo';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -19,7 +19,8 @@ async function resolveArticle(params: Props['params']) {
 export async function generateMetadata({ params }: Props) {
   const article = await resolveArticle(params);
   const title = articleSeoTitle(article.slug, article.titulo, 'pt-BR');
-  const metadata = withLanguages(pageMetadata(title, article.descricao, contentPath(article)), articleAlternates(article.slug));
+  const index = searchIndexableArticle(article.slug);
+  const metadata = withLanguages(pageMetadata(title, article.descricao, contentPath(article), index), searchAlternates(article.slug));
   return {
     ...metadata,
     authors: [{ name: article.autor }],
