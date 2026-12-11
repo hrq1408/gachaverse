@@ -1,3 +1,5 @@
+import { GameTopUps } from '@/features/partners/partner-offers';
+import { SupportCallout } from '@/features/support/support-callout';
 import { ToolMethodology } from '@/components/tool-methodology';
 import { ArticleCard } from './article';
 import { RedemptionCenter } from './redemption-center';
@@ -39,7 +41,10 @@ export function SectionContent({ section, game, locale = 'pt-BR' }: {
 }) {
   if (section.slug === 'codigos') {
     const codes = game ? redemptionCodes.filter(entry => entry.game === game.slug) : redemptionCodes;
-    return <><RedemptionCenter key={game?.slug ?? 'central'} entries={codes} game={game} snapshot={redemptionSnapshot} locale={locale} />{!game && <ToolMethodology tool="codes" locale={locale} />}</>;
+    return <><RedemptionCenter key={game?.slug ?? 'central'} entries={codes} game={game} snapshot={redemptionSnapshot} locale={locale} />
+      {game && <GameTopUps game={game.slug} name={game.name} locale={locale} />}
+      <SupportCallout locale={locale} />
+      {!game && <ToolMethodology tool="codes" locale={locale} />}</>;
   }
   const entries = locale === 'pt-BR' ? findArticles(section, game) : [];
   const schedule = section.slug === 'calendario' ? gameBanners(game) : [];

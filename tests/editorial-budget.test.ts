@@ -6,9 +6,10 @@ import { test } from 'node:test';
 import { dailyRevisionSlots, editorialSlots } from '../scripts/editorial-engine/daily-budget';
 
 test('editorial budget limits distinct topics among new publications', () => {
-  assert.equal(editorialSlots([]), 5);
-  assert.equal(editorialSlots(['a', 'b', 'a', 'c', 'd']), 1);
-  assert.equal(editorialSlots(['a', 'b', 'c', 'd', 'e', 'f']), 0);
+  assert.equal(editorialSlots([]), 1);
+  assert.equal(editorialSlots(['a']), 0);
+  assert.equal(editorialSlots(['a', 'a']), 0);
+  assert.equal(editorialSlots(['a', 'b', 'c']), 0);
 });
 
 test('revision budget counts each applicable receipt independently of new articles', async () => {
@@ -19,7 +20,7 @@ test('revision budget counts each applicable receipt independently of new articl
     }
     assert.equal(await dailyRevisionSlots('2026-12-10', directory), 3);
     assert.equal(await dailyRevisionSlots('2026-12-11', directory), 5);
-    assert.equal(editorialSlots(['new-topic']), 4);
+    assert.equal(editorialSlots(['new-topic']), 0);
   } finally {
     await rm(directory, { recursive: true, force: true });
   }

@@ -44,6 +44,7 @@ const copy = {
     advertising: [
       'GachaVerse identifies advertising, sponsored placements, and affiliate links. A commercial relationship does not determine editorial conclusions. A qualifying purchase through a disclosed affiliate link may generate compensation for the portal.',
       'An offer is published only after review of the destination, provider, and terms. We call a top-up official only when the publisher confirms authorization for that game, provider, and region.',
+      'Readers can also support the project voluntarily through the support button. Support is optional and does not change guides, rankings, or recommendations.',
     ],
     advertise: [
       'We can evaluate clearly identified sponsorship of guides or calendars, campaigns related to the games we cover, or disclosed affiliate offers.',
@@ -72,6 +73,7 @@ const copy = {
     advertising: [
       'GachaVerse identifica la publicidad, los patrocinios y los enlaces de afiliados. Una relación comercial no determina las conclusiones editoriales. Una compra elegible mediante un enlace de afiliación identificado puede generar compensación para el portal.',
       'Cada oferta se revisa antes de publicarla, incluidos su destino, proveedor y condiciones. Solo describimos una recarga como oficial si el editor confirma la autorización para el juego, el proveedor y la región.',
+      'Los lectores también pueden apoyar el proyecto de forma voluntaria con el botón de apoyo. El apoyo es opcional y no cambia guías, clasificaciones ni recomendaciones.',
     ],
     advertise: [
       'Podemos evaluar patrocinios identificados de guías o calendarios, campañas sobre los juegos que cubrimos y ofertas de afiliación identificadas.',

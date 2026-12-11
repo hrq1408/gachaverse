@@ -130,6 +130,7 @@ capa, validade e links relacionados. Exija uma pergunta útil para o leitor e ex
 Para cada pacote novo, preencha evidence com claim, url e finding. Use URLs de sources e
 explique qual informação a fonte sustenta. Revise datas, fuso, versão e elegibilidade.
 Vagas hoje: novas=$($slots.articles); revisões=$($slots.revisions). Ignore modalidades sem vaga. Priorize uma correção objetiva em artigo existente quando a coleta não trouxer notícia útil.
+Para a matéria nova, prefira os jogos do catálogo (Honkai: Star Rail, Genshin Impact, Zenless Zone Zero, Wuthering Waves, Petit Planet, Arknights: Endfield) e temas ligados às ferramentas próprias do site: códigos, banners, calendário e pity. Use pauta gamer geral só quando não houver nada útil desses jogos.
 Busque no catálogo e no inventário $inventory. Para uma revisão retorne {"reviewExisting":{...}},
 com o objeto conforme revisionSchema de scripts/editorial-engine/revise-existing.ts.
 Copie os três hashes exatos do inventário. Edite apenas um parágrafo sem links por idioma. Cada campo after deve ter até 1400 caracteres e before, se usado, até 900. Mantenha after abaixo de 1300 para margem, sem omitir condições materiais.
