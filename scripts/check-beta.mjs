@@ -126,8 +126,11 @@ try {
     const articles=(await readdir('out/artigos',{withFileTypes:true})).filter(x=>x.isDirectory());
     assert(articles.length>=11);
     for(const a of articles){
-      const url=portal+'/artigos/'+a.name+'/';assert(sitemap.includes(url),url);
+      const url=portal+'/artigos/'+a.name+'/';
       const html=await (await request(url)).text();assert(html.includes('rel="canonical" href="'+url+'"'),url);
+      // Matérias curtas ou encerradas ficam no ar com noindex e fora do sitemap (src/lib/editorial-quality.ts).
+      const noindex=/<meta name="robots" content="noindex/.test(html);
+      assert.equal(sitemap.includes('<loc>'+url+'</loc>'),!noindex,url);
     }
     for(const f of ['ads.txt','google35321f89903e0b6b.html'])assert.deepEqual(Buffer.from(await (await request(portal+'/'+f)).arrayBuffer()),await readFile('public/'+f));
     const assetErrors = [];
