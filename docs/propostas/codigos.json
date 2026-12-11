@@ -10,14 +10,6 @@
   "calendar": {
     "candidates": [
       {
-        "game": "genshin-impact",
-        "version": "7.3",
-        "event": "anuncio-de-banner",
-        "sources": [
-          "https://www.youtube.com/watch?v=BiRyA5HAvFY"
-        ]
-      },
-      {
         "game": "honkai-star-rail",
         "version": "4.8",
         "event": "programa-especial",
