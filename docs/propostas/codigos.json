@@ -12,6 +12,14 @@
       {
         "game": "honkai-star-rail",
         "version": "4.8",
+        "event": "previa-da-versao",
+        "sources": [
+          "https://www.youtube.com/watch?v=ggYdKKfA_WY"
+        ]
+      },
+      {
+        "game": "honkai-star-rail",
+        "version": "4.8",
         "event": "programa-especial",
         "sources": [
           "https://www.youtube.com/watch?v=6turusoT2lU"
@@ -22,7 +30,9 @@
         "version": "4.0",
         "event": "previa-da-versao",
         "sources": [
-          "https://www.youtube.com/watch?v=Kb8wSnPD7FE"
+          "https://www.youtube.com/watch?v=Kb8wSnPD7FE",
+          "https://www.youtube.com/watch?v=QMGPtx5ETK4",
+          "https://www.youtube.com/watch?v=SJUz2kYdKo0"
         ]
       }
     ],
