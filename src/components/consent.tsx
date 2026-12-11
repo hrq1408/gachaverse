@@ -103,7 +103,8 @@ export function Consent({ paths, advertising = 'none', locale = 'pt-BR' }: { pat
     if (value === 'declined') stopAnalytics();
     try { localStorage.setItem(preferenceKey, value); } catch { /* Keep the choice for this visit. */ }
     setPreference(value);
-    const adChoice = custom ? ads : value === 'declined' ? false : undefined;
+    // Na primeira escolha, Aceitar tudo inclui a publicidade descrita no aviso. Personalizar mantém a escolha separada.
+    const adChoice = custom ? ads : value === 'accepted';
     if (advertising !== 'none' && adChoice !== undefined && adChoice !== readAdPreference(providerKey)) {
       try {
         localStorage.setItem(providerKey, adChoice ? 'accepted' : 'declined');
@@ -122,7 +123,7 @@ export function Consent({ paths, advertising = 'none', locale = 'pt-BR' }: { pat
   if (!custom && preference !== null) return null;
   return <aside className="cookie-panel" aria-labelledby="cookie-heading">
     <h2 ref={heading} tabIndex={-1} id="cookie-heading">{custom ? copy.preferences : copy.consentTitle}</h2>
-    <p>{copy.consentBody} <Link href={toolPath('privacy', locale)}>{copy.policy}</Link></p>
+    <p>{advertising !== 'none' && !custom ? copy.consentBodyAds : copy.consentBody} <Link href={toolPath('privacy', locale)}>{copy.policy}</Link></p>
     {custom && <label className="cookie-choice"><input type="checkbox" checked={enabled} onChange={(event) => setEnabled(event.target.checked)} /> {copy.allowAnalytics}</label>}
     {custom && advertising !== 'none' && <>
       <label className="cookie-choice"><input type="checkbox" checked={ads} onChange={(event) => setAds(event.target.checked)} /> {alternative?.allow ?? copy.allowAds}</label>
@@ -131,7 +132,7 @@ export function Consent({ paths, advertising = 'none', locale = 'pt-BR' }: { pat
     </>}
     <div className="cookie-actions">
       {custom ? <button type="button" onClick={() => save(enabled ? 'accepted' : 'declined')}>{copy.save}</button> : <>
-        <button type="button" onClick={() => save('accepted')}>{copy.accept}</button>
+        <button type="button" onClick={() => save('accepted')}>{advertising !== 'none' ? copy.acceptAll : copy.accept}</button>
         <button type="button" onClick={() => save('declined')}>{copy.decline}</button>
         <button type="button" onClick={() => { setAds(readAdPreference(providerKey)); setCustom(true); }}>{copy.customize}</button>
       </>}

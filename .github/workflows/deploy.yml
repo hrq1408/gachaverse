@@ -84,12 +84,15 @@ jobs:
         env:
           SITE_URL: https://gachaversehub.com
           NEXT_PUBLIC_TRACKER_RELEASED: 'true'
-          NEXT_PUBLIC_AD_PROVIDER: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' && 'adsterra' || 'none' }}
-          NEXT_PUBLIC_ADS_EMERGENCY_OFF: ${{ !(vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true') }}
-          NEXT_PUBLIC_ADS_ENABLED: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
-          NEXT_PUBLIC_ADSTERRA_VERIFIED: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
+          # ADSENSE_APPROVED=true (variável do repositório) liga o AdSense depois da aprovação do site no painel.
+          # Ele tem prioridade sobre o Adsterra, porque os dois são mutuamente exclusivos. ADS_EMERGENCY_OFF=true desliga qualquer provedor.
+          NEXT_PUBLIC_AD_PROVIDER: ${{ vars.ADS_EMERGENCY_OFF != 'true' && (vars.ADSENSE_APPROVED == 'true' && 'adsense' || vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' && 'adsterra') || 'none' }}
+          NEXT_PUBLIC_ADS_EMERGENCY_OFF: ${{ !(vars.ADS_EMERGENCY_OFF != 'true' && (vars.ADSENSE_APPROVED == 'true' || vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true')) }}
+          NEXT_PUBLIC_ADS_ENABLED: ${{ vars.ADS_EMERGENCY_OFF != 'true' && (vars.ADSENSE_APPROVED == 'true' || vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true') }}
+          NEXT_PUBLIC_ADSTERRA_VERIFIED: ${{ vars.ADSENSE_APPROVED != 'true' && vars.NEW_DOMAIN_ADS_APPROVED == 'true' && vars.ADSTERRA_EMERGENCY_OFF != 'true' }}
           NEXT_PUBLIC_ADSTERRA_ADDITIONAL_UNITS_VERIFIED: ${{ vars.ADSTERRA_ADDITIONAL_UNITS_VERIFIED == 'true' }}
-          NEXT_PUBLIC_ADSENSE_AUTO_ADS: ${{ vars.NEW_DOMAIN_ADS_APPROVED == 'true' }}
+          NEXT_PUBLIC_ADSENSE_APPROVED: ${{ vars.ADSENSE_APPROVED == 'true' }}
+          NEXT_PUBLIC_ADSENSE_AUTO_ADS: ${{ vars.ADSENSE_APPROVED == 'true' || vars.NEW_DOMAIN_ADS_APPROVED == 'true' }}
           NEXT_PUBLIC_GA_MEASUREMENT_ID: G-LRJH89WQR7
         run: pnpm build
       - name: Restaurar chunks do deploy anterior
