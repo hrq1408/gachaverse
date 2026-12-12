@@ -7,6 +7,8 @@ import { SectionContent } from '@/components/catalog';
 import { games, gamePath, sections, sectionPath } from '@/content/catalog';
 import { sectionHasContent } from '@/content/editorial';
 import { pageMetadata } from '@/lib/site';
+import { withLanguages } from '@/i18n/seo';
+import { codeGameAlternates } from '@/i18n/tools';
 
 type Props = { params: Promise<{ game: string; section: string }> };
 export const dynamicParams = false;
@@ -28,8 +30,9 @@ export async function generateMetadata({ params }: Props) {
   const description = category.slug === 'codigos'
     ? `Consulte códigos de ${entry.name}, recompensas, prazos e fontes. Veja como resgatar no canal oficial.`
     : category.description;
-  return pageMetadata(`${category.title} de ${entry.name}`, description, sectionPath(category, entry),
+  const metadata = pageMetadata(`${category.title} de ${entry.name}`, description, sectionPath(category, entry),
     sectionHasContent(category, entry));
+  return category.slug === "codigos" ? withLanguages(metadata, codeGameAlternates(entry.slug)) : metadata;
 }
 
 export default async function GameSection({ params }: Props) {

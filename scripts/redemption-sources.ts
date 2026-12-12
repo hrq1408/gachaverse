@@ -1,3 +1,4 @@
+import { extractCodeBlocks } from './redemption-extract';
 import type { RedemptionCode } from '../src/content/redemption';
 
 export const officialChannels = {
@@ -9,15 +10,15 @@ export const officialChannels = {
   'arknights-endfield': 'UCowPaVRBzg8CE6K4CB6LJfw',
 } as const;
 type GameSlug = keyof typeof officialChannels;
-type Evidence = { game: GameSlug; code: string; source: string; reward?: number; expiresAt?: string };
+export type Evidence = { game: GameSlug; code: string; source: string; reward?: number; expiresAt?: string; complete?: boolean; publishedAt?: string };
 export type OfficialVideo = { game: GameSlug; id: string; title: string; description: string; publishedAt: string };
 
 const currencies = {
-  'honkai-star-rail': /stellar jades?|jades? estelares?/i,
-  'genshin-impact': /primogems?|gemas? essenciais?/i,
-  'zenless-zone-zero': /polychromes?|policromos?/i,
-  'wuthering-waves': /astrites?/i,
-  'petit-planet': /curio sea whistles?/i,
+  'honkai-star-rail': /stellar jades?|jades? estelares?|jade estelar/i,
+  'genshin-impact': /primogems?|protogemas?|gemas? essenciais?/i,
+  'zenless-zone-zero': /polychromes?|policromos?|películas?/i,
+  'wuthering-waves': /astrites?|astritas?/i,
+  'petit-planet': /curio sea whistles?|apitos? do mar de curios/i,
   'arknights-endfield': /oroberyl/i,
 };
 
@@ -28,7 +29,7 @@ function amount(game: GameSlug, line: string) {
 }
 
 export function extractFeed(xml: string, game: GameSlug): Evidence[] {
-  return feedVideos(xml, game).flatMap(video => extractDescription(video.description, game, video.id));
+  return feedVideos(xml, game).flatMap(video => extractDescription(video.description, game, video.id, video.publishedAt));
 }
 
 function feedVideos(xml: string, game: GameSlug) {
@@ -49,17 +50,13 @@ function feedVideos(xml: string, game: GameSlug) {
   return videos;
 }
 
-export function extractDescription(description: string, game: GameSlug, video: string): Evidence[] {
-    const findings: Evidence[] = [];
-    const codes = [...description.matchAll(/^\s*(?:redemption|redeem|gift) code\s*[:：]\s*([A-Za-z0-9]{4,40})\b/gim)];
-    for (const match of codes) {
-      const context = codes.length === 1 ? description : match[0];
-      const reward = amount(game, /^\s*rewards?\s*[:：]\s*(.+)$/im.exec(context)?.[1] ?? '');
-      const candidate = /\b(?:until|expires(?:\s+at)?)\s+(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:\d{2}))/i.exec(context)?.[1];
-      const expiresAt = candidate && Number.isFinite(Date.parse(candidate)) ? candidate : undefined;
-      findings.push({game, code: match[1], source: 'https://www.youtube.com/watch?v=' + video, reward, expiresAt});
-    }
-  return findings;
+export function extractDescription(description: string, game: GameSlug, video: string, publishedAt?: string): Evidence[] {
+  const currency = currencies[game].source;
+  const quantity = '[1-9][0-9]{0,5}';
+  const single = new RegExp('^(?:(?:' + currency + ') +[×x:]? *' + quantity + '|' + quantity + ' *(?:[×x] *)?(?:' + currency + '))$', 'iu');
+  return extractCodeBlocks(description, line => amount(game, line), single).map(entry => ({
+    ...entry, game, source: 'https://www.youtube.com/watch?v=' + video, publishedAt,
+  }));
 }
 
 export function compareEvidence(evidence: Evidence[], catalog: RedemptionCode[], now: number) {
@@ -70,11 +67,13 @@ export function compareEvidence(evidence: Evidence[], catalog: RedemptionCode[],
     if (!current && entry.expiresAt && Date.parse(entry.expiresAt) <= now) continue;
     const notes = [];
     if (!current) notes.push('Novo candidato');
+    if (current?.needsReview && entry.complete) notes.push('Registro pendente com evidência oficial para conferência');
     if (entry.expiresAt && (!current?.expiresAt || Date.parse(current.expiresAt) !== Date.parse(entry.expiresAt))) notes.push('Prazo diferente ou ainda não cadastrado');
     if (current && entry.reward !== undefined && !current.rewards.some(reward => amount(entry.game, reward) === entry.reward)) notes.push('Quantidade de moeda divergente ou ausente');
-    if (notes.length) candidates.push({ ...entry, notes });
+    if (notes.length) candidates.push({ game: entry.game, code: entry.code, source: entry.source, reward: entry.reward, expiresAt: entry.expiresAt, notes });
   }
-  return candidates.sort((a,b) => (a.game+a.code+a.source).localeCompare(b.game+b.code+b.source));
+  const unique = new Map(candidates.map(item => [JSON.stringify(item), item]));
+  return [...unique.values()].sort((a,b) => (a.game+a.code+a.source).localeCompare(b.game+b.code+b.source));
 }
 
 export async function scanFeeds(apiOnly = false) {
@@ -94,7 +93,7 @@ export async function scanFeeds(apiOnly = false) {
       const xml = await response.text();
       if (!xml.includes('<feed') || !xml.includes(channel)) throw Error('Feed inesperado');
       for (const video of feedVideos(xml, game)) {
-        evidence.push(...extractDescription(video.description, game, video.id));
+        evidence.push(...extractDescription(video.description, game, video.id, video.publishedAt));
         announcements.push(video);
       }
     } catch {
@@ -127,7 +126,7 @@ export async function scanFeeds(apiOnly = false) {
           for (const video of videos.items ?? []) {
             if (video.snippet?.channelId === officialChannels[game] && typeof video.snippet.description === 'string' &&
                 typeof video.id === 'string' && /^[\w-]{11}$/.test(video.id)) {
-              evidence.push(...extractDescription(video.snippet.description, game, video.id));
+              evidence.push(...extractDescription(video.snippet.description, game, video.id, video.snippet.publishedAt));
               announcements.push({ game, id: video.id, description: video.snippet.description,
                 title: typeof video.snippet.title === 'string' ? video.snippet.title : '',
                 publishedAt: typeof video.snippet.publishedAt === 'string' ? video.snippet.publishedAt : '' });

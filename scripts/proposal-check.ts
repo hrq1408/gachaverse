@@ -1,3 +1,4 @@
+import { isOfficialNotice } from './redemption-notices';
 import { readFileSync } from 'node:fs';
 import { z } from 'zod';
 import { games } from '../src/content/catalog';
@@ -8,9 +9,9 @@ const video = z.string().regex(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}
 const timestamp = z.iso.datetime({ offset: true });
 const proposal = z.object({
   candidates: z.array(z.object({
-    game, code, source: video, reward: z.number().int().nonnegative().optional(),
+    game, code, source: z.string(), reward: z.number().int().nonnegative().optional(),
     expiresAt: timestamp.optional(), notes: z.array(z.string().min(1)).nonempty(),
-  }).strict()),
+  }).strict().refine(row => video.safeParse(row.source).success || isOfficialNotice(row.game, row.source))),
   recentlyExpired: z.array(z.object({ game, code, expiresAt: timestamp }).strict()),
   calendar: z.object({
     candidates: z.array(z.object({

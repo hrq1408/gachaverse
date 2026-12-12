@@ -13,6 +13,11 @@ import { redemptionCopy } from '@/i18n/redemption';
 import { localizedCodeNote, localizedReward } from '@/i18n/catalog-copy';
 import { toolPath } from '@/i18n/tools';
 
+const guidePaths = {
+  'pt-BR': '/artigos/onde-resgatar-codigos/',
+  en: '/en/guides/where-to-redeem-codes/',
+  es: '/es/guias/donde-canjear-codigos/',
+};
 const central = '/conteudo/codigos/';
 const pageFor = (game: Game) => gamePath(game) + 'codigos/';
 const statuses = {
@@ -139,12 +144,15 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
     <p role="status" className="redemption-notice">{notice}</p>
     {displayGames.map(item => {
       const inGame = item.slug === "wuthering-waves" || item.slug === "arknights-endfield";
+      const gameEntries = entries.filter(entry => entry.game === item.slug);
+      const lastChecked = gameEntries.reduce((latest, entry) => entry.verifiedOn > latest ? entry.verifiedOn : latest, "");
       const codes = listed.filter(({ entry }) => entry.game === item.slug);
       return <section className="redemption-group" key={item.slug} aria-labelledby={'resgate-' + item.slug}>
         <div className="redemption-instructions">
           <h2 id={'resgate-' + item.slug}>{item.name}</h2>
           <p>{localizedSteps[locale][item.slug]}</p>
-          {!entries.some(entry => entry.game === item.slug && ["no-prazo", "sem-prazo"].includes(codeStatus(entry, now))) &&
+          {lastChecked && <p>{c.latest}: <time dateTime={lastChecked}>{date.format(Date.parse(lastChecked))}</time></p>}
+          {!gameEntries.some(entry => ["no-prazo", "sem-prazo"].includes(codeStatus(entry, now))) &&
             <p>{c.noCurrent}</p>}
           <a className="button secondary" data-game={item.slug} data-redemption="" href={item.redemption}>
             {inGame ? c.instructions : c.official} <ExternalLink size={15} aria-hidden="true" />
@@ -191,6 +199,6 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
           })}</ul>}
       </section>;
     })}
-    <Link className="back-link" href="/artigos/onde-resgatar-codigos/" hrefLang="pt-BR">{c.guide}</Link>
+    <Link className="back-link" href={guidePaths[locale]} hrefLang={locale}>{c.guide}</Link>
   </div>;
 }

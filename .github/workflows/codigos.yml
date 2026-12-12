@@ -10,7 +10,7 @@ on:
       - 'scripts/check-redemption.ts'
       - 'scripts/proposal-check.ts'
       - 'scripts/propor-revisao.sh'
-      - 'scripts/redemption-sources.ts'
+      - 'scripts/redemption-*.ts'
       - 'src/content/petit-planet.ts'
       - 'scripts/editorial-intelligence/youtube-snapshot.ts'
   schedule:
@@ -34,6 +34,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: write
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
       - uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f
@@ -43,9 +44,10 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - name: Validar catálogo e publicar relatório de revisão
         env:
-          HOURLY_CODES_ONLY: ${{ github.event.schedule == '17 0-11,13-23 * * *' }}
+          REDEMPTION_PUBLICATION: ${{ github.ref == 'refs/heads/main' && format('{0}/codigos-publicar.json', runner.temp) || '' }}
+          HOURLY_CODES_ONLY: ${{ (inputs.codes_only || github.event.schedule == '17 0-11,13-23 * * *') }}
           YOUTUBE_DATA_API_KEY: ${{ secrets.YOUTUBE_DATA_API_KEY }}
-          EDITORIAL_YOUTUBE_SNAPSHOT_OUT: ${{ github.event.schedule != '17 0-11,13-23 * * *' && github.repository == 'hrq1408/gachaverse' && github.ref == 'refs/heads/main' && format('{0}/youtube-publico.json', runner.temp) || '' }}
+          EDITORIAL_YOUTUBE_SNAPSHOT_OUT: ${{ (!inputs.codes_only && github.event.schedule != '17 0-11,13-23 * * *') && github.repository == 'hrq1408/gachaverse' && github.ref == 'refs/heads/main' && format('{0}/youtube-publico.json', runner.temp) || '' }}
         run: |
           set -o pipefail
           if [[ "${{ inputs.verify_api }}" == "true" ]]; then
@@ -58,7 +60,7 @@ jobs:
             REDEMPTION_PROPOSAL="$RUNNER_TEMP/codigos.json" pnpm exec tsx scripts/check-redemption.ts --feeds | tee -a "$GITHUB_STEP_SUMMARY"
           fi
       - name: Verificar se há novos candidatos na coleta horária
-        if: github.event.schedule == '17 0-11,13-23 * * *'
+        if: (inputs.codes_only || github.event.schedule == '17 0-11,13-23 * * *')
         id: hourly_review
         run: |
           if [[ -s "$RUNNER_TEMP/codigos-horario.json" ]]; then
@@ -70,6 +72,37 @@ jobs:
           name: codigos-revisao-horaria
           path: ${{ runner.temp }}/codigos-horario.json
           retention-days: 3
+      - name: Validar e publicar novos códigos com evidência completa
+        if: github.ref == 'refs/heads/main' && !inputs.verify_api
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          generated="$RUNNER_TEMP/codigos-publicar.json"
+          [[ -s "$generated" ]] || exit 0
+          git fetch origin main
+          if [[ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]]; then
+            echo 'A main avançou durante a coleta. A próxima execução vai recalcular o catálogo.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cp "$generated" content/resgates/catalogo.json
+          pnpm lint
+          pnpm test
+          pnpm build
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- content/resgates/catalogo.json
+          git commit -m 'feat(codigos): publicar códigos oficiais verificados'
+          git push origin HEAD:refs/heads/main
+          for attempt in 1 2 3; do
+            if gh workflow run deploy.yml --ref main -f indexnow_dry_run=false; then
+              echo 'Deploy solicitado para o catálogo atualizado.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep "$((attempt * 5))"
+          done
+          echo 'O catálogo chegou à main, mas o deploy precisa ser acionado novamente.' >> "$GITHUB_STEP_SUMMARY"
+          exit 1
       - name: Registrar pendências do Build Lab
         run: pnpm exec tsx scripts/check-build-lab.ts "$RUNNER_TEMP/youtube-publico.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Compartilhar somente metadados públicos do YouTube
@@ -88,7 +121,7 @@ jobs:
           retention-days: 3
           if-no-files-found: error
       - name: Abrir ou atualizar proposta editorial
-        if: github.ref == 'refs/heads/main' && !inputs.verify_api && github.event.schedule != '17 0-11,13-23 * * *'
+        if: github.ref == 'refs/heads/main' && !inputs.verify_api && (!inputs.codes_only && github.event.schedule != '17 0-11,13-23 * * *')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

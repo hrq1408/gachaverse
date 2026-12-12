@@ -1,3 +1,5 @@
+import { scanNotices } from './redemption-notices';
+import { planCodePublication } from './redemption-publish';
 import { writeFile } from 'node:fs/promises';
 import { redemptionCodes } from '../src/content/redemption';
 import { codeStatus, reviewIntervalDays } from '../src/lib/redemption-status';
@@ -26,7 +28,15 @@ async function main() {
       console.warn('Snapshot público do YouTube indisponível. A auditoria do catálogo continua.');
     }
   }
-  const candidates = compareEvidence(feedCheck?.evidence ?? [], redemptionCodes, now);
+  const notices = feedCheck && !verifyApi ? await scanNotices(feedCheck.announcements) : undefined;
+  const evidence = [...(feedCheck?.evidence ?? []), ...(notices?.evidence ?? [])];
+  const publication = process.env.REDEMPTION_PUBLICATION;
+  const next = publication && feedCheck && !verifyApi
+    ? planCodePublication(redemptionCodes, evidence, feedCheck.failures, now) : redemptionCodes;
+  if (publication && next.length > redemptionCodes.length) {
+    await writeFile(publication, JSON.stringify(next, null, 2) + '\n', { flag: 'wx' });
+  }
+  const candidates = compareEvidence(evidence, redemptionCodes, now);
   const codesOnly = process.argv.includes('--codes-only');
   const calendar = codesOnly ? { candidates: [], expired: [], uncovered: [] } :
     reviewBanners(banners, feedCheck?.announcements ?? [], now, bannerAnnouncements);
@@ -53,7 +63,9 @@ async function main() {
     ...(feedCheck ? [format('Cobertura da coleta', Object.keys(officialChannels).map(game =>
       '- ' + game + ': ' + (feedCheck.failures.some(failure => failure === game) ? 'fonte indisponível' :
         feedCheck.evidence.some(evidence => evidence.game === game) ? 'códigos encontrados nas fontes' : 'fonte acessível, sem códigos identificados')))] : []),
-    'Relatório de leitura. Nenhum código ou banner foi publicado, alterado ou testado em conta.',
+    format('Comunicados oficiais indisponíveis', notices?.failures.map(url => '- ' + url) ?? []),
+    format('Novos códigos aptos ao commit automático', next.slice(redemptionCodes.length).map(row => '- ' + row.game + ' / ' + row.code)),
+    'A coleta não realiza testes de resgate em conta.',
   ].join('\n\n'));
 }
 void main().catch(error => { console.error(error); process.exitCode = 1; });

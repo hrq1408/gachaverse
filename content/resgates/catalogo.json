@@ -806,20 +806,20 @@
       "1 Sea Whistle",
       "60 Lucasprouts"
     ],
-    "verifiedOn": "2026-12-08",
-    "needsReview": true,
+    "verifiedOn": "2026-12-11",
     "sources": [
       {
-        "title": "HoYoLAB — levantamento da comunidade",
-        "url": "https://www.hoyolab.com/article/47709183",
-        "type": "comunidade"
+        "title": "Petit Planet — campanha Fly Me to Petit Planet",
+        "url": "https://www.youtube.com/watch?v=o07YEXfLFn4",
+        "type": "oficial"
       },
       {
-        "title": "Tooltip.GG — apuração da campanha de lançamento",
-        "url": "https://tooltip.gg/petit-planet/codes/",
+        "title": "GameNavi — conferência da campanha",
+        "url": "https://gamenavi.net/petit-planet/codes/",
         "type": "editorial"
       }
-    ]
+    ],
+    "expiresAt": "2027-02-24T23:59:00+08:00"
   },
   {
     "game": "petit-planet",

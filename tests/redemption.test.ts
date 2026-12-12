@@ -1,4 +1,5 @@
-import { compareEvidence, extractFeed, officialChannels, scanFeeds } from '../scripts/redemption-sources';
+import { planCodePublication } from '../scripts/redemption-publish';
+import { compareEvidence, extractDescription, extractFeed, officialChannels, scanFeeds } from '../scripts/redemption-sources';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { redemptionCodes, validateCodes } from '../src/content/redemption';
@@ -98,4 +99,62 @@ test('homologação manual exige chave e dados de todos os canais sem consultar 
   const result = await scanFeeds(true);
   assert.equal(result.announcements.length, channels.length);
   assert.deepEqual(result.failures, []);
+});
+
+test('extração multilíngue associa códigos, recompensas e fusos explícitos', () => {
+  const game = 'genshin-impact';
+  const description = [
+    'Códigos de resgate:',
+    '- PRIMEIRA123 — 60 Gemas Essenciais',
+    '- SEGUNDA456 | 20 Protogemas',
+    'Válidos até 2026/12/13 00:00 (UTC+8)',
+  ].join('\n');
+  const result = extractDescription(description, game, 'Example1234');
+  assert.deepEqual(result.map(({code,reward,expiresAt,complete}) => [code,reward,expiresAt,complete]), [
+    ['PRIMEIRA123',60,'2026-12-12T16:00:00.000Z',true],
+    ['SEGUNDA456',20,'2026-12-12T16:00:00.000Z',true],
+  ]);
+  const incomplete = extractDescription('Código de canje: EJEMPLO123\nRecompensa: 60 Protogemas\nVálido hasta 2026-12-13 00:00', game, 'Example1234')[0];
+  assert.equal(incomplete.expiresAt, undefined);
+  assert.equal(incomplete.complete, false);
+});
+
+test('publicação só acrescenta códigos novos, completos e concordantes', () => {
+  const now = Date.parse('2026-12-11T13:00:00Z');
+  const game = 'genshin-impact';
+  const [candidate] = extractDescription('Redemption code: NOVO123\nReward: 60 Primogems\nValid until 2026-12-13T16:00:00Z', game, 'Example1234', '2026-12-11T12:00:00Z');
+  const output = planCodePublication(redemptionCodes, [candidate,candidate], [], now);
+  assert.equal(output.length, redemptionCodes.length + 1);
+  assert.deepEqual(output.at(-1)?.rewards, ['60 Gemas Essenciais']);
+  assert.deepEqual(planCodePublication(output, [candidate], [], now), output);
+  for (const [observations, failed, time] of [
+    [[candidate, {...candidate,reward:50}], [], now],
+    [[candidate, {...candidate,expiresAt:undefined}], [], now],
+    [[candidate], [game], now],
+    [[{...candidate,source:'https://example.org'}], [], now],
+    [[candidate], [], Date.parse('2026-12-13T16:00:00Z')],
+    [[{...candidate,code:'GENSHINGIFT'}], [], now],
+  ] satisfies [typeof candidate[], string[], number][]) {
+    assert.deepEqual(planCodePublication(redemptionCodes, observations, failed, time), redemptionCodes);
+  }
+});
+
+test('comunicados oficiais usam caminhos estritos, limite por jogo e falham sem eliminar achados', async context => {
+  const { scanNotices, noticeTargets } = await import('../scripts/redemption-notices');
+  const official = 'https://genshin.hoyoverse.com/en/news/detail/167656';
+  const video = {game:'genshin-impact' as const,id:'Example1234',title:'',publishedAt:'',
+    description: official + '\nhttps://genshin.hoyoverse.com.evil.invalid/en/news/detail/167656\nhttps://www.hoyolab.com/article/999999'};
+  assert.equal(noticeTargets([video]).size, 3);
+  context.mock.method(globalThis,'fetch',async (url: string) => url === official
+    ? new Response('<main>Redemption Code: NEWS1234<script>Redemption Code: HIDDEN123</script></main>',{headers:{'content-type':'text/html'}})
+    : new Response(null,{status:403}));
+  const result = await scanNotices([video]);
+  assert.deepEqual(result.evidence,[{game:'genshin-impact',code:'NEWS1234',source:official}]);
+  assert.equal(result.failures.length,2);
+});
+
+test('lista de códigos sem uma recompensa por código gera apenas candidatos', () => {
+  const data = extractDescription('🎁 Redemption Codes: CODE111, CODE222\nRewards: 100 Astrite\nExpires at 2026-12-13T16:00:00Z', 'wuthering-waves', 'Example1234');
+  assert.deepEqual(data.map(row=>row.code),['CODE111','CODE222']);
+  assert.ok(data.every(row=>row.complete===false));
 });
