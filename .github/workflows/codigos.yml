@@ -22,6 +22,10 @@ on:
         description: 'Testar YouTube Data API nos seis canais e gerar apenas relatório'
         type: boolean
         default: true
+      codes_only:
+        description: Reproduzir a coleta horária sem revisar calendário
+        type: boolean
+        default: false
 
 concurrency:
   group: revisao-codigos
