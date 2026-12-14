@@ -7,8 +7,12 @@ import { bannersCheckedOn, bannerStatus, type Banner } from '@/content/banners';
 import type { Locale } from '@/i18n/locales';
 import { localizedBannerName } from '@/i18n/catalog-copy';
 import { toolPath } from '@/i18n/tools';
+import { gameEvents } from '@/content/petit-planet';
 
 const calendar = sections.find(section => section.slug === 'calendario')!;
+// Mesmo critério de sectionHasContent: só há página de calendário para o jogo com banner ou evento.
+export const hasCalendar = (entries: Banner[]) => (game: { slug: string }) =>
+  entries.some(row => row.game === game.slug) || gameEvents.some(event => event.game === game.slug);
 const copy = {
   'pt-BR': ['Banners em destaque', 'Banners confirmados', 'Ver calendário', 'Fontes conferidas em', 'Calendário por jogo', 'Calendário dos quatro jogos', 'De', 'às', 'Após a atualização de', 'até', 'Ver datas e fontes', 'Anúncio oficial', 'Planejar na calculadora', 'Os horários seguem o anúncio de cada jogo. Consulte a tela do banner para confirmar a vigência no seu servidor.'],
   en: ['Featured banners', 'Confirmed banners', 'See calendar', 'Sources checked on', 'Calendar by game', 'Calendar for all four games', 'From', 'at', 'After the update on', 'until', 'Dates and sources', 'Official announcement', 'Plan in the calculator', 'Dates follow the publisher announcements. Check the in-game banner to confirm the window for your server.'],
@@ -44,7 +48,7 @@ export function BannerCalendar({ entries, snapshot, home = false, locale = 'pt-B
     </div>
     {!home && <nav className="mb-4" aria-label={byGame}>
       {new Set(entries.map(row => row.game)).size > 1
-        ? games.map(game => <Link key={game.slug} href={locale === 'pt-BR' ? sectionPath(calendar, game) : index + '#' + game.slug}>{game.name}</Link>)
+        ? games.filter(hasCalendar(entries)).map(game => <Link key={game.slug} href={locale === 'pt-BR' ? sectionPath(calendar, game) : index + '#' + game.slug}>{game.name}</Link>)
         : <Link href={index}>{all}</Link>}
     </nav>}
     <div className="card-grid">{listed.map(banner => {
