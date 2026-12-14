@@ -1,0 +1,7 @@
+# Monetização e verificação editorial
+
+A central de jogos gratuitos exibe ofertas de parceiros numa seção separada somente quando houver registros elegíveis para o idioma. Guias usam jogos associados para selecionar produtos contextuais. Os mesmos registros alimentam a home e o componente de recarga existente. A configuração vazia não gera links, seções comerciais vazias ou novas URLs.
+
+Mantenha a chave global desativada até registrar aprovação e verificar a oferta. Para cada registro, documente o produto, a página do parceiro, os termos consultados, o comprovante público aplicável da aprovação, mercados, moeda quando aplicável e a janela de validade com fuso. O URL comercial precisa pertencer ao domínio declarado pelo parceiro. Recargas exigem também autorização documentada do publicador. A seleção pública inicial só apresenta registros globais, pois o idioma do visitante não identifica sua região. Ofertas regionais aguardam um mercado informado explicitamente. O tipo de relacionamento e a possibilidade de comissão aparecem ao lado da ação. Os cliques reaproveitam o consentimento existente.
+
+A coleta de códigos observa expirações recentes no HTML público e solicita novo deploy se uma central ainda mostrar um código vencido como vigente. O navegador continua reavaliando a validade pelo relógio local. O deploy usa o pipeline oficial e evita uma segunda fila quando já há execução ativa. As datas do catálogo só mudam quando há nova apuração.

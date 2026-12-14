@@ -1,3 +1,4 @@
+import { PartnerOffers } from '@/features/partners/partner-offers';
 import Link from 'next/link';
 import Image from 'next/image';
 import { coverWidths, responsiveCoverPath } from '@/lib/responsive-covers';
@@ -117,6 +118,7 @@ export function ArticleReferences({ article, locale = 'pt-BR' }: { article: Arti
 export function GuideDetails({ article, locale = 'pt-BR' }: { article: Article; locale?: Locale }) {
   return <>
     {article.personagem && <p>{labels[locale].focus} · {article.personagem}</p>}
+    {!isEditorialNews(article) && <PartnerOffers locale={locale} games={article.jogos} />}
     {!!article.equipamentos?.length && <section><h2>{labels[locale].equipment}</h2><ul>
       {article.equipamentos.map((item) => <li key={item.nome}><strong>{item.nome}</strong> · {item.motivo}</li>)}
     </ul></section>}
@@ -130,7 +132,7 @@ export function RelatedArticles({ article, locale = 'pt-BR' }: { article: Articl
   const related = localizedRelated(article, locale);
   const redemption = sections.find((section) => section.slug === 'codigos')!;
   const redemptionGames = games.filter((game) =>
-    article.jogos.includes(game.slug) && article.fontes.some((source) => source.url === game.redemption),
+    article.jogos.includes(game.slug),
   );
   if (!related.length && !redemptionGames.length) return null;
   return <section className="mt-8"><h2 className="mb-4 text-xl font-bold">{labels[locale].related}</h2>

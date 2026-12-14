@@ -1,4 +1,4 @@
-import { dailyRevisionSlots, editorialSlots } from './daily-budget';
+import { dailyRevisionSlots, editorialDay, slotsForPublished } from './daily-budget';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { mkdir, readFile, readdir, writeFile, stat } from 'node:fs/promises';
@@ -151,10 +151,8 @@ async function main() {
     return;
   }
   if (mode === '--budget') {
-    const date = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo', dateStyle: 'short' }).format();
-    const queued = new Set(await readdir('docs/editorial-engine/fila-publicacao'));
-    const articlesToday = articles.filter(row => row.publicacao === date && queued.has(row.slug + '.json'));
-    console.log(JSON.stringify({ articles: editorialSlots(articlesToday.map(row => row.slug)), revisions: await dailyRevisionSlots(date) }));
+    const date = editorialDay();
+    console.log(JSON.stringify({ articles: slotsForPublished(articles, date), revisions: await dailyRevisionSlots(date) }));
     return;
   }
   if (mode === '--inventory') {
@@ -184,7 +182,7 @@ async function main() {
   const revision = revisionSchema.parse(JSON.parse(raw.toString('utf8')).reviewExisting);
   const files = paths(revision.slug);
   const original = Object.fromEntries(languages.map(lang => [lang, readFileSync(files[lang], 'utf8')]));
-  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo', dateStyle: 'short' }).format();
+  const today = editorialDay();
   const { next, digest } = prepareRevision(revision, original, today);
   if (mode === '--apply' && !(await dailyRevisionSlots(today))) throw new Error('Limite diário de revisões alcançado.');
   const receipt = join(receipts, revision.slug + '-' + digest + '.json').replaceAll('\\', '/');

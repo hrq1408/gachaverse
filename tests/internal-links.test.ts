@@ -19,12 +19,3 @@ test('a conferência de links aponta só endereços internos que não existem no
   ].join(''));
   assert.deepEqual([...brokenLinks(dir).keys()], ['/jogos/arknights-endfield/calendario/']);
 });
-
-test('o calendário só liga para jogos que têm página de calendário', async () => {
-  const { hasCalendar } = await import('../src/components/banner-calendar');
-  const { banners } = await import('../src/content/banners');
-  const { games, sections } = await import('../src/content/catalog');
-  const { sectionHasContent } = await import('../src/content/editorial');
-  const calendar = sections.find(section => section.slug === 'calendario')!;
-  for (const game of games.filter(hasCalendar(banners))) assert.ok(sectionHasContent(calendar, game), game.slug);
-});

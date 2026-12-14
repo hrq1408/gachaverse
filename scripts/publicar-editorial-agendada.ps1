@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([ValidateRange(1,60)][int]$Tentativas = 16, [ValidateRange(1,300)][int]$Intervalo = 120, [switch]$SemPush, [ValidateSet('09','14','20')][string]$Janela, [switch]$SomenteColeta)
+param([ValidateRange(1,60)][int]$Tentativas = 16, [ValidateRange(1,300)][int]$Intervalo = 120, [switch]$SemPush, [ValidateSet('09','13','18','14','20')][string]$Janela, [switch]$SomenteColeta)
 $ErrorActionPreference = 'Stop'
 $repo = 'hrq1408/gachaverse'
 $root = Join-Path $env:LOCALAPPDATA 'GachaVerse/Editorial'
@@ -45,8 +45,10 @@ try {
     $workflow = Gh api "repos/$repo/actions/workflows/publicacao-editorial.yml" | ConvertFrom-Json
     if ($workflow.path -cne '.github/workflows/publicacao-editorial.yml') { throw 'Workflow inesperado.' }
     $localNow = [TimeZoneInfo]::ConvertTime([datetimeoffset]::UtcNow, [TimeZoneInfo]::FindSystemTimeZoneById('America/Sao_Paulo'))
+    if ($Janela -eq '14') { $Janela = '13' }
+    if ($Janela -eq '20') { $Janela = '18' }
     if (!$Janela) {
-        $Janela = if ($localNow.Hour -ge 20) { '20' } elseif ($localNow.Hour -ge 14) { '14' } elseif ($localNow.Hour -ge 9) { '09' }
+        $Janela = if ($localNow.Hour -ge 18) { '18' } elseif ($localNow.Hour -ge 13) { '13' } elseif ($localNow.Hour -ge 9) { '09' }
     }
     if (!$Janela) { Log '[FORA_DA_JANELA]'; exit 0 }
     $consumed = Join-Path $root "coleta-$today-$Janela.json"

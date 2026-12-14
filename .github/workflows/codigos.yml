@@ -107,6 +107,20 @@ jobs:
           done
           echo 'O catálogo chegou à main, mas o deploy precisa ser acionado novamente.' >> "$GITHUB_STEP_SUMMARY"
           exit 1
+      - name: Atualizar HTML estático após expirações observadas
+        if: github.repository == 'hrq1408/gachaverse' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.codes_only) && !inputs.verify_api
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ ! -s "$RUNNER_TEMP/codigos-publicar.json" ]] || exit 0
+          pending=$(gh run list --workflow deploy.yml --branch main --limit 8 --json status --jq '[.[] | select(.status != "completed")] | length')
+          [[ "$pending" == 0 ]] || exit 0
+          stale=$(pnpm exec tsx scripts/redemption-expired-export.ts)
+          if [[ -n "$stale" ]]; then
+            printf 'Códigos expirados ainda vigentes no HTML estático:\n%s\n' "$stale" >> "$GITHUB_STEP_SUMMARY"
+            gh workflow run deploy.yml --ref main -f indexnow_dry_run=false
+          fi
       - name: Registrar pendências do Build Lab
         run: pnpm exec tsx scripts/check-build-lab.ts "$RUNNER_TEMP/youtube-publico.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Compartilhar somente metadados públicos do YouTube

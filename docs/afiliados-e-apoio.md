@@ -78,4 +78,4 @@ Com só a chave Pix, a caixa aparece sem o link do rodapé.
 
 ## Publicação automática
 
-O limite caiu para uma matéria nova por dia (eram até cinco, em lotes de três). As revisões de matérias existentes continuam com até cinco por dia. Na escolha da fila, os jogos do catálogo vêm antes da pauta gamer geral, e códigos e banners antes de notícias. A rotina local do Codex recebe a mesma orientação. O teto fica em `scripts/editorial-engine/daily-budget.ts`.
+O Editorial 3.0 permite até três matérias novas por dia. As revisões de matérias existentes continuam com até cinco por dia. Na escolha da fila, os jogos do catálogo vêm antes da pauta gamer geral, e códigos e banners antes de notícias. A rotina local do Codex recebe a mesma orientação. O teto fica em `scripts/editorial-engine/daily-budget.ts`.

@@ -146,7 +146,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
             <CopyRedemptionCode entry={{ game, code, expiresAt }} locale={locale} />
           </li>)}</ul> : <p>{c.empty}</p>}
       </section>
-      <AdBanner placement="home" locale={locale} />{locale === 'pt-BR' && <PartnerOffers />}
+      <AdBanner placement="home" locale={locale} /><PartnerOffers locale={locale} />
       <BannerCalendar entries={banners} snapshot={now} locale={locale} home />
       <PetitLaunchCard locale={locale} now={now} />
       <section>

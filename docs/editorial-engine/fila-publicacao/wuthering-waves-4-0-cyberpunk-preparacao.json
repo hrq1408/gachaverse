@@ -1,0 +1,114 @@
+{
+  "id": "wuthering-waves-4-0-cyberpunk-preparacao",
+  "subject": "wuthering-waves",
+  "game": "wuthering-waves",
+  "kind": "noticia",
+  "importance": "notable",
+  "version": "4.0",
+  "reviewed": true,
+  "reviewedOn": "2026-12-14",
+  "publishBy": "2026-12-21",
+  "cover": "banner",
+  "related": [
+    "wuthering-waves-3-8-eventos-dezembro"
+  ],
+  "sources": [
+    {
+      "title": "Kuro Games — retorno da colaboração Cyberpunk: Edgerunners",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5878"
+    },
+    {
+      "title": "Wuthering Waves — trailer oficial Time to Dream",
+      "url": "https://www.youtube.com/watch?v=N5bYI5AH5as"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "O retorno da colaboração inclui Convene, Illusive Coral Exchange e Sweetdream Tuning na versão 4.0.",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5878",
+      "finding": "O comunicado lista as três partes da colaboração e associa seu retorno à versão 4.0."
+    },
+    {
+      "claim": "O lançamento da nova etapa está anunciado para 22 de dezembro em UTC+8.",
+      "url": "https://www.youtube.com/watch?v=N5bYI5AH5as",
+      "finding": "A descrição oficial do trailer Time to Dream indica 22 de dezembro no fuso UTC+8."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "wuthering-waves-4-0-cyberpunk-preparacao",
+      "title": "Wuthering Waves 4.0: como se preparar para a volta de Cyberpunk",
+      "description": "Veja o que a Kuro confirmou sobre o retorno de Cyberpunk: Edgerunners em Wuthering Waves 4.0 e como separar recursos antes da atualização.",
+      "alt": "Estandarte geométrico em um fundo estrelado rosa e roxo.",
+      "intro": "A Kuro Games anunciou o retorno da colaboração com Cyberpunk: Edgerunners em Wuthering Waves 4.0. O trailer oficial marca a estreia da nova etapa para 22 de dezembro de 2026 no fuso UTC+8. Se você já está escolhendo entre gastar na reta final da 3.8 ou guardar recursos, a decisão mais útil agora é separar o que tem prazo conhecido daquilo que ainda depende da tela do evento.",
+      "sections": [
+        {
+          "title": "O que volta na 4.0",
+          "body": "O comunicado oficial cita três partes da colaboração: o Convene, a troca Illusive Coral Exchange e o Sweetdream Tuning. Trate as três como telas diferentes na hora de conferir as condições. Abra primeiro o aviso do Convene para saber o período daquele banner. Verifique a loja em seguida, pois a presença de uma área de troca não diz quais itens você poderá comprar com seu saldo. Por fim, leia o aviso de Sweetdream Tuning para entender o que ele oferece antes de contar com uma recompensa no planejamento."
+        },
+        {
+          "title": "Como organizar seus recursos antes do lançamento",
+          "body": "Faça uma lista curta com seu objetivo principal, o saldo disponível e o que você aceita adiar. Se a colaboração for sua prioridade, separe uma reserva para ela antes de decidir sobre o destaque atual. Se seu interesse for a atualização em geral, deixe uma parte do saldo sem destino até consultar as telas da nova versão. Use o [calendário de banners](/jogos/wuthering-waves/calendario/) para conferir os prazos já documentados da 3.8 e escolher quais decisões precisam ser tomadas primeiro."
+        },
+        {
+          "title": "Um exemplo de decisão com orçamento limitado",
+          "body": "Imagine que você tem interesse tanto no banner atual quanto na colaboração e só quer gastar em um deles. Anote qual seria a perda concreta ao deixar cada opção passar. Pode ser um personagem que completa uma equipe que você já usa ou apenas curiosidade pelo destaque novo. Se a única razão para gastar agora for o prazo curto, espere até o último dia em que você realmente pode decidir. Esse método compara prioridades pessoais sem depender de uma estimativa de chances nem de uma previsão sobre quando o conteúdo poderá voltar."
+        },
+        {
+          "title": "O que conferir no jogo depois da atualização",
+          "body": "O dia 22 foi divulgado em UTC+8. Consulte o horário local de manutenção no aviso da sua plataforma antes de organizar a sessão. Ao entrar, confira o início e o fim de cada Convene, o histórico e as regras exibidas para o banner escolhido. Faça a mesma conferência antes de usar recursos na troca. Os códigos distribuídos na transmissão de 11 de dezembro já expiraram. Para conferir outras recompensas, abra a [central de códigos de Wuthering Waves](/jogos/wuthering-waves/codigos/) e veja o prazo de cada registro."
+        }
+      ]
+    },
+    "en": {
+      "slug": "wuthering-waves-4-0-cyberpunk-rerun-preparation",
+      "title": "Wuthering Waves 4.0: how to prepare for the Cyberpunk rerun",
+      "description": "See what Kuro confirmed for the Cyberpunk: Edgerunners rerun in Wuthering Waves 4.0 and decide which resources to save before the update.",
+      "alt": "A geometric banner on a pink and purple star field.",
+      "intro": "Kuro Games has announced the return of the Cyberpunk: Edgerunners collaboration in Wuthering Waves 4.0. The official trailer sets December 22, 2026 in UTC+8 for the launch of the new chapter. If you are deciding whether to spend before Version 3.8 ends, separate the deadlines you can already act on from the details you will need to check in the collaboration menus.",
+      "sections": [
+        {
+          "title": "What is coming back",
+          "body": "The official notice names three parts of the rerun: the collaboration Convene, Illusive Coral Exchange and Sweetdream Tuning. Give each a separate line in your checklist. Read the Convene notice for the banner window. Then open the exchange and compare your balance with the items shown there before assuming that you can afford a purchase. Consult the Sweetdream Tuning notice separately. The fact that all three are coming back in the same version does not establish an identical schedule or the same requirements for each one."
+        },
+        {
+          "title": "How to plan before the update",
+          "body": "Write down your main goal, how many resources you have available and what you would be willing to postpone. If the collaboration is your priority, set aside a reserve before spending on the existing banner. If you are interested in the broader update, hold some of your balance until you can read the new in-game notices and compare the options you actually have. Use the [banner calendar](/en/banner-calendar/) to check the published Version 3.8 dates and work out which decisions have to happen first."
+        },
+        {
+          "title": "A spending example for a small budget",
+          "body": "Suppose you are interested in both the current banner and the returning collaboration, but only want to spend on one. Write down what you would actually miss by skipping each. It could be a character who solves a specific problem in a team you already use, or curiosity about a new play style. When a short deadline is the only argument for spending now, leave the choice until the last practical day. Your priorities and current balance give you a better decision rule than an assumed pull rate or a guess about when the collaboration will return again."
+        },
+        {
+          "title": "What to check once maintenance ends",
+          "body": "The trailer uses UTC+8 for its December 22 date. Check maintenance notices for your platform before making plans for that evening. In the game, read the opening and closing times of the individual Convenes, and check the history and rules for the banner you intend to use. Do the same for the exchange before committing resources. The codes from the December 11 broadcast have expired. Keep the [Wuthering Waves codes hub](/en/codes/wuthering-waves/) handy to check the deadline of any other published redemption code."
+        }
+      ]
+    },
+    "es": {
+      "slug": "wuthering-waves-4-0-cyberpunk-preparacion",
+      "title": "Wuthering Waves 4.0: cómo prepararte para el regreso de Cyberpunk",
+      "description": "Consulta lo confirmado sobre el regreso de Cyberpunk: Edgerunners en Wuthering Waves 4.0 y decide qué recursos guardar antes de la actualización.",
+      "alt": "Un estandarte geométrico sobre un fondo estrellado rosa y morado.",
+      "intro": "Kuro Games anunció el regreso de la colaboración con Cyberpunk: Edgerunners en Wuthering Waves 4.0. El tráiler oficial fecha la nueva etapa el 22 de diciembre de 2026 en UTC+8. Si estás valorando gastar antes de que termine la versión 3.8, distingue los plazos que ya puedes consultar de las condiciones que todavía debes comprobar en los menús de la colaboración.",
+      "sections": [
+        {
+          "title": "Qué regresa en la 4.0",
+          "body": "El comunicado cita tres partes: el Convene de la colaboración, el intercambio Illusive Coral Exchange y Sweetdream Tuning. Pon cada una en una línea distinta de tu lista. Abre primero el aviso del Convene para consultar el plazo del banner. Después revisa el catálogo del intercambio y compáralo con tu saldo antes de contar con una compra. Por último, lee el aviso de Sweetdream Tuning para ver qué ofrece. Que los tres regresen en la misma versión no implica que tengan los mismos horarios o requisitos."
+        },
+        {
+          "title": "Cómo preparar tu saldo con antelación",
+          "body": "Anota tu objetivo principal, los recursos que tienes disponibles y qué compra estarías dispuesto a aplazar. Si te interesa sobre todo la colaboración, reserva una parte antes de gastar en el banner actual. Si tu prioridad es la actualización en conjunto, deja un margen sin asignar hasta que puedas leer las condiciones en el juego. El [calendario de banners](/es/calendario/) te permite revisar los plazos documentados de la versión 3.8 y decidir qué asuntos deben resolverse primero."
+        },
+        {
+          "title": "Un ejemplo para quien tiene pocos recursos",
+          "body": "Imagina que te interesan tanto el banner actual como la colaboración y solo quieres gastar en uno. Escribe qué perderías realmente si dejas pasar cada opción. Puede que un personaje resuelva un problema concreto en un equipo que ya usas o que simplemente tengas curiosidad por su estilo de juego. Si el único motivo para tirar ahora es que queda poco tiempo, deja la elección para el último día que tengas disponible. Este método ordena tus prioridades sin calcular probabilidades desconocidas ni anticipar cuándo podría regresar la colaboración."
+        },
+        {
+          "title": "Qué consultar después del mantenimiento",
+          "body": "La fecha del 22 de diciembre se anunció en UTC+8. Antes de organizar tu sesión, consulta el aviso de mantenimiento de tu plataforma. Cuando puedas entrar, lee los horarios de cada Convene, revisa el historial y consulta las reglas del banner que piensas usar. Haz la misma comprobación antes de gastar recursos en el intercambio. Los códigos de la transmisión del 11 de diciembre ya vencieron. En la [central de códigos de Wuthering Waves](/es/codigos/wuthering-waves/) puedes revisar las fechas de los demás registros."
+        }
+      ]
+    }
+  }
+}

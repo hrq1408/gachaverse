@@ -4,16 +4,16 @@ on:
   schedule:
     - cron: '0 9 * * *'
       timezone: America/Sao_Paulo
-    - cron: '0 14 * * *'
+    - cron: '0 13 * * *'
       timezone: America/Sao_Paulo
-    - cron: '0 20 * * *'
+    - cron: '0 18 * * *'
       timezone: America/Sao_Paulo
   workflow_dispatch:
     inputs:
       collection_slot:
         description: Janela de coleta em Brasília
         type: choice
-        options: ['09', '14', '20']
+        options: ['09', '13', '18']
         default: '09'
       dry_run:
         description: Apenas coletar e selecionar pautas
@@ -42,7 +42,7 @@ jobs:
       actions: write
     env:
       SITE_URL: https://gachaversehub.com
-      EDITORIAL_COLLECTION_SLOT: ${{ github.event_name == 'schedule' && (github.event.schedule == '0 9 * * *' && '09' || github.event.schedule == '0 14 * * *' && '14' || '20') || (github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.collection_slot) || 'avulsa' }}
+      EDITORIAL_COLLECTION_SLOT: ${{ github.event_name == 'schedule' && (github.event.schedule == '0 9 * * *' && '09' || github.event.schedule == '0 13 * * *' && '13' || '18') || (github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.collection_slot) || 'avulsa' }}
       NEXT_PUBLIC_TRACKER_RELEASED: 'true'
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
@@ -108,6 +108,11 @@ jobs:
           git diff --cached --check
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publica pautas revisadas da fila editorial'
           gh auth setup-git
+          git fetch origin main
+          if [[ "$(git rev-parse HEAD^)" != "$(git rev-parse FETCH_HEAD)" ]]; then
+            echo 'A main avançou durante a geração. A próxima execução recalculará a cota.' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
           git push origin HEAD:refs/heads/main
           # Um push do GITHUB_TOKEN não dispara o deploy. A chamada explícita dispara.
           gh workflow run deploy.yml --ref main -f indexnow_dry_run=false
