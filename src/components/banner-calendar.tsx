@@ -58,6 +58,7 @@ export function BannerCalendar({ entries, snapshot, home = false, locale = 'pt-B
           ? <>{from} <time dateTime={banner.start}>{formatDate(banner.start)}</time> {at} {banner.startTime}</>
           : <>{after} <time dateTime={banner.start}>{formatDate(banner.start)}</time></>}
           {' ' + until + ' '}<time dateTime={banner.end}>{formatDate(banner.end)}</time> {at} {banner.endTime}.</p>}
+        {!home && banner.verifiedOn && <p>{checked} <time dateTime={banner.verifiedOn}>{formatDate(banner.verifiedOn)}</time></p>}
         {home ? <p><Link href={locale === 'pt-BR' ? sectionPath(calendar, game) : index + '#' + game.slug}>{dates}</Link></p> : <p><a href={banner.source}>{official}</a></p>}
         {banner.pityFamily && status !== 'Encerrado' && <p><Link href={toolPath('pity', locale) + '?banner=' + banner.pityFamily + '#planejamento'}>{plan}</Link></p>}
       </article>;

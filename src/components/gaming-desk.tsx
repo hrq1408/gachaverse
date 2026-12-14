@@ -1,3 +1,4 @@
+import { PartnerOffers } from '@/features/partners/partner-offers';
 import { ScheduleGrid } from './gaming-schedule';
 import Link from 'next/link';
 import { ArticleCard } from './article';
@@ -47,6 +48,7 @@ export function GamingDesk({ category, locale }: { category: GamingCategory; loc
     <GamingDeskLinks locale={locale} current={category} />
     <div className="content-stack editorial-stack">
       <ScheduleCards category={category} locale={locale} />
+      {category === "jogos-gratuitos" && <PartnerOffers locale={locale} />}
       <div className="editorial-grid">
         {deskEntries(category,locale).map(article=><ArticleCard key={article.slug} article={article} locale={locale}
           href={localizedArticlePath(article.slug,locale)} level={2} />)}

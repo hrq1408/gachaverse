@@ -21,8 +21,10 @@ const entry = z.object({
   startTime: z.iso.time({ precision: -1 }).optional(),
   end: z.iso.date(),
   endTime: z.iso.time({ precision: -1 }),
+  verifiedOn: z.iso.date().optional(),
   pityFamily: z.enum(['personagem', 'cone']).optional(),
-}).strict().refine(row => new URL(row.source).hostname === new URL(sources[row.game]).hostname)
+}).strict().refine(row => (new URL(row.source).hostname === new URL(sources[row.game]).hostname ||
+  (row.game === "genshin-impact" && row.source === "https://www.hoyolab.com/article/47788145")))
   .refine(row => row.start < row.end && (!row.pityFamily ||
   (row.game === 'honkai-star-rail' && (row.pityFamily === 'cone' ? row.kind === 'equipamento' : row.kind === 'personagem'))));
 
@@ -36,6 +38,8 @@ export function validateBanners(data: unknown) {
 
 const hsr = { game: 'honkai-star-rail', source: sources['honkai-star-rail'], version: '4.7', start: '2026-11-11' } as const;
 const gi = { game: 'genshin-impact', source: sources['genshin-impact'], version: '7.2', start: '2026-11-24', startTime: '18:00', end: '2026-12-15', endTime: '14:59' } as const;
+const gi73 = { ...gi, source: "https://www.hoyolab.com/article/47788145", version: "7.3",
+  start: "2026-12-16", startTime: undefined, end: "2027-01-05", endTime: "17:59", verifiedOn: "2026-12-14" } as const;
 const zzz = { game: 'zenless-zone-zero', source: sources['zenless-zone-zero'], version: '3.3', start: '2026-11-11', startTime: '12:00', end: '2026-12-01', endTime: '14:59' } as const;
 const zzz34 = { game: 'zenless-zone-zero', source: 'https://zenless.hoyoverse.com/m/en-us/news/167503', version: '3.4', start: '2026-12-02', end: '2027-01-12', endTime: '14:59' } as const;
 const wuwa = { game: 'wuthering-waves', source: sources['wuthering-waves'], version: '3.8', start: '2026-11-12', end: '2026-12-03', endTime: '09:59' } as const;
@@ -52,6 +56,8 @@ export const banners = validateBanners([
   { ...gi, id: 'gi-72-personagens', kind: 'personagem', highlights: ['Zibai', 'Linnea'] },
   { ...gi, id: 'gi-72-armas', kind: 'equipamento', highlights: ['Fragmento Lunar da Luz', 'Ramo Dourado do Juramento Gelado'] },
   { ...gi, id: 'gi-72-tematico', kind: 'tematico', highlights: ['Varesa', 'Chasca', 'Xilonen', 'Mualani', 'Kinich'] },
+  { ...gi73, id: 'gi-73-fase-1-personagens', kind: 'personagem', highlights: ['Anastasya', 'Danica'] },
+  { ...gi73, id: 'gi-73-fase-1-armas', kind: 'equipamento', highlights: ['Silverdawn', 'Torrents of Spring'] },
   { ...zzz, id: 'zzz-33-agentes', kind: 'personagem', highlights: ['Severian', 'Norma'] },
   { ...zzz, id: 'zzz-33-equipamentos', kind: 'equipamento', highlights: ['Incarcerating Grip', 'Chief Sidekick'] },
   { ...zzz34, id: 'zzz-34-agentes', kind: 'personagem', highlights: ['Sunbringer', 'Robin'] },

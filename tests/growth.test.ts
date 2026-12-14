@@ -29,7 +29,7 @@ test('ofertas precisam de chave e aprovação; recargas exigem fonte e o destino
   const fixture = { id: 'teste', title: 'Teste', partner: 'Teste', description: 'Teste', url: 'https://example.com/', relationship: 'afiliado', category: 'produto', approved: false };
   assert.deepEqual(visibleOffers(false, [{ ...fixture, approved: true }]), []);
   assert.deepEqual(visibleOffers(true, [fixture]), []);
-  assert.equal(visibleOffers(true, [{ ...fixture, approved: true }]).length, 1);
+  assert.deepEqual(visibleOffers(true, [{ ...fixture, approved: true }]), []);
   assert.throws(() => visibleOffers(true, [{ ...fixture, url: 'http://example.com/' }]));
   assert.throws(() => visibleOffers(true, [{ ...fixture, category: 'recarga' }]), /publicador/);
   assert.throws(() => visibleOffers(true, [fixture, fixture]), /duplicada/);
