@@ -1,4 +1,4 @@
-import { editorialSlots } from './daily-budget';
+import { editorialDay, slotsForPublished } from './daily-budget';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -105,8 +105,7 @@ async function create(file: string, value: string | Buffer) {
 async function queue(today: string, trending: Set<string>, proposed?: Pack) {
   const entries = await Promise.all((await readdir(queueDir)).filter(file=>file.endsWith('.json')).sort()
     .map(async file=>packSchema.parse(JSON.parse(await readFile(join(queueDir,file),'utf8')))));
-  const queued = new Set(entries.map(entry => entry.id));
-  const slots = editorialSlots(articles.filter(row => row.publicacao === today && queued.has(row.slug)).map(row => row.slug));
+  const slots = slotsForPublished(articles, today);
   if (!slots) {
     if (proposed) throw new Error('Limite editorial diário alcançado.');
     return [];
@@ -133,7 +132,7 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
     if(files.has(entry.id+'.md') || entry.reviewedOn>today || entry.publishBy<today) continue;
     if(!entry.related.every(id=>articles.some(article=>article.slug===id))) throw new Error('Pauta com artigo relacionado ausente: '+entry.id);
     const primary = sourceKey(entry.sources[0].url);
-    if(publishedSources.has(primary) || articles.some(article=>(entry.game?article.jogos.includes(entry.game):!article.jogos.length) &&
+    if(publishedSources.has(primary) || selected.some(row => row.game === entry.game && similar(row.locales["pt-BR"].title, pt.title, 0.85)) || articles.some(article=>(entry.game?article.jogos.includes(entry.game):!article.jogos.length) &&
       (normalize(article.titulo)===normalize(pt.title) || similar(article.titulo,pt.title,0.85)))) continue;
     for(const lang of ['en','es'] as const){
       if(publishedTranslations.some(row=>row.locale===lang&&row.slug===entry.locales[lang].slug) ||
@@ -176,7 +175,7 @@ async function publish(packs: Pack[], today: string) {
 
 async function main() {
   const now=new Date();
-  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',dateStyle:'short'}).format(now);
+  const today=editorialDay(now);
   if (process.argv[2] === '--validate-pack') {
     const file = process.argv[3];
     if (!file || (await stat(file)).size > 128_000) throw new Error('Arquivo do pacote inválido.');

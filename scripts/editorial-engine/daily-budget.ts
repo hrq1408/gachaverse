@@ -1,10 +1,18 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 
-// Uma matéria nova por dia: volume alto de páginas automáticas é risco na análise do AdSense.
-export const dailyEditorialLimit = 1;
+// O teto conta temas originais, independentemente do número de idiomas.
+export const dailyEditorialLimit = 3;
 // Revisões de matérias existentes melhoram o que já está no ar e têm teto próprio.
 export const dailyRevisionLimit = 5;
+
+export function editorialDay(now = new Date()) {
+  return new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo', dateStyle: 'short' }).format(now);
+}
+
+export function slotsForPublished(rows: readonly { slug: string; publicacao: string }[], day: string) {
+  return editorialSlots(rows.filter(row => row.publicacao === day).map(row => row.slug));
+}
 
 export function editorialSlots(topics: Iterable<string>) {
   return Math.max(0, dailyEditorialLimit - new Set(topics).size);

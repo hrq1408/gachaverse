@@ -9,13 +9,14 @@ const aliases = {
   'zenless-zone-zero': ['zenless zone zero', 'zenless', 'zzz'],
   'wuthering-waves': ['wuthering waves', 'wuwa'],
   'petit-planet': ['petit planet'],
+  'arknights-endfield': ['arknights endfield', 'endfield'],
 } as const;
 export type GameId = keyof typeof aliases;
 export const normalize = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const gamesFor = (title: string) => Object.entries(aliases)
   .filter(([, terms]) => terms.some(term => (' ' + normalize(title) + ' ').includes(' ' + term + ' ')))
   .map(([id]) => id as GameId);
-const gamingSignal = /\b(steam|epic games|playstation|ps5|xbox|nintendo|switch 2|minecraft|fortnite|roblox|game awards|game pass|gacha|videojuegos|videogames|game launch|free games|jogos gratis|juegos gratis|gta|grand theft auto|path of exile|resident evil|zelda|call of duty|elder scrolls|league of legends|valorant|pokemon|counter strike)\b/;
+const gamingSignal = /\b(steam|epic games|playstation|ps5|xbox|nintendo|switch 2|minecraft|fortnite|roblox|game awards|game pass|gacha|videojuegos|videogames|game launch|mobile games|cozy games|jogos mobile|juegos para movil|free games|jogos gratis|juegos gratis|gta|grand theft auto|path of exile|resident evil|zelda|call of duty|elder scrolls|league of legends|valorant|pokemon|counter strike)\b/;
 
 const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 export function gamingTrends(xml: string) {
