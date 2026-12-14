@@ -53,7 +53,10 @@ export async function generateMetadata({ params }: Props) {
     const [title, description] = toolTitles[lang][tool];
     if (tool === 'news') return localizedMetadata(lang, title, description, toolPath(tool, lang),
       Boolean(localizedNewsAlternates()[lang]), localizedNewsAlternates());
-    return localizedMetadata(lang, game ? game.name + ' — ' + title : title, description,
+    const pageDescription = game ? (lang === 'en'
+      ? 'Check ' + game.name + ' redemption codes, rewards, expiry dates and official redemption instructions.'
+      : 'Consulta códigos de ' + game.name + ', recompensas, fechas de vencimiento e instrucciones oficiales de canje.') : description;
+    return localizedMetadata(lang, game ? game.name + ' — ' + title : title, pageDescription,
       toolPath(tool, lang) + (game ? game.slug + '/' : ''), tool !== 'search',
       tool === 'search' ? {} : game ? codeGameAlternates(game.slug) : toolAlternates(tool));
   }

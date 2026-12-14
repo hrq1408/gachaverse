@@ -44,7 +44,7 @@ export function BannerCalendar({ entries, snapshot, home = false, locale = 'pt-B
     </div>
     {!home && <nav className="mb-4" aria-label={byGame}>
       {new Set(entries.map(row => row.game)).size > 1
-        ? games.map(game => <Link key={game.slug} href={locale === 'pt-BR' ? sectionPath(calendar, game) : index + '#' + game.slug}>{game.name}</Link>)
+        ? games.filter(game => entries.some(entry => entry.game === game.slug) || (locale === "pt-BR" && game.slug === "petit-planet")).map(game => <Link key={game.slug} href={locale === 'pt-BR' ? sectionPath(calendar, game) : index + '#' + game.slug}>{game.name}</Link>)
         : <Link href={index}>{all}</Link>}
     </nav>}
     <div className="card-grid">{listed.map(banner => {
