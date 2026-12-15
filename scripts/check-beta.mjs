@@ -152,7 +152,10 @@ try {
       .map(file => relative('out', file.parentPath).split(sep).filter(Boolean))
       .filter(parts => !['404', '_not-found'].includes(parts[0]))
       .map(parts => portal + '/' + (parts.length ? parts.join('/') + '/' : ''));
-    for (const url of routes) {
+    // Falhas de transporte entre o runner e o Cloudflare (HTTP/2 reiniciado, conexão fechada) não são erros do site:
+    // a página é carregada de novo uma vez. Qualquer outro erro, ou o mesmo erro na segunda vez, reprova o deploy.
+    const transport = /net::ERR_(HTTP2_PROTOCOL_ERROR|CONNECTION_CLOSED|CONNECTION_RESET|EMPTY_RESPONSE|TIMED_OUT)\b/;
+    for (const url of routes) for (let attempt = 1; ; attempt++) {
       const response = await page.goto(url);
       assert.equal(response.status(), 200, url);
       const local = await readFile('out' + new URL(url).pathname + 'index.html');
@@ -164,8 +167,15 @@ try {
       await page.locator('main').waitFor({ state:'visible' });
       const brokenImages = await page.locator('main img').evaluateAll(images =>
         images.filter(image => image.complete && image.currentSrc && !image.naturalWidth).map(image => image.currentSrc));
+      if (attempt === 1 && assetErrors.length && assetErrors.every(error => transport.test(error))) {
+        console.warn('Falha de rede em ' + url + ', carregando de novo:\n  ' + assetErrors.join('\n  '));
+        assetErrors.length = 0;
+        await page.waitForTimeout(2000);
+        continue;
+      }
       assert.deepEqual(brokenImages, [], 'Imagens quebradas em ' + url);
       assert.deepEqual(assetErrors, [], 'Erros no console ou nos assets em ' + url);
+      break;
     }
     await page.goto(portal);
     await page.getByRole('button',{name:'Preferências de cookies'}).click();
