@@ -119,6 +119,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
     ...(game ? [{ name: game.name, path: gameHubPath(game.slug, locale) }] : []),
     { name: article.titulo, path },
   ];
+  const codePath = game ? (locale === 'pt-BR' ? gameHubPath(game.slug, locale) + 'codigos/' : toolPath('codes', locale) + game.slug + '/') : toolPath('codes', locale);
   const author = article.autor === labels['pt-BR'].author ? c.author : article.autor;
   return <div className="shell interior">
     {site.url && !preview && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(articleGraph(article, crumbs, site.url, locale, author)) }} />}
@@ -132,6 +133,13 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       {preview && <p className="panel">{preview}</p>}
       <ArticleHeader article={article} locale={locale} />
       <ArticleContents article={article} locale={locale} />
+      {game && <nav className="my-4 flex flex-wrap gap-2" aria-label={c.tools}>
+        <Link className="button secondary" href={codePath}>{c.redeem}</Link>
+        {game.slug === 'petit-planet'
+          ? <Link className="button secondary" href={toolPath('planet', locale)}>{planetCenterLabel(locale)}</Link>
+          : <Link className="button secondary" href={toolPath('calendar', locale)}>{hubTools[locale].calendar}</Link>}
+        {buildCharacters.some(row => row.game === game.slug) && <Link className="button secondary" href={toolPath('meta', locale)}>{hubTools[locale].meta}</Link>}
+      </nav>}
       <GuideDetails article={article} locale={locale} />
       <div className="markdown-body" dangerouslySetInnerHTML={{ __html: article.html }} />
       {!preview && <AdBanner placement="articleBody" locale={locale} />}
