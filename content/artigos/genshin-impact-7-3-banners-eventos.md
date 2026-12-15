@@ -3,8 +3,7 @@ status: publicado
 revisado: true
 titulo: "Genshin Impact 7.3: personagens, banners e eventos confirmados"
 slug: genshin-impact-7-3-banners-eventos
-descricao: Confira o lançamento em 16 de dezembro, as fases de Anastasya,
-  Danica, Nicole e Varka e os eventos anunciados.
+descricao: Confira o lançamento em 16 de dezembro, as fases de Anastasya, Danica, Nicole e Varka e os eventos anunciados.
 jogos:
   - genshin-impact
 categoria: artigos
@@ -13,9 +12,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-15
 versao: "7.3"
-imagem: "/images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp"
-textoAlternativo: "Dois estandartes sobre uma praça alpina iluminada por lanternas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp
+textoAlternativo: Dois estandartes sobre uma praça alpina iluminada por lanternas.
+legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
 fontes:
   - titulo: HoYoverse — Version 7.3 events overview
     url: https://www.youtube.com/watch?v=OCC5F4cqTdc
@@ -33,6 +32,8 @@ fontes:
     url: https://www.hoyolab.com/article/47787792
   - titulo: HoYoverse — eventos da Fase I
     url: https://www.hoyolab.com/article/47788213
+  - titulo: HoYoverse — Orações da Fase I
+    url: https://www.hoyolab.com/article/47788145
 relacionados:
   - genshin-anastasya-ou-danica
   - genshin-miliastra-moments-to-treasure
@@ -58,3 +59,5 @@ Os anúncios destacam Orações próprias para as duas estreantes. Use o [guia d
 ## Eventos e códigos do programa
 
 A prévia anunciou “The Wind’s Refrain, the Flower’s Name”, “A Study in Divergence”, “Strategic Planning: Insightful Inquiry” e “Overflowing Favor”. O material de imprensa também descreve um novo lobby e um traje 4★ obtido em evento do Miliastra Wonderland. Os códigos THEWORLDSHELOVES, CRYOARCHONAFS e THEHEADMAID expiraram em **7 de dezembro às 04h UTC**, conforme a transmissão. Consulte os [códigos de Genshin](/jogos/genshin-impact/codigos/) para outros prazos.
+
+**Quem são os personagens de 4 estrelas da Fase I?** Alyosha, Layla e Sucrose têm taxa aumentada nas Orações de personagem de Anastasya e Danica. Se você quer apenas um deles, compare primeiro os dois destaques de 5 estrelas e faça tentativas apenas no banner cujo resultado de maior raridade você aceitaria. Essa lista pertence à Fase I. Confira o aviso próprio da segunda fase antes de gastar por um personagem específico.
