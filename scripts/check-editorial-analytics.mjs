@@ -9,8 +9,8 @@ const mime = { '.html':'text/html', '.js':'text/javascript', '.css':'text/css', 
 const browser = await chromium.launch({ channel: process.env.BETA_BROWSER_CHANNEL || 'chrome' });
 try {
   for (const [locale, home] of [['pt-BR','/'],['en','/en/'],['es','/es/']]) {
-    for (const preference of ['declined','accepted']) {
-      const context = await browser.newContext();
+    for (const [preference, width] of [['declined', 390], ['accepted', 390], ['declined', 1440], ['accepted', 1440]]) {
+      const context = await browser.newContext({ viewport: { width, height: 900 } });
       let tagRequests = 0;
       try {
         await context.addInitScript(value => localStorage.setItem('gachaverse:analytics:v1', value), preference);
@@ -25,7 +25,7 @@ try {
           catch { return route.fulfill({ status:404 }); }
         });
         const page = await context.newPage();
-        await page.goto(origin + home);
+        await page.goto(origin + home + '?utm_source=editorial&utm_medium=test&private=exclude', { referer: 'https://example.org/private?q=exclude' });
         await page.locator('.editorial-card--lead h3 a').waitFor();
         // Exercise delegated tracking while keeping the events available in the same document.
         await page.evaluate(() => window.addEventListener('click', event => {
@@ -48,6 +48,18 @@ try {
           assert.equal(await page.locator(selector).count(), 0);
           assert.equal(tagRequests, 0);
         } else {
+          await page.evaluate(() => window.dispatchEvent(new Event('blur')));
+          const measurement = await page.locator(selector).evaluate(iframe => {
+            const commands = iframe.contentWindow.dataLayer.map(args => Array.from(args));
+            return {
+              views: commands.filter(args => args[0] === 'event' && args[1] === 'page_view').map(args => args[2]),
+              engagement: commands.find(args => args[1] === 'user_engagement')?.[2]?.engagement_time_msec,
+            };
+          });
+          assert.equal(measurement.views.length, 1);
+          assert.equal(measurement.views[0].page_referrer, 'https://example.org/');
+          assert.equal(measurement.views[0].page_location, origin + home + '?utm_source=editorial&utm_medium=test');
+          assert.ok(measurement.engagement > 0);
           const events = await page.locator(selector).evaluate(iframe => iframe.contentWindow.dataLayer
             .map(args => Array.from(args)).filter(args => args[0] === 'event' && /^editorial_/.test(args[1])));
           assert.deepEqual(events.map(([, event, data]) => [event, data.card_variant, data.locale]), [
@@ -60,7 +72,7 @@ try {
           });
           await page.locator(selector).waitFor({ state:'detached' });
         }
-        console.log(locale + ' GA4 local com ' + preference + ': OK');
+        console.log(locale + ' GA4 local com ' + preference + ' a ' + width + 'px: OK');
       } finally { await context.close(); }
     }
   }

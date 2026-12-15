@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { publishedTranslations, searchAlternates, reviewTranslations, translationPath, translations } from '@/i18n/articles';
 import { guidesPath, guidesSegment, isTranslationLocale } from '@/i18n/locales';
 import { editorialMessages, messages } from '@/i18n/messages';
-import { articleSeoTitle, guideAlternates, localizedMetadata, localizedNewsAlternates } from '@/i18n/seo';
+import { articleSeoDescription, articleSeoTitle, guideAlternates, localizedMetadata, localizedNewsAlternates } from '@/i18n/seo';
 import { games } from '@/content/catalog';
 import { petitLaunch } from '@/content/petit-planet';
 import { ToolContent } from '@/i18n/tool-content';
@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: Props) {
       toolPath(tool, lang) + (game ? game.slug + '/' : ''), tool !== 'search',
       tool === 'search' ? {} : game ? codeGameAlternates(game.slug) : toolAlternates(tool));
   }
-  if (entry) return localizedMetadata(lang, articleSeoTitle(entry.editorialId, entry.article.titulo, lang), entry.article.descricao, translationPath(entry), entry.searchIndexable,
+  if (entry) return localizedMetadata(lang, articleSeoTitle(entry.editorialId, entry.article.titulo, lang), articleSeoDescription(entry.editorialId, entry.article.descricao, lang), translationPath(entry), entry.searchIndexable,
     entry.searchIndexable ? searchAlternates(entry.editorialId) : {}, entry);
   const index = publishedTranslations.some(row => row.locale === lang);
   return localizedMetadata(lang, messages[lang].guides, editorialMessages[lang].guideDescription, guidesPath(lang), index,

@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { articles, contentPath } from '@/content/editorial';
 import { pageMetadata } from '@/lib/site';
 import { searchAlternates, searchIndexableArticle } from '@/i18n/articles';
-import { articleSeoTitle, withLanguages } from '@/i18n/seo';
+import { articleSeoDescription, articleSeoTitle, withLanguages } from '@/i18n/seo';
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props) {
   const article = await resolveArticle(params);
   const title = articleSeoTitle(article.slug, article.titulo, 'pt-BR');
   const index = searchIndexableArticle(article.slug);
-  const metadata = withLanguages(pageMetadata(title, article.descricao, contentPath(article), index), searchAlternates(article.slug));
+  const metadata = withLanguages(pageMetadata(title, articleSeoDescription(article.slug, article.descricao, 'pt-BR'), contentPath(article), index), searchAlternates(article.slug));
   return {
     ...metadata,
     authors: [{ name: article.autor }],

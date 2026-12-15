@@ -20,8 +20,41 @@ export const homeSeoTitles = {
   es: 'GachaVerse — Guías, Códigos y Builds de Juegos Gacha',
 };
 
+const articleSnippets: Record<'pt-BR' | TranslationLocale, Record<string, readonly [string, string]>> = {
+  "pt-BR": {
+    "genshin-impact-7-3-banners-eventos": [
+      "Genshin Impact 7.3: banners das duas fases e manutenção",
+      "Veja em quais fases chegam Anastasya, Danica, Nicole e Varka, o horário da manutenção em Brasília e os eventos anunciados para Genshin 7.3."
+    ]
+  },
+  "en": {
+    "warframe-tau-atualizacao": [
+      "Warframe Tau update: release date and how to unlock Perita",
+      "Tau launched December 9. Check your client for the release time, then see which quests and Railjack requirements to check before heading to Perita."
+    ],
+    "zzz-kafka-colaboracao": [
+      "How to get Kafka in ZZZ: confirmed banner details",
+      "Kafka is coming to a limited Signal Search after January 1, 2027. See what to save and how her banner differs from the Robin filming event."
+    ],
+    "petit-planet-guia-agricultura": [
+      "Petit Planet farming guide: unlock, grow and sell crops",
+      "Unlock farming at Luca Arbor level 2, grow rice with Yunguo and use Precision Farming Mode to plant, water and harvest crops."
+    ]
+  },
+  "es": {
+    "warframe-tau-atualizacao": [
+      "Warframe Tau: fecha de estreno y cómo desbloquear Perita",
+      "Tau llegó el 9 de diciembre. Consulta la hora en el juego y revisa qué aventuras y requisitos de Railjack debes completar para acceder a Perita."
+    ]
+  }
+};
+
+export function articleSeoDescription(editorialId: string, description: string, locale: 'pt-BR' | TranslationLocale) {
+  return articleSnippets[locale][editorialId]?.[1] ?? description;
+}
+
 export function articleSeoTitle(editorialId: string, title: string, locale: 'pt-BR' | TranslationLocale) {
-  if (editorialId !== 'honkai-star-rail-reliquias') return title;
+  if (editorialId !== 'honkai-star-rail-reliquias') return articleSnippets[locale][editorialId]?.[0] ?? title;
   return {
     'pt-BR': 'Relíquias em Honkai: Star Rail: atributos e síntese',
     en: 'Honkai: Star Rail Relics: Stats and Synthesis',

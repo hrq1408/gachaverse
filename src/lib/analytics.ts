@@ -26,6 +26,30 @@ let previousLocation = '';
 let entry: ReturnType<typeof entryAttribution> | undefined;
 let entrySent = false;
 let lastMeasuredPath = '';
+let activeSince: number | undefined;
+
+function syncEngagement() {
+  const now = performance.now();
+  const elapsed = activeSince === undefined ? 0 : Math.floor(now - activeSince);
+  activeSince = undefined;
+  if (elapsed > 0 && currentLocation && readPreference() === 'accepted') {
+    command('event', 'user_engagement', {
+      engagement_time_msec: elapsed, page_location: currentLocation,
+      page_title: currentTitle, page_referrer: previousLocation,
+    });
+  }
+}
+
+function resumeEngagement() {
+  if (activeSince === undefined && currentLocation && document.visibilityState === 'visible' && document.hasFocus()) {
+    activeSince = performance.now();
+  }
+}
+
+function onVisibilityChange() {
+  if (document.visibilityState === 'visible') resumeEngagement();
+  else syncEngagement();
+}
 
 function tracker() {
   return frame?.contentWindow as TagWindow | undefined;
@@ -53,6 +77,11 @@ export function startAnalytics() {
   frame.src = '/medicao.html';
   frame.addEventListener('load', initializeTag, { once: true });
   document.body.append(frame);
+  document.addEventListener('visibilitychange', onVisibilityChange);
+  window.addEventListener('focus', resumeEngagement);
+  window.addEventListener('blur', syncEngagement);
+  window.addEventListener('pagehide', syncEngagement);
+  window.addEventListener('pageshow', resumeEngagement);
 }
 
 function initializeTag() {
@@ -71,10 +100,12 @@ function initializeTag() {
   });
   command('consent', 'update', { analytics_storage: 'granted' });
   win.gtag('js', new Date());
+  const landing = pending.find(args => args[0] === 'event' && args[1] === 'page_view')?.[2] as
+    { page_location: string; page_referrer: string; page_title: string } | undefined;
   command('config', measurementId, {
     send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
     cookie_domain: location.hostname, page_location: location.origin + '/', page_referrer: '',
-    page_title: 'GachaVerse',
+    page_title: 'GachaVerse', ...landing,
   });
   const script = doc.createElement('script');
   script.async = true;
@@ -91,6 +122,12 @@ export function stopAnalytics() {
     Reflect.set(win, 'ga-disable-' + measurementId, true);
     win.gtag?.('consent', 'update', { analytics_storage: 'denied' });
   }
+  document.removeEventListener('visibilitychange', onVisibilityChange);
+  window.removeEventListener('focus', resumeEngagement);
+  window.removeEventListener('blur', syncEngagement);
+  window.removeEventListener('pagehide', syncEngagement);
+  window.removeEventListener('pageshow', resumeEngagement);
+  activeSince = undefined;
   frame?.remove();
   frame = undefined;
   ready = false;
@@ -108,6 +145,7 @@ export function stopAnalytics() {
 
 export function trackPage(path: string, allowedPaths: readonly string[]) {
   if (!tracker() || lastPath === path) return;
+  syncEngagement();
   lastPath = path;
   previousLocation = currentLocation;
   currentLocation = allowedPaths.includes(path) ? location.origin + path : '';
@@ -116,6 +154,7 @@ export function trackPage(path: string, allowedPaths: readonly string[]) {
     return;
   }
   currentTitle = document.title;
+  resumeEngagement();
   const context = { page_location: currentLocation, page_title: currentTitle, page_referrer: previousLocation };
   command('set', context);
   if (lastMeasuredPath === path) return;
