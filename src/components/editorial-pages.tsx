@@ -37,6 +37,12 @@ export function EditorialIndex({ locale, title, description, entries }: {
   </div>;
 }
 
+const hubTools = {
+  'pt-BR': { calendar: 'Calendário de banners', meta: 'Meta Center', pity: 'Calculadora de pity de Silver Palace' },
+  en: { calendar: 'Banner calendar', meta: 'Meta Center', pity: 'Silver Palace pity calculator' },
+  es: { calendar: 'Calendario de banners', meta: 'Centro Meta', pity: 'Calculadora de pity de Silver Palace' },
+} as const;
+
 export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) {
   const c = labels[locale];
   const guides = localizedArticles(locale).filter(article => article.jogos.includes(game.slug));
@@ -54,6 +60,11 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
     <a className="button secondary official" href={game.official}>{c.official}</a>
     <Link className="button secondary official ml-2" href={codes}>{c.redeem}</Link>
     {game.slug === 'petit-planet' && <Link className="button primary official ml-2" href={toolPath('planet', locale)}>{planetCenterLabel(locale)}</Link>}
+    <nav className="my-4 flex flex-wrap gap-2" aria-label={c.tools}>
+      <Link className="button secondary" href={toolPath('calendar', locale)}>{hubTools[locale].calendar}</Link>
+      {buildCharacters.some(character => character.game === game.slug) && <Link className="button secondary" href={toolPath('meta', locale)}>{hubTools[locale].meta}</Link>}
+      {game.slug === 'silver-palace' && <Link className="button secondary" href={toolPath('pity', locale) + '#silver-palace'}>{hubTools[locale].pity}</Link>}
+    </nav>
     {game.slug === 'arknights-endfield' && <>
       {site.url && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
         '@context':'https://schema.org', '@type':'VideoGame', name:game.name, inLanguage:locale,
