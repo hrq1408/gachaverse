@@ -29,6 +29,15 @@ const launches = [
     },
   },
   {
+    name: 'Tokyo Revengers UNLIMITED',
+    source: 'https://prtimes.jp/main/html/rd/p/000001109.000042572.html',
+    copy: {
+      'pt-BR': 'RPG de ação com montagem de equipes e histórias originais. A edição mundial estreou em 30/11/2026 para Android e iOS, com textos em inglês e japonês.',
+      en: 'Action RPG with team building and original stories. The worldwide edition launched on November 30, 2026 for Android and iOS, with English and Japanese text.',
+      es: 'RPG de acción con formación de equipos e historias originales. La edición mundial se lanzó el 30/11/2026 para Android y iOS, con textos en inglés y japonés.',
+    },
+  },
+  {
     name: 'Digimon Alysion',
     source: 'https://digimon-alysion.com/en/news/011.php',
     copy: {
