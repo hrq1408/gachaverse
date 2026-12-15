@@ -57,7 +57,9 @@ Referências: [requisitos do AdSense](https://support.google.com/adsense/answer/
 
 O build lê NEXT_PUBLIC_GA_MEASUREMENT_ID de .env.production. O identificador é público. O consentimento básico bloqueia o carregamento da tag até a aceitação. A escolha fica no armazenamento local e pode ser revista pelo rodapé. O banner próprio controla a audiência e não é uma CMP certificada pelo Google.
 
-A tag roda em um documento isolado do histórico do App Router. O portal emite page_view uma vez por mudança de caminho público, game_click ao selecionar um jogo, article_read quando o fim do texto entra na área visível e redemption_click ao abrir um canal oficial de resgate. O endereço enviado usa apenas caminhos do catálogo. Os sinais de publicidade permanecem negados.
+A tag roda em um documento isolado do histórico do App Router. O portal emite page_view uma vez por mudança de caminho público, game_click ao selecionar um jogo, article_read quando o fim do texto entra na área visível e redemption_click ao abrir um canal oficial de resgate. O endereço enviado usa apenas caminhos do catálogo. Os sinais de publicidade permanecem negados. A duração em foco é medida no documento principal após o aceite e enviada pela tag isolada em transições de rota, perda de foco ou saída. A revogação descarta o intervalo pendente.
+
+Para conferir a ingestão, use uma propriedade de teste com DebugView habilitado. Em um perfil limpo, aceite Analytics, mantenha a página em foco, troque de aba e confira user_engagement com engagement_time_msec positivo. Navegue internamente e confira um page_view por caminho, com UTM e origem externa apenas na entrada. Revogue a escolha e confirme no painel de rede que o iframe foi removido e a coleta cessou. O teste local intercepta a rede e verifica a fila da tag.
 
 ## Calendário, personagens e equipes
 
