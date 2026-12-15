@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-15",
+  "slug": "petit-planet-erros-iniciantes",
+  "base": {
+    "pt-BR": "d0596512c3e3c9c05329b6d23c9b34a4c25a5cb2672ef0db1128374cb19f6425",
+    "en": "7184f65eb28a1d70bf60014a9119c556957c599e9304c771478cc986c5179aae",
+    "es": "7bc0cbce4fcca80a2e9f4f00be6a0187ddb31a9d0d50e581bea56856e5f18d39"
+  },
+  "reason": "Separar resgate de código, retirada no correio e critérios do evento web de lançamento.",
+  "evidence": [
+    {
+      "url": "https://planet.hoyoverse.com/en-us/news/167464",
+      "title": "HoYoverse — Launch a Planet",
+      "claim": "Prazo e conta usados para receber recompensas do evento web",
+      "finding": "O evento terminou em novembro. Participantes devem usar a mesma conta e criar personagem até 30 de dezembro às 23h59 UTC+8. O envio é em lotes pelo correio."
+    },
+    {
+      "url": "https://planet.hoyoverse.com/en-us/redeem",
+      "title": "HoYoverse — Resgate oficial",
+      "claim": "O canal oficial de códigos é separado do evento web",
+      "finding": "A página oficial é o destino para inserir códigos de resgate."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "after": "Se você participou do evento web **Launch a Planet**, o bônus tem uma regra diferente de um código comum. O evento já encerrou e o prêmio é enviado em lotes pelo correio do jogo. Para se qualificar, use a mesma conta HoYoverse da participação e crie um personagem até 30/12/2026 às 23h59 (UTC+8). Exemplo: se o código comum entrou mas o bônus do evento ainda não chegou, verifique a conta e o prazo do evento separadamente antes de tentar resgatar o código de novo."
+    },
+    "en": {
+      "after": "If you joined the **Launch a Planet** web event, its reward follows different rules from a regular code. The event has ended and rewards are sent in batches through in-game mail. To qualify, use the HoYoverse account you entered with and create a character by 30/12/2026 at 23:59 (UTC+8). For example, if a regular code worked but the event reward is still missing, check your event account and deadline separately before trying the code again."
+    },
+    "es": {
+      "after": "Si participaste en el evento web **Launch a Planet**, su recompensa sigue reglas distintas a las de un código normal. El evento terminó y los premios se envían por lotes al correo del juego. Para reunir los requisitos, usa la misma cuenta de HoYoverse con la que participaste y crea un personaje antes del 30/12/2026 a las 23:59 (UTC+8). Por ejemplo, si un código normal funcionó pero sigue faltando la recompensa del evento, comprueba la cuenta y el plazo del evento por separado antes de volver a probar el código."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "823352192ab67484778431a97c920664296cf30c87df1c336e224882104e5c1f"
+  }
+}
