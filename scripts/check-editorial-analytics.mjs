@@ -25,7 +25,7 @@ try {
           catch { return route.fulfill({ status:404 }); }
         });
         const page = await context.newPage();
-        await page.goto(origin + home + '?utm_source=editorial&utm_medium=test&private=exclude', { referer: 'https://example.org/private?q=exclude' });
+        await page.goto(origin + home + '?utm_source=editorial&utm_medium=test&utm_campaign=meta_center&private=exclude', { referer: 'https://example.org/private?q=exclude' });
         await page.locator('.editorial-card--lead h3 a').waitFor();
         // Exercise delegated tracking while keeping the events available in the same document.
         await page.evaluate(() => window.addEventListener('click', event => {
@@ -58,8 +58,34 @@ try {
           });
           assert.equal(measurement.views.length, 1);
           assert.equal(measurement.views[0].page_referrer, 'https://example.org/');
-          assert.equal(measurement.views[0].page_location, origin + home + '?utm_source=editorial&utm_medium=test');
+          assert.equal(measurement.views[0].page_location, origin + home + '?utm_source=editorial&utm_medium=test&utm_campaign=meta_center');
           assert.ok(measurement.engagement > 0);
+          const metaPath = { 'pt-BR': '/ferramentas/build-lab/', en: '/en/meta-center/', es: '/es/centro-meta/' }[locale];
+          await page.clock.install();
+          await page.goto(origin + metaPath + '?utm_source=editorial&utm_medium=test&utm_campaign=meta_center');
+          await page.waitForFunction(sel => document.querySelector(sel)?.contentWindow?.dataLayer?.some(args => args[1] === 'page_view'), selector);
+          for (const seconds of [15, 30, 60]) {
+            await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+            await page.clock.fastForward(seconds * 1000);
+            await page.evaluate(() => {
+              window.dispatchEvent(new Event('blur'));
+              window.dispatchEvent(new Event('blur'));
+            });
+          }
+          const metaEvents = await page.locator(selector).evaluate(iframe => iframe.contentWindow.dataLayer
+            .map(args => Array.from(args)).filter(args => args[0] === 'event'));
+          assert.deepEqual(metaEvents.filter(args => args[1] === 'page_view').map(args => args[2].page_location),
+            [origin + metaPath + '?utm_source=editorial&utm_medium=test&utm_campaign=meta_center']);
+          const durations = metaEvents.filter(args => args[1] === 'user_engagement').map(args => args[2].engagement_time_msec);
+          assert.equal(durations.length, 3);
+          for (const [index, seconds] of [15, 30, 60].entries()) {
+            assert.ok(durations[index] >= seconds * 1000 && durations[index] < seconds * 1000 + 2000);
+          }
+          await page.goto(origin + home);
+          await page.waitForFunction(sel => document.querySelector(sel)?.contentWindow?.dataLayer?.length > 4, selector);
+          await page.evaluate(() => {
+            for (const variant of ['lead', 'compact']) document.querySelector('[data-editorial-card=' + variant + ']').dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+          });
           const events = await page.locator(selector).evaluate(iframe => iframe.contentWindow.dataLayer
             .map(args => Array.from(args)).filter(args => args[0] === 'event' && /^editorial_/.test(args[1])));
           assert.deepEqual(events.map(([, event, data]) => [event, data.card_variant, data.locale]), [
