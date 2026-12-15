@@ -1,0 +1,122 @@
+{
+  "id": "silver-palace-30-invocacoes-boas-vindas",
+  "game": "silver-palace",
+  "kind": "evento",
+  "importance": "major",
+  "version": "1.0",
+  "reviewed": true,
+  "reviewedOn": "2026-12-15",
+  "publishBy": "2026-12-20",
+  "cover": "trophy",
+  "related": [
+    "silver-palace-guia-lancamento"
+  ],
+  "sources": [
+    {
+      "title": "Elementa — A Welcome Gift for Detectives",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=316"
+    },
+    {
+      "title": "Elementa — regras do banner limitado de personagem",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=256"
+    },
+    {
+      "title": "Elementa — regras do banner limitado de Motive",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=292"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "São 30 tentativas pelo correio em três envios às 10h do servidor, com elegibilidade até 25/01/2027 e 30 dias de validade por mensagem.",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=316",
+      "finding": "O aviso discrimina os três lotes e confirma que entrar em dias consecutivos não é necessário para quem se qualifica."
+    },
+    {
+      "claim": "Judgement Shots são usados no banner de personagem, cuja garantia alcança até 100 Revelations.",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=256",
+      "finding": "O aviso do Repertoire confirma a moeda e o limite usados no exemplo prático."
+    },
+    {
+      "claim": "Deduction Shots pertencem ao banner limitado de Motive.",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=292",
+      "finding": "O aviso do Monologue confirma um contador separado para equipamentos."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "silver-palace-30-invocacoes-boas-vindas",
+      "title": "Silver Palace: como receber 30 invocações grátis pelo correio",
+      "description": "Confira os três horários de entrega, como desbloquear o correio e até quando resgatar as invocações grátis de Silver Palace.",
+      "alt": "Ilustração geométrica de presentes de boas-vindas.",
+      "intro": "A Elementa anunciou 30 invocações de boas-vindas em Silver Palace, distribuídas pelo correio do jogo de 15 a 17 de dezembro de 2026. O presente combina 20 Judgement Shots para personagens e 10 Deduction Shots para Motives. Confira quais datas dependem do relógio do servidor e o que fazer para receber todos os envios.",
+      "sections": [
+        {
+          "title": "Quando chegam as três mensagens",
+          "body": "Os envios estão marcados para as 10h no horário do servidor. Em 15 de dezembro chegam 10 Judgement Shots. Em 16 de dezembro chegam 10 Deduction Shots. Em 17 de dezembro chegam mais 10 Judgement Shots. Use o relógio da região selecionada no jogo para conferir as entregas. O anúncio usa um fuso fixo para o prazo de elegibilidade, mas descreve o horário das três entregas apenas como horário do servidor. Anote os dois prazos separadamente."
+        },
+        {
+          "title": "Como receber sem entrar três dias seguidos",
+          "body": "Crie um personagem e desbloqueie o correio no jogo antes de 25 de janeiro de 2027 às 05:59:59 UTC+8, o equivalente a 24 de janeiro às 18:59:59 de Brasília. O período de distribuição começa no primeiro envio e termina com o início da manutenção da nova versão. Se você desbloquear o correio depois de um envio e ainda estiver elegível, a Elementa informa que a mensagem anterior também chega. Quem cumprir as condições durante o período da promoção pode receber os três lotes mesmo sem uma sequência diária de logins."
+        },
+        {
+          "title": "Como evitar perder uma mensagem",
+          "body": "Cada mensagem expira após 30 dias. Abra o correio, confira o prazo mostrado em cada mensagem e resgate os itens assim que aparecerem. Se entrou no primeiro dia, lembre-se de que os outros dois lotes têm seus próprios envios. Se chegou depois das três datas e qualificou a conta, confira as três mensagens em vez de presumir que tudo veio em um único pacote. O prazo para abrir o correio e o vencimento de cada mensagem são controles diferentes."
+        },
+        {
+          "title": "O que fazer com cada tipo de tentativa",
+          "body": "Separe as 20 Judgement Shots para banners limitados de personagem e as 10 Deduction Shots para banners limitados de Motive. Por exemplo, se o histórico do banner de personagem registra 80 tentativas desde o último cinco estrelas limitado, as 20 Judgement Shots do presente cobrem o máximo restante no banner de estreia. As Deduction Shots pertencem a outro contador. Some apenas as tentativas compatíveis com o banner escolhido e confirme sua situação no histórico antes de gastar. A garantia pode chegar antes do teto oficial. Consulte também a [central de Silver Palace](/jogos/silver-palace/) para encontrar o guia de estreia e a calculadora."
+        }
+      ]
+    },
+    "en": {
+      "slug": "silver-palace-30-free-welcome-pulls",
+      "title": "Silver Palace: how to claim 30 free welcome pulls",
+      "description": "See when Silver Palace delivers its three welcome gifts, how to unlock Mail and when the free pulls expire.",
+      "alt": "Geometric illustration of welcome gifts.",
+      "intro": "Elementa announced thirty Silver Palace welcome pulls through in-game Mail from December 15 to 17, 2026. The gift includes twenty Judgement Shots for characters and ten Deduction Shots for Motives. The delivery schedule and the Mail unlock deadline use different time references. Here is how to read them and keep all three rewards.",
+      "sections": [
+        {
+          "title": "When the three messages arrive",
+          "body": "All three deliveries are scheduled for 10:00 server time. The first mail on December 15 contains ten Judgement Shots. The December 16 mail contains ten Deduction Shots, and the December 17 mail brings ten more Judgement Shots. Use the clock for your selected region when checking for a delivery. Elementa gives an explicit UTC offset for the eligibility cutoff, while describing the three delivery slots in server time. Keep these two clocks separate when you set a reminder."
+        },
+        {
+          "title": "How to qualify without a login streak",
+          "body": "Create a character and unlock in-game Mail before January 25, 2027 at 05:59:59 UTC+8, or January 24 at 21:59:59 UTC. The gifting window opens with the first delivery and closes when maintenance for the version update begins. Elementa says you can receive an earlier message after unlocking Mail if you still satisfy the eligibility requirements. That means an eligible player can claim all three batches without signing in on three consecutive days. Check both the unlock deadline and the gifting window before postponing your first session."
+        },
+        {
+          "title": "How to avoid losing a mail reward",
+          "body": "Each message expires after 30 days. Once Mail is available, open each reward message, check its displayed expiry and collect the attachment. If you logged in on the first day, the remaining rewards still have two separate send dates. If you arrive after all three dates and qualify, check for the three messages separately. Treat the deadline for unlocking Mail and the expiry of an individual message as separate deadlines, especially if you started playing close to the end of the eligibility window."
+        },
+        {
+          "title": "Which banner each ticket can cover",
+          "body": "The twenty Judgement Shots are for limited character banners. The ten Deduction Shots are for limited Motive banners. For example, if your character banner history shows eighty pulls since the last limited five-star, twenty more pulls cover the maximum remaining on the launch banner. Deduction Shots go to a different counter. Before spending, check the banner history and set aside only the tickets that apply to that category. The reward can arrive before the guarantee. Visit the [Silver Palace hub](/en/games/silver-palace/) for the launch guide and calculator."
+        }
+      ]
+    },
+    "es": {
+      "slug": "silver-palace-30-tiradas-gratis-bienvenida",
+      "title": "Silver Palace: cómo conseguir 30 tiradas gratis de bienvenida",
+      "description": "Consulta las tres entregas de bienvenida, cómo desbloquear el correo y cuándo caducan las tiradas gratis de Silver Palace.",
+      "alt": "Ilustración geométrica de los regalos de bienvenida.",
+      "intro": "Elementa anunció treinta tiradas de bienvenida de Silver Palace por correo del juego del 15 al 17 de diciembre de 2026. El regalo incluye veinte Judgement Shots para personajes y diez Deduction Shots para Motives. El horario de envío y el plazo para desbloquear el correo se expresan de forma diferente. Así puedes comprobar las entregas y recoger los tres lotes.",
+      "sections": [
+        {
+          "title": "Cuándo llegan los tres mensajes",
+          "body": "Los tres envíos están previstos para las 10:00, hora del servidor. El 15 de diciembre llegan diez Judgement Shots. El mensaje del 16 incluye diez Deduction Shots y el del día 17 trae otras diez Judgement Shots. Consulta el reloj de tu región en el juego para comprobar la entrega. Elementa sí indica un desfase UTC para el plazo de elegibilidad, pero expresa la hora de los envíos en hora del servidor. Usa cada referencia para su fecha correspondiente."
+        },
+        {
+          "title": "Cómo cumplir los requisitos sin iniciar sesión a diario",
+          "body": "Crea un personaje y desbloquea el correo del juego antes del 25 de enero de 2027 a las 05:59:59 UTC+8, es decir, el 24 de enero a las 21:59:59 UTC. El periodo de entrega comienza con el primer envío y termina cuando empieza el mantenimiento de la nueva versión. Si desbloqueas el correo después de una entrega y sigues cumpliendo los requisitos, Elementa indica que también recibirás ese mensaje anterior. Quien cumpla las condiciones durante la promoción puede recibir los tres lotes sin iniciar sesión tres días seguidos."
+        },
+        {
+          "title": "Cómo evitar que caduque una recompensa",
+          "body": "Cada mensaje caduca después de 30 días. Una vez disponible el correo, abre cada mensaje, comprueba su vencimiento y recoge los adjuntos. Si entraste el primer día, los otros dos lotes todavía tienen sus propias fechas de envío. Si llegaste después de los tres envíos y cumples las condiciones, comprueba los tres mensajes por separado. El plazo para desbloquear el correo y la fecha de caducidad de cada mensaje son distintos. Conviene revisar ambos si planeas empezar cerca del cierre de la promoción."
+        },
+        {
+          "title": "Para qué sirve cada tipo de tirada",
+          "body": "Las veinte Judgement Shots sirven para banners limitados de personaje y las diez Deduction Shots para banners limitados de Motive. Por ejemplo, si llevas ochenta tiradas desde tu último personaje limitado de cinco estrellas, las veinte del regalo cubren el máximo restante en el banner de lanzamiento. Las Deduction Shots se utilizan en otro contador. Antes de gastar, comprueba el historial y cuenta solo los boletos compatibles con el banner elegido. El resultado limitado puede salir antes de la garantía. En la [central de Silver Palace](/es/juegos/silver-palace/) encontrarás la guía de lanzamiento y la calculadora."
+        }
+      ]
+    }
+  }
+}

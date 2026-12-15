@@ -26,7 +26,7 @@ const statuses = {
   es: { 'no-prazo': 'Dentro del plazo', 'sem-prazo': 'Sin plazo publicado', expirado: 'Vencido', revisao: 'En verificación' },
 };
 const steps: Record<Game['slug'], string> = {
-  'silver-palace': 'Consulte as instruções de resgate no canal oficial da Elementa.',
+  'silver-palace': 'Copie o código e informe-o no portal oficial de resgate da Elementa.',
   'honkai-star-rail': 'Entre na sua conta HoYoverse, selecione o servidor, confira o personagem e cole o código no site oficial. Depois, abra o correio do jogo.',
   'genshin-impact': 'Entre na sua conta HoYoverse, escolha o servidor e confira o apelido antes de colar o código. Recolha a recompensa no correio do jogo.',
   'zenless-zone-zero': 'Conclua a missão do prólogo que libera o resgate. No site oficial, entre na sua conta e selecione o servidor. No jogo, use Menu, Mais e Código de resgate.',
@@ -38,7 +38,7 @@ const steps: Record<Game['slug'], string> = {
 const localizedSteps = {
   'pt-BR': steps,
   en: {
-    'silver-palace': 'Check redemption instructions on the official Elementa site.',
+    'silver-palace': 'Copy the code and enter it on Elementa’s official redemption page.',
     'honkai-star-rail': 'Sign in to your HoYoverse Account, choose your server, confirm your character, and paste the code on the official site. Check your in-game mail.',
     'genshin-impact': 'Sign in to your HoYoverse Account, choose your server, and check your nickname. Paste the code and claim the reward from in-game mail.',
     'zenless-zone-zero': 'Finish the prologue mission that unlocks redemption. Sign in and choose your server on the official site, or use Menu, More, and Redemption Code in the game.',
@@ -47,7 +47,7 @@ const localizedSteps = {
     'petit-planet': 'In the game, open Settings, Account, and Redemption Code. Collect the reward from the PuffPost Box.',
   },
   es: {
-    'silver-palace': 'Consulta las instrucciones de canje en el sitio oficial de Elementa.',
+    'silver-palace': 'Copia el código e introdúcelo en la página oficial de canje de Elementa.',
     'honkai-star-rail': 'Inicia sesión en HoYoverse, elige el servidor, comprueba el personaje e introduce el código en el sitio oficial. Revisa el correo del juego.',
     'genshin-impact': 'Inicia sesión en HoYoverse, elige el servidor y verifica tu nombre. Introduce el código y recoge la recompensa en el correo del juego.',
     'zenless-zone-zero': 'Completa la misión del prólogo que desbloquea el canje. Inicia sesión y elige el servidor en el sitio oficial, o usa las opciones de canje del menú del juego.',
@@ -146,7 +146,7 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
     <p className="redemption-note">{c.note}</p>
     <p role="status" className="redemption-notice">{notice}</p>
     {displayGames.map(item => {
-      const inGame = item.slug === "wuthering-waves" || item.slug === "arknights-endfield" || item.slug === "silver-palace";
+      const inGame = item.slug === "wuthering-waves" || item.slug === "arknights-endfield";
       const gameEntries = entries.filter(entry => entry.game === item.slug);
       const lastChecked = gameEntries.reduce((latest, entry) => entry.verifiedOn > latest ? entry.verifiedOn : latest, "");
       const codes = listed.filter(({ entry }) => entry.game === item.slug);
@@ -168,7 +168,7 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
             const underReview = status === "revisao";
             const canTry = status !== "expirado";
             const redemptionUrl = new URL(item.redemption);
-            if (!inGame) redemptionUrl.searchParams.set('code', entry.code);
+            if (!inGame && item.slug !== "silver-palace") redemptionUrl.searchParams.set('code', entry.code);
             return <li className="redemption-record" key={entry.code}>
             <div className="redemption-record-head">
               <code>{entry.code}</code><span className="redemption-state" data-status={status}>{labels[status]}</span>

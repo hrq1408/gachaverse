@@ -33,7 +33,7 @@ export const games = [
   {
     slug: 'silver-palace', name: 'Silver Palace', mark: 'SP', theme: 'endfield',
     studio: 'Elementa', official: 'https://silverpalace.elementagames.com/en-us/',
-    redemption: 'https://silverpalace.elementagames.com/en-us/',
+    redemption: 'https://silverpalace.elementagames.com/special/gift/',
   },
 ] as const;
 

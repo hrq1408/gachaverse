@@ -1,3 +1,4 @@
+import { silverPalaceWelcomeMail, silverPalaceWelcomeSource } from './silver-palace';
 import { z } from 'zod';
 import { officialEditorialUrl } from '@/lib/gaming-editorial';
 
@@ -17,6 +18,10 @@ export const freeGameSchema = base.extend({ kind:z.enum(accessKinds), stores:z.r
   .refine(row=>['keep','weekend','trial'].includes(row.kind) ? !!row.endsAt : row.kind !== 'permanent' || !row.endsAt);
 
 const dates = [
+  ...silverPalaceWelcomeMail.map(mail => ({
+    article: 'silver-palace-30-invocacoes-boas-vindas', title: 'Silver Palace · 10 ' + mail.ticket, platform: 'Silver Palace',
+    source: silverPalaceWelcomeSource, startsAt: mail.date, kind: 'event', verifiedOn: '2026-12-15',
+  })),
   { article:'zenless-zone-zero-unbelievable-heart', title:'Zenless Zone Zero · Unbelievable Heart!', platform:'Zenless Zone Zero',
     source:'https://zenless.hoyoverse.com/en-us/news/168282', startsAt:'2026-12-16', endsAt:'2027-01-04', kind:'event', verifiedOn:'2026-12-15' },
   { article:'arknights-endfield-versao-2-0-o-que-muda', title:'Arknights: Endfield · RISE! MEGA ARENA!', platform:'Arknights: Endfield',

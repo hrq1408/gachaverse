@@ -1,3 +1,4 @@
+import { SilverPalaceCalculator } from '@/features/pity/components/silver-palace-calculator';
 import { SupportCallout } from '@/features/support/support-callout';
 import { AdSlot } from '@/features/advertising/components';
 import Link from 'next/link';
@@ -92,6 +93,7 @@ export function PityPage({ locale }: { locale: Locale }) {
       <p className="eyebrow mt-5">Honkai: Star Rail</p><h1>{locale === "en" ? <><em>Pity</em> calculator</> : <>{c.title} <em>pity</em></>}</h1>
       <p className="intro">{c.intro}</p></header>
     <Suspense fallback={<CalculatorForm game={rules} locale={locale} />}><Calculator game={rules} locale={locale}/></Suspense>
+    <SilverPalaceCalculator locale={locale} />
     <SupportCallout locale={locale} />
     <section className="prose pity-guide"><h2>{c.usage}</h2>
       <p>{c.instructions}</p>

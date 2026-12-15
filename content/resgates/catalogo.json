@@ -1645,5 +1645,81 @@
         "type": "editorial"
       }
     ]
+  },
+  {
+    "game": "silver-palace",
+    "code": "SILVERGIFT",
+    "rewards": [],
+    "needsReview": true,
+    "verifiedOn": "2026-12-15",
+    "sources": [
+      {
+        "title": "Silver Palace Meta — listagem editorial",
+        "url": "https://www.silverpalacemeta.com/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Reddit — relato da comunidade Silver Palace",
+        "url": "https://www.reddit.com/r/SilverPalaceOfficial/comments/1ykljrr/silver_palace_codes_that_work_right_now/",
+        "type": "comunidade"
+      }
+    ]
+  },
+  {
+    "game": "silver-palace",
+    "code": "SP1214",
+    "rewards": [],
+    "needsReview": true,
+    "verifiedOn": "2026-12-15",
+    "sources": [
+      {
+        "title": "Silver Palace Meta — listagem editorial",
+        "url": "https://www.silverpalacemeta.com/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Reddit — relato da comunidade Silver Palace",
+        "url": "https://www.reddit.com/r/SilverPalaceOfficial/comments/1ykljrr/silver_palace_codes_that_work_right_now/",
+        "type": "comunidade"
+      }
+    ]
+  },
+  {
+    "game": "silver-palace",
+    "code": "SP777",
+    "rewards": [],
+    "needsReview": true,
+    "verifiedOn": "2026-12-15",
+    "sources": [
+      {
+        "title": "Silver Palace Meta — listagem editorial",
+        "url": "https://www.silverpalacemeta.com/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Reddit — relato da comunidade Silver Palace",
+        "url": "https://www.reddit.com/r/SilverPalaceOfficial/comments/1ykljrr/silver_palace_codes_that_work_right_now/",
+        "type": "comunidade"
+      }
+    ]
+  },
+  {
+    "game": "silver-palace",
+    "code": "SP888",
+    "rewards": [],
+    "needsReview": true,
+    "verifiedOn": "2026-12-15",
+    "sources": [
+      {
+        "title": "Silver Palace Meta — listagem editorial",
+        "url": "https://www.silverpalacemeta.com/codes",
+        "type": "editorial"
+      },
+      {
+        "title": "Reddit — relato da comunidade Silver Palace",
+        "url": "https://www.reddit.com/r/SilverPalaceOfficial/comments/1ykljrr/silver_palace_codes_that_work_right_now/",
+        "type": "comunidade"
+      }
+    ]
   }
 ]
