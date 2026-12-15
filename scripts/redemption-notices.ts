@@ -7,6 +7,7 @@ const notices = [
 ] as const;
 
 const publisherPaths: Record<OfficialVideo['game'], RegExp> = {
+  'silver-palace': /^https:\/\/silverpalace\.elementagames\.com\/(?:en-us|es-es)\/newsDetail\?id=\d+$/,
   'honkai-star-rail': /^https:\/\/hsr\.hoyoverse\.com\/(?:en-us|es-es|pt-pt)\/news\/\d+\/?$/,
   'genshin-impact': /^https:\/\/genshin\.hoyoverse\.com\/(?:en|es|pt)\/news\/detail\/\d+\/?$/,
   'zenless-zone-zero': /^https:\/\/zenless\.hoyoverse\.com\/(?:en-us|es-es|pt-pt)\/news\/\d+\/?$/,

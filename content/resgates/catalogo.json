@@ -1624,5 +1624,26 @@
         "type": "editorial"
       }
     ]
+  },
+  {
+    "game": "silver-palace",
+    "code": "SILVERPALACE1214",
+    "rewards": [
+      "1.600 Reactor Crystals"
+    ],
+    "needsReview": true,
+    "verifiedOn": "2026-12-15",
+    "sources": [
+      {
+        "title": "Silver Palace Meta — resumo da transmissão",
+        "url": "https://www.silverpalacemeta.com/blog/silver-palace-launch-livestream-recap",
+        "type": "editorial"
+      },
+      {
+        "title": "GachaFans — resumo do lançamento",
+        "url": "https://gachafans.com/silver-palace/news/launch-special-stream-recap",
+        "type": "editorial"
+      }
+    ]
   }
 ]

@@ -17,7 +17,17 @@ export const freeGameSchema = base.extend({ kind:z.enum(accessKinds), stores:z.r
   .refine(row=>['keep','weekend','trial'].includes(row.kind) ? !!row.endsAt : row.kind !== 'permanent' || !row.endsAt);
 
 const dates = [
-  { article:'the-game-awards-2026-anuncios-trailers', title:'Arknights: Endfield · Workers’ Guards: Roll Call', platform:'Arknights: Endfield',
+  { article:'zenless-zone-zero-unbelievable-heart', title:'Zenless Zone Zero · Unbelievable Heart!', platform:'Zenless Zone Zero',
+    source:'https://zenless.hoyoverse.com/en-us/news/168282', startsAt:'2026-12-16', endsAt:'2027-01-04', kind:'event', verifiedOn:'2026-12-15' },
+  { article:'arknights-endfield-versao-2-0-o-que-muda', title:'Arknights: Endfield · RISE! MEGA ARENA!', platform:'Arknights: Endfield',
+    source:'https://endfield.gryphline.com/en-us/news/0740', startsAt:'2026-12-16', kind:'event', verifiedOn:'2026-12-15' },
+  { article:'arknights-endfield-versao-2-0-o-que-muda', title:'Arknights: Endfield · Lucky Carrot’s Games of Wonder', platform:'Arknights: Endfield',
+    source:'https://endfield.gryphline.com/en-us/news/0740', startsAt:'2026-12-16', kind:'event', verifiedOn:'2026-12-15' },
+  { article:'silver-palace-guia-lancamento', title:'Silver Palace', platform:'PC · PS5 · iOS · Android',
+    source:'https://silverpalace.elementagames.com/ko-kr/newsDetail?id=244', startsAt:'2026-12-14T11:00:00+08:00', kind:'release', verifiedOn:'2026-12-15' },
+  { article:'the-game-awards-2026-anuncios-trailers', title:'Ananta', platform:'Multiplatform',
+    source:'https://netease.gcs-web.com/static-files/4ce9997f-f8b2-4df7-a71e-a754261a5fb4', startsAt:'2027-01-15', kind:'release', verifiedOn:'2026-12-15' },
+  { article:'arknights-endfield-versao-2-0-o-que-muda', title:'Arknights: Endfield · Workers’ Guards: Roll Call', platform:'Arknights: Endfield',
     source:'https://endfield.gryphline.com/en-us/news/0740', startsAt:'2026-12-16', kind:'event', access:'free' },
   { article:'the-game-awards-2026-anuncios-trailers', title:'Metro 2039', platform:'Steam · Epic Games Store · PS5 · Xbox Series',
     source:'https://blog.playstation.com/2026/09/03/metro-2039-launches-february-4-2027-ps5-pro-gameplay-revealed',

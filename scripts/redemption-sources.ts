@@ -2,6 +2,7 @@ import { extractCodeBlocks } from './redemption-extract';
 import type { RedemptionCode } from '../src/content/redemption';
 
 export const officialChannels = {
+  "silver-palace": "UC53zdVfeiX0CSqm-pwol-3A",
   'honkai-star-rail': 'UC2PeMPA8PAOp-bynLoCeMLA',
   'genshin-impact': 'UCiS882YPwZt1NfaM0gR0D9Q',
   'zenless-zone-zero': 'UC2SpC8rL9LaeQriE4YNdyzA',
@@ -14,6 +15,7 @@ export type Evidence = { game: GameSlug; code: string; source: string; reward?: 
 export type OfficialVideo = { game: GameSlug; id: string; title: string; description: string; publishedAt: string };
 
 const currencies = {
+  "silver-palace": /reactor crystals?/i,
   'honkai-star-rail': /stellar jades?|jades? estelares?|jade estelar/i,
   'genshin-impact': /primogems?|protogemas?|gemas? essenciais?/i,
   'zenless-zone-zero': /polychromes?|policromos?|películas?/i,

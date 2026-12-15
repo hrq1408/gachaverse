@@ -62,6 +62,7 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
       }) }} />}
       <EndfieldOverview locale={locale} />
     </>}
+    {game.slug === "silver-palace" && <SilverPalaceOverview locale={locale} />}
     {publishedSections(game).length > 0 && <h2 className="mb-4 text-xl font-bold">{c.available}</h2>}
     <div className="card-grid">{publishedSections(game).map(section => <SectionCard key={section.slug} section={section} game={game} locale={locale} />)}</div>
     <GameTopUps game={game.slug} name={game.name} locale={locale} />
@@ -136,5 +137,24 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       </section>
     </aside></div>
     <RelatedArticles article={article} locale={locale} />
+  </div>;
+}
+
+function SilverPalaceOverview({ locale }: { locale: Locale }) {
+  const copy = {
+    'pt-BR': ['Lançamento e instalação', 'Silver Palace estreou globalmente em 14/12/2026 para PC, iOS, Android e PS5. A Elementa recomenda espaço livre de 115 GB no PC, 40 GB no iOS, 35 GB no Android e 75 GB no PS5.', 'Download oficial', 'Requisitos completos e recompensas', 'Personagens confirmados', 'Cynthia II aparece no trailer oficial. Cordelia é uma recompensa de pré-registro anunciada para entrega pelo correio do jogo. Cinderella estreia em um banner limitado.'],
+    en: ['Launch and installation', 'Silver Palace launched worldwide on December 14, 2026 for PC, iOS, Android and PS5. Elementa recommends 115 GB of free space on PC, 40 GB on iOS, 35 GB on Android and 75 GB on PS5.', 'Official download', 'Full requirements and rewards', 'Confirmed characters', 'Cynthia II appears in the official character trailer. Cordelia is an announced pre-registration reward delivered through in-game mail. Cinderella debuts in a limited banner.'],
+    es: ['Lanzamiento e instalación', 'Silver Palace se lanzó en todo el mundo el 14 de diciembre de 2026 para PC, iOS, Android y PS5. Elementa recomienda 115 GB libres en PC, 40 GB en iOS, 35 GB en Android y 75 GB en PS5.', 'Descarga oficial', 'Requisitos completos y recompensas', 'Personajes confirmados', 'Cynthia II aparece en el tráiler oficial. Cordelia es una recompensa anunciada de prerregistro que llega por el correo del juego. Cinderella debuta en un banner limitado.'],
+  }[locale];
+  return <div className="content-stack editorial-stack my-6">
+    <section className="panel"><h2>{copy[0]}</h2><p>{copy[1]}</p>
+      <ul><li><a href="https://silverpalace.elementagames.com/en-us/">{copy[2]}</a></li>
+        <li><a href="https://silverpalace.elementagames.com/ko-kr/newsDetail?id=244">{copy[3]}</a></li></ul>
+    </section>
+    <section className="panel"><h2>{copy[4]}</h2><p>{copy[5]}</p>
+      <ul><li><a href="https://www.youtube.com/watch?v=ZcDBkBs7J6g">Cynthia II</a></li>
+        <li><a href="https://silverpalace.elementagames.com/ko-kr/newsDetail?id=244">Cordelia</a></li>
+        <li><a href="https://silverpalace.elementagames.com/en-us/newsDetail?id=256">Cinderella</a></li></ul>
+    </section>
   </div>;
 }

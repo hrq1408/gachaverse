@@ -1,0 +1,113 @@
+{
+  "id": "zenless-zone-zero-unbelievable-heart",
+  "game": "zenless-zone-zero",
+  "kind": "evento",
+  "importance": "notable",
+  "version": "3.4",
+  "reviewed": true,
+  "reviewedOn": "2026-12-15",
+  "publishBy": "2026-12-22",
+  "cover": "quest",
+  "related": [
+    "zenless-zone-zero-3-4-pre-download"
+  ],
+  "sources": [
+    {
+      "title": "HoYoverse — detalhes de Unbelievable Heart!",
+      "url": "https://zenless.hoyoverse.com/en-us/news/168282"
+    },
+    {
+      "title": "HoYoverse — notas da versão 3.4",
+      "url": "https://zenless.hoyoverse.com/en-us/news/167559"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "Até 14 mensagens, uma por login diário e outra por Heart Card obtido ao gastar Battery Charge pela primeira vez no dia.",
+      "url": "https://zenless.hoyoverse.com/en-us/news/168282",
+      "finding": "A página descreve as duas vias de leitura e informa como conferir os presentes de cada mensagem."
+    },
+    {
+      "claim": "Evento de 16/12 às 10h a 04/01 às 03h59, horário do servidor, com nível 20 e Interlúdio do Capítulo 1.",
+      "url": "https://zenless.hoyoverse.com/en-us/news/167559",
+      "finding": "O anúncio da versão confirma a janela, os requisitos e as categorias de recompensa."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "zenless-zone-zero-unbelievable-heart",
+      "title": "Unbelievable Heart em Zenless Zone Zero: como ler as 14 mensagens",
+      "description": "Confira prazos, requisitos, Heart Cards e recompensas do evento Unbelievable Heart em Zenless Zone Zero 3.4.",
+      "alt": "Ilustração geométrica de um baú em fundo estrelado.",
+      "intro": "O evento Unbelievable Heart! começa em 16 de dezembro de 2026 às 10h e termina em 4 de janeiro de 2027 às 03h59, no horário do servidor. A HoYoverse confirma até 14 mensagens e dois modos de avançar: o login diário e o primeiro gasto de Battery Charge do dia. Confira o relógio do seu servidor antes de deixar as últimas leituras para janeiro.",
+      "sections": [
+        {
+          "title": "Quem pode participar e onde começar",
+          "body": "A conta precisa atingir o nível 20 da Inter-Knot e concluir o Interlúdio do Capítulo 1 da história principal. Se a página do evento estiver bloqueada, confira esses dois requisitos antes de procurar a personagem no mapa. Depois de cumprir ambos, procure a estudante responsável pelo evento na Aurelia Academy. Abra a interface com ela e confira o total de mensagens disponíveis antes de planejar o progresso. O guia oficial vincula o avanço às leituras nessa interface."
+        },
+        {
+          "title": "Como conseguir e gastar Heart Cards",
+          "body": "O login diário disponibiliza uma leitura. O primeiro gasto de Battery Charge de cada dia concede um Heart Card, que você pode consumir para ler uma mensagem adicional. Em um dia em que usar as duas vias, o teto de progresso descrito é de duas mensagens. Planeje o primeiro gasto junto com uma atividade que já faria para conseguir materiais. O aviso não exige um gasto específico de bateria e descreve o benefício apenas para o primeiro gasto do dia."
+        },
+        {
+          "title": "Planejamento para as 14 mensagens",
+          "body": "Se você aproveitar as duas leituras em cada dia, sete dias de progresso cobrem as 14 mensagens. Esse é um cálculo a partir das regras, sem pressupor que o evento acumule logins perdidos. Se já leu oito mensagens, faltam seis: planeje três dias com duas leituras ou mais dias se usar só o login. Se começar perto do encerramento, confira o saldo de Heart Cards e o tempo restante antes de contar com a conclusão. O fim às 03h59 no relógio do servidor torna arriscado adiar tudo para o dia 4."
+        },
+        {
+          "title": "Onde consultar as recompensas",
+          "body": "Ao ler as mensagens e conferir seus distintivos de avatar, você recebe os Heartfelt Gifts correspondentes. Os presentes variam por mensagem. Consulte os detalhes no canto inferior esquerdo da interface. A lista oficial confirma Policromos, Boopons e materiais de melhoria, sem dar um total geral no texto. Use o painel do evento para conferir o que falta e a [central de códigos](/jogos/zenless-zone-zero/codigos/) para recompensas de resgate separadas."
+        }
+      ]
+    },
+    "en": {
+      "slug": "zenless-zone-zero-unbelievable-heart-guide",
+      "title": "Zenless Zone Zero Unbelievable Heart: how to read all 14 notes",
+      "description": "Check the event dates, requirements, Heart Cards, Battery Charge and rewards in Zenless Zone Zero’s Unbelievable Heart event.",
+      "alt": "A geometric chest over a star field.",
+      "intro": "Unbelievable Heart! runs from December 16, 2026 at 10:00 to January 4, 2027 at 03:59, server time. HoYoverse describes up to 14 notes and two ways to make progress: daily login and the first Battery Charge spend each day. Check the clock shown for your server before leaving the final notes until January.",
+      "sections": [
+        {
+          "title": "Who can join and where to start",
+          "body": "Reach Inter-Knot Level 20 and complete Main Story Chapter 1 – Intermission. If the event is locked, check both requirements before looking for the NPC on the map. Once eligible, talk to the Event-Planning Schoolgirl at Aurelia Academy. Open the event screen through her and check how many notes are available before making a plan. The publisher ties progress to reading the notes through this interface, so check it after you have logged in and before assuming any reward has already arrived."
+        },
+        {
+          "title": "How to earn and use Heart Cards",
+          "body": "Each day you log in, one note is available to read. The first time you spend Battery Charge that day, you earn a Heart Card. Spend one Heart Card to read one more note. Using both routes gives you up to two readings for that day. Consider making your first Battery Charge spend on an activity you already planned, such as gathering upgrade materials. The notice gives no required amount and specifies the Heart Card for the first spend that day."
+        },
+        {
+          "title": "A realistic plan for all 14 notes",
+          "body": "At two notes per day, seven days of progress cover all 14. That follows from the published rules and assumes you use both opportunities on each of those days. If you have already read eight notes, you have six left. Plan for three days with both readings or allow more time for login-only progress. If you start near the end, check your Card balance and the remaining event time before counting on a full clear. The 03:59 server deadline makes leaving everything for January 4 risky."
+        },
+        {
+          "title": "How to check the rewards",
+          "body": "Reading notes and checking the matching avatar badges earns the corresponding Heartfelt Gifts. These vary by note. The lower-left corner of the event screen shows the gift details, so use it to see which rewards are still available. HoYoverse lists Polychromes, Boopons and upgrade materials without giving a combined total in the notice. Check the [Zenless Zone Zero codes hub](/en/codes/zenless-zone-zero/) separately for published redemption rewards and their own expiry times."
+        }
+      ]
+    },
+    "es": {
+      "slug": "zenless-zone-zero-guia-unbelievable-heart",
+      "title": "Unbelievable Heart en Zenless Zone Zero: cómo leer las 14 notas",
+      "description": "Consulta fechas, requisitos, Heart Cards, Battery Charge y recompensas del evento Unbelievable Heart de Zenless Zone Zero.",
+      "alt": "Un cofre geométrico sobre un fondo estrellado.",
+      "intro": "Unbelievable Heart! estará disponible desde el 16 de diciembre de 2026 a las 10:00 hasta el 4 de enero de 2027 a las 03:59, en el horario del servidor. HoYoverse confirma hasta 14 notas y dos maneras de avanzar: iniciar sesión y gastar Battery Charge por primera vez en el día. Consulta el reloj de tu servidor antes de dejar las últimas lecturas para enero.",
+      "sections": [
+        {
+          "title": "Quién puede participar y dónde empezar",
+          "body": "Debes llegar al nivel 20 de Inter-Knot y completar el Interludio del Capítulo 1 de la historia principal. Si el evento está bloqueado, comprueba ambas condiciones antes de buscar al personaje por el mapa. Cuando estés listo, ve a la Academia Aurelia y habla con la estudiante encargada de organizar el evento. Abre la interfaz con ella y mira cuántas notas tienes disponibles. El anuncio vincula el progreso a la lectura, así que consulta el panel tras iniciar sesión para comprobar qué puedes leer."
+        },
+        {
+          "title": "Cómo conseguir y usar las Heart Cards",
+          "body": "Cada día que inicias sesión puedes leer una nota. El primer gasto de Battery Charge de ese día concede una Heart Card. Consume una tarjeta para leer otra nota. Con ambas vías puedes avanzar hasta dos lecturas en ese día. Puedes dedicar el primer gasto a una actividad que ya pensabas hacer, como reunir materiales de mejora. El aviso no fija una cantidad específica de batería y concede la tarjeta por el primer gasto diario."
+        },
+        {
+          "title": "Planifica las 14 lecturas",
+          "body": "Con dos lecturas al día, siete días de progreso bastan para completar las 14 notas. El cálculo supone que aprovechas las dos oportunidades cada día. Si ya leíste ocho, te faltan seis: reserva tres días con dos lecturas o más días si solo inicias sesión. Si llegas cerca del cierre, revisa cuántas tarjetas tienes y cuánto tiempo queda antes de contar con completar el evento. Con el cierre a las 03:59 del servidor, conviene preparar el último día con antelación."
+        },
+        {
+          "title": "Dónde comprobar las recompensas",
+          "body": "Al leer las notas y revisar sus insignias de avatar obtienes los Heartfelt Gifts correspondientes. Los obsequios cambian según la nota. Sus detalles aparecen en la esquina inferior izquierda del panel del evento, donde puedes identificar qué falta por recoger. HoYoverse confirma Películas, Boopons y materiales de mejora, sin publicar una suma total en el texto. Usa la [central de códigos de Zenless Zone Zero](/es/codigos/zenless-zone-zero/) para las recompensas de canje, que tienen plazos propios."
+        }
+      ]
+    }
+  }
+}

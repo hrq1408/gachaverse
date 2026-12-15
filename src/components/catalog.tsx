@@ -22,7 +22,7 @@ const sectionIcons = { artigos: BookOpen, builds: Swords, 'tier-lists': Layers3,
 
 export function GameCard({ game, locale = 'pt-BR' }: { game: Game; locale?: Locale }) {
   return <Link data-game={game.slug} href={gameHubPath(game.slug, locale)} className="game-card">
-    <Image className="game-cover" src={`/images/jogos/${game.slug}.webp`} width={640} height={360} alt="" />
+    {game.slug === "silver-palace" ? <span className="game-cover panel" aria-hidden="true">SP</span> : <Image className="game-cover" src={`/images/jogos/${game.slug}.webp`} width={640} height={360} alt="" />}
     <div className="game-info"><span>{game.studio}</span><h3>{game.name}</h3></div>
   </Link>;
 }

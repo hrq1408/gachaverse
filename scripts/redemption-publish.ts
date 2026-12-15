@@ -3,6 +3,7 @@ import { validateCodes } from '../src/content/redemption';
 import { officialChannels, type Evidence } from './redemption-sources';
 
 const labels = {
+  "silver-palace": "Reactor Crystals",
   'honkai-star-rail': 'Jades Estelares',
   'genshin-impact': 'Gemas Essenciais',
   'zenless-zone-zero': 'Policromos',

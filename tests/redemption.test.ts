@@ -123,8 +123,9 @@ test('publicação só acrescenta códigos novos, completos e concordantes', () 
   const now = Date.parse('2026-12-11T13:00:00Z');
   const game = 'genshin-impact';
   const [candidate] = extractDescription('Redemption code: NOVO123\nReward: 60 Primogems\nValid until 2026-12-13T16:00:00Z', game, 'Example1234', '2026-12-11T12:00:00Z');
-  const output = planCodePublication(redemptionCodes, [candidate,candidate], [], now);
-  assert.equal(output.length, redemptionCodes.length + 1);
+  const historical = redemptionCodes.filter(row => row.verifiedOn <= '2026-12-11');
+  const output = planCodePublication(historical, [candidate,candidate], [], now);
+  assert.equal(output.length, historical.length + 1);
   assert.deepEqual(output.at(-1)?.rewards, ['60 Gemas Essenciais']);
   assert.deepEqual(planCodePublication(output, [candidate], [], now), output);
   for (const [observations, failed, time] of [
@@ -135,7 +136,7 @@ test('publicação só acrescenta códigos novos, completos e concordantes', () 
     [[candidate], [], Date.parse('2026-12-13T16:00:00Z')],
     [[{...candidate,code:'GENSHINGIFT'}], [], now],
   ] satisfies [typeof candidate[], string[], number][]) {
-    assert.deepEqual(planCodePublication(redemptionCodes, observations, failed, time), redemptionCodes);
+    assert.deepEqual(planCodePublication(historical, observations, failed, time), historical);
   }
 });
 

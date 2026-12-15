@@ -1,0 +1,117 @@
+{
+  "id": "silver-palace-guia-lancamento",
+  "game": "silver-palace",
+  "kind": "noticia",
+  "importance": "major",
+  "version": "1.0",
+  "reviewed": true,
+  "reviewedOn": "2026-12-15",
+  "publishBy": "2026-12-22",
+  "cover": "banner",
+  "related": [
+    "the-game-awards-2026-anuncios-trailers"
+  ],
+  "sources": [
+    {
+      "title": "Elementa — FAQ de lançamento global",
+      "url": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=244"
+    },
+    {
+      "title": "Elementa — The Burning Stone Mystery",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=292"
+    },
+    {
+      "title": "Elementa — Cinderella",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=256"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "O lançamento global reúne PC, PS5, iOS e Android. Há quatro servidores e os prêmios de pré-registro chegam por correio.",
+      "url": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=244",
+      "finding": "O FAQ confirma plataformas, espaço recomendado, separação entre servidores, compartilhamento entre plataformas do mesmo servidor e a entrega por correio."
+    },
+    {
+      "claim": "O Motive limitado tem taxa base de 0,4%, garantia em até 80 Revelations e contador próprio da família.",
+      "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=292",
+      "finding": "O aviso nomeia a moeda Deduction Shots e confirma a transferência dentro de Limited-Time Monologues."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "silver-palace-guia-lancamento",
+      "title": "Silver Palace: guia de lançamento, pré-registro e primeiros banners",
+      "description": "Veja como instalar Silver Palace, escolher servidor, recolher Cordelia pelo correio e conferir as regras dos banners de estreia.",
+      "alt": "Um estandarte geométrico em fundo estrelado.",
+      "intro": "Silver Palace foi lançado globalmente em 14 de dezembro de 2026 para PC, PlayStation 5, iOS e Android. Antes de baixar, confira o espaço livre e escolha o servidor em que pretende jogar. O FAQ de lançamento da Elementa confirma que o progresso pode acompanhar o mesmo personagem entre plataformas, desde que você continue no mesmo servidor.",
+      "sections": [
+        {
+          "title": "Baixe pelo canal oficial e confira o espaço",
+          "body": "O site de Silver Palace reúne o instalador de PC e os links das lojas para as outras plataformas. A Elementa recomenda reservar 115 GB livres no PC, 75 GB no PS5, 40 GB no iOS e 35 GB no Android. Compare também processador, memória e sistema com a tabela oficial antes de instalar. Quem participou dos testes Dichotomy precisa desinstalar o launcher de testes e o jogo de testes antes de instalar o cliente definitivo. Se for alternar entre computador e celular, confirme primeiro que escolheu o mesmo servidor em ambos."
+        },
+        {
+          "title": "Recompensas: correio e evento web",
+          "body": "Os marcos globais de pré-registro e da comunidade foram atingidos. O FAQ lista Cordelia de quatro estrelas, 20 Simulation Shots, 10 The Science of All Things: Volume III e 80.000 Ounces, enviados ao correio do jogo. Quem participou do sorteio web Mystery Unveiled deve consultar o inventário do evento e criar o personagem com a mesma conta Elementa usada no sorteio. Faça essas duas verificações separadamente, para evitar procurar no inventário web um prêmio que chega por correio."
+        },
+        {
+          "title": "Como ler os banners de estreia",
+          "body": "O anúncio de Cinderella e o aviso de The Burning Stone Mystery apresentam pools diferentes. O Motive limitado tem taxa base de 0,4%, com garantia em até 80 Revelations, e utiliza Deduction Shots. O contador é compartilhado entre os Limited-Time Monologues e passa para o próximo banner dessa família. Consulte a página de detalhes no jogo antes de tirar para conferir duplicatas, regras completas e seu histórico. Compare a moeda solicitada por cada banner com o saldo da conta antes de converter recursos."
+        },
+        {
+          "title": "Checklist para a primeira sessão",
+          "body": "Confirme a região ao criar o personagem, abra o correio quando estiver disponível e verifique os avisos de login e banners. Se você pretende jogar sem gastar, recolha primeiro os recursos já disponíveis para sua conta e só depois decida se precisa complementar o saldo. Os prazos das estreias são publicados no horário do servidor. Use as datas exibidas no jogo se estiver planejando gastar perto do encerramento. Acompanhe os links da [central de Silver Palace](/jogos/silver-palace/) para voltar às instruções da produtora."
+        }
+      ]
+    },
+    "en": {
+      "slug": "silver-palace-launch-beginners-guide",
+      "title": "Silver Palace launch guide: installation, rewards and first banners",
+      "description": "Learn how to install Silver Palace, choose a server, claim Cordelia by mail and check the launch banner rules.",
+      "alt": "A geometric banner on a star field.",
+      "intro": "Silver Palace launched worldwide on December 14, 2026 for PC, PS5, iOS and Android. Check your available storage and decide where you want to play before downloading. Elementa’s launch FAQ confirms that the same character can share progress across platforms when you stay on the same server.",
+      "sections": [
+        {
+          "title": "Use the official download and check your storage",
+          "body": "The official site links to the PC installer and the relevant stores for the other platforms. Elementa recommends leaving 115 GB free on PC, 75 GB on PS5, 40 GB on iOS and 35 GB on Android. Check the full table for system, memory and processor requirements before starting the download. Players who installed the Dichotomy test versions need to uninstall both the test launcher and its client before downloading the launch version. If you plan to alternate between desktop and mobile, confirm that the same server is selected before starting on both."
+        },
+        {
+          "title": "Check your mail separately from the web event",
+          "body": "Elementa says the global pre-registration and community milestones were reached. The rewards delivered to in-game mail include four-star Cordelia, 20 Simulation Shots, 10 copies of The Science of All Things: Volume III and 80,000 Ounces. If you took part in the Mystery Unveiled draw, check the web event inventory and create your in-game character under the same Elementa account used for the event. These two checks account for different promotions, so use the delivery channel described for each one."
+        },
+        {
+          "title": "Read the launch banner rules before spending",
+          "body": "Cinderella and The Burning Stone Mystery appear in different pools. The limited Motive has a 0.4% base rate, a guarantee within 80 Revelations and uses Deduction Shots. Its counter is shared across Limited-Time Monologues and carries over to the next banner in that family. Open View Details for exact duplicate acquisition rules and check your own draw history. Compare the currency required by each banner with the resources your account actually has before converting anything."
+        },
+        {
+          "title": "What to do during the first session",
+          "body": "Confirm your region when creating a character, open your mail when it becomes available, and review the login event and banner notices. If you want to stay free-to-play, claim the resources already available to your account before deciding where to spend. Launch banner deadlines use server time. If you plan to wait until the last day, use the in-game deadline and leave enough time to finish your session before the banner closes. The [Silver Palace hub](/en/games/silver-palace/) links to the publisher’s instructions."
+        }
+      ]
+    },
+    "es": {
+      "slug": "silver-palace-guia-lanzamiento",
+      "title": "Silver Palace: guía de lanzamiento, recompensas y primeros banners",
+      "description": "Aprende a instalar Silver Palace, elegir servidor, reclamar a Cordelia por correo y revisar los banners de estreno.",
+      "alt": "Un estandarte geométrico sobre un fondo estrellado.",
+      "intro": "Silver Palace se estrenó en todo el mundo el 14 de diciembre de 2026 para PC, PlayStation 5, iOS y Android. Antes de descargarlo, comprueba el espacio libre y elige en qué servidor quieres jugar. El FAQ de Elementa confirma que el mismo personaje puede compartir progreso entre plataformas si permaneces en el mismo servidor.",
+      "sections": [
+        {
+          "title": "Descarga desde el sitio oficial y revisa tu equipo",
+          "body": "La página oficial reúne el instalador para PC y los enlaces a las tiendas de las otras plataformas. Elementa recomienda reservar 115 GB libres en PC, 75 GB en PS5, 40 GB en iOS y 35 GB en Android. Consulta la tabla completa para comprobar sistema operativo, memoria y procesador antes de descargar. Quienes instalaron las pruebas Dichotomy deben desinstalar tanto el lanzador como el cliente de pruebas antes de instalar el cliente definitivo. Si vas a alternar entre ordenador y móvil, selecciona el mismo servidor en ambos."
+        },
+        {
+          "title": "Distingue las recompensas de correo y web",
+          "body": "Elementa confirma que se alcanzaron los hitos globales de prerregistro y de la comunidad. El correo del juego entrega a Cordelia de cuatro estrellas, 20 Simulation Shots, 10 ejemplares de The Science of All Things: Volume III y 80.000 Ounces. Si participaste en el sorteo Mystery Unveiled, consulta el inventario del evento web y crea tu personaje con la misma cuenta Elementa que usaste para participar. Son dos promociones con canales de entrega distintos, así que comprueba cada una en el lugar indicado."
+        },
+        {
+          "title": "Lee las reglas de los banners antes de gastar",
+          "body": "Cinderella y The Burning Stone Mystery pertenecen a pools distintos. El Motive limitado tiene una probabilidad base del 0,4 %, garantía en un máximo de 80 Revelations y utiliza Deduction Shots. Su contador se comparte entre los Limited-Time Monologues y pasa al siguiente banner de esa familia. Consulta View Details para leer las reglas de duplicados y revisa el historial de tu cuenta. Antes de convertir recursos, compara la moneda que pide cada banner con la que realmente tienes."
+        },
+        {
+          "title": "Organiza tu primera sesión",
+          "body": "Confirma la región al crear el personaje, abre el correo cuando esté disponible y revisa los avisos de inicio de sesión y banners. Si piensas jugar sin gastar, recoge primero los recursos que ya tiene disponibles tu cuenta y después decide dónde usarlos. Los plazos anunciados siguen el reloj del servidor. Si esperas hasta el último día, usa el horario mostrado en el juego y deja margen para completar tu sesión. En la [central de Silver Palace](/es/juegos/silver-palace/) puedes volver a consultar las instrucciones de Elementa."
+        }
+      ]
+    }
+  }
+}
