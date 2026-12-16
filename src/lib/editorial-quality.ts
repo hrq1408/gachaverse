@@ -14,6 +14,7 @@ export const expiredGraceDays = 30;
 
 type IndexableSource = {
   html: string;
+  slug?: string;
   categoria: string;
   publicacao: string;
   periodo?: { inicio: string; fim: string };
@@ -46,6 +47,13 @@ export function indexingDecision(article: IndexableSource, locale: string, now =
   const words = articleWords(article.html, locale);
   const end = expiredAt(article);
   if (end !== undefined && now > end + expiredGraceDays * day) return { index: false, reason: 'encerrada', words };
+  // Revisões explícitas por versão. O limite de extensão sinaliza o restante para triagem.
+  const reviewedGuide: Readonly<Record<string, string>> = {
+    'pt-BR': 'petit-planet-amizade-presentes',
+    en: 'petit-planet-friendship-gifts',
+    es: 'petit-planet-amistad-regalos',
+  };
+  if (words > 0 && reviewedGuide[locale] && article.slug === reviewedGuide[locale]) return { index: true };
   if (words < minimumIndexableWords) return { index: false, reason: 'curta', words };
   return { index: true };
 }
