@@ -80,6 +80,24 @@
         "endTime": "11:59"
       },
       {
+        "id": "gi-72-personagens",
+        "game": "genshin-impact",
+        "end": "2026-12-15",
+        "endTime": "14:59"
+      },
+      {
+        "id": "gi-72-armas",
+        "game": "genshin-impact",
+        "end": "2026-12-15",
+        "endTime": "14:59"
+      },
+      {
+        "id": "gi-72-tematico",
+        "game": "genshin-impact",
+        "end": "2026-12-15",
+        "endTime": "14:59"
+      },
+      {
         "id": "zzz-33-agentes",
         "game": "zenless-zone-zero",
         "end": "2026-12-01",
