@@ -3,18 +3,17 @@ editorialId: path-of-exile-2-lancamento-gratis
 slug: path-of-exile-2-lanzamiento-gratis
 status: published
 reviewed: true
-sourceRevision: f9dbb41cb6fee2d89845599d6dd98e8c70a89f63b1ec6106f98f31fdb7ea1144
+sourceRevision: 990555d05dfa843e0e26f2d90d0bfb61590317498114894039b9926aa749fa02
 title: "Path of Exile 2 gratis: fecha, hora y plataformas del lanzamiento 1.0"
-description: Consulta cuándo termina el acceso anticipado de pago y cuándo
-  puedes descargar la versión gratuita de Path of Exile 2.
+description: Consulta cuándo termina el acceso anticipado de pago y cuándo puedes descargar la versión gratuita de Path of Exile 2.
 imageAlt: Cohete estilizado sobre un panel azul
 ---
 
-**Path of Exile 2** sale del acceso anticipado el **11 de diciembre de 2026 a las 19:00 UTC**. Eso equivale a las **13:00 en Ciudad de México**, las **16:00 en Buenos Aires** y las **20:00 en Madrid**. A partir del lanzamiento adopta el modelo free-to-play.
+**Path of Exile 2** salió del acceso anticipado el **11 de diciembre de 2026** y pasó a ser gratuito con la versión **1.0**. Busca el juego base en la tienda de tu plataforma para instalarlo. Si la tienda destaca un paquete de pago, comprueba si es un extra opcional antes de comprar. La hora anunciada fue 11:00 PST, es decir, 19:00 UTC.
 
 ## En qué plataformas puedes jugar
 
-Grinding Gear Games cita el cliente independiente para PC, Steam, el cliente para Mac, Epic Games Store, Xbox Series y PlayStation 5. Si solo te interesa la versión gratuita, espera a que se active en tu tienda. Los paquetes opcionales tienen condiciones propias.
+Grinding Gear Games cita el cliente independiente para PC, Steam, el cliente para Mac, Epic Games Store, Xbox Series y PlayStation 5. Busca la opción para instalar el juego base en tu tienda. Los paquetes opcionales tienen condiciones propias.
 
 ## Cuándo empezar la descarga
 
