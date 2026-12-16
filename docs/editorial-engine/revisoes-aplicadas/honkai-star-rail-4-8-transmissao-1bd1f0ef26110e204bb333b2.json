@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-16",
+  "slug": "honkai-star-rail-4-8-transmissao",
+  "base": {
+    "pt-BR": "38491361511be04334a51a707f88ec8ac30f564cdd953e1b483fccd0de37e632",
+    "en": "19d8d9e8e4f4e2f002fcc38c6e7ac25513e8edfb06b4607319c45b9eba01215e",
+    "es": "34cf81b8a7384fada5e7730079613e09ad62efd2072e1c00a16545c13f8c13cd"
+  },
+  "reason": "Atualizar a abertura após a transmissão e separar reprise, estreia e validade dos códigos.",
+  "evidence": [
+    {
+      "url": "https://www.youtube.com/watch?v=6turusoT2lU",
+      "title": "HoYoverse — gravação oficial",
+      "claim": "A versão estreia em 23 de dezembro",
+      "finding": "A descrição da gravação anuncia a data da atualização."
+    },
+    {
+      "url": "https://www.hoyolab.com/article/47758481",
+      "title": "HoYoverse — resumo do programa",
+      "claim": "A transmissão terminou e os códigos expiraram",
+      "finding": "O resumo oficial declara o fim da transmissão e informa a validade dos códigos."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "before": "A transmissão da versão **4.8** de Honkai: Star Rail está marcada para **sexta-feira, 11 de dezembro, às 8h30 de Brasília**. O programa se chama *Traveler from the Film Reel*. A data é da apresentação, não da atualização do jogo.",
+      "after": "O programa especial de Honkai: Star Rail **4.8** foi ao ar em **11 de dezembro**. A gravação oficial continua disponível, e a atualização foi anunciada para **23 de dezembro**. Se você chegou pelo horário do programa, use o vídeo para rever os anúncios. Os códigos exibidos na transmissão já expiraram."
+    },
+    "en": {
+      "before": "The Honkai: Star Rail 4.8 Special Program, *Traveler from the Film Reel*, is scheduled for **Friday, December 11 at 11:30 UTC**. This is the broadcast slot. The game update follows a separate schedule.",
+      "after": "The Honkai: Star Rail **4.8** Special Program aired on **December 11**. The official replay is available, and the update was announced for **December 23**. If you came looking for the broadcast time, use the replay to catch up on the announcements. The livestream codes have expired."
+    },
+    "es": {
+      "before": "El programa especial *Traveler from the Film Reel* de Honkai: Star Rail 4.8 se emitirá el **viernes 11 de diciembre a las 11:30 UTC**. Ese horario corresponde al directo. La actualización del juego tiene su propio calendario.",
+      "after": "El programa especial de Honkai: Star Rail **4.8** se emitió el **11 de diciembre**. La grabación oficial está disponible y la actualización se anunció para el **23 de diciembre**. Si buscabas el horario del directo, usa la grabación para repasar los anuncios. Los códigos de la transmisión ya caducaron."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "a7a46c58f318c8e3f097af72ffe53fa4da9f017a63005ef2100a9c3711fc9213"
+  }
+}
