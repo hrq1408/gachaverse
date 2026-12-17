@@ -1,0 +1,112 @@
+{
+  "id": "petit-planet-starry-surprise-day-natal-2026",
+  "game": "petit-planet",
+  "kind": "evento",
+  "reviewed": true,
+  "reviewedOn": "2026-12-17",
+  "publishBy": "2026-12-25",
+  "cover": "banner",
+  "related": [
+    "petit-planet-amizade-presentes",
+    "petit-planet-season-of-snowfall"
+  ],
+  "sources": [
+    {
+      "url": "https://www.hoyolab.com/article/47798202",
+      "title": "Petit Planet — trailer de Starry Surprise Day"
+    },
+    {
+      "url": "https://www.hoyolab.com/article/47812011",
+      "title": "Petit Planet Mimo — cartões e meta comunitária"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.hoyolab.com/article/47798202",
+      "claim": "Petit Planet — trailer de Starry Surprise Day",
+      "finding": "O trailer informa início em 16/12 às 06:00 no horário do servidor."
+    },
+    {
+      "url": "https://www.hoyolab.com/article/47812011",
+      "claim": "Petit Planet Mimo — cartões e meta comunitária",
+      "finding": "A publicação comunitária indica o canal de cartões, meta de 2.000 envios, encerramento em 25/12 às 23:59 UTC+8 e um resgate por conta."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "petit-planet-starry-surprise-day-natal-2026",
+      "title": "Petit Planet: evento de Natal Starry Surprise Day e como desbloquear o código comemorativo",
+      "description": "Veja onde enviar o cartão de Natal, qual é a meta comunitária e quando termina a participação no Discord.",
+      "intro": "O Starry Surprise Day começou em Petit Planet em 16 de dezembro, às 06h no horário do servidor. Em paralelo, um desafio no Discord oficial pede cartões comemorativos. Se a comunidade somar 2.000 contribuições no canal da campanha, o evento desbloqueia um código festivo. A meta pertence ao conjunto dos participantes. Quem quer contribuir pode começar com um cartão, sem esperar que o código seja divulgado.",
+      "alt": "Estandarte geométrico em fundo estrelado",
+      "sections": [
+        {
+          "title": "Onde participar com um cartão",
+          "body": "Abra o [comunicado de Petit Planet Mimo](https://www.hoyolab.com/article/47812011) e siga o convite que leva ao servidor oficial. Procure o canal **#✨starry-greetings** e envie o cartão ali. O comunicado permite escolher o destinatário. Pode ser uma amizade feita no jogo, um vizinho ou você mesmo. Por exemplo, escreva uma mensagem lembrando um passeio com alguém ou desejando um bom fim de ano a um vizinho de que gosta. Se já produziu um cartão, verifique o canal antes de enviá-lo para que sua contribuição chegue ao local indicado."
+        },
+        {
+          "title": "Qual relógio usar para o prazo",
+          "body": "O horário de 06h no servidor indica a abertura da celebração dentro do jogo. Para o envio de cartões, a publicação usa outro relógio: **25 de dezembro às 23h59 em UTC+8**, ou **12h59 do mesmo dia em Brasília**. Se você estiver no Brasil e só puder entrar à noite no dia 25, programe o envio para antes do almoço ou para o dia anterior. Essa conversão vale para a atividade comunitária. Consulte o cliente de Petit Planet para os horários da celebração no seu servidor."
+        },
+        {
+          "title": "Quando procurar o código",
+          "body": "O comunicado descreve o que acontece ao alcançar a meta, mas não fornece um código resgatável. Depois de enviar seu cartão, acompanhe o canal e os avisos oficiais para verificar se houve divulgação. Se encontrar uma sequência em um comentário, procure a publicação que confirma a origem antes de inseri-la. Quando houver um código publicado, o limite anunciado é de **um resgate por conta de jogo**. Confira a conta escolhida e use a [central de códigos](/jogos/petit-planet/codigos/) para encontrar o canal oficial de resgate. Para organizar atividades separadas do Natal, consulte os guias de amizade e de Season of Snowfall relacionados abaixo."
+        },
+        {
+          "title": "Exemplo de participação",
+          "body": "Quem já comemorou no jogo ainda precisa publicar o cartão no Discord para contribuir com a meta. Quem ainda está preparando o cartão pode conferir o prazo do canal primeiro e deixar a celebração no jogo para uma sessão separada."
+        }
+      ]
+    },
+    "en": {
+      "slug": "petit-planet-starry-surprise-day-holiday-code",
+      "title": "Petit Planet Starry Surprise Day: how to unlock the holiday code",
+      "description": "Find the official Discord channel, the community card target and the deadline for taking part.",
+      "intro": "Starry Surprise Day began in Petit Planet on December 16 at 06:00 server time. The celebration comes with a separate community challenge on the official Discord. The organizers will unlock a holiday redemption code if players submit a combined 2,000 cards in the event channel. Each contribution goes toward that shared total. You can send a card while the community is still working toward the target.",
+      "alt": "Geometric banner on a starry background",
+      "sections": [
+        {
+          "title": "Where to submit a holiday card",
+          "body": "Open [Petit Planet Mimo’s event notice](https://www.hoyolab.com/article/47812011) and follow its invitation to the official Discord server. Find **#✨starry-greetings** and post your holiday card in that channel. The announcement lets you decide who receives the greeting. You could write to a friend you met in Petit Planet, a Neighbor you enjoy visiting, or yourself. For example, mention a trip you took together and add a wish for the coming year. If you already prepared a card, check the channel name before posting so your contribution reaches the event thread."
+        },
+        {
+          "title": "Which deadline applies to the cards?",
+          "body": "The in-game opening time of 06:00 follows your server clock. For card submissions, the notice gives a fixed offset: **December 25 at 23:59 UTC+8**, which is **15:59 UTC that day**. For example, if your local clock is five hours behind UTC, plan to submit before 10:59 a.m. on December 25. Posting the day before gives you time to find the channel if you are joining the server for the first time. Use the in-game notice to check dates for activities inside Petit Planet."
+        },
+        {
+          "title": "Check for an announced code before redeeming",
+          "body": "The notice explains the unlock condition, but it does not provide a code to enter. After submitting your card, follow the channel or the official announcements for confirmation that the code has been released. If you see a string in a comment, look for the publisher’s notice that identifies it before trying to redeem it. Once a code is available, the announced limit is **one redemption per game account**. Verify the account you intend to use and find the official redemption destination in the [Petit Planet code hub](/en/codes/petit-planet/). The related friendship and Season of Snowfall guides cover activities you can plan separately from the Discord challenge."
+        },
+        {
+          "title": "A quick participation check",
+          "body": "Visiting the celebration in the game does not submit a card to Discord. If you have already played the event, open the notice and make sure your card appears in the channel named by the organizers before you close Discord."
+        }
+      ]
+    },
+    "es": {
+      "slug": "petit-planet-starry-surprise-day-codigo-navidad",
+      "title": "Petit Planet Starry Surprise Day: cómo desbloquear el código navideño",
+      "description": "Consulta dónde enviar la tarjeta, cómo funciona la meta comunitaria y cuándo cierra el evento de Discord.",
+      "intro": "Starry Surprise Day empezó en Petit Planet el 16 de diciembre a las 06:00, según la hora del servidor. La celebración incluye una actividad comunitaria en el Discord oficial. Si el conjunto de participantes envía 2.000 tarjetas en el canal de la campaña, se desbloqueará un código navideño. Puedes contribuir antes de que se publique el código. El progreso depende de la suma de los envíos de toda la comunidad.",
+      "alt": "Estandarte geométrico sobre un fondo estrellado",
+      "sections": [
+        {
+          "title": "Dónde enviar tu tarjeta de Navidad",
+          "body": "Abre el [aviso de Petit Planet Mimo](https://www.hoyolab.com/article/47812011) y sigue su invitación al servidor oficial de Discord. Busca el canal **#✨starry-greetings** y publica allí tu tarjeta. El anuncio permite elegir a quién va dirigida: una amistad del juego, un vecino o incluso tú. Puedes recordar un paseo que compartiste con alguien y añadir un deseo para el año que viene. Si ya tienes el saludo preparado, comprueba el nombre del canal antes de publicarlo para que llegue al lugar que indica el aviso."
+        },
+        {
+          "title": "Qué horario se aplica al envío",
+          "body": "Las 06:00 del servidor corresponden al comienzo de la celebración dentro del juego. El envío de tarjetas tiene una referencia distinta: **25 de diciembre a las 23:59 en UTC+8**, equivalente a **las 15:59 UTC de ese día**. En España peninsular son las 16:59. Si pensabas participar por la noche, adelanta el envío o prepara la tarjeta el día anterior. Así también tendrás tiempo para encontrar el canal si acabas de entrar al servidor de Discord. Consulta el reloj del juego para sus propias actividades."
+        },
+        {
+          "title": "Qué comprobar antes de canjear",
+          "body": "El aviso describe la condición para desbloquear el código, pero aún no aporta una cadena que se pueda canjear. Después de enviar tu tarjeta, revisa el canal y los avisos oficiales para saber si ya se publicó. Si ves un código en un comentario, busca primero el anuncio que lo identifica. El límite publicado es de **un canje por cuenta de juego**. Cuando haya un código confirmado, comprueba la cuenta y consulta el [centro de códigos de Petit Planet](/es/codigos/petit-planet/) para acceder al sitio oficial de canje. Las guías de amistad y Season of Snowfall enlazadas abajo sirven para organizar actividades separadas de este reto."
+        },
+        {
+          "title": "Comprobación antes de salir",
+          "body": "Entrar en la celebración del juego no envía una tarjeta a Discord. Si ya jugaste el evento, abre el aviso y comprueba que tu tarjeta aparece en el canal indicado por la organización antes de cerrar Discord."
+        }
+      ]
+    }
+  }
+}
