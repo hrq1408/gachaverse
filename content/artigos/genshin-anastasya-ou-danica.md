@@ -3,14 +3,13 @@ status: publicado
 revisado: true
 titulo: Anastasya ou Danica em Genshin Impact 7.3? Comparativo preliminar
 slug: genshin-anastasya-ou-danica
-descricao: Compare as funções anunciadas de Anastasya e Danica e descubra o que
-  observar no teste de personagem.
+descricao: Compare as funções anunciadas de Anastasya e Danica e descubra o que observar no teste de personagem.
 jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-17
 versao: "7.3"
 imagem: /images/artigos/genshin-anastasya-ou-danica.webp
 textoAlternativo: Balança roxa com dois pratos
@@ -41,3 +40,5 @@ A prévia de Anastasya descreve dois estilos: ao tocar a Habilidade Elemental, e
 ## Teste antes de gastar
 
 Escolha uma equipe que você já tenha. No teste, observe quanto tempo cada personagem precisa ficar em campo e que condições ativam seus efeitos. Depois confira o orçamento no [guia de pity de Genshin](/artigos/genshin-impact-pity-oracoes/) e a ordem das [fases da 7.3](/artigos/genshin-impact-7-3-banners-eventos/).
+
+**Como escolher sem gastar no impulso?** Comece identificando a vaga que você quer preencher. Se a equipe já tem uma sequência que funciona, anote quem perderia espaço com a troca e qual tarefa precisa ser mantida. Compare as condições dos talentos oficiais antes de assumir que trocar de elemento basta. Se decidir testar os dois, use a mesma meta em cada teste: entender a ordem das habilidades, observar se a condição do talento aparece e verificar se a troca cabe no tempo em campo de que sua equipe precisa. Se nenhuma opção resolver a vaga, guarde os Destinos para uma necessidade mais clara.

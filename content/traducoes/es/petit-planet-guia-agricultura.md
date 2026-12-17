@@ -3,10 +3,9 @@ editorialId: petit-planet-guia-agricultura
 slug: petit-planet-guia-agricultura
 status: published
 reviewed: true
-sourceRevision: 4638b417bfbf9b61177481b7498ccdd4667312dfadbab8fd011cfa85fda33aea
+sourceRevision: 2f278bc6286090c6b79954391ba5d17e1caefea39658eab67455f67ee6a42c61
 title: "Guía de agricultura de Petit Planet: semillas y cosechas"
-description: Desbloquea la agricultura, recoge la primera cosecha con Yunguo y
-  decide qué guardar o vender.
+description: Desbloquea la agricultura, recoge la primera cosecha con Yunguo y decide qué guardar o vender.
 imageAlt: Brote verde de dos hojas
 ---
 
@@ -27,3 +26,5 @@ Separa lo que te pida un Memo o una receta. Consulta el precio del excedente en 
 Divide tu lista en entregas, cocina y venta. Reserva primero las cantidades que piden el encargo y la receta. Vende el excedente y compara los precios que muestra el juego.
 
 Ejemplo hipotético: tienes nueve unidades de un cultivo y vas a usar cuatro para un encargo y tres en la cocina. Quedan dos para vender. Antes de sembrar de nuevo, consulta el tiempo que indica el juego y cuánto podrás regar en tu próxima visita. Empieza por una parcela pequeña si aún no sabes cuándo volverás.
+
+**¿Cuándo conviene ampliar el huerto?** Completa la primera cosecha de Yunguo y consulta el siguiente encargo antes de comprar más semillas. Distingue el espacio que puedes regar en tu próxima visita del terreno que tienes libre. Si ya tienes suficiente para un encargo, aparta esa parte antes de poner precio al excedente. Si aún te falta producción, planta primero lo que pide el encargo y deja libre el resto para el siguiente objetivo. Usa la lista del centro de Petit Planet para anotar lo que reservaste.
