@@ -1,3 +1,6 @@
+import MarkdownIt from 'markdown-it';
+import { publicPaths } from '../../src/content/editorial';
+import { gameHubPath, toolPages, toolPath } from '../../src/i18n/tools';
 import { editorialDay, slotsForPublished } from './daily-budget';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
@@ -11,7 +14,7 @@ import { redemptionCodes } from '../../src/content/redemption';
 import { gameEvents } from '../../src/content/petit-planet';
 import { banners } from '../../src/content/banners';
 import { freeGameCalendar, gamingCalendar } from '../../src/content/gaming-calendar';
-import { loadTranslations, publishedTranslations, sourceRevision } from '../../src/i18n/articles';
+import { loadTranslations, publishedTranslations, readTranslation, sourceRevision, translationPath } from '../../src/i18n/articles';
 import { codeStatus } from '../../src/lib/redemption-status';
 import { similar } from './draft';
 import { collectTrends, discoverVideos, monitorStorefronts, normalize, sourceKey } from './daily';
@@ -96,6 +99,38 @@ async function cover(pack: Pack) {
 
 const markdown = (meta: object, copy: Pack['locales']['en']) => '---\n'+stringify(meta)+'---\n\n'+
   [copy.intro,...copy.sections.flatMap(section=>['## '+section.title,section.body])].join('\n\n')+'\n';
+const linkParser = new MarkdownIt();
+const portalOrigins = new Set(['https://gachaversehub.com', 'https://gachaverse.pages.dev']);
+const publicLinkPaths = new Set([
+  ...publicPaths(),
+  ...publishedTranslations.map(translationPath),
+  ...locales.flatMap(locale => [
+    ...toolPages.map(tool => toolPath(tool, locale)),
+    ...games.flatMap(game => [gameHubPath(game.slug, locale), toolPath('codes', locale) + game.slug + '/']),
+  ]),
+]);
+
+export function validateEditorialLinks(copy: Pack['locales']['en'], locale: typeof locales[number]) {
+  const raw = [copy.intro, ...copy.sections.map(section => section.body)].join('\n\n');
+  const known = new Set([...publicLinkPaths, '/', '/en/', '/es/', '/en/guides/', '/es/guias/', '/jogos/', '/en/games/', '/es/juegos/']);
+  for (const token of linkParser.parse(raw, {})) {
+    for (const child of token.children ?? []) {
+      const href = child.type === 'link_open' ? child.attrGet('href') : null;
+      if (typeof href !== 'string' || !href || href.startsWith('#')) continue;
+      const url = new URL(href, 'https://gachaversehub.com/');
+      if (portalOrigins.has(url.origin) && (!href.startsWith('/') && !URL.canParse(href) || !known.has(url.pathname))) {
+        throw new Error('Link interno inválido (' + locale + '): ' + href);
+      }
+    }
+  }
+  if (locale === 'pt-BR') return;
+  const original = articles[0];
+  readTranslation(markdown({
+    editorialId: original.slug, slug: copy.slug, status: 'published', reviewed: true,
+    sourceRevision: sourceRevision(original), title: copy.title, description: copy.description, imageAlt: copy.alt,
+  }, copy), locale, [original]);
+}
+
 const filesMade: string[] = [];
 async function create(file: string, value: string | Buffer) {
   await writeFile(file,value,{flag:'wx'});
@@ -147,6 +182,7 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
 
 async function publish(packs: Pack[], today: string) {
   for(const pack of packs) {
+    if (pack.evidence) for (const locale of locales) validateEditorialLinks(pack.locales[locale], locale);
     const image='/images/artigos/'+pack.id+'.webp';
     await create('public'+image,await cover(pack));
     const pt=pack.locales['pt-BR'];
@@ -183,6 +219,7 @@ async function main() {
     if (!candidate.evidence) throw new Error('Informe as evidências factuais antes de enfileirar um novo pacote.');
     const short = locales.filter(lang => packWords(candidate.locales[lang], lang) < minimumNewArticleWords);
     if (short.length) throw new Error('Matéria curta em ' + short.join(', ') + ': cada idioma precisa de ' + minimumNewArticleWords + ' palavras ou mais.');
+    for (const locale of locales) validateEditorialLinks(candidate.locales[locale], locale);
     if (candidate.coverArt) await cover(candidate);
     if (candidate.reviewedOn !== today) throw new Error('O pacote precisa da data de revisão atual.');
     if ((await queue(today, new Set(), candidate)).length !== 1) throw new Error('Pacote duplicado ou fora da validade.');
@@ -219,4 +256,4 @@ async function main() {
     video:video.status,candidates:video.items.length,selected:report.selected,published:report.published}));
 }
 
-main().catch(error=>{console.error(error);process.exitCode=1;});
+if (process.argv[1]?.endsWith('publish-daily.ts')) main().catch(error=>{console.error(error);process.exitCode=1;});
