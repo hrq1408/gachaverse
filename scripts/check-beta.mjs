@@ -10,10 +10,22 @@ const tracker = 'https://gachaverse-tracker.pages.dev';
 const portal = 'https://gachaversehub.com';
 const mode = process.argv[2];
 assert(['tracker', 'portal'].includes(mode));
+// Tempo esgotado ou conexão perdida entre o runner e o Cloudflare não é defeito do site:
+// tenta de novo até três vezes. Status diferente de 200 continua reprovando na hora.
 async function request(url) {
-  const res = await fetch(url, {redirect:'error',signal:AbortSignal.timeout(15000)});
-  assert.equal(res.status,200,url);
-  return res;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(url, {redirect:'error',signal:AbortSignal.timeout(15000)});
+      assert.equal(res.status,200,url);
+      const body = await res.arrayBuffer();
+      return new Response(body, {status: res.status, headers: res.headers});
+    } catch (error) {
+      const transient = error?.name === 'TimeoutError' || (error instanceof TypeError && error.message === 'fetch failed');
+      if (!transient || attempt === 3) throw error;
+      console.warn('Falha de rede em ' + url + ' (' + (error.cause?.code || error.name) + '), tentando de novo.');
+      await delay(2000);
+    }
+  }
 }
 async function deployed(check) {
   for(let i=0;;i++) {
