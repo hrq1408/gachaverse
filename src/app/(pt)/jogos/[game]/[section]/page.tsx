@@ -32,7 +32,8 @@ export async function generateMetadata({ params }: Props) {
     : category.slug === 'calendario'
       ? entry.slug === 'petit-planet' ? 'Consulte as datas e recompensas dos eventos anunciados para Petit Planet.'
         : `Veja o calendário de banners de ${entry.name}, com datas, destaques e fontes oficiais.`
-      : category.slug === 'artigos' ? `Encontre guias e matérias sobre ${entry.name} em português.` : category.description;
+      : category.slug === 'artigos' ? `Encontre guias e matérias sobre ${entry.name} em português.`
+        : category.slug === 'equipes' ? `Consulte guias de equipes de ${entry.name}, com funções, composição e sinergias.` : category.description;
   const metadata = pageMetadata(`${category.title} de ${entry.name}`, description, sectionPath(category, entry),
     sectionHasContent(category, entry));
   return category.slug === "codigos" ? withLanguages(metadata, codeGameAlternates(entry.slug)) : metadata;

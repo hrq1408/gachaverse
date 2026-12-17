@@ -66,3 +66,19 @@ test('e-mail de contato é opcional e validado', () => {
   assert.equal(readContactEmail(' Contato@GachaverseHub.com '), 'contato@gachaversehub.com');
   assert.throws(() => readContactEmail('contato'));
 });
+
+test('guia conciso revisado volta ao sitemap com alternativas recíprocas', async () => {
+  const { sitemap } = await load();
+  const rows = sitemap();
+  const paths = ['/artigos/petit-planet-amizade-presentes/', '/en/guides/petit-planet-friendship-gifts/', '/es/guias/petit-planet-amistad-regalos/'];
+  for (const path of paths) {
+    const row = rows.find(item => new URL(item.url).pathname === path);
+    assert(row, path);
+    const languages = row.alternates?.languages;
+    assert(languages);
+    for (const target of paths) assert(Object.values(languages).some(href => href && new URL(href).pathname === target));
+    const fallback = languages['x-default'];
+    assert(fallback);
+    assert.equal(new URL(fallback).pathname, paths[0]);
+  }
+});

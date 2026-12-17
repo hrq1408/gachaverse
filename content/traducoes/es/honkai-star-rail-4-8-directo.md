@@ -3,14 +3,13 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-directo
 status: published
 reviewed: true
-sourceRevision: "e6a566abb26ed4f1d430aea730e522c8906e592e69bdbb86c86f8b6a43902016"
+sourceRevision: 2b991609255cd8f734622c14707a0a13b4d81400a26e06dd4018584969b99963
 title: "Honkai: Star Rail 4.8: fecha, hora y dónde ver el directo"
-description: "Consulta el horario del programa especial del 11 de diciembre y
-  los canales oficiales de Honkai: Star Rail."
-imageAlt: "Mirador de una estación ferroviaria espacial frente a una espiral luminosa."
+description: "Consulta el horario del programa especial del 11 de diciembre y los canales oficiales de Honkai: Star Rail."
+imageAlt: Mirador de una estación ferroviaria espacial frente a una espiral luminosa.
 ---
 
-El programa especial *Traveler from the Film Reel* de Honkai: Star Rail 4.8 se emitirá el **viernes 11 de diciembre a las 11:30 UTC**. Ese horario corresponde al directo. La actualización del juego tiene su propio calendario.
+El programa especial de Honkai: Star Rail **4.8** se emitió el **11 de diciembre**. La grabación oficial está disponible y la actualización se anunció para el **23 de diciembre**. Si buscabas el horario del directo, usa la grabación para repasar los anuncios. Los códigos de la transmisión ya caducaron.
 
 ## Horario y canales oficiales
 
@@ -22,4 +21,4 @@ Ellen y Astra Yao llegan a Star Rail en la colaboración con Zenless Zone Zero d
 
 ## Qué dice el avance Terra Innominata
 
-HoYoverse publicó un avance que apunta a un nuevo rumbo el **11 de diciembre**, fecha del programa especial. El avance no confirma funciones de personajes, fechas de gachapones ni códigos. Consulta el directo oficial enlazado arriba.
+HoYoverse publicó un avance que apunta a un nuevo rumbo el **11 de diciembre**, fecha del programa especial. El avance no confirma funciones de personajes, fechas de gachapones ni códigos. Consulta la grabación oficial para repasar el anuncio.

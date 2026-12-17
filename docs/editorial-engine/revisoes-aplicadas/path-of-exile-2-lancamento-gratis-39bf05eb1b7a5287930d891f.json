@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-16",
+  "slug": "path-of-exile-2-lancamento-gratis",
+  "base": {
+    "pt-BR": "90ebaa123c764c9cab4e1d863c6cae3d5c41179c67c1cc00f0c49e03bde10b6f",
+    "en": "0e7df0995977fc38f2de3a2068b11e03db14f2bdf5fbbd3ac1dbf5a3bafdf251",
+    "es": "06af97abd9430fe89988ae51c3a5e2b491590b2e4cc4e0342736e09a9ca38acf"
+  },
+  "reason": "Atualizar o guia para o estado pós-lançamento e orientar quem ainda encontra pacotes pagos.",
+  "evidence": [
+    {
+      "url": "https://pathofexile2.com/en/community/post/93",
+      "title": "Grinding Gear Games — FAQ de lançamento",
+      "claim": "Transição para free-to-play",
+      "finding": "O FAQ descreve o fim do acesso antecipado e lista as plataformas."
+    },
+    {
+      "url": "https://pathofexile2.com/br/news/1425",
+      "title": "Grinding Gear Games — comunicado de lançamento",
+      "claim": "Data e horário da versão 1.0",
+      "finding": "O comunicado fixa a estreia em 11 de dezembro às 11h PST."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "before": "**Path of Exile 2** sai do acesso antecipado em **11 de dezembro de 2026**. A Grinding Gear Games marcou o lançamento da versão 1.0 para **11h PST**, ou **16h em Brasília**. A partir desse horário, o jogo entra no modelo **free-to-play**.",
+      "after": "**Path of Exile 2** saiu do acesso antecipado em **11 de dezembro de 2026** e passou a ser gratuito para jogar na versão **1.0**. Na sua loja, procure a edição base do jogo para instalar. Se a página exibir um pacote pago em destaque, confira se ele é um extra antes de comprar. O horário anunciado para a transição foi 11:00 PST, equivalente a 19:00 UTC."
+    },
+    "en": {
+      "before": "**Path of Exile 2** leaves paid Early Access on **December 11, 2026** at **11 a.m. PST / 2 p.m. EST / 19:00 UTC**. From that point, the 1.0 game is free to play.",
+      "after": "**Path of Exile 2** left Early Access on **December 11, 2026** and became free to play with version **1.0**. Look for the base game on your platform to install it. If the store highlights a paid bundle, check whether it is an optional extra before buying. The announced release time was 11:00 PST, or 19:00 UTC."
+    },
+    "es": {
+      "before": "**Path of Exile 2** sale del acceso anticipado el **11 de diciembre de 2026 a las 19:00 UTC**. Eso equivale a las **13:00 en Ciudad de México**, las **16:00 en Buenos Aires** y las **20:00 en Madrid**. A partir del lanzamiento adopta el modelo free-to-play.",
+      "after": "**Path of Exile 2** salió del acceso anticipado el **11 de diciembre de 2026** y pasó a ser gratuito con la versión **1.0**. Busca el juego base en la tienda de tu plataforma para instalarlo. Si la tienda destaca un paquete de pago, comprueba si es un extra opcional antes de comprar. La hora anunciada fue 11:00 PST, es decir, 19:00 UTC."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "bcb744e5c276684ec0bde4886976c70029b9b17a82030bfb41e930a6a8707842"
+  }
+}
