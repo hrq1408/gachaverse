@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useSyncExternalStore } from 'react';
 import { Activity, BookOpen, Boxes, Check, Crosshair, History, LayoutDashboard, Shield, Users } from 'lucide-react';
+import { silverPalaceRoster } from '@/content/silver-palace';
 import { games } from '@/content/catalog';
 import type { Locale } from '@/i18n/locales';
 import { gameHubPath, toolPath } from '@/i18n/tools';
@@ -20,7 +21,7 @@ import s from './meta-console.module.css';
 const sections = ['overview', 'characters', 'team', 'builds', 'materials', 'updates'] as const;
 const icons = [LayoutDashboard, Users, Crosshair, Shield, Boxes, History];
 const defaultGame = 'zenless-zone-zero';
-const combatGames = games.filter(game => game.slug !== 'petit-planet' && game.slug !== 'arknights-endfield');
+const combatGames = games.filter(game => game.slug !== 'petit-planet' && game.slug !== 'arknights-endfield' && game.slug !== 'silver-palace');
 const subscribe = (update: () => void) => {
   window.addEventListener('hashchange', update);
   return () => window.removeEventListener('hashchange', update);
@@ -88,6 +89,12 @@ export function MetaConsole({ locale, guides }: { locale: Locale; guides: Record
               <ul>{metaRoster.filter(row => row.game === item.slug && guides[row.id]).map(row =>
                 <li key={row.id}><Link href={guides[row.id]}>{displayedName(row,locale)}</Link></li>)}</ul>
             </div>)}
+          </details>
+          <details className={s.resources}><summary>Silver Palace · {c.roster}</summary>
+            <ul>{silverPalaceRoster.map(character => <li key={character.name}>
+              <a href={character.source}>{character.name}</a> · {character.rarity} ★
+            </li>)}</ul>
+            <Link href={gameHubPath('silver-palace',locale)}>{ui.hub}</Link>
           </details>
         </>}
         {(section === 'characters' || section === 'team') && <TeamBuilder key={game.slug + section} locale={locale} game={game.slug} mode={section} />}

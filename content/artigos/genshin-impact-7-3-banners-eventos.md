@@ -3,19 +3,18 @@ status: publicado
 revisado: true
 titulo: "Genshin Impact 7.3: personagens, banners e eventos confirmados"
 slug: genshin-impact-7-3-banners-eventos
-descricao: Confira o lançamento em 16 de dezembro, as fases de Anastasya,
-  Danica, Nicole e Varka e os eventos anunciados.
+descricao: Confira o lançamento em 16 de dezembro, as fases de Anastasya, Danica, Nicole e Varka e os eventos anunciados.
 jogos:
   - genshin-impact
 categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-15
 versao: "7.3"
-imagem: "/images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp"
-textoAlternativo: "Dois estandartes sobre uma praça alpina iluminada por lanternas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp
+textoAlternativo: Dois estandartes sobre uma praça alpina iluminada por lanternas.
+legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
 fontes:
   - titulo: HoYoverse — Version 7.3 events overview
     url: https://www.youtube.com/watch?v=OCC5F4cqTdc
@@ -29,12 +28,24 @@ fontes:
     url: https://genshin.hoyoverse.com/en/news/detail/167656
   - titulo: HoYoverse — livestream and code deadline
     url: https://www.youtube.com/watch?v=Zi0amxcAoqs
+  - titulo: HoYoverse — manutenção da versão 7.3
+    url: https://www.hoyolab.com/article/47787792
+  - titulo: HoYoverse — eventos da Fase I
+    url: https://www.hoyolab.com/article/47788213
+  - titulo: HoYoverse — Orações da Fase I
+    url: https://www.hoyolab.com/article/47788145
 relacionados:
   - genshin-anastasya-ou-danica
   - genshin-miliastra-moments-to-treasure
 ---
 
 Genshin Impact **7.3**, *The World She Loves*, chega em **16 de dezembro**. A HoYoverse confirmou duas estreias e dois retornos. Separe a data de lançamento do horário final das Orações, que deve ser conferido no jogo.
+
+## Horário da manutenção e preparação
+
+A manutenção começa em **16/12 às 06h (UTC+8)**, ou **15/12 às 19h de Brasília**. A HoYoverse estima cinco horas de serviço, com previsão de retorno à meia-noite de Brasília em 16/12. O horário é estimado. Termine as atividades com prazo próximo antes da manutenção e consulte o aviso oficial para confirmar a reabertura.
+
+Depois da atualização, confira a prévia oficial da Fase I para separar as atividades permanentes das que oferecem recompensas por tempo limitado. O aviso específico de cada atividade define suas condições e os prazos no servidor.
 
 ## Banners por fase
 
@@ -48,3 +59,5 @@ Os anúncios destacam Orações próprias para as duas estreantes. Use o [guia d
 ## Eventos e códigos do programa
 
 A prévia anunciou “The Wind’s Refrain, the Flower’s Name”, “A Study in Divergence”, “Strategic Planning: Insightful Inquiry” e “Overflowing Favor”. O material de imprensa também descreve um novo lobby e um traje 4★ obtido em evento do Miliastra Wonderland. Os códigos THEWORLDSHELOVES, CRYOARCHONAFS e THEHEADMAID expiraram em **7 de dezembro às 04h UTC**, conforme a transmissão. Consulte os [códigos de Genshin](/jogos/genshin-impact/codigos/) para outros prazos.
+
+**Quem são os personagens de 4 estrelas da Fase I?** Alyosha, Layla e Sucrose têm taxa aumentada nas Orações de personagem de Anastasya e Danica. Se você quer apenas um deles, compare primeiro os dois destaques de 5 estrelas e faça tentativas apenas no banner cujo resultado de maior raridade você aceitaria. Essa lista pertence à Fase I. Confira o aviso próprio da segunda fase antes de gastar por um personagem específico.

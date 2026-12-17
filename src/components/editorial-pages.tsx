@@ -1,3 +1,4 @@
+import { silverPalaceRoster } from '@/content/silver-palace';
 import { GameTopUps } from '@/features/partners/partner-offers';
 import { endfieldCopy, endfieldOperators, endfieldSource, endfieldTrailer, endfieldRosterSource, endfieldCombatSource } from '@/content/endfield';
 import { buildCharacters, characterPath } from '@/features/build-lab/catalog';
@@ -36,6 +37,12 @@ export function EditorialIndex({ locale, title, description, entries }: {
   </div>;
 }
 
+const hubTools = {
+  'pt-BR': { calendar: 'Calendário de banners', meta: 'Meta Center', pity: 'Calculadora de pity de Silver Palace' },
+  en: { calendar: 'Banner calendar', meta: 'Meta Center', pity: 'Silver Palace pity calculator' },
+  es: { calendar: 'Calendario de banners', meta: 'Centro Meta', pity: 'Calculadora de pity de Silver Palace' },
+} as const;
+
 export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) {
   const c = labels[locale];
   const guides = localizedArticles(locale).filter(article => article.jogos.includes(game.slug));
@@ -53,6 +60,11 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
     <a className="button secondary official" href={game.official}>{c.official}</a>
     <Link className="button secondary official ml-2" href={codes}>{c.redeem}</Link>
     {game.slug === 'petit-planet' && <Link className="button primary official ml-2" href={toolPath('planet', locale)}>{planetCenterLabel(locale)}</Link>}
+    <nav className="my-4 flex flex-wrap gap-2" aria-label={c.tools}>
+      <Link className="button secondary" href={toolPath('calendar', locale)}>{hubTools[locale].calendar}</Link>
+      {buildCharacters.some(character => character.game === game.slug) && <Link className="button secondary" href={toolPath('meta', locale)}>{hubTools[locale].meta}</Link>}
+      {game.slug === 'silver-palace' && <Link className="button secondary" href={toolPath('pity', locale) + '#silver-palace'}>{hubTools[locale].pity}</Link>}
+    </nav>
     {game.slug === 'arknights-endfield' && <>
       {site.url && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
         '@context':'https://schema.org', '@type':'VideoGame', name:game.name, inLanguage:locale,
@@ -62,6 +74,7 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
       }) }} />}
       <EndfieldOverview locale={locale} />
     </>}
+    {game.slug === "silver-palace" && <SilverPalaceOverview locale={locale} />}
     {publishedSections(game).length > 0 && <h2 className="mb-4 text-xl font-bold">{c.available}</h2>}
     <div className="card-grid">{publishedSections(game).map(section => <SectionCard key={section.slug} section={section} game={game} locale={locale} />)}</div>
     <GameTopUps game={game.slug} name={game.name} locale={locale} />
@@ -106,6 +119,7 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
     ...(game ? [{ name: game.name, path: gameHubPath(game.slug, locale) }] : []),
     { name: article.titulo, path },
   ];
+  const codePath = game ? (locale === 'pt-BR' ? gameHubPath(game.slug, locale) + 'codigos/' : toolPath('codes', locale) + game.slug + '/') : toolPath('codes', locale);
   const author = article.autor === labels['pt-BR'].author ? c.author : article.autor;
   return <div className="shell interior">
     {site.url && !preview && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(articleGraph(article, crumbs, site.url, locale, author)) }} />}
@@ -119,6 +133,13 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       {preview && <p className="panel">{preview}</p>}
       <ArticleHeader article={article} locale={locale} />
       <ArticleContents article={article} locale={locale} />
+      {game && <nav className="my-4 flex flex-wrap gap-2" aria-label={c.tools}>
+        <Link className="button secondary" href={codePath}>{c.redeem}</Link>
+        {game.slug === 'petit-planet'
+          ? <Link className="button secondary" href={toolPath('planet', locale)}>{planetCenterLabel(locale)}</Link>
+          : <Link className="button secondary" href={toolPath('calendar', locale)}>{hubTools[locale].calendar}</Link>}
+        {buildCharacters.some(row => row.game === game.slug) && <Link className="button secondary" href={toolPath('meta', locale)}>{hubTools[locale].meta}</Link>}
+      </nav>}
       <GuideDetails article={article} locale={locale} />
       <div className="markdown-body" dangerouslySetInnerHTML={{ __html: article.html }} />
       {!preview && <AdBanner placement="articleBody" locale={locale} />}
@@ -136,5 +157,25 @@ export function EditorialArticle({ article, locale, path, preview }: { article: 
       </section>
     </aside></div>
     <RelatedArticles article={article} locale={locale} />
+  </div>;
+}
+
+function SilverPalaceOverview({ locale }: { locale: Locale }) {
+  const copy = {
+    'pt-BR': ['Lançamento e instalação', 'Silver Palace estreou globalmente em 14/12/2026 para PC, iOS, Android e PS5. A Elementa recomenda espaço livre de 115 GB no PC, 40 GB no iOS, 35 GB no Android e 75 GB no PS5.', 'Download oficial', 'Requisitos completos e recompensas', 'Personagens confirmados', 'A Elementa confirma Cynthia II como recompensa de lançamento. Cordelia é uma recompensa de pré-registro anunciada para entrega pelo correio do jogo. Cinderella estreia em um banner limitado.'],
+    en: ['Launch and installation', 'Silver Palace launched worldwide on December 14, 2026 for PC, iOS, Android and PS5. Elementa recommends 115 GB of free space on PC, 40 GB on iOS, 35 GB on Android and 75 GB on PS5.', 'Official download', 'Full requirements and rewards', 'Confirmed characters', 'Elementa confirms Cynthia II as a launch reward. Cordelia is an announced pre-registration reward delivered through in-game mail. Cinderella debuts in a limited banner.'],
+    es: ['Lanzamiento e instalación', 'Silver Palace se lanzó en todo el mundo el 14 de diciembre de 2026 para PC, iOS, Android y PS5. Elementa recomienda 115 GB libres en PC, 40 GB en iOS, 35 GB en Android y 75 GB en PS5.', 'Descarga oficial', 'Requisitos completos y recompensas', 'Personajes confirmados', 'Elementa confirma a Cynthia II como recompensa de lanzamiento. Cordelia es una recompensa anunciada de prerregistro que llega por el correo del juego. Cinderella debuta en un banner limitado.'],
+  }[locale];
+  return <div className="content-stack editorial-stack my-6">
+    <section className="panel"><h2>{copy[0]}</h2><p>{copy[1]}</p>
+      <ul><li><a href="https://silverpalace.elementagames.com/en-us/">{copy[2]}</a></li>
+        <li><a href="https://silverpalace.elementagames.com/ko-kr/newsDetail?id=244">{copy[3]}</a></li></ul>
+    </section>
+    <section className="panel"><h2>{copy[4]}</h2><p>{copy[5]}</p>
+      <ul>{silverPalaceRoster.map(character => <li key={character.name}>
+        <a href={character.source}>{character.name}</a> · {character.rarity} ★
+      </li>)}</ul>
+      <p><Link href={toolPath('pity', locale) + '#silver-palace'}>{locale === 'en' ? 'Silver Palace pity calculator' : 'Calculadora de pity de Silver Palace'}</Link></p>
+    </section>
   </div>;
 }

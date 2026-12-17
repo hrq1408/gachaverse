@@ -3,11 +3,10 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-eventos
 status: published
 reviewed: true
-sourceRevision: "c6b7e638a98e478ba2ec20516dafc125acbef2eb259a95039db0eeb580371ee6"
+sourceRevision: b699b9119b39926566243d26737ddd9c5bb41f458698877a1f1bc17e1d0fd1a8
 title: "Genshin Impact 7.3: personajes, banners y eventos confirmados"
-description: Repasa el lanzamiento del 16 de diciembre, las dos fases de
-  gachapones y los eventos de la versión 7.3.
-imageAlt: "Dos estandartes sobre una plaza alpina iluminada por faroles."
+description: Repasa el lanzamiento del 16 de diciembre, las dos fases de gachapones y los eventos de la versión 7.3.
+imageAlt: Dos estandartes sobre una plaza alpina iluminada por faroles.
 ---
 
 Genshin Impact **7.3**, *The World She Loves*, llega el **16 de diciembre**. La presentación oficial confirmó dos debuts y dos regresos. Consulta en tu servidor la hora de cierre de cada gachapón.
@@ -24,3 +23,11 @@ Las dos debutantes tienen gachapones propios. Si solo puedes priorizar a una, ca
 ## Eventos y códigos caducados
 
 El programa presentó «The Wind’s Refrain, the Flower’s Name», «A Study in Divergence», «Strategic Planning: Insightful Inquiry» y «Overflowing Favor». Miliastra Wonderland recibe un nuevo vestíbulo y un atuendo de 4★ como recompensa de evento. THEWORLDSHELOVES, CRYOARCHONAFS y THEHEADMAID caducaron el **7 de diciembre a las 04:00 UTC**. Consulta otros plazos en los [códigos de Genshin](/es/codigos/genshin-impact/).
+
+## Mantenimiento y preparación
+
+El mantenimiento comienza el **16 de diciembre a las 06:00 (UTC+8)**, es decir, el **15 de diciembre a las 22:00 UTC**. HoYoverse estima cinco horas, con reapertura prevista a las 03:00 UTC del 16 de diciembre. Completa antes las actividades próximas a vencer y consulta el [aviso de mantenimiento](https://www.hoyolab.com/article/47787792).
+
+Tras actualizar, revisa el [avance oficial de la fase I](https://www.hoyolab.com/article/47788213) para distinguir las actividades permanentes de las recompensas por tiempo limitado. Los avisos individuales explican los requisitos y plazos del servidor.
+
+**¿Quiénes son los personajes de 4 estrellas de la Fase I?** Alyosha, Layla y Sacarosa tienen una probabilidad aumentada en los gachapones de personaje de Anastasya y Danica. Si solo te interesa uno de ellos, compara primero a los dos destacados de 5 estrellas y tira únicamente en el gachapón cuyo personaje principal te gustaría conseguir. Esta lista corresponde a la Fase I. Consulta el aviso de la segunda fase antes de gastar por un personaje concreto.

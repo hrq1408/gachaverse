@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { extractDescription, officialChannels, type OfficialVideo } from '../redemption-sources';
 
-const channelGames = Object.keys(officialChannels) as [OfficialVideo['game'], ...OfficialVideo['game'][]];
+const channelGames = Object.keys(officialChannels).filter(id => id !== "silver-palace") as [OfficialVideo['game'], ...OfficialVideo['game'][]];
 const game = z.enum(channelGames);
 const snapshotLimit = 60;
 const video = z.object({ game, id: z.string().regex(/^[\w-]{11}$/), title: z.string().max(200),
@@ -25,7 +25,7 @@ export function publicYoutubeSnapshot(announcements: OfficialVideo[], unavailabl
     .flatMap(item => extractDescription(item.description, 'petit-planet', item.id)
       .map(({ code }) => ({ code: code.toUpperCase(), videoId: item.id })));
   const petitPlanetCodes = [...new Map(candidates.map(item => [item.code, item])).values()].slice(0, snapshotLimit);
-  return schema.parse({ version: 1, collectedAt: now.toISOString(), videos: latest, unavailableGames, petitPlanetCodes });
+  return schema.parse({ version: 1, collectedAt: now.toISOString(), videos: latest, unavailableGames: unavailableGames.filter(id => channelGames.includes(id)), petitPlanetCodes });
 }
 
 export function readYoutubeSnapshot(data: unknown, now: Date) {

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-15",
+  "slug": "petit-planet-convidar-vizinhos",
+  "base": {
+    "pt-BR": "149a48415c0666fd96ad2865a6686e2f4818980a41a038bdeb9a69c2d743a459",
+    "en": "6b57e5fb63e8b946c1b79eece5f255f115eb1139b2c16130dd603a9bc7a6bf0a",
+    "es": "4316e0b64fced4106f1bcfd86d1b10c064affdd1b3af571da291fc00779e5e1a"
+  },
+  "reason": "Explicar o caminho pelo Starcove, o marco de vínculo e a diferença entre convite e mudança.",
+  "evidence": [
+    {
+      "url": "https://www.hoyolab.com/article/47725262",
+      "title": "HoYoverse — Guia de vizinhos",
+      "claim": "Convite de mudança no nível 3 de vínculo",
+      "finding": "O guia ilustrado mostra o convite via Starcove ou pessoalmente e relaciona novas vagas ao crescimento do planeta."
+    },
+    {
+      "url": "https://www.hoyolab.com/article/47586862",
+      "title": "HoYoverse — Visão geral de lançamento",
+      "claim": "Exploração e convivência fazem parte da progressão",
+      "finding": "O guia de lançamento apresenta as interações com vizinhos como parte da vida no planeta."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "after": "Depois de encontrar um vizinho em uma ilhota, abra o **Starcove** no celular do jogo e procure o perfil dele. O guia oficial indica que, no nível 3 de vínculo, você pode convidá-lo a morar pelo Starcove ou pessoalmente. Se a opção ainda não estiver disponível, acompanhe o nível no perfil e converse com o personagem, reencontre-o nas viagens ou escolha presentes adequados. Se o vínculo já chegou ao nível 3, confira se há vaga no planeta antes de gastar outro presente. Exemplo: se o perfil mostra um contato mas não há moradia confirmada, registre o encontro e deixe a mudança em aberto."
+    },
+    "en": {
+      "after": "After meeting a Neighbor on an islet, open **Starcove** on the in-game phone and find their profile. The official guide says you can invite them to move in at Bond level 3, either through Starcove or in person. If the option is missing, check the profile and build Bond by talking, meeting them again on voyages or choosing a suitable gift. If Bond is already at level 3, check your planet’s housing space before using another gift. For example, if you can see the contact but the move hasn’t been confirmed, record the encounter and leave the move pending."
+    },
+    "es": {
+      "after": "Después de conocer a un vecino en un islote, abre **Starcove** en el teléfono del juego y busca su perfil. La guía oficial indica que puedes invitarlo a mudarse al alcanzar el nivel 3 de vínculo, desde Starcove o en persona. Si la opción aún no aparece, revisa el perfil y mejora el vínculo hablando con el vecino, reencontrándolo en viajes o eligiendo un regalo adecuado. Si ya alcanzaste el nivel 3, comprueba si queda espacio en el planeta antes de gastar otro regalo. Por ejemplo, si aparece el contacto pero la mudanza sigue sin confirmarse, registra el encuentro y deja la mudanza pendiente."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "594ecf697aee126d4ba8c7aa8b8e6798c22866b7a8153e3065c30339a402df13"
+  }
+}

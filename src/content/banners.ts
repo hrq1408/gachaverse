@@ -2,6 +2,7 @@ import { z } from 'zod';
 import { games, type Game } from '@/content/catalog';
 
 const sources = {
+  "silver-palace": "https://silverpalace.elementagames.com/en-us/newsDetail?id=256",
   'honkai-star-rail': 'https://www.hoyolab.com/article/47385253',
   'genshin-impact': 'https://genshin.hoyoverse.com/pt/news/detail/167370',
   'zenless-zone-zero': 'https://zenless.hoyoverse.com/m/en-us/news/167269',
@@ -20,7 +21,7 @@ const entry = z.object({
   start: z.iso.date(),
   startTime: z.iso.time({ precision: -1 }).optional(),
   end: z.iso.date(),
-  endTime: z.iso.time({ precision: -1 }),
+  endTime: z.union([z.iso.time({ precision: -1 }), z.iso.time({ precision: 0 })]),
   verifiedOn: z.iso.date().optional(),
   pityFamily: z.enum(['personagem', 'cone']).optional(),
 }).strict().refine(row => (new URL(row.source).hostname === new URL(sources[row.game]).hostname ||
@@ -68,6 +69,10 @@ export const banners = validateBanners([
     highlights: ['Yangyang: Xuanling', 'Suisui', 'Hiyuki', 'Danjin', 'Baizhi', 'Yuanwu'] },
   { ...wuwaPhase2, id: 'wuwa-38-fase-2-armas', kind: 'equipamento',
     highlights: ['Azure Oath', 'Firstlight’s Herald', 'Frostburn', 'Commando of Conviction', 'Variation', 'Hollow Mirage'] },
+  { id: 'sp-10-cinderella', game: 'silver-palace', source: sources['silver-palace'], version: '1.0', kind: 'personagem', highlights: ['Cinderella'],
+    start: '2026-12-14', end: '2027-01-04', endTime: '11:59:59', verifiedOn: '2026-12-15' },
+  { id: 'sp-10-burning-stone', game: 'silver-palace', source: 'https://silverpalace.elementagames.com/en-us/newsDetail?id=292', version: '1.0', kind: 'equipamento', highlights: ['The Burning Stone Mystery'],
+    start: '2026-12-14', end: '2027-01-04', endTime: '11:59:59', verifiedOn: '2026-12-15' },
 ]);
 
 export const bannersCheckedOn = '2026-11-30';

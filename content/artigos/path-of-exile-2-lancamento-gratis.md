@@ -3,13 +3,12 @@ status: publicado
 revisado: true
 titulo: "Path of Exile 2 fica grátis em 11 de dezembro: horário e plataformas"
 slug: path-of-exile-2-lancamento-gratis
-descricao: Confira quando Path of Exile 2 sai do acesso antecipado, em quais
-  plataformas jogar e como funciona a gratuidade da versão 1.0.
+descricao: Confira quando Path of Exile 2 sai do acesso antecipado, em quais plataformas jogar e como funciona a gratuidade da versão 1.0.
 jogos: []
 categoria: lancamentos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-16
 imagem: /images/artigos/path-of-exile-2-lancamento-gratis.webp
 textoAlternativo: Foguete estilizado em um painel azul
 legendaImagem: Ilustração editorial original do GachaVerse.
@@ -20,15 +19,19 @@ fontes:
     url: https://pathofexile2.com/fullrelease
   - titulo: Grinding Gear Games — trailer da campanha
     url: https://www.youtube.com/watch?v=GiJ_2QdjoWg
+  - titulo: Grinding Gear Games — FAQ de lançamento
+    url: https://pathofexile2.com/en/community/post/93
+  - titulo: Grinding Gear Games — comunicado de lançamento
+    url: https://pathofexile2.com/br/news/1425
 relacionados:
   - petit-planet-como-baixar
 ---
 
-**Path of Exile 2** sai do acesso antecipado em **11 de dezembro de 2026**. A Grinding Gear Games marcou o lançamento da versão 1.0 para **11h PST**, ou **16h em Brasília**. A partir desse horário, o jogo entra no modelo **free-to-play**.
+**Path of Exile 2** saiu do acesso antecipado em **11 de dezembro de 2026** e passou a ser gratuito para jogar na versão **1.0**. Na sua loja, procure a edição base do jogo para instalar. Se a página exibir um pacote pago em destaque, confira se ele é um extra antes de comprar. O horário anunciado para a transição foi 11:00 PST, equivalente a 19:00 UTC.
 
 ## Plataformas e acesso gratuito
 
-O FAQ lista o cliente de PC independente, Steam, o cliente para Mac, Epic Games Store, Xbox Series e PlayStation 5. O acesso antecipado pago existe até a transição. Se você só quer começar na 1.0, espere a versão gratuita ser liberada em sua loja. Pacotes opcionais têm sua própria descrição.
+O FAQ lista o cliente de PC independente, Steam, o cliente para Mac, Epic Games Store, Xbox Series e PlayStation 5. Procure a opção de instalação do jogo base na sua loja. Pacotes opcionais têm sua própria descrição.
 
 ## Como se preparar para o download
 

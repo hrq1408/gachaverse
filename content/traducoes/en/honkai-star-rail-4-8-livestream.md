@@ -3,14 +3,13 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-livestream
 status: published
 reviewed: true
-sourceRevision: "e6a566abb26ed4f1d430aea730e522c8906e592e69bdbb86c86f8b6a43902016"
+sourceRevision: 2b991609255cd8f734622c14707a0a13b4d81400a26e06dd4018584969b99963
 title: "Honkai: Star Rail 4.8 livestream date, time and where to watch"
-description: Find the official Traveler from the Film Reel broadcast and convert
-  the December 11 start time to your region.
-imageAlt: "Space railway observation deck facing a luminous spiral."
+description: Find the official Traveler from the Film Reel broadcast and convert the December 11 start time to your region.
+imageAlt: Space railway observation deck facing a luminous spiral.
 ---
 
-The Honkai: Star Rail 4.8 Special Program, *Traveler from the Film Reel*, is scheduled for **Friday, December 11 at 11:30 UTC**. This is the broadcast slot. The game update follows a separate schedule.
+The Honkai: Star Rail **4.8** Special Program aired on **December 11**. The official replay is available, and the update was announced for **December 23**. If you came looking for the broadcast time, use the replay to catch up on the announcements. The livestream codes have expired.
 
 ## When and where to watch
 
@@ -22,4 +21,4 @@ The Zenless Zone Zero crossover brings Ellen and Astra Yao to Star Rail in 4.8. 
 
 ## What the Terra Innominata teaser says
 
-HoYoverse released a teaser pointing to a new course on **December 11**, the date of the Special Program. The teaser leaves character roles, banner dates and redemption codes unconfirmed. Use the official broadcast link above for the reveal.
+HoYoverse released a teaser pointing to a new course on **December 11**, the date of the Special Program. The teaser leaves character roles, banner dates and redemption codes unconfirmed. Watch the official replay to revisit the reveal.

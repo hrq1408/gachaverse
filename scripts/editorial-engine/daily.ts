@@ -4,6 +4,7 @@ import { readYoutubeSnapshot } from '../editorial-intelligence/youtube-snapshot'
 
 export const markets = ['BR', 'US', 'ES', 'MX', 'AR'] as const;
 const aliases = {
+  "silver-palace": ["silver palace"],
   'genshin-impact': ['genshin impact', 'genshin'],
   'honkai-star-rail': ['honkai star rail', 'star rail'],
   'zenless-zone-zero': ['zenless zone zero', 'zenless', 'zzz'],
@@ -48,6 +49,7 @@ export async function collectTrends(get = fetch) {
 }
 
 const storefronts = [
+  {publisher:"Elementa", kind:"news", url:"https://silverpalace.elementagames.com/en-us/"},
   {publisher:'Steam', kind:'releases', url:'https://store.steampowered.com/explore/upcoming/'},
   {publisher:'Steamworks', kind:'events', url:'https://partner.steamgames.com/doc/marketing/upcoming_events'},
   {publisher:'Epic Games Store', kind:'free-games', url:'https://store.epicgames.com/en-US/free-games'},
@@ -87,6 +89,10 @@ export function sourceKey(raw: string) {
   }
   const article = url.pathname.match(/^\/article\/(\d+)\/?$/);
   if (url.hostname === 'www.hoyolab.com' && article) return 'hoyolab:' + article[1];
+  if (url.hostname === 'silverpalace.elementagames.com' && /\/newsDetail$/i.test(url.pathname)) {
+    const id = url.searchParams.get('id');
+    if (id && /^\d+$/.test(id)) return url.hostname + ':news:' + id;
+  }
   const news = url.pathname.match(/\/news(?:\/detail)?\/(\d+)\/?$/)?.[1] ?? url.searchParams.get('detail');
   if (news) return url.hostname + ':news:' + news;
   return url.hostname + url.pathname.replace(/\/$/, '');

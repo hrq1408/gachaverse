@@ -19,7 +19,7 @@ const proposal = z.object({
       sources: z.array(video).nonempty().refine(sources => new Set(sources).size === sources.length),
     }).strict()).refine(rows => new Set(rows.map(({ game, version, event }) => [game, version, event].join('/'))).size === rows.length,
       'Evento de banner duplicado'),
-    expired: z.array(z.object({ id: z.string().min(1), game, end: z.iso.date(), endTime: z.iso.time({ precision: -1 }) }).strict()),
+    expired: z.array(z.object({ id: z.string().min(1), game, end: z.iso.date(), endTime: z.union([z.iso.time({ precision: -1 }), z.iso.time({ precision: 0 })]) }).strict()),
     uncovered: z.array(game),
   }).strict(),
 }).strict();

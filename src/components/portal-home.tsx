@@ -1,3 +1,4 @@
+import { VerifiedReleases } from '@/components/verified-releases';
 import { localizedArticlePath } from '@/i18n/visual-content';
 import { ArticleCard } from '@/components/article';
 import Link from 'next/link';
@@ -133,6 +134,7 @@ export function PortalHome({ locale }: { locale: Locale }) {
       <section id="jogos">
         <div className="section-heading"><h2>{c.games}</h2><Link href={gameDirectoryPath(locale)}>{c.allGames}</Link></div>
         <div className="card-grid games-grid">{games.map(game => <GameCard key={game.slug} game={game} locale={locale} />)}</div>
+    <VerifiedReleases locale={locale} />
       </section>
       <section>
         <div className="section-heading"><h2>{c.recent}</h2><Link href={codesHref}>{c.central}</Link></div>

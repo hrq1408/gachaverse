@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-15",
+  "slug": "genshin-impact-7-3-banners-eventos",
+  "base": {
+    "pt-BR": "37b8e3b7816dc6c2c6b0d2511b79b964a7a885580fc06bac85e556de8a9e7f83",
+    "en": "a2ecf879c9705d24903f28ea02ab338c0682ebb164d1ca25c74b0f00871e2cff",
+    "es": "2221d62d092c728e5e2c88e699dc3f69f96a13d68b7c7bef1dab35c91306c140"
+  },
+  "reason": "Responder à busca pelos personagens de quatro estrelas e separar a primeira fase da prévia da segunda.",
+  "evidence": [
+    {
+      "url": "https://www.hoyolab.com/article/47788145",
+      "title": "HoYoverse — Orações da Fase I",
+      "claim": "Destaques de 4 estrelas na primeira fase",
+      "finding": "Alyosha, Layla e Sucrose aparecem no aviso das Orações de personagem."
+    },
+    {
+      "url": "https://www.hoyolab.com/article/47788213",
+      "title": "HoYoverse — Eventos da Fase I",
+      "claim": "Os eventos têm avisos próprios",
+      "finding": "A prévia separa a programação dos eventos dos detalhes das Orações."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "after": "**Quem são os personagens de 4 estrelas da Fase I?** Alyosha, Layla e Sucrose têm taxa aumentada nas Orações de personagem de Anastasya e Danica. Se você quer apenas um deles, compare primeiro os dois destaques de 5 estrelas e faça tentativas apenas no banner cujo resultado de maior raridade você aceitaria. Essa lista pertence à Fase I. Confira o aviso próprio da segunda fase antes de gastar por um personagem específico."
+    },
+    "en": {
+      "after": "**Who are the Phase I 4-stars?** Alyosha, Layla and Sucrose have boosted rates on both Anastasya’s and Danica’s Character Event Wishes. If you only want one of them, compare the two featured 5-stars first and choose a banner only if you would be happy to get its headline character. This lineup applies to Phase I. Check the second phase’s own notice before spending for a specific character."
+    },
+    "es": {
+      "after": "**¿Quiénes son los personajes de 4 estrellas de la Fase I?** Alyosha, Layla y Sacarosa tienen una probabilidad aumentada en los gachapones de personaje de Anastasya y Danica. Si solo te interesa uno de ellos, compara primero a los dos destacados de 5 estrellas y tira únicamente en el gachapón cuyo personaje principal te gustaría conseguir. Esta lista corresponde a la Fase I. Consulta el aviso de la segunda fase antes de gastar por un personaje concreto."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "93c3317f93dc17f08bcf6040dfd6763b46172dedea1168089f5fcfeda8202be3"
+  }
+}

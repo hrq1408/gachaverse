@@ -30,6 +30,11 @@ export const games = [
     studio: 'GRYPHLINE', official: 'https://endfield.gryphline.com/en-us/',
     redemption: 'https://endfield.gryphline.com/en-us/news/3838',
   },
+  {
+    slug: 'silver-palace', name: 'Silver Palace', mark: 'SP', theme: 'endfield',
+    studio: 'Elementa', official: 'https://silverpalace.elementagames.com/en-us/',
+    redemption: 'https://silverpalace.elementagames.com/special/gift/',
+  },
 ] as const;
 
 export const sections = [

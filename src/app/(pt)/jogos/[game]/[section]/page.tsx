@@ -13,7 +13,7 @@ import { codeGameAlternates } from '@/i18n/tools';
 type Props = { params: Promise<{ game: string; section: string }> };
 export const dynamicParams = false;
 export const generateStaticParams = () => games.flatMap((game) =>
-  sections.filter(section => !['petit-planet','arknights-endfield'].includes(game.slug) || sectionHasContent(section, game))
+  sections.filter(section => !['petit-planet','arknights-endfield','silver-palace'].includes(game.slug) || sectionHasContent(section, game))
     .map((section) => ({ game: game.slug, section: section.slug })),
 );
 
@@ -21,7 +21,7 @@ async function resolvePage(params: Props['params']) {
   const { game, section } = await params;
   const entry = games.find(({ slug }) => slug === game);
   const category = sections.find(({ slug }) => slug === section);
-  if (!entry || !category || (['petit-planet','arknights-endfield'].includes(entry.slug) && !sectionHasContent(category, entry))) notFound();
+  if (!entry || !category || (['petit-planet','arknights-endfield','silver-palace'].includes(entry.slug) && !sectionHasContent(category, entry))) notFound();
   return { entry, category };
 }
 
@@ -32,7 +32,8 @@ export async function generateMetadata({ params }: Props) {
     : category.slug === 'calendario'
       ? entry.slug === 'petit-planet' ? 'Consulte as datas e recompensas dos eventos anunciados para Petit Planet.'
         : `Veja o calendário de banners de ${entry.name}, com datas, destaques e fontes oficiais.`
-      : category.slug === 'artigos' ? `Encontre guias e matérias sobre ${entry.name} em português.` : category.description;
+      : category.slug === 'artigos' ? `Encontre guias e matérias sobre ${entry.name} em português.`
+        : category.slug === 'equipes' ? `Consulte guias de equipes de ${entry.name}, com funções, composição e sinergias.` : category.description;
   const metadata = pageMetadata(`${category.title} de ${entry.name}`, description, sectionPath(category, entry),
     sectionHasContent(category, entry));
   return category.slug === "codigos" ? withLanguages(metadata, codeGameAlternates(entry.slug)) : metadata;
