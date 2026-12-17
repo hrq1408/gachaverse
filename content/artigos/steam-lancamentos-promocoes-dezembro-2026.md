@@ -3,17 +3,16 @@ status: publicado
 revisado: true
 titulo: "Steam em dezembro de 2026: lançamentos e data da promoção de fim de ano"
 slug: steam-lancamentos-promocoes-dezembro-2026
-descricao: Confira estreias de dezembro na Steam, a data da Winter Sale e a
-  diferença entre pré-compra com desconto e oferta sazonal.
+descricao: Confira estreias de dezembro na Steam, a data da Winter Sale e a diferença entre pré-compra com desconto e oferta sazonal.
 jogos: []
 categoria: noticias
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
-imagem: "/images/artigos/steam-lancamentos-promocoes-dezembro-2026-editorial.webp"
-textoAlternativo: "Loja de jogos futurista iluminada em meio à neve."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+atualizacao: 2026-12-17
+imagem: /images/artigos/steam-lancamentos-promocoes-dezembro-2026-editorial.webp
+textoAlternativo: Loja de jogos futurista iluminada em meio à neve.
+legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
 fontes:
   - titulo: Valve — calendário oficial do Steam Winter Sale
     url: https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale
@@ -44,3 +43,5 @@ Em Citystate Metropolis, o desenvolvedor lista zoneamento sem grade e editor de 
 ## Como decidir se vale esperar
 
 Se o jogo já tem uma oferta, confira na página o preço final, a edição e a data de encerramento. A Valve publica a janela da promoção sazonal, mas cada produto pode ter preço, participação e prazo próprios. Use a lista de desejos para separar os títulos que pretende comparar. Consulte o [calendário de lançamentos](/conteudo/lancamentos/) para revisar as datas sem misturar ofertas com estreias.
+
+**Como conferir a oferta na Winter Sale:** a janela anunciada pela Valve é de 17/12/2026 a 04/01/2027, às 10:00 no horário do Pacífico em ambas as datas. Antes de pagar, abra a página do produto na sua conta e confira a edição, os itens do pacote e o prazo da oferta. Se você já tem o jogo base e quer apenas uma expansão, compare o total do carrinho com o preço da expansão avulsa. Se está comprando para outra pessoa, confira a opção de presente e as condições mostradas para a conta de destino.

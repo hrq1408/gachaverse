@@ -3,7 +3,7 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-eventos
 status: published
 reviewed: true
-sourceRevision: b699b9119b39926566243d26737ddd9c5bb41f458698877a1f1bc17e1d0fd1a8
+sourceRevision: c11fa9b233594ee73c526c861f4b9893d91d4158d5ec4382473f511676c2ae4f
 title: "Genshin Impact 7.3: personajes, banners y eventos confirmados"
 description: Repasa el lanzamiento del 16 de diciembre, las dos fases de gachapones y los eventos de la versión 7.3.
 imageAlt: Dos estandartes sobre una plaza alpina iluminada por faroles.
@@ -31,3 +31,5 @@ El mantenimiento comienza el **16 de diciembre a las 06:00 (UTC+8)**, es decir, 
 Tras actualizar, revisa el [avance oficial de la fase I](https://www.hoyolab.com/article/47788213) para distinguir las actividades permanentes de las recompensas por tiempo limitado. Los avisos individuales explican los requisitos y plazos del servidor.
 
 **¿Quiénes son los personajes de 4 estrellas de la Fase I?** Alyosha, Layla y Sacarosa tienen una probabilidad aumentada en los gachapones de personaje de Anastasya y Danica. Si solo te interesa uno de ellos, compara primero a los dos destacados de 5 estrellas y tira únicamente en el gachapón cuyo personaje principal te gustaría conseguir. Esta lista corresponde a la Fase I. Consulta el aviso de la segunda fase antes de gastar por un personaje concreto.
+
+**¿Por cuál empezar?** Winter Nears Its End es un evento web disponible desde el Rango de Aventura 1 y termina el 29 de diciembre a las 23:59:59 (UTC+8). Selecciona el personaje correcto antes de completar las tareas y recoge las recompensas antes del cierre. A Study in Divergence se juega dentro del juego y exige Rango 20 y haber completado el Acto III del Prólogo. Cambia el ángulo y el zoom de la cámara para encontrar las 7 diferencias de cada una de las 5 fases. Si solo puedes entrar una vez, comprueba qué fases están disponibles antes de planear la sesión.

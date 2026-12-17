@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "slug": "genshin-impact-7-3-banners-eventos",
+  "base": {
+    "pt-BR": "694ce3da2dc6f457771e88b2daa22c1d7d072390622ed751d460dce65dd5d2a8",
+    "en": "27adfbbb3c0af696a65411d731f476012c924c9741fcf70274cb16efe8370edb",
+    "es": "03e23e145a164b24ad07bc5e1107c176a950b7e2bfe4aa3d9128e2b112730c3c"
+  },
+  "reason": "Distinguir os dois eventos e seus requisitos.",
+  "evidence": [
+    {
+      "url": "https://www.hoyolab.com/article/47811352",
+      "title": "Winter Nears Its End",
+      "claim": "Distinguir os dois eventos e seus requisitos.",
+      "finding": "Evento web desde o Rank 1 até 29/12 às 23:59:59 UTC+8."
+    },
+    {
+      "url": "https://www.hoyolab.com/article/47811355",
+      "title": "A Study in Divergence",
+      "claim": "Distinguir os dois eventos e seus requisitos.",
+      "finding": "Rank 20 e conclusão do Ato III do Prólogo. São 5 fases com 7 diferenças por fase."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "after": "**Qual evento fazer primeiro?** Winter Nears Its End é um evento web a partir do Rank de Aventura 1 e termina em 29 de dezembro às 23:59:59 (UTC+8). Selecione o personagem certo antes de cumprir as missões e recolha as recompensas antes do fim. A Study in Divergence acontece no jogo e exige Rank 20 e o Ato III do Prólogo concluído. Use a câmera para mudar o ângulo e o zoom e localizar as 7 diferenças em cada uma das 5 fases. Se só puder entrar uma vez, consulte as fases já disponíveis antes de planejar a sessão."
+    },
+    "en": {
+      "after": "**Which event should you start with?** Winter Nears Its End is a web event open at Adventure Rank 1 and ends on December 29 at 23:59:59 (UTC+8). Select the right character before doing the tasks and claim the rewards before the event ends. A Study in Divergence takes place in-game and requires Rank 20 and completion of Prologue Act III. Change the camera angle and zoom to find the 7 differences in each of the 5 stages. If you can log in only once, check which stages are available before planning that session."
+    },
+    "es": {
+      "after": "**¿Por cuál empezar?** Winter Nears Its End es un evento web disponible desde el Rango de Aventura 1 y termina el 29 de diciembre a las 23:59:59 (UTC+8). Selecciona el personaje correcto antes de completar las tareas y recoge las recompensas antes del cierre. A Study in Divergence se juega dentro del juego y exige Rango 20 y haber completado el Acto III del Prólogo. Cambia el ángulo y el zoom de la cámara para encontrar las 7 diferencias de cada una de las 5 fases. Si solo puedes entrar una vez, comprueba qué fases están disponibles antes de planear la sesión."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "c2cf212dc156e17a3bc110c56a111539102555be2c7bf2792b428a745eebc72f"
+  }
+}

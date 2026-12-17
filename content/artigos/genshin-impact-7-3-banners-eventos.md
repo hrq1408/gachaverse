@@ -10,7 +10,7 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-15
+atualizacao: 2026-12-17
 versao: "7.3"
 imagem: /images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp
 textoAlternativo: Dois estandartes sobre uma praça alpina iluminada por lanternas.
@@ -34,6 +34,10 @@ fontes:
     url: https://www.hoyolab.com/article/47788213
   - titulo: HoYoverse — Orações da Fase I
     url: https://www.hoyolab.com/article/47788145
+  - titulo: Winter Nears Its End
+    url: https://www.hoyolab.com/article/47811352
+  - titulo: A Study in Divergence
+    url: https://www.hoyolab.com/article/47811355
 relacionados:
   - genshin-anastasya-ou-danica
   - genshin-miliastra-moments-to-treasure
@@ -61,3 +65,5 @@ Os anúncios destacam Orações próprias para as duas estreantes. Use o [guia d
 A prévia anunciou “The Wind’s Refrain, the Flower’s Name”, “A Study in Divergence”, “Strategic Planning: Insightful Inquiry” e “Overflowing Favor”. O material de imprensa também descreve um novo lobby e um traje 4★ obtido em evento do Miliastra Wonderland. Os códigos THEWORLDSHELOVES, CRYOARCHONAFS e THEHEADMAID expiraram em **7 de dezembro às 04h UTC**, conforme a transmissão. Consulte os [códigos de Genshin](/jogos/genshin-impact/codigos/) para outros prazos.
 
 **Quem são os personagens de 4 estrelas da Fase I?** Alyosha, Layla e Sucrose têm taxa aumentada nas Orações de personagem de Anastasya e Danica. Se você quer apenas um deles, compare primeiro os dois destaques de 5 estrelas e faça tentativas apenas no banner cujo resultado de maior raridade você aceitaria. Essa lista pertence à Fase I. Confira o aviso próprio da segunda fase antes de gastar por um personagem específico.
+
+**Qual evento fazer primeiro?** Winter Nears Its End é um evento web a partir do Rank de Aventura 1 e termina em 29 de dezembro às 23:59:59 (UTC+8). Selecione o personagem certo antes de cumprir as missões e recolha as recompensas antes do fim. A Study in Divergence acontece no jogo e exige Rank 20 e o Ato III do Prólogo concluído. Use a câmera para mudar o ângulo e o zoom e localizar as 7 diferenças em cada uma das 5 fases. Se só puder entrar uma vez, consulte as fases já disponíveis antes de planejar a sessão.
