@@ -17,7 +17,7 @@ async function request(url) {
 }
 async function deployed(check) {
   for(let i=0;;i++) {
-    try { await check(); return; }
+    try { return await check(); }
     catch(error) { if(i===14) throw error; await delay(4000); }
   }
 }
@@ -122,7 +122,8 @@ try {
   }else{
     const guide='/ferramentas/warp-tracker/';
     await deployed(async()=>assert((await (await request(portal+guide)).text()).includes(tracker+'/')));
-    const sitemap=await checkSitemaps(portal,page);
+    // O sitemap pode chegar à borda alguns segundos depois do HTML; espera como nas outras conferências.
+    const sitemap=await deployed(()=>checkSitemaps(portal,page));
     const articles=(await readdir('out/artigos',{withFileTypes:true})).filter(x=>x.isDirectory());
     assert(articles.length>=11);
     for(const a of articles){
