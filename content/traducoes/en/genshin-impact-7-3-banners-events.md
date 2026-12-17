@@ -3,7 +3,7 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-events
 status: published
 reviewed: true
-sourceRevision: b699b9119b39926566243d26737ddd9c5bb41f458698877a1f1bc17e1d0fd1a8
+sourceRevision: c11fa9b233594ee73c526c861f4b9893d91d4158d5ec4382473f511676c2ae4f
 title: "Genshin Impact 7.3: confirmed characters, banners and events"
 description: See the December 16 release, both Event Wish phases, and what the Version 7.3 preview confirmed.
 imageAlt: Two banners above a lantern-lit alpine square.
@@ -31,3 +31,5 @@ Maintenance starts at **06:00 UTC+8 on December 16** (**22:00 UTC on December 15
 After the update, use the [official Phase I preview](https://www.hoyolab.com/article/47788213) to separate permanent activities from limited-time rewards. Check the individual notices for eligibility and server deadlines.
 
 **Who are the Phase I 4-stars?** Alyosha, Layla and Sucrose have boosted rates on both Anastasya’s and Danica’s Character Event Wishes. If you only want one of them, compare the two featured 5-stars first and choose a banner only if you would be happy to get its headline character. This lineup applies to Phase I. Check the second phase’s own notice before spending for a specific character.
+
+**Which event should you start with?** Winter Nears Its End is a web event open at Adventure Rank 1 and ends on December 29 at 23:59:59 (UTC+8). Select the right character before doing the tasks and claim the rewards before the event ends. A Study in Divergence takes place in-game and requires Rank 20 and completion of Prologue Act III. Change the camera angle and zoom to find the 7 differences in each of the 5 stages. If you can log in only once, check which stages are available before planning that session.
