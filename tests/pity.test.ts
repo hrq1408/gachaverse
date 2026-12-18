@@ -52,3 +52,15 @@ test('planeja vários destaques com a garantia inicial e dois ciclos por cópia 
   assert.equal(restore(JSON.stringify(saved), starRail).plans.personagem.copies, 3);
   assert.equal(restore(JSON.stringify(saved), starRail).plans.cone.copies, undefined);
 });
+
+test('Genshin usa 90 Orações por ciclo e mantém a reserva separada de Honkai', async () => {
+  const { genshinCharacters } = await import('../src/features/pity/config/genshin-characters');
+  const banner = genshinCharacters.banners[0];
+  const plan = { ...emptyPlan(), pity: 70, guaranteed: true, tickets: 2, currency: 2879, copies: 2 };
+  const result = calculate(plan, banner, genshinCharacters.cost);
+  assert.equal(result.target, 200);
+  assert.equal(result.currencyMissing, 28801);
+  const saved = updatePlan(restore(null, genshinCharacters), plan);
+  assert.deepEqual(restore(JSON.stringify(saved), genshinCharacters).plans[banner.id], plan);
+  assert.deepEqual(restore(JSON.stringify(saved), starRail).plans.personagem, emptyPlan());
+});

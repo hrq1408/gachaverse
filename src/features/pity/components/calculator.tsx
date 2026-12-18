@@ -1,10 +1,11 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useId, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { Gem, Orbit, RotateCcw, Ticket } from 'lucide-react';
 import { trackAction } from '@/lib/analytics';
 import { calculate, whole, type GameRules } from '../domain/calculation';
+import { genshinCharacterCopy } from '../config/genshin-characters';
 import { usePlan } from '../hooks/use-plan';
 import type { Locale } from '@/i18n/locales';
 
@@ -25,12 +26,14 @@ export function Calculator({ game, locale = 'pt-BR' }: { game: GameRules; locale
 }
 
 export function CalculatorForm({ game, preferred, locale = 'pt-BR' }: { game: GameRules; preferred?: string; locale?: Locale }) {
-  const c = copy[locale];
+  const c = game.id === 'genshin-impact' ? { ...copy[locale], ...genshinCharacterCopy[locale] } : copy[locale];
   const number = new Intl.NumberFormat(locale);
   const [manual, setManual] = useState(false);
   const { banner, plan, change, select, reset } = usePlan(game, manual ? undefined : preferred);
   const result = calculate(plan, banner, game.cost);
   const dirty = useRef(false);
+  const reactId = useId();
+  const prefix = game.id === 'honkai-star-rail' ? '' : reactId + '-';
   function finish() {
     if (dirty.current) trackAction('pity_calculation', {});
     dirty.current = false;
@@ -39,27 +42,27 @@ export function CalculatorForm({ game, preferred, locale = 'pt-BR' }: { game: Ga
     dirty.current = true;
     change({ [key]: whole(Number(value), key === 'pity' ? banner.hardPity - 1 : undefined) });
   }
-  return <div className="pity-grid" id="planejamento">
-    <fieldset className="pity-panel" aria-labelledby="plan-title">
-      <h2 id="plan-title"><Orbit aria-hidden="true"/> {c.plan}</h2>
-      <label htmlFor="banner">{c.banner}</label>
-      <select id="banner" value={banner.id} onChange={e => { setManual(true); select(e.target.value); trackAction('pity_banner_change', {}); }}>
+  return <div className="pity-grid" id={game.id === 'honkai-star-rail' ? 'planejamento' : undefined}>
+    <fieldset className="pity-panel" aria-labelledby={prefix + 'plan-title'}>
+      <h2 id={prefix + 'plan-title'}><Orbit aria-hidden="true"/> {c.plan}</h2>
+      <label htmlFor={prefix + 'banner'}>{c.banner}</label>
+      <select id={prefix + 'banner'} value={banner.id} onChange={e => { setManual(true); select(e.target.value); trackAction('pity_banner_change', {}); }}>
         {game.banners.map(b => <option key={b.id} value={b.id}>{b.label}</option>)}</select>
-      <div className="pity-row"><label htmlFor="pity">{c.pity}</label>
-        <input id="pity" type="number" inputMode="numeric" min="0" max={banner.hardPity - 1} value={plan.pity || ''} placeholder="0" onChange={e => edit('pity', e.target.value)} onBlur={finish}/></div>
+      <div className="pity-row"><label htmlFor={prefix + 'pity'}>{c.pity}</label>
+        <input id={prefix + 'pity'} type="number" inputMode="numeric" min="0" max={banner.hardPity - 1} value={plan.pity || ''} placeholder="0" onChange={e => edit('pity', e.target.value)} onBlur={finish}/></div>
       <input aria-label={c.adjust} type="range" min="0" max={banner.hardPity - 1} value={plan.pity} onChange={e => edit('pity', e.target.value)} onPointerUp={finish} onBlur={finish}/>
       <div className="range-ends"><span>0</span><span>{banner.hardPity - 1}</span></div>
       <label className="guarantee"><input type="checkbox" checked={plan.guaranteed} onChange={e => { change({ guaranteed: e.target.checked }); trackAction('pity_calculation', {}); }}/> {c.guaranteed}</label>
       <div className="pity-wallet">{(['currency', 'tickets'] as const).map(key => <label key={key}>
         <span>{key === 'currency' ? <Gem/> : <Ticket/>}{game[key]}</span>
         <input type="number" min="0" inputMode="numeric" placeholder="0" value={plan[key] || ''} onChange={e => edit(key, e.target.value)} onBlur={finish}/></label>)}</div>
-      <label htmlFor="featured-copies">{scenarioCopy[locale].goal}</label>
-      <select id="featured-copies" value={plan.copies ?? 1} onChange={event => change({ copies: Number(event.target.value) })}>
+      <label htmlFor={prefix + 'featured-copies'}>{scenarioCopy[locale].goal}</label>
+      <select id={prefix + 'featured-copies'} value={plan.copies ?? 1} onChange={event => change({ copies: Number(event.target.value) })}>
         {[1, 2, 3, 4, 5, 6, 7].map(copies => <option value={copies} key={copies}>{copies}</option>)}
       </select>
       <button className="pity-reset" onClick={() => { reset(); trackAction('pity_calculator_reset', {}); }}><RotateCcw size={16}/> {c.reset}</button>
     </fieldset>
-    <section className="pity-result" aria-labelledby="result-title"><h2 id="result-title">{c.reserve}</h2>
+    <section className="pity-result" aria-labelledby={prefix + 'result-title'}><h2 id={prefix + 'result-title'}>{c.reserve}</h2>
       <div className="pity-big">{number.format(result.available)} <span>{c.available}</span></div>
       <progress aria-label={c.progress} value={result.covered} max={result.target}/>
       <p>{c.covered(result.covered, result.target)}</p>
