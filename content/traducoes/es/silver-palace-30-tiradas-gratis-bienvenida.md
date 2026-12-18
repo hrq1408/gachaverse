@@ -3,7 +3,7 @@ editorialId: silver-palace-30-invocacoes-boas-vindas
 slug: silver-palace-30-tiradas-gratis-bienvenida
 status: published
 reviewed: true
-sourceRevision: c5b55e53c05f6abb0ddac991dae6a1271fba567672ec7b598864cef8500ca47e
+sourceRevision: 95cb2378d2f192a1176c6dd7a04391fbbed44755feeed75367678190164fdbb5
 title: "Silver Palace: cómo conseguir 30 tiradas gratis de bienvenida"
 description: Consulta las tres entregas de bienvenida, cómo desbloquear el
   correo y cuándo caducan las tiradas gratis de Silver Palace.
@@ -26,4 +26,4 @@ Cada mensaje caduca después de 30 días. Una vez disponible el correo, abre cad
 
 ## Para qué sirve cada tipo de tirada
 
-Las veinte Judgement Shots sirven para banners limitados de personaje y las diez Deduction Shots para banners limitados de Motive. Por ejemplo, si llevas ochenta tiradas desde tu último personaje limitado de cinco estrellas, las veinte del regalo cubren el máximo restante en el banner de lanzamiento. Las Deduction Shots se utilizan en otro contador. Antes de gastar, comprueba el historial y cuenta solo los boletos compatibles con el banner elegido. El resultado limitado puede salir antes de la garantía. En la [central de Silver Palace](/es/juegos/silver-palace/) encontrarás la guía de lanzamiento y la calculadora.
+Las veinte Judgement Shots sirven para banners limitados de personaje y las diez Deduction Shots para banners limitados de Motive. Por ejemplo, si llevas ochenta tiradas desde tu último personaje limitado de cinco estrellas, las veinte del regalo cubren el máximo restante en el banner de lanzamiento. Las Deduction Shots se utilizan en otro contador. Antes de gastar, comprueba el historial y cuenta solo los boletos compatibles con el banner elegido. El resultado limitado puede salir antes de la garantía. En la [central de Silver Palace](/es/juegos/silver-palace/) encontrarás la guía de lanzamiento. Para comprobar cuántas tiradas cubren tus boletos en cada categoría, abre la [calculadora de Silver Palace](/es/calculadora-pity/#silver-palace).
