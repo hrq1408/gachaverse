@@ -8,6 +8,12 @@ import { calculate, whole, type GameRules } from '../domain/calculation';
 import { usePlan } from '../hooks/use-plan';
 import type { Locale } from '@/i18n/locales';
 
+const scenarioCopy = {
+  'pt-BR': { goal: 'Quantidade de resultados em destaque', certain: '100% dentro da reserva pelas regras de garantia.', unknown: 'A reserva não cobre o teto. As taxas publicadas não permitem calcular a chance exata de atingir esta meta.' },
+  en: { goal: 'Number of featured results', certain: '100% within this budget under the guarantee rules.', unknown: 'This budget falls below the guarantee. The published rates do not establish the exact chance of reaching this goal.' },
+  es: { goal: 'Cantidad de resultados destacados', certain: '100% dentro de este presupuesto según las reglas de garantía.', unknown: 'El presupuesto queda por debajo de la garantía. Las tasas publicadas no permiten calcular la probabilidad exacta de alcanzar esta meta.' },
+} as const;
+
 const copy = {
   'pt-BR': { plan: 'Seu planejamento', banner: 'Banner promocional', pity: 'Pity atual', adjust: 'Ajustar pity atual', guaranteed: 'Garantia promocional ativa', reset: 'Reiniciar este banner', reserve: 'Reserva para o destaque', available: 'Saltos disponíveis', progress: 'Saltos disponíveis para cobrir o limite do destaque', next: 'Até o próximo cinco estrelas', target: 'Até o destaque garantido', missing: 'Saltos adicionais necessários', currency: 'adicionais', covered: (a: number, b: number) => a + ' de ' + b + ' Saltos cobertos', deficit: 'Saldo adicional para cobrir o pior cenário: ', coveredAll: 'Sua reserva já cobre o destaque mesmo no pior cenário.' },
   en: { plan: 'Your plan', banner: 'Featured banner', pity: 'Current pity', adjust: 'Adjust current pity', guaranteed: 'Featured item is guaranteed', reset: 'Reset this banner', reserve: 'Budget for the featured item', available: 'Warps available', progress: 'Warps available toward the featured guarantee', next: 'Until the next 5-star', target: 'Until the featured guarantee', missing: 'Additional Warps required', currency: 'needed', covered: (a: number, b: number) => a + ' of ' + b + ' Warps covered', deficit: 'Additional currency for the worst case: ', coveredAll: 'Your budget covers the featured item even in the worst case.' },
@@ -47,6 +53,10 @@ export function CalculatorForm({ game, preferred, locale = 'pt-BR' }: { game: Ga
       <div className="pity-wallet">{(['currency', 'tickets'] as const).map(key => <label key={key}>
         <span>{key === 'currency' ? <Gem/> : <Ticket/>}{game[key]}</span>
         <input type="number" min="0" inputMode="numeric" placeholder="0" value={plan[key] || ''} onChange={e => edit(key, e.target.value)} onBlur={finish}/></label>)}</div>
+      <label htmlFor="featured-copies">{scenarioCopy[locale].goal}</label>
+      <select id="featured-copies" value={plan.copies ?? 1} onChange={event => change({ copies: Number(event.target.value) })}>
+        {[1, 2, 3, 4, 5, 6, 7].map(copies => <option value={copies} key={copies}>{copies}</option>)}
+      </select>
       <button className="pity-reset" onClick={() => { reset(); trackAction('pity_calculator_reset', {}); }}><RotateCcw size={16}/> {c.reset}</button>
     </fieldset>
     <section className="pity-result" aria-labelledby="result-title"><h2 id="result-title">{c.reserve}</h2>
@@ -55,6 +65,6 @@ export function CalculatorForm({ game, preferred, locale = 'pt-BR' }: { game: Ga
       <p>{c.covered(result.covered, result.target)}</p>
       <dl>{[[c.next,result.next],[c.target,result.target],[c.missing,result.missing],[game.currency + ' ' + c.currency,result.currencyMissing]].map(([label,value])=><div key={label}><dt>{label}</dt><dd>{number.format(Number(value))}</dd></div>)}</dl>
       <p role="status" aria-atomic="true">{result.missing ? c.deficit + number.format(result.currencyMissing) + ' ' + (result.currencyMissing === 1 ? game.currencySingular : game.currency) + '.' : c.coveredAll}</p>
-    </section>
+      <p>{result.missing ? scenarioCopy[locale].unknown : scenarioCopy[locale].certain}</p></section>
   </div>;
 }

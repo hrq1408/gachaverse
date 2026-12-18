@@ -41,3 +41,14 @@ test('recupera armazenamento corrompido, versão desconhecida e plano inválido'
     assert.deepEqual(restore(JSON.stringify(broken),starRail),zero);
   }
 });
+
+test('planeja vários destaques com a garantia inicial e dois ciclos por cópia adicional', () => {
+  const plan = { ...emptyPlan(), pity: 70, guaranteed: true, copies: 3, tickets: 2, currency: 2879 };
+  const result = calculate(plan, character, 160);
+  assert.equal(result.target, 380);
+  assert.equal(result.missing, 361);
+  assert.equal(result.currencyMissing, 57601);
+  const saved = updatePlan(restore(null, starRail), plan);
+  assert.equal(restore(JSON.stringify(saved), starRail).plans.personagem.copies, 3);
+  assert.equal(restore(JSON.stringify(saved), starRail).plans.cone.copies, undefined);
+});
