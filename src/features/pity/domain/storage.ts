@@ -4,7 +4,7 @@ import { emptyPlan, type GameRules, type Plan } from './calculation';
 const integer = z.number().int().nonnegative();
 const snapshot = z.object({ version: z.literal(1), selected: z.string(),
   plans: z.record(z.string(), z.unknown()) });
-const planSchema = z.object({ pity: integer, currency: integer, tickets: integer, guaranteed: z.boolean() });
+const planSchema = z.object({ pity: integer, currency: integer, tickets: integer, guaranteed: z.boolean(), copies: integer.min(1).max(7).optional() });
 export type Snapshot = { version: 1; selected: string; plans: Record<string, Plan> };
 
 export function restore(raw: string | null, game: GameRules): Snapshot {
