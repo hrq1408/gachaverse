@@ -3,13 +3,13 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-eventos
 status: published
 reviewed: true
-sourceRevision: c11fa9b233594ee73c526c861f4b9893d91d4158d5ec4382473f511676c2ae4f
+sourceRevision: b826e01045378c085d286396f33c3cf3e6ee463200af1e6ba435dff8448e1807
 title: "Genshin Impact 7.3: personajes, banners y eventos confirmados"
 description: Repasa el lanzamiento del 16 de diciembre, las dos fases de gachapones y los eventos de la versión 7.3.
 imageAlt: Dos estandartes sobre una plaza alpina iluminada por faroles.
 ---
 
-Genshin Impact **7.3**, *The World She Loves*, llega el **16 de diciembre**. La presentación oficial confirmó dos debuts y dos regresos. Consulta en tu servidor la hora de cierre de cada gachapón.
+Genshin Impact **7.3**, *The World She Loves*, se lanzó el **16 de diciembre**. La presentación oficial confirmó dos debuts y dos regresos. Consulta en tu servidor la hora de cierre de cada gachapón.
 
 ## Personajes destacados por fase
 
@@ -26,7 +26,7 @@ El programa presentó «The Wind’s Refrain, the Flower’s Name», «A Study i
 
 ## Mantenimiento y preparación
 
-El mantenimiento comienza el **16 de diciembre a las 06:00 (UTC+8)**, es decir, el **15 de diciembre a las 22:00 UTC**. HoYoverse estima cinco horas, con reapertura prevista a las 03:00 UTC del 16 de diciembre. Completa antes las actividades próximas a vencer y consulta el [aviso de mantenimiento](https://www.hoyolab.com/article/47787792).
+El mantenimiento estaba previsto para comenzar el **16 de diciembre a las 06:00 (UTC+8)**, es decir, el **15 de diciembre a las 22:00 UTC**. HoYoverse estima cinco horas, con reapertura prevista a las 03:00 UTC del 16 de diciembre. Completa antes las actividades próximas a vencer y consulta el [aviso de mantenimiento](https://www.hoyolab.com/article/47787792).
 
 Tras actualizar, revisa el [avance oficial de la fase I](https://www.hoyolab.com/article/47788213) para distinguir las actividades permanentes de las recompensas por tiempo limitado. Los avisos individuales explican los requisitos y plazos del servidor.
 

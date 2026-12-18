@@ -43,11 +43,11 @@ relacionados:
   - genshin-miliastra-moments-to-treasure
 ---
 
-Genshin Impact **7.3**, *The World She Loves*, chega em **16 de dezembro**. A HoYoverse confirmou duas estreias e dois retornos. Separe a data de lançamento do horário final das Orações, que deve ser conferido no jogo.
+Genshin Impact **7.3**, *The World She Loves*, foi lançada em **16 de dezembro**. A HoYoverse confirmou duas estreias e dois retornos. Separe a data de lançamento do horário final das Orações, que deve ser conferido no jogo.
 
 ## Horário da manutenção e preparação
 
-A manutenção começa em **16/12 às 06h (UTC+8)**, ou **15/12 às 19h de Brasília**. A HoYoverse estima cinco horas de serviço, com previsão de retorno à meia-noite de Brasília em 16/12. O horário é estimado. Termine as atividades com prazo próximo antes da manutenção e consulte o aviso oficial para confirmar a reabertura.
+A manutenção estava marcada para começar em **16/12 às 06h (UTC+8)**, ou **15/12 às 19h de Brasília**. A HoYoverse estima cinco horas de serviço, com previsão de retorno à meia-noite de Brasília em 16/12. O horário é estimado. Termine as atividades com prazo próximo antes da manutenção e consulte o aviso oficial para confirmar a reabertura.
 
 Depois da atualização, confira a prévia oficial da Fase I para separar as atividades permanentes das que oferecem recompensas por tempo limitado. O aviso específico de cada atividade define suas condições e os prazos no servidor.
 

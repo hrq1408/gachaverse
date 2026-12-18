@@ -3,7 +3,7 @@ editorialId: warframe-tau-atualizacao
 slug: warframe-tau-actualizacion
 status: published
 reviewed: true
-sourceRevision: c9c2afb09be51e6b8c64afa54d65de0e5ae452d1750137c284d7cd8d2afbd327
+sourceRevision: a918cd5b266de308d5c18b74f47b34f90a4c3a302e6e624fded800ddd9ef08e4
 title: "Warframe Tau: fecha del 9 de diciembre y novedades confirmadas"
 description: Consulta el lanzamiento de Tau, las zonas de Fornax y Perita y cómo preparar el Camino de Acero.
 imageAlt: Nave y ruinas bajo dos lunas y un mapa estelar luminoso.
@@ -17,7 +17,7 @@ Fornax es una ciudad orbital donde se juega a Portau. Perita se abre después de
 
 ## Cómo prepararte para Tau
 
-Avanza primero en la historia si quieres acceder a Perita. Para jugar Tau en el Camino de Acero, desbloquea ese modo en el Sistema Origen. El 10 de diciembre habrá un tráiler en The Game Awards; el estudio anunció Caliban y un espacio de Warframe para cuentas vinculadas que vean la emisión en Twitch. Consulta [Eventos](/es/eventos/).
+Avanza primero en la historia si quieres acceder a Perita. Para jugar Tau en el Camino de Acero, desbloquea ese modo en el Sistema Origen. La emisión del 10 de diciembre ya terminó. Si Tau no aparece en el Códice, revisa primero el Prólogo y los requisitos del Railjack que se indican abajo. Consulta [Eventos](/es/eventos/).
 
 ## Tras el lanzamiento, revisa la aventura antes de buscar Perita
 
@@ -26,6 +26,6 @@ Avanza primero en la historia si quieres acceder a Perita. Para jugar Tau en el 
 
 ## Caliban gratis: Drop de Twitch o cuatro alertas
 
-La emisión de The Game Awards comienza el **10 de diciembre a las 18:30 en Ciudad de México y a las 21:30 en Buenos Aires** (11 de diciembre a la 01:30 en la España peninsular). Vincula tu cuenta de Warframe a Twitch antes de ver la emisión. Digital Extremes pide **30 minutos** de visualización en Twitch para recibir **a Caliban y un espacio de Warframe**. Si buscas la recompensa, elige Twitch en lugar de otra plataforma.
+La emisión de The Game Awards estaba anunciada para el **10 de diciembre a las 18:30 en Ciudad de México y a las 21:30 en Buenos Aires** (11 de diciembre a la 01:30 en la España peninsular). Vincula tu cuenta de Warframe a Twitch antes de ver la emisión. Digital Extremes pide **30 minutos** de visualización en Twitch para recibir **a Caliban y un espacio de Warframe**. Si buscas la recompensa, elige Twitch en lugar de otra plataforma.
 
 Si te pierdes la emisión, cuatro alertas del juego ofrecen los sistemas, las neurópticas, el chasis y el plano de Caliban **del 11 al 18 de diciembre**. Consulta en el juego los horarios y requisitos de cada alerta. El anuncio enumera las piezas y el plano para esta vía, sin confirmar un espacio adicional.

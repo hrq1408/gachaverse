@@ -39,7 +39,7 @@ O anúncio marca **19h30 em UTC+8**, o que equivale a 11h30 UTC, 8h30 em Brasíl
 
 ## O que já foi anunciado
 
-A colaboração com Zenless Zone Zero ficou confirmada para a 4.8, com Ellen e Astra Yao em Star Rail. A recompensa de login da Astra tem sua própria janela e começa após a atualização. Confira a [central de códigos](/conteudo/codigos/) somente depois do programa para ver se houve anúncio de resgate e qual o prazo.
+A colaboração com Zenless Zone Zero ficou confirmada para a 4.8, com Ellen e Astra Yao em Star Rail. A recompensa de login da Astra tem sua própria janela e começa após a atualização. A gravação serve para rever os anúncios. Para encontrar resgates com prazo próprio, consulte a [central de códigos](/conteudo/codigos/).
 
 ## O que diz o teaser Terra Innominata
 
