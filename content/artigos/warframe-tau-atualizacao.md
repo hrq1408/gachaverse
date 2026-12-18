@@ -41,7 +41,7 @@ A campanha leva a Fornax, cidade orbital que também abriga o jogo de cartas Por
 
 ## O que fazer antes da atualização
 
-Se seu objetivo é Steel Path em Tau, desbloqueie primeiro o modo no Sistema de Origem. Para começar pela história, siga a missão principal antes de planejar as atividades de Perita. Em 10 de dezembro haverá um trailer no The Game Awards e a Digital Extremes anunciou Caliban e um espaço de Warframe para quem assistir na Twitch com conta vinculada. Veja o [guia da transmissão](/artigos/the-game-awards-2026/).
+Se seu objetivo é Steel Path em Tau, desbloqueie primeiro o modo no Sistema de Origem. Para começar pela história, siga a missão principal antes de planejar as atividades de Perita. A transmissão de 10 de dezembro já terminou. Se Tau ainda não aparece no Códice, confira primeiro o Prólogo e os requisitos do Railjack abaixo. Veja o [guia da transmissão](/artigos/the-game-awards-2026/).
 
 ## Depois do lançamento, confira a missão antes de procurar Perita
 
@@ -49,6 +49,6 @@ O que falta para você iniciar Tau e liberar Perita? Para iniciar a missão Tau 
 
 ## Caliban grátis: Twitch ou quatro Alertas
 
-Em 10 de dezembro, a transmissão começa às **21h30 de Brasília** (19h30 no horário do leste dos EUA). Vincule sua conta Warframe à Twitch antes de assistir. A Digital Extremes pede **30 minutos** de audiência na Twitch para o Drop que dá **Caliban e um espaço de Warframe**. Se a prioridade é a recompensa, abra a Twitch: assistir por outra plataforma não atende à instrução do anúncio.
+Em 10 de dezembro, a transmissão foi anunciada para às **21h30 de Brasília** (19h30 no horário do leste dos EUA). Vincule sua conta Warframe à Twitch antes de assistir. A Digital Extremes pede **30 minutos** de audiência na Twitch para o Drop que dá **Caliban e um espaço de Warframe**. Se a prioridade é a recompensa, abra a Twitch: assistir por outra plataforma não atende à instrução do anúncio.
 
 Perdeu a transmissão? Entre **11 e 18 de dezembro**, a alternativa anunciada são quatro Alertas no jogo, com Sistemas, Neuróptica, Chassi e Diagrama de Caliban. A recompensa publicada para os Alertas são as peças e o diagrama. Consulte os Alertas no cliente para conferir horários e requisitos; o anúncio não confirma um espaço extra por esse caminho.

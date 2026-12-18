@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-livestream
 status: published
 reviewed: true
-sourceRevision: 2b991609255cd8f734622c14707a0a13b4d81400a26e06dd4018584969b99963
+sourceRevision: 09ae6a0e4342b44af83c54d1be5d1d6a722c6cc386c6a158f2a351593fe4839c
 title: "Honkai: Star Rail 4.8 livestream date, time and where to watch"
 description: Find the official Traveler from the Film Reel broadcast and convert the December 11 start time to your region.
 imageAlt: Space railway observation deck facing a luminous spiral.
@@ -17,7 +17,7 @@ The announced time is **19:30 UTC+8**: 6:30 a.m. EST, 3:30 a.m. PST and 11:30 a.
 
 ## What HoYoverse has confirmed
 
-The Zenless Zone Zero crossover brings Ellen and Astra Yao to Star Rail in 4.8. Astra’s login reward starts after the update. If the program unveils redeem codes, check the [code hub](/en/codes/) for their own redemption deadlines.
+The Zenless Zone Zero crossover brings Ellen and Astra Yao to Star Rail in 4.8. Astra’s login reward starts after the update. Use the replay to revisit the announcements. Check the [code hub](/en/codes/) for other offers and their individual deadlines.
 
 ## What the Terra Innominata teaser says
 

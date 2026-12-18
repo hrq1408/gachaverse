@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-directo
 status: published
 reviewed: true
-sourceRevision: 2b991609255cd8f734622c14707a0a13b4d81400a26e06dd4018584969b99963
+sourceRevision: 09ae6a0e4342b44af83c54d1be5d1d6a722c6cc386c6a158f2a351593fe4839c
 title: "Honkai: Star Rail 4.8: fecha, hora y dónde ver el directo"
 description: "Consulta el horario del programa especial del 11 de diciembre y los canales oficiales de Honkai: Star Rail."
 imageAlt: Mirador de una estación ferroviaria espacial frente a una espiral luminosa.
@@ -17,7 +17,7 @@ El anuncio indica **19:30 UTC+8**: 05:30 en Ciudad de México, 06:30 en Bogotá,
 
 ## Qué ha confirmado HoYoverse
 
-Ellen y Astra Yao llegan a Star Rail en la colaboración con Zenless Zone Zero de la versión 4.8. La recompensa de Astra estará disponible tras la actualización. Si el directo presenta códigos, comprueba sus plazos en la [central de códigos](/es/codigos/).
+Ellen y Astra Yao llegan a Star Rail en la colaboración con Zenless Zone Zero de la versión 4.8. La recompensa de Astra estará disponible tras la actualización. Usa la grabación para repasar los anuncios. Consulta la [central de códigos](/es/codigos/) para ver otros canjes y sus plazos.
 
 ## Qué dice el avance Terra Innominata
 
