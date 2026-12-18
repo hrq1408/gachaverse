@@ -22,14 +22,14 @@ Revisão de 18/12/2026. A decisão por regra distingue a mecânica documentada, 
 | linnea-heals | Supremo ativa cura de Lumi | HoYoverse confirma |
 | geo-resonance | Bônus ligado a escudo ativo | Condicional; fonte específica ainda pendente |
 | starter-hares | Atordoar com Anby e usar a abertura com Billy | Rotação sugerida; validar os três kits |
-| zhu-nicole | Suporte candidata a habilitar habilidade adicional | Corroboração do kit atual pendente |
-| zhu-missing-support | Troca depende de suporte ou facção | Conferir todos os IDs de aliados da facção |
+| zhu-nicole | Suporte candidata a habilitar habilidade adicional | GachaBase 3.2 confirma o requisito de Suporte ou mesma facção; 3.4 ainda requer confirmação |
+| zhu-missing-support | Troca depende de suporte ou facção | O catálogo oficial confirma Qingyi, Jane e Seth na facção de Zhu Yuan; novos agentes exigem conferência |
 | qingyi-zhu | Preparação de atordoamento e janela de disparos | Condicional; fontes dos dois kits ainda pendentes |
 | sunbringer-content | Bônus de Armeiro ligado ao Nó Crítico 3.4 | Condicional e limitada à rotação vigente; aviso integral pendente |
 | anby-stun | Troca de Anby para agente ofensivo | Condicional; testar requisitos adicionais antes de recomendar |
-| baizhi-starter | Cura ao trocar com Energia Concerto | Conferência com ficha atual pendente |
+| baizhi-starter | Cura ao trocar com Energia Concerto | Prydwen confirma cura pela Habilidade de Saída; Rover é um exemplo de destinatário |
 | hsin-suoming | Amplificação Electro e de Habilidade de Ressonância | Aviso de versão localizado; trecho completo dos dois kits pendente |
-| mortefi-jiyan | Troca direta para aproveitar o Ataque Pesado | Conferência dos kits e da duração pendente |
+| mortefi-jiyan | Troca direta para aproveitar o Ataque Pesado | Prydwen confirma que o bônus de Ataque Pesado é recebido por Jiyan e termina ao trocar de personagem |
 | suisui-yangyang | Amplificação depende do alvo e das condições | Condicional; anúncio de versão sem prova da rotação proposta |
 | xuanling-heavy-attack | Prioridade de bônus de Ataque Pesado é orientação de build | Condicional; conferência da ficha específica pendente |
 | suisui-heals | Cura disponível; duração da rotação depende da equipe | Trecho explícito da ficha precisa de nova conferência |
@@ -45,3 +45,11 @@ Revisão de 18/12/2026. A decisão por regra distingue a mecânica documentada, 
 - [Anúncio da versão com Xuanling e Suisui, Kuro](https://wutheringwaves.kurogames.com/m/en/main/news/detail/5091)
 
 O próximo vínculo de personagem com build ou material deve reutilizar um destino publicado no idioma do leitor. Uma substituição sugerida precisa declarar qual função preserva, quais condições passam a depender da troca e quais interações ainda carecem de dados.
+
+### Conferências adicionais
+
+- [Zhu Yuan, ficha GachaBase 3.2](https://zzz.gachabase.net/agents/1241/zhu-yuan/release/3.2.0/18404427?lang=en-gb)
+- [Facções de Zenless Zone Zero, HoYoverse](https://zenless.hoyoverse.com/m/main)
+- [Mortefi, Prydwen](https://www.prydwen.gg/wuthering-waves/characters/mortefi)
+- [Baizhi, Prydwen](https://www.prydwen.gg/wuthering-waves/characters/baizhi)
+- [Jiaoqiu, KQM](https://hsr.keqingmains.com/q/jiaoqiu-quickguide/)
