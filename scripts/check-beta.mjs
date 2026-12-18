@@ -187,8 +187,9 @@ try {
     await page.getByRole('main').getByRole('link',{name:/Calculadora de pity/}).click();
     await page.waitForURL(portal + '/ferramentas/calculadora-pity/');
     assert.equal(await page.locator('body').getAttribute('data-navigation-check'), 'gachaverse-navigation-check');
-    await page.locator('#pity').fill('70');await page.locator('.guarantee input').check();
-    await page.locator('.pity-wallet input').first().fill('2879');await page.locator('.pity-wallet input').last().fill('2');
+    const starRailPlanner = page.locator('#planejamento');
+    await starRailPlanner.locator('#pity').fill('70');await starRailPlanner.locator('.guarantee input').check();
+    await starRailPlanner.locator('.pity-wallet input').first().fill('2879');await starRailPlanner.locator('.pity-wallet input').last().fill('2');
     await page.getByRole('status').filter({hasText:'1 Jade Estelar'}).waitFor();
     for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:900});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
     assert.equal(await page.locator('meta[name="google-adsense-account"]').getAttribute('content'),'ca-pub-6914991641652412');
