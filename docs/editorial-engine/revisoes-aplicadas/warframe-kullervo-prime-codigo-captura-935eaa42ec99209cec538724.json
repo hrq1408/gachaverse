@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "slug": "warframe-kullervo-prime-codigo-captura",
+  "base": {
+    "pt-BR": "999da04b114c9753fd81cbfdbeb0f7896d8687e1f672b4286ed6be39f4bc10a9",
+    "en": "afc4c744bdb305a9d0700c684efdb637b3470817b2ad4b20e2f95a61a3a5a75e",
+    "es": "25b6f0f1636ca4b7f74627c66441331d97bea6944113f8e9a95d4b82c3628f41"
+  },
+  "reason": "Corrigir os nomes oficiais das recompensas em inglês e espanhol e ampliar a matéria curta com uma comparação entre o resgate gratuito, a obtenção de equipamentos por Relíquias e a compra de Prime Access. A página do evento não informa o horário de encerramento.",
+  "evidence": [
+    {
+      "url": "https://www.warframe.com/pt-br/tau/events",
+      "title": "Warframe — Eventos de Tau em português",
+      "claim": "O código concede gratuitamente o Exibidor dos Companheiros de Guerra Prime e a Cena do Modo Captura da Prisão do Kullervo até 31 de dezembro.",
+      "finding": "A seção de resgate identifica o código KULLERVO-PRIME, os dois cosméticos e a autoria de Kirdy no Exibidor. Não especifica horário nem fuso de encerramento."
+    },
+    {
+      "url": "https://www.warframe.com/en/tau/events",
+      "title": "Warframe — Tau Events",
+      "claim": "O nome oficial em inglês do Exibidor é Brothers In Arms Prime Display.",
+      "finding": "A página identifica Brothers In Arms Prime Display e Kullervo's Hold Captura Scene como recompensas gratuitas do código, com prazo até 31 de dezembro."
+    },
+    {
+      "url": "https://www.warframe.com/es/tau/events",
+      "title": "Warframe — Eventos de Tau en español",
+      "claim": "A tradução oficial espanhola usa exhibidor Hermanos de armas Prime e escena del modo de estudio Prisión de Kullervo.",
+      "finding": "A seção do código confirma os nomes localizados, a autoria de Kirdy e o prazo de 31 de dezembro."
+    },
+    {
+      "url": "https://www.warframe.com/en/news/prime-access-kullervo-prime",
+      "title": "Warframe — Kullervo Prime Access",
+      "claim": "Kullervo Prime, Rauta Prime e Vitrica Prime podem ser obtidos mediante Relíquias do Void ou por Prime Access.",
+      "finding": "A Digital Extremes confirma a obtenção do Warframe e das armas por coleta e abertura de Relíquias do Void, descreve as opções de compra conforme a plataforma e informa que o pacote completo inclui Warframe, armas, acessórios e Platina."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "before": "O código oficial **KULLERVO-PRIME** libera um Exibidor dos Companheiros de Guerra Prime e a Cena do Modo Captura da Prisão do Kullervo. A Digital Extremes pede que o código seja resgatado até 31 de dezembro de 2026.",
+      "after": "O código oficial **KULLERVO-PRIME** libera gratuitamente o Exibidor dos Companheiros de Guerra Prime, criado pelo artista da comunidade Kirdy, e a Cena do Modo Captura da Prisão do Kullervo até 31 de dezembro de 2026. A página do evento não informa o horário nem o fuso de encerramento, então vale antecipar o resgate. **É preciso comprar o Prime Access para conseguir Kullervo Prime?** Você pode obter o Warframe, a escopeta Rauta Prime e a espada pesada Vitrica Prime ao coletar e abrir Relíquias do Void. Se o objetivo for conseguir esses equipamentos sem pagar, siga esse caminho depois de resgatar os cosméticos. Se preferir acesso imediato, confira quais pacotes estão disponíveis na sua plataforma e compare o conteúdo antes da compra. O pacote completo inclui o Warframe, as armas Prime, os acessórios e Platina. Por exemplo, se você já tem as armas e quer apenas os acessórios exclusivos, confira a opção de acessórios antes de escolher o pacote completo."
+    },
+    "en": {
+      "before": "The official **KULLERVO-PRIME** code unlocks a Prime War Companions Display and the Kullervo’s Hold Captura Scene. Digital Extremes lists December 31, 2026 as the redemption deadline.",
+      "after": "The official **KULLERVO-PRIME** code unlocks the Brothers In Arms Prime Display by community artist Kirdy and the Kullervo's Hold Captura Scene for free through December 31, 2026. The event page does not specify a cutoff time or time zone, so redeem the code early. **Do you need to buy Prime Access to get Kullervo Prime?** You can earn the Warframe, the Rauta Prime shotgun and the Vitrica Prime heavy blade by collecting and opening Void Relics. If you want to earn that equipment without spending money, take this route after claiming the cosmetics. If you prefer immediate access, check which packs are available on your platform and compare their contents before buying. The Complete Pack includes the Warframe, Prime Weapons, accessories and Platinum. For example, if you already own the weapons and only want the exclusive accessories, check the Accessories Pack before choosing the Complete Pack."
+    },
+    "es": {
+      "before": "El código oficial **KULLERVO-PRIME** desbloquea un expositor de compañeros de guerra Prime y la escena del modo Captura de la prisión de Kullervo. Digital Extremes indica que puede canjearse hasta el 31 de diciembre de 2026.",
+      "after": "El código oficial **KULLERVO-PRIME** desbloquea gratis el exhibidor Hermanos de armas Prime, creado por el artista de la comunidad Kirdy, y la escena del modo de estudio Prisión de Kullervo hasta el 31 de diciembre de 2026. La página del evento no indica la hora de cierre ni la zona horaria, así que conviene canjearlo con antelación. **¿Es necesario comprar Prime Access para conseguir a Kullervo Prime?** Puedes obtener el Warframe, la escopeta Rauta Prime y la espada pesada Vitrica Prime al recolectar y abrir reliquias del Vacío. Si quieres conseguir ese equipo sin gastar dinero, sigue esta ruta después de reclamar los cosméticos. Si prefieres el acceso inmediato, consulta qué paquetes están disponibles en tu plataforma y compara su contenido antes de comprar. El paquete completo incluye el Warframe, las armas Prime, los accesorios y Platinum. Por ejemplo, si ya tienes las armas y solo quieres los accesorios exclusivos, revisa el paquete de accesorios antes de elegir el paquete completo."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "0949170cf6cceaa6ac3898e751efab068bc2486b284f2c55c99d6c1e143d9f76"
+  }
+}
