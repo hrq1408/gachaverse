@@ -2,7 +2,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 
 // O teto conta temas originais, independentemente do número de idiomas.
-export const dailyEditorialLimit = 3;
+export const dailyEditorialLimit = 5;
 // Revisões de matérias existentes melhoram o que já está no ar e têm teto próprio.
 export const dailyRevisionLimit = 5;
 
