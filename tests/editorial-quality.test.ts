@@ -82,3 +82,11 @@ test('guia conciso revisado volta ao sitemap com alternativas recíprocas', asyn
     assert.equal(new URL(fallback).pathname, paths[0]);
   }
 });
+
+test('a revisão vale apenas para a versão registrada e preserva a expiração', () => {
+  const article = { slug: 'genshin-anastasya-vs-danica', html: words(12), categoria: 'artigos', publicacao: '2026-10-01' };
+  assert.equal(indexingDecision(article, 'en', now).index, true);
+  assert.equal(indexingDecision(article, 'es', now).index, false);
+  assert.equal(indexingDecision({ ...article, html: '<p></p>' }, 'en', now).index, false);
+  assert.equal(indexingDecision({ ...article, categoria: 'jogos-gratuitos' }, 'en', now).index, false);
+});

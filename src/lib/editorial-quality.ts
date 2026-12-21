@@ -1,12 +1,6 @@
-// Critérios de indexação por página editorial.
-//
-// Páginas curtas ou com prazo encerrado continuam públicas para quem chega pelo
-// site, mas recebem noindex,follow e saem do sitemap, do hreflang e do IndexNow.
-// Assim o Google avalia o domínio pelas páginas mais completas, e a expansão de
-// uma matéria a devolve ao índice no build seguinte sem mudar a URL.
+import { reviewedIndexableSlugs } from './editorial-index-reviews';
 
-// O Google não conta palavras; o piso só separa notas curtas que não respondem
-// uma dúvida sozinhas. Ajuste aqui e o sitemap acompanha no próximo build.
+// O piso é uma triagem para páginas que ainda aguardam decisão individual.
 export const minimumIndexableWords = 250;
 // Pacotes novos da redação automática entram já acima do piso, com folga.
 export const minimumNewArticleWords = 350;
@@ -47,13 +41,7 @@ export function indexingDecision(article: IndexableSource, locale: string, now =
   const words = articleWords(article.html, locale);
   const end = expiredAt(article);
   if (end !== undefined && now > end + expiredGraceDays * day) return { index: false, reason: 'encerrada', words };
-  // Revisões explícitas por versão. O limite de extensão sinaliza o restante para triagem.
-  const reviewedGuide: Readonly<Record<string, string>> = {
-    'pt-BR': 'petit-planet-amizade-presentes',
-    en: 'petit-planet-friendship-gifts',
-    es: 'petit-planet-amistad-regalos',
-  };
-  if (words > 0 && reviewedGuide[locale] && article.slug === reviewedGuide[locale]) return { index: true };
+  if (words > 0 && article.slug && reviewedIndexableSlugs.get(locale)?.has(article.slug)) return { index: true };
   if (words < minimumIndexableWords) return { index: false, reason: 'curta', words };
   return { index: true };
 }

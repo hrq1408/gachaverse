@@ -1,9 +1,9 @@
 ---
 status: publicado
 revisado: true
-titulo: Anastasya ou Danica em Genshin Impact 7.3? Comparativo preliminar
+titulo: Anastasya ou Danica em Genshin Impact 7.3? Compare dano e suporte
 slug: genshin-anastasya-ou-danica
-descricao: Compare as funções anunciadas de Anastasya e Danica e descubra o que observar no teste de personagem.
+descricao: Compare Anastasya e Danica pelo papel na equipe, pelas condições do teste de personagem e pelo orçamento de Orações da fase I.
 jogos:
   - genshin-impact
 categoria: artigos
@@ -21,12 +21,16 @@ fontes:
     url: https://genshin.hoyoverse.com/en/news/detail/167656
   - titulo: HoYoverse — 7.3 press release
     url: https://www.gamespress.com/Genshin-Impact-Version-73-No-Turning-Back-as-Teyvats-Final-Battle-Begi
+  - titulo: HoYoverse — Orações da fase I
+    url: https://genshin.hoyoverse.com/en/news/detail/168308
+  - titulo: HoYoverse — detalhes da versão 7.3
+    url: https://genshin.hoyoverse.com/en/news/detail/168359
 relacionados:
   - genshin-impact-7-3-banners-eventos
   - genshin-impact-pity-oracoes
 ---
 
-**Anastasya e Danica** estreiam após a atualização de 16 de dezembro. A prévia permite comparar o papel anunciado, mas a escolha depende da sua conta e do teste com os kits finais.
+**Anastasya e Danica** estrearam na fase I de Genshin 7.3. Anastasya alterna entre dano em campo e fora de campo. Danica oferece suporte Electro. A escolha depende da vaga que você precisa preencher.
 
 ## Quem resolve qual problema?
 
@@ -42,3 +46,7 @@ A prévia de Anastasya descreve dois estilos: ao tocar a Habilidade Elemental, e
 Escolha uma equipe que você já tenha. No teste, observe quanto tempo cada personagem precisa ficar em campo e que condições ativam seus efeitos. Depois confira o orçamento no [guia de pity de Genshin](/artigos/genshin-impact-pity-oracoes/) e a ordem das [fases da 7.3](/artigos/genshin-impact-7-3-banners-eventos/).
 
 **Como escolher sem gastar no impulso?** Comece identificando a vaga que você quer preencher. Se a equipe já tem uma sequência que funciona, anote quem perderia espaço com a troca e qual tarefa precisa ser mantida. Compare as condições dos talentos oficiais antes de assumir que trocar de elemento basta. Se decidir testar os dois, use a mesma meta em cada teste: entender a ordem das habilidades, observar se a condição do talento aparece e verificar se a troca cabe no tempo em campo de que sua equipe precisa. Se nenhuma opção resolver a vaga, guarde os Destinos para uma necessidade mais clara.
+
+## Como decidir antes de gastar
+
+Na fase I, as duas Orações de personagem compartilham o contador de garantia. O aviso oficial lista o encerramento em 5 de janeiro às 17h59. Confira o relógio do seu servidor em Detalhes. Se você só tem orçamento para um destaque, abra o [planejador de Genshin](https://gachaversehub.com/ferramentas/calculadora-pity/#genshin-impact) antes de alternar entre as duas Orações. Se a dúvida é tempo em campo, comece pelo teste de Anastasya. Se faltar suporte Electro, comece pelo de Danica.
