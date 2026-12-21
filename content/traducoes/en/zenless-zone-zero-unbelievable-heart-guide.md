@@ -3,7 +3,7 @@ editorialId: zenless-zone-zero-unbelievable-heart
 slug: zenless-zone-zero-unbelievable-heart-guide
 status: published
 reviewed: true
-sourceRevision: 4ca3d84ca79f02991927ee404a1d39ef6ec2cd59af17db1db5c3dfc0e2b58c31
+sourceRevision: c35ba4e6fc443a8007f7ba59f2dc2656e3b3384d23d90f80697ec2cd406d14d3
 title: "Zenless Zone Zero Unbelievable Heart: how to read all 14 notes"
 description: Check the event dates, requirements, Heart Cards, Battery Charge
   and rewards in Zenless Zone Zero’s Unbelievable Heart event.
@@ -27,3 +27,7 @@ At two notes per day, seven days of progress cover all 14. That follows from the
 ## How to check the rewards
 
 Reading notes and checking the matching avatar badges earns the corresponding Heartfelt Gifts. These vary by note. The lower-left corner of the event screen shows the gift details, so use it to see which rewards are still available. HoYoverse lists Polychromes, Boopons and upgrade materials without giving a combined total in the notice. Check the [Zenless Zone Zero codes hub](/en/codes/zenless-zone-zero/) separately for published redemption rewards and their own expiry times.
+
+## How to plan around the December 23 events
+
+HoYoverse announced that En-Nah Into Your Lap and Operation Maximum Decibels run from December 23 at 10:00 to January 12 at 03:59, server time. The former awards 10 Boopons for seven login days and requires Inter-Knot Level 5, the completed prologue, and access to Events. Maximum Decibels requires Level 20 and Chapter 1 Intermission. Check each event panel during the same session. Unbelievable Heart ends before the other two.
