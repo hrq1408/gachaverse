@@ -14,7 +14,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-15
-atualizacao: 2026-12-15
+atualizacao: 2026-12-21
 imagem: /images/artigos/zenless-zone-zero-unbelievable-heart.webp
 textoAlternativo: Ilustração geométrica de um baú em fundo estrelado.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -45,3 +45,7 @@ Se você aproveitar as duas leituras em cada dia, sete dias de progresso cobrem 
 ## Onde consultar as recompensas
 
 Ao ler as mensagens e conferir seus distintivos de avatar, você recebe os Heartfelt Gifts correspondentes. Os presentes variam por mensagem. Consulte os detalhes no canto inferior esquerdo da interface. A lista oficial confirma Policromos, Boopons e materiais de melhoria, sem dar um total geral no texto. Use o painel do evento para conferir o que falta e a [central de códigos](/jogos/zenless-zone-zero/codigos/) para recompensas de resgate separadas.
+
+## Como encaixar com os eventos de 23 de dezembro
+
+A HoYoverse anunciou que En-Nah Into Your Lap e Operation Maximum Decibels começam em 23/12 às 10h e terminam em 12/01 às 03h59, no horário do servidor. O primeiro concede 10 Boopons por sete dias de login e exige nível 5, o prólogo concluído e a função de eventos liberada. Maximum Decibels exige nível 20 e o Interlúdio do Capítulo 1. Na mesma sessão, confira cada painel separadamente. O prazo de Unbelievable Heart termina antes dos outros dois.
