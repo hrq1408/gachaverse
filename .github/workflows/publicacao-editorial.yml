@@ -65,7 +65,7 @@ jobs:
         run: bash scripts/fetch-editorial-youtube.sh "$RUNNER_TEMP/editorial-youtube"
       - name: Consultar tendências e preparar conteúdo revisado
         env:
-          DRY_RUN: ${{ inputs.dry_run || (github.event_name == 'schedule' && github.event.schedule != '0 9 * * *') }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
           if [[ "$DRY_RUN" == true ]]; then
             pnpm exec tsx scripts/editorial-engine/publish-daily.ts
@@ -75,7 +75,7 @@ jobs:
           {
             echo '### Coleta pública e seleção'
             echo '~~~json'
-            jq '{trends: [.trends[] | {country, status, matches: (.items | length)}], youtube: .video.status, propostas: (.video.items | length), selecionadas: .selected, preparadas: .published}' "$EDITORIAL_REPORT_DIR/relatorio.json"
+            jq '{trends: [.trends[] | {country, status, matches: (.items | length)}], youtube: .video.status, propostas: (.video.items | length), selecionadas: .selected, retidas: .retained, preparadas: .published}' "$EDITORIAL_REPORT_DIR/relatorio.json"
             echo '~~~'
           } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

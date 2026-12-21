@@ -137,12 +137,13 @@ async function create(file: string, value: string | Buffer) {
   filesMade.push(file);
 }
 
-async function queue(today: string, trending: Set<string>, proposed?: Pack) {
+async function queue(today: string, trending: Set<string>, proposed?: Pack, retained: { id: string; reason: string }[] = []) {
   const entries = await Promise.all((await readdir(queueDir)).filter(file=>file.endsWith('.json')).sort()
     .map(async file=>packSchema.parse(JSON.parse(await readFile(join(queueDir,file),'utf8')))));
   const slots = slotsForPublished(articles, today);
   if (!slots) {
     if (proposed) throw new Error('Limite editorial diário alcançado.');
+    retained.push({ id: '*', reason: 'limite-diario' });
     return [];
   }
   if(new Set(entries.map(entry=>entry.id)).size!==entries.length) throw new Error('Pauta duplicada na fila.');
@@ -164,18 +165,30 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
   for(const entry of entries.sort((a,b)=>priority(b)-priority(a) || catalog(a)-catalog(b) ||
     kindOrder[a.kind]-kindOrder[b.kind] || a.publishBy.localeCompare(b.publishBy))) {
     const pt = entry.locales['pt-BR'];
-    if(files.has(entry.id+'.md') || entry.reviewedOn>today || entry.publishBy<today) continue;
+    if (files.has(entry.id + '.md')) continue;
+    const reason = entry.reviewedOn > today ? 'revisao-futura' : entry.publishBy < today ? 'prazo-editorial-encerrado' : undefined;
+    if (reason) {
+      retained.push({ id: entry.id, reason });
+      continue;
+    }
+    if (selected.length === slots) {
+      retained.push({ id: entry.id, reason: 'limite-diario' });
+      continue;
+    }
     if(!entry.related.every(id=>articles.some(article=>article.slug===id))) throw new Error('Pauta com artigo relacionado ausente: '+entry.id);
     const primary = sourceKey(entry.sources[0].url);
     if(publishedSources.has(primary) || selected.some(row => row.game === entry.game && similar(row.locales["pt-BR"].title, pt.title, 0.85)) || articles.some(article=>(entry.game?article.jogos.includes(entry.game):!article.jogos.length) &&
-      (normalize(article.titulo)===normalize(pt.title) || similar(article.titulo,pt.title,0.85)))) continue;
+      (normalize(article.titulo)===normalize(pt.title) || similar(article.titulo,pt.title,0.85)))) {
+      retained.push({ id: entry.id, reason: 'pauta-ou-fonte-duplicada' });
+      continue;
+    }
     for(const lang of ['en','es'] as const){
       if(publishedTranslations.some(row=>row.locale===lang&&row.slug===entry.locales[lang].slug) ||
         selected.some(row=>row.locales[lang].slug===entry.locales[lang].slug)) throw new Error('Slug localizado duplicado: '+entry.id);
     }
     selected.push(entry);
     publishedSources.add(primary);
-    if(selected.length===slots) break;
+
   }
   return selected;
 }
@@ -229,7 +242,8 @@ async function main() {
   const used=new Set(articles.flatMap(row=>row.fontes.map(source=>sourceKey(source.url))));
   const [trends,video,stores]=await Promise.all([collectTrends(),discoverVideos(process.env.EDITORIAL_YOUTUBE_SNAPSHOT,now,used),monitorStorefronts()]);
   const trending=new Set(trends.flatMap(market=>market.items.flatMap(item=>item.games)));
-  const selected=await queue(today,trending);
+  const retained: { id: string; reason: string }[] = [];
+  const selected=await queue(today,trending,undefined,retained);
   const recentCodes=redemptionCodes.filter(row=>row.publishedOn&&Date.parse(row.publishedOn)>=now.getTime()-7*86_400_000)
     .map(row=>({game:row.game,code:row.code,status:codeStatus(row,now.getTime())}));
   const upcomingEvents=gameEvents.filter(row=>row.start&&Date.parse(row.start)>=now.getTime()&&
@@ -241,7 +255,7 @@ async function main() {
   const knownPetitCodes = new Set(redemptionCodes.filter(row => row.game === 'petit-planet').map(row => row.code.toUpperCase()));
   video.petitPlanetCodes = video.petitPlanetCodes.filter(candidate => !knownPetitCodes.has(candidate.code.toUpperCase()));
   const report={collection:{date:today,slot:process.env.EDITORIAL_COLLECTION_SLOT ?? 'avulsa'},trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames},
-    selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),published:[] as string[]};
+    selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),retained,published:[] as string[]};
   if(process.argv.includes('--publish')){
     await publish(selected,today);
     report.published=selected.map(row=>row.id);
