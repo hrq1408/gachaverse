@@ -3,10 +3,9 @@ editorialId: fortnite-infinite-como-funciona-sequencia
 slug: fortnite-infinite-how-runs-work
 status: published
 reviewed: true
-sourceRevision: 38913a35810362727bcdd8f4edb9324463bda330df3d6499d9bece7514d24769
-title: "Fortnite Infinite: how Runs work and when to pause"
-description: Learn how Fortnite Infinite Runs start, what happens to your
-  loadout and how to pause your streak from the lobby.
+sourceRevision: 8e55ad9ed1afe222d6ae568fb593d941e13cea879e4a0d13eee24e64b20dafa9
+title: "Fortnite Infinite explained: how to start, pause and resume a run"
+description: Win an eligible match to start an Infinite run. Learn when returning to the lobby saves it and what changes for other players.
 imageAlt: Original geometric emblem in a violet orbit.
 ---
 
@@ -23,3 +22,7 @@ After a win you can keep playing or return to the lobby. If your squad needs a b
 ## Choosing a playlist while you learn
 
 Check the mode in the lobby before playing for your next win. Epic introduced first-person Zero Build as a limited-time mode, and Run progress depends on playlist eligibility. To learn the map without a streak on the line, choose the available mode that fits your goal and check the lobby before assuming progress carries between playlists.
+
+## What to do when another Infinite joins
+
+If you entered without an active run, an Infinite joining still changes your options. Epic says anyone can find the Infinite-rarity weapons unlocked by the arrival. You can hunt for that loot without chasing the Infinite. If your goal is the mastery track, eliminating Infinites is what counts. Decide which goal matters before leaving cover to chase a player.

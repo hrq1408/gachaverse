@@ -13,7 +13,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
-atualizacao: 2026-12-10
+atualizacao: 2026-12-21
 imagem: /images/artigos/fortnite-infinite-como-funciona-sequencia.webp
 textoAlternativo: Emblema geométrico original em uma órbita violeta.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -39,3 +39,7 @@ Depois da vitória, escolha entre continuar e voltar ao lobby. Se seu grupo prec
 ## Qual fila escolher quando você está aprendendo
 
 Confira o modo no lobby antes de jogar pela próxima vitória. A Epic anunciou Zero Build em primeira pessoa como modo por tempo limitado, e a contagem da sequência depende da fila elegível. Para explorar o mapa sem uma sequência em jogo, experimente o modo disponível que combina com seu objetivo; confira o menu antes de assumir que a contagem será compartilhada.
+
+## Como jogar quando outro Infinite entra
+
+Se você entrou na partida sem uma sequência, a chegada de um Infinite também muda suas opções. A Epic confirma que as armas de raridade Infinite liberadas pela entrada ficam disponíveis para qualquer jogador. Você pode procurar esse saque sem perseguir o Infinite. Se a meta for a trilha de maestria, a regra é diferente: o avanço vem das eliminações de Infinites. Decida qual é sua meta antes de abandonar a posição para perseguir alguém.

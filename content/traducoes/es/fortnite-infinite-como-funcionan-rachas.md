@@ -3,7 +3,7 @@ editorialId: fortnite-infinite-como-funciona-sequencia
 slug: fortnite-infinite-como-funcionan-rachas
 status: published
 reviewed: true
-sourceRevision: 38913a35810362727bcdd8f4edb9324463bda330df3d6499d9bece7514d24769
+sourceRevision: 8e55ad9ed1afe222d6ae568fb593d941e13cea879e4a0d13eee24e64b20dafa9
 title: "Fortnite Infinite: cómo funcionan las rachas y cómo pausarlas"
 description: Descubre cómo iniciar y pausar una racha en Fortnite Infinite, qué
   pasa con tu equipo y qué cambia al enfrentarte a un Infinite.
@@ -23,3 +23,7 @@ Después de ganar, puedes seguir jugando o volver a la sala. Si tu escuadrón ne
 ## Qué lista elegir si estás aprendiendo
 
 Comprueba el modo en la sala antes de buscar la siguiente victoria. Epic presentó Cero Construcción en primera persona como un modo temporal, y la racha depende de la lista elegible. Si quieres aprender el mapa sin arriesgar una racha, elige el modo disponible que mejor se ajuste a lo que buscas y comprueba el menú antes de dar por hecho que el progreso se comparte.
+
+## Qué hacer cuando entra otro Infinite
+
+Si entraste sin una racha activa, la llegada de otro Infinite también cambia tus opciones. Epic confirma que las armas de rareza Infinite que se desbloquean quedan disponibles para todos. Puedes buscar ese botín sin perseguir al Infinite. Si quieres avanzar en la senda de maestría, lo que cuenta es eliminar Infinites. Decide qué objetivo te interesa antes de dejar tu posición para perseguir a alguien.
