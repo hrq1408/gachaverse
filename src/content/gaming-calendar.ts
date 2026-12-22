@@ -22,6 +22,8 @@ const dates = [
     article: 'silver-palace-30-invocacoes-boas-vindas', title: 'Silver Palace · 10 ' + mail.ticket, platform: 'Silver Palace',
     source: silverPalaceWelcomeSource, startsAt: mail.date, kind: 'event', verifiedOn: '2026-12-15',
   })),
+  { article:'zenless-zone-zero-3-4-pre-download', title:'Zenless Zone Zero · Operation Maximum Decibels', platform:'Zenless Zone Zero',
+    source:'https://zenless.hoyoverse.com/en-us/news/168415', startsAt:'2026-12-23', endsAt:'2027-01-12', kind:'event', verifiedOn:'2026-12-22' },
   { article:'zenless-zone-zero-unbelievable-heart', title:'Zenless Zone Zero · Unbelievable Heart!', platform:'Zenless Zone Zero',
     source:'https://zenless.hoyoverse.com/en-us/news/168282', startsAt:'2026-12-16', endsAt:'2027-01-04', kind:'event', verifiedOn:'2026-12-15' },
   { article:'arknights-endfield-versao-2-0-o-que-muda', title:'Arknights: Endfield · RISE! MEGA ARENA!', platform:'Arknights: Endfield',
