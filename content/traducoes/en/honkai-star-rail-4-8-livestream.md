@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-livestream
 status: published
 reviewed: true
-sourceRevision: e400139b07bb07c2788ad59358c5837d128a9d301f1deaa2a80fea6d9cba2452
+sourceRevision: d467f1711b805c145fb72ce377b1ccee59fa09a6952319381864d276eef9a348
 title: "Honkai: Star Rail 4.8 livestream date, time and where to watch"
 description: Find the official Traveler from the Film Reel broadcast and convert the December 11 start time to your region.
 imageAlt: Space railway observation deck facing a luminous spiral.
@@ -30,3 +30,7 @@ Maintenance starts on **December 23 at 06:00 (UTC+8)**, which is **December 22 a
 ## 300 Stellar Jade maintenance compensation
 
 HoYoverse will send **300 Stellar Jade** by in-game mail to players who reached **Trailblaze Level 4** before December 23 at 06:00 (UTC+8), or December 22 at 5 p.m. ET. The mail is due within five hours of the update finishing. Claim it before Version 4.8 ends. Astra Yao’s login reward has separate rules.
+
+## Ellen and Astra Yao in the ZZZ crossover
+
+Victoria Housekeeping’s Ellen joins Star Rail as an **Ice Destruction** character, with the Light Cone *No Shifts on Rainy Days*. New Eridu singer Astra Yao is a **Quantum Harmony** character. Her preview also introduces *Shine Bright Like Her*. Check the in-game character and Light Cone Warp notices separately. If Astra is your only priority, check the related login reward guide first. Use the Star Rail pity calculator to decide how many pulls to reserve for Ellen.
