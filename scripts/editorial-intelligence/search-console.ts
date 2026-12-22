@@ -140,3 +140,11 @@ export async function collectInternationalSearchConsole(token: string, now: Date
   }
   return reports;
 }
+
+export async function collectDailySearch(token: string, range: { startDate: string; endDate: string }, request = fetch) {
+  const read = searchConsoleReader(token, request);
+  const result = z.object({ rows: z.array(metrics).default([]) }).parse(await read('/searchAnalytics/query', {
+    ...range, type: 'web', dataState: 'final', dimensions: ['date'], rowLimit: 31,
+  }));
+  return result.rows;
+}

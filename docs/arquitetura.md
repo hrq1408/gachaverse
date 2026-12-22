@@ -90,3 +90,11 @@ Se o feed Atom recusar acesso no ambiente do runner, configure o secret opcional
 ## Notícias
 
 Publique uma notícia pelo mesmo carregador de artigos, com noticia: true no front matter do original. O índice em /noticias/, /en/news/ e /es/noticias/ usa os cards editoriais compartilhados. Um índice sem notícias publicadas naquele idioma fica fora do sitemap. As matérias preservam os caminhos de artigos e participam dos feeds existentes. A seção não precisa de CSS ou de um fluxo de publicação próprios.
+
+### Comparação diária de audiência
+
+O relatório detalhado cruza, por data, a Pesquisa Web finalizada do domínio principal e, opcionalmente, leituras da GA4 Data API. O relatório privado preserva hostname, canal da sessão, origem/mídia, país, dispositivo e contagens de eventos. Compare o domínio principal e o legado por hostname, sem somar sessões entre hosts ou atribuir automaticamente tráfego direto a visitas internas. Compare datas levando em conta o fuso do Pacífico no Search Console e o fuso da propriedade no GA4. Dias sem linhas permanecem ausentes.
+
+A integração GA4 usa o ID numérico da propriedade em GA4_PROPERTY_ID e um token temporário em GA4_ACCESS_TOKEN, com escopo analytics.readonly. No workflow privado, emita esse token por OIDC somente após confirmar que a Analytics Data API está habilitada e que a conta de serviço tem papel de visualização na propriedade. O token exclusivo do Search Console não serve para GA4. Sem esses acessos, o relatório registra indisponibilidade e mantém o recorte do Search Console. Nunca versione arquivos de relatório ou credenciais.
+
+Para distribuição orgânica, use um trecho útil do guia e responda à pergunta da comunidade no próprio tópico. Confira antes as regras vigentes de autopromoção e use somente canais ou tópicos que permitam referências externas. Identifique a afiliação com o GachaVerse. Em canais próprios, use UTMs curtas sem dados pessoais. Não aplique UTMs aos links internos.
