@@ -48,7 +48,11 @@ async function main() {
   }) : null;
   const international = token && site && searchConsole ? await collectInternationalSearchConsole(token, now, parseInternationalMarkets(values.markets), fetch, site) : null;
   const dailyRange = comparisonWindows(now)[0].current;
-  const dailySearch = token && site && searchConsole ? await collectDailySearch(token, dailyRange, fetch, site) : null;
+  const dailySearch = token && site && searchConsole ? await collectDailySearch(token, dailyRange, fetch, site).catch(error => {
+    if (!(error instanceof SearchConsoleHttpError) || error.status !== 403) throw error;
+    diagnostics.permissionError = { httpStatus: error.status, apiStatus: error.apiStatus, endpoint: 'daily:' + error.endpoint };
+    return null;
+  }) : null;
   const audience = output ? await collectAudience(process.env.GA4_PROPERTY_ID, process.env.GA4_ACCESS_TOKEN, dailyRange) : null;
   const trends = values.trends ? importTrends(await readFile(values.trends, 'utf8')) : null;
   const apiOnly = Boolean(process.env.YOUTUBE_DATA_API_KEY);
