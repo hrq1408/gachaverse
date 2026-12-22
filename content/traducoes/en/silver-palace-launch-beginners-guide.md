@@ -3,7 +3,7 @@ editorialId: silver-palace-guia-lancamento
 slug: silver-palace-launch-beginners-guide
 status: published
 reviewed: true
-sourceRevision: 2124c0643ea5d49f6284d8d62026b853adc6a3b5cc3d82998c6444b72e083057
+sourceRevision: f1b5e3ed521c51e3a4495c1ba01687ddbd40dc73979191bc86f24d5adcce4aaf
 title: "Silver Palace launch guide: installation, rewards and first banners"
 description: Learn how to install Silver Palace, choose a server, claim Cordelia
   by mail and check the launch banner rules.
@@ -31,3 +31,7 @@ Confirm your region when creating a character, open your mail when it becomes av
 ## How to unlock the Silver Studio mail gift
 
 Silver Studio announced that the **5-star Assistant Résumé Folder** and **5-star Mysteries of the Unwitting** would arrive by in-game mail starting December 19 at 18:00 (UTC+8), or 10:00 UTC. Complete Scene II, “Case File,” in Act I of “Burned to Cinders” and unlock Revelation. The letter also covers players who meet those requirements later. If your inbox is empty, check the story milestone and Revelation access before looking for a code. The letter gives no expiry date. Use the [Silver Palace calculator](https://gachaversehub.com/en/pity-calculator/#silver-palace) to plan your next pulls.
+
+## Cinderella: how to keep the two guarantees separate
+
+The Ant’s Revenge uses Judgement Shots and features Cinderella, Bentham, Argos and Firtho. The notice guarantees at least one limited five-star character within 100 Revelations. Progress carries over to later limited character banners of the same family. If your history shows 35 pulls since the last reset, up to 65 remain before the limit. Calculate Motive pulls separately. The notice lists January 4 at 11:59:59 server time. Check the in-game end time for your region.
