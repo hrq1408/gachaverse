@@ -36,8 +36,11 @@ test('coleta GA4 opcional, com estados distintos e sem inventar sessões', async
 test('usa a propriedade atual e mantém dias sem linhas ausentes', async () => {
   const result = await collectDailySearch('test', range, async (url, options) => {
     assert.match(String(url), /https%3A%2F%2Fgachaversehub.com%2F\/searchAnalytics\/query$/);
-    assert.deepEqual(JSON.parse(String(options?.body)), {
-      ...range, type: 'web', dataState: 'final', dimensions: ['date'], rowLimit: 31,
+    const body = JSON.parse(String(options?.body));
+    assert.ok(body.startDate >= range.startDate && body.startDate <= range.endDate);
+    assert.deepEqual(body, {
+      startDate: body.startDate, endDate: body.startDate, type: 'web', dataState: 'final', dimensions: [], rowLimit: 1,
+      dimensionFilterGroups: [{ filters: [{ dimension: 'country', operator: 'equals', expression: 'bra' }] }],
     });
     return Response.json({});
   });

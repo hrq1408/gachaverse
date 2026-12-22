@@ -119,7 +119,7 @@ async function main() {
   lines.push('', '## Comparação diária de audiência', '',
     'Search Console usa horário do Pacífico. GA4 usa o fuso da propriedade. Cliques e sessões são métricas diferentes.',
     'O JSON inclui os recortes completos. Sessões por hostname podem se sobrepor.',
-    'Search Console — ' + (dailySearch?.length ? dailySearch.length + ' linhas diárias finalizadas' : 'sem linhas diárias disponíveis'),
+    'Search Console — Pesquisa Web no Brasil — ' + (dailySearch?.length ? dailySearch.length + ' linhas diárias finalizadas' : 'sem linhas diárias disponíveis'),
     'GA4 — ' + (audience?.status ?? 'não executado'));
   for (const row of dailySearch ?? []) lines.push('- ' + md(row.keys[0]) + ' — ' + n(row.impressions) + ' impressões, ' + n(row.clicks) + ' cliques e CTR de ' + n(row.ctr * 100) + '%.');
   if (audience?.status === 'queried') for (const report of audience.reports) lines.push('- GA4 ' + report.name + ' — ' + report.status + ('httpStatus' in report ? ', HTTP ' + report.httpStatus : ''));

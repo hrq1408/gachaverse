@@ -170,9 +170,20 @@ export async function collectInternationalSearchConsole(token: string, now: Date
 
 export async function collectDailySearch(token: string, range: { startDate: string; endDate: string }, request = fetch, site = property) {
   const read = searchConsoleReader(token, request);
-  const result = z.object({ rows: z.array(metrics).default([]) }).parse(await read('/searchAnalytics/query', {
-    ...range, type: 'web', dataState: 'final', dimensions: ['date'], rowLimit: 31,
-    ...(site === domainProperty ? { dimensionFilterGroups: [{ filters: hostFilters(site) }] } : {}),
-  }));
-  return result.rows;
+  const start = Date.parse(range.startDate + 'T00:00:00Z');
+  const end = Date.parse(range.endDate + 'T00:00:00Z');
+  if (!Number.isFinite(start) || !Number.isFinite(end) || end < start || end - start > 6 * day) {
+    throw new Error('A série diária do Search Console aceita até sete dias.');
+  }
+  const rows: Metrics[] = [];
+  for (let time = start; time <= end; time += day) {
+    const date = new Date(time).toISOString().slice(0, 10);
+    const raw = await read('/searchAnalytics/query', {
+      startDate: date, endDate: date, type: 'web', dataState: 'final', dimensions: [], rowLimit: 1,
+      dimensionFilterGroups: [{ filters: [...hostFilters(site), { dimension: 'country', operator: 'equals', expression: 'bra' }] }],
+    });
+    const { rows: [row] } = z.object({ rows: z.array(metrics).max(1).default([]) }).parse(raw);
+    if (row?.impressions) rows.push({ ...row, keys: [date] });
+  }
+  return rows;
 }
