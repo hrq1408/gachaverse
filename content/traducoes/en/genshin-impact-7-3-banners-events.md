@@ -3,11 +3,13 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-events
 status: published
 reviewed: true
-sourceRevision: b826e01045378c085d286396f33c3cf3e6ee463200af1e6ba435dff8448e1807
-title: "Genshin Impact 7.3: confirmed characters, banners and events"
-description: See the December 16 release, both Event Wish phases, and what the Version 7.3 preview confirmed.
+sourceRevision: 0cf2e72362b9386d847c32280f5d8a591203f3c14ec5382f83dbbd170822d592
+title: "Genshin Impact 7.3 banners: Anastasya, Danica and Phase 1 end date"
+description: "See when Phase 1 ends, which four-stars appear on both banners, and how character banner pity is shared."
 imageAlt: Two banners above a lantern-lit alpine square.
 ---
+
+**Anastasya (Cryo) and Danica (Electro)** run together in Phase 1 through **January 5, 2027**. Check the in-game countdown for your server. Both Character Event Wishes feature Alyosha, Layla and Sucrose and share a pity counter. Weapon Wishes use a separate counter.
 
 Genshin Impact **7.3**, *The World She Loves*, launched on **December 16**. The official preview separates two debut characters from two reruns. Check your server’s Event Wish screen for exact cutoff times.
 
