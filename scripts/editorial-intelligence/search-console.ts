@@ -62,6 +62,12 @@ export function comparisonWindows(now: Date) {
   }));
 }
 
+export class SearchConsoleHttpError extends Error {
+  constructor(readonly status: number, readonly endpoint: string, readonly apiStatus: string | null) {
+    super('Search Console retornou HTTP ' + status + ' em ' + endpoint + '.');
+  }
+}
+
 function searchConsoleReader(token: string, request: typeof fetch, site: string | null = property) {
   if (!token.trim()) throw new Error('Configure um token temporário do Search Console.');
   async function read(path: string, body?: object) {
@@ -70,7 +76,12 @@ function searchConsoleReader(token: string, request: typeof fetch, site: string 
       headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
       body: body && JSON.stringify(body),
     }).catch(() => { throw new Error('Falha de rede na API do Search Console.'); });
-    if (!response.ok) throw new Error('Search Console retornou HTTP ' + response.status + ' em ' + path + '.');
+    if (!response.ok) {
+      const payload = await response.json().catch(() => null);
+      const status = payload?.error?.status;
+      const safeStatuses = ['PERMISSION_DENIED', 'UNAUTHENTICATED', 'INVALID_ARGUMENT', 'RESOURCE_EXHAUSTED', 'UNAVAILABLE'];
+      throw new SearchConsoleHttpError(response.status, path || 'sites.list', safeStatuses.includes(status) ? status : null);
+    }
     return await response.json().catch(() => { throw new Error('Resposta inválida do Search Console.'); });
   }
   return read;
