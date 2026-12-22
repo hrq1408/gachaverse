@@ -79,3 +79,19 @@ Com só a chave Pix, a caixa aparece sem o link do rodapé.
 ## Publicação automática
 
 O Editorial 3.0 permite até três matérias novas por dia. As revisões de matérias existentes continuam com até cinco por dia. Na escolha da fila, os jogos do catálogo vêm antes da pauta gamer geral, e códigos e banners antes de notícias. A rotina local do Codex recebe a mesma orientação. O teto fica em `scripts/editorial-engine/daily-budget.ts`.
+
+## Integrações opcionais
+
+- Nuuvem Co-op usa Rakuten. Aguarde a aprovação do anunciante e use somente o link emitido para a conta aprovada. [Programa oficial](https://www.nuuvem.com/lp/pt/nuuvem-coop/)
+- Fanatical tem uma ficha pública no Awin e também cita CJ em seu FAQ. Confirme o canal que aceitou a candidatura antes de cadastrar qualquer link. [Awin](https://ui.awin.com/merchant-profile/118821) · [FAQ da Fanatical](https://support.fanatical.com/hc/en-us/articles/360001415777-Affiliate-Partner-FAQ)
+- Eneba aceita candidaturas de sites editoriais. Confira plataforma, região de ativação, vendedor e condições da oferta antes de recomendar um produto. [Programa oficial](https://www.eneba.com/us/become-affiliate)
+
+Depois da aprovação, use o catálogo comercial existente e registre fonte, região, moeda, validade e link emitido no painel. Ative uma oferta somente após conferir a divulgação de comissão e o destino. Documente a origem e os direitos da capa se a publicação usar material de terceiros.
+
+## Divulgação orgânica
+
+Em canais próprios, compartilhe uma resposta útil antes do link. Em comunidades, use apenas o espaço que admite autopromoção e identifique a relação com o GachaVerse. Verifique as regras antes de postar e evite mensagens repetidas, menções em massa ou mensagens diretas não solicitadas.
+
+- PT-BR — Vai resgatar um código? Confira o status, a fonte e o caminho oficial de resgate antes de trocar de servidor. [Central de Códigos](https://gachaversehub.com/conteudo/codigos/?utm_source=social&utm_medium=organic&utm_campaign=central_codigos)
+- EN — Before redeeming a code, check its status, source and official redemption instructions. [Redemption codes](https://gachaversehub.com/en/codes/?utm_source=social&utm_medium=organic&utm_campaign=central_codigos)
+- ES — Antes de canjear un código, comprueba su estado, su fuente y las instrucciones oficiales de canje. [Códigos de canje](https://gachaversehub.com/es/codigos/?utm_source=social&utm_medium=organic&utm_campaign=central_codigos)
