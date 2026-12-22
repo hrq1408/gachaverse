@@ -50,3 +50,7 @@ A HoYoverse publicou um teaser que remete a um novo rumo em **11 de dezembro**, 
 ## Manutenção e pré-download da 4.8
 
 A manutenção está marcada para **23 de dezembro às 06h (UTC+8)**, ou **22 de dezembro às 19h de Brasília**, com previsão de cinco horas. Se seguir o cronograma, o acesso volta à meia-noite de 23 de dezembro em Brasília. Conclua as atividades que exigem conexão antes das 19h. O pré-download começou em 21 de dezembro às 14h (UTC+8). A HoYoverse indica aproximadamente **4,24 GB no PC** e **2,93 GB no celular**. Após a manutenção, confira o correio do jogo e a janela de login de Astra Yao separadamente.
+
+## Compensação de 300 Jades Estelares
+
+A HoYoverse vai enviar **300 Jades Estelares** pelo correio a quem atingiu o **nível de Desbravamento 4** antes de 23 de dezembro às 06h (UTC+8), ou 22 de dezembro às 19h de Brasília. O envio está previsto para até cinco horas após a conclusão da atualização. Abra o correio e resgate as Jades antes do fim da versão 4.8. A recompensa de login de Astra Yao segue regras próprias.
