@@ -3,7 +3,7 @@ editorialId: wuthering-waves-4-0-cyberpunk-preparacao
 slug: wuthering-waves-4-0-cyberpunk-rerun-preparation
 status: published
 reviewed: true
-sourceRevision: 06e92aaf0c037cdd7ec61f730cade7849b983c29db3f6196c46b9f8dc1937e21
+sourceRevision: 99c38381e430dd714155c8f5e5fcd6246d91010aa7095998d2bc17253cd7bc9d
 title: "Wuthering Waves 4.0: how to prepare for the Cyberpunk rerun"
 description: "See what Kuro confirmed for the Cyberpunk: Edgerunners rerun in
   Wuthering Waves 4.0 and decide which resources to save before the update."
@@ -27,3 +27,7 @@ Suppose you are interested in both the current banner and the returning collabor
 ## What to check once maintenance ends
 
 The trailer uses UTC+8 for its December 22 date. Check maintenance notices for your platform before making plans for that evening. In the game, read the opening and closing times of the individual Convenes, and check the history and rules for the banner you intend to use. Do the same for the exchange before committing resources. The codes from the December 11 broadcast have expired. Keep the [Wuthering Waves codes hub](/en/codes/wuthering-waves/) handy to check the deadline of any other published redemption code.
+
+## Update timing and maintenance compensation
+
+Kuro Games scheduled maintenance for **December 22 from 04:00 to 11:00 (UTC+8)**, or **December 21 from 3 to 10 p.m. ET**. The maintenance compensation is **300 Astrite and two Crystal Solvents** for players who created a character and unlocked Mail before maintenance began. Claim it before the next version maintenance. Gifts of Wilderness and Dream in the Shell have separate login-event notices. Check each event’s requirements and deadline before including its rewards in your Convene budget.

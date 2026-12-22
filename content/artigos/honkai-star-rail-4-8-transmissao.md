@@ -10,7 +10,7 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-16
+atualizacao: 2026-12-22
 versao: "4.8"
 imagem: /images/artigos/honkai-star-rail-4-8-transmissao-editorial.webp
 textoAlternativo: Mirante de estação ferroviária espacial diante de uma espiral luminosa.
@@ -26,6 +26,8 @@ fontes:
     url: https://www.youtube.com/watch?v=6turusoT2lU
   - titulo: HoYoverse — resumo do programa
     url: https://www.hoyolab.com/article/47758481
+  - titulo: HoYoverse — aviso de atualização da versão 4.8
+    url: https://www.hoyolab.com/article/47893861
 relacionados:
   - honkai-star-rail-astra-yao-gratis
   - honkai-star-rail-guia-iniciantes
@@ -44,3 +46,7 @@ A colaboração com Zenless Zone Zero ficou confirmada para a 4.8, com Ellen e A
 ## O que diz o teaser Terra Innominata
 
 A HoYoverse publicou um teaser que remete a um novo rumo em **11 de dezembro**, mesma data do programa especial. O teaser ainda não confirma funções de personagens, datas de banners ou códigos de resgate. Use a gravação oficial para rever o anúncio.
+
+## Manutenção e pré-download da 4.8
+
+A manutenção está marcada para **23 de dezembro às 06h (UTC+8)**, ou **22 de dezembro às 19h de Brasília**, com previsão de cinco horas. Se seguir o cronograma, o acesso volta à meia-noite de 23 de dezembro em Brasília. Conclua as atividades que exigem conexão antes das 19h. O pré-download começou em 21 de dezembro às 14h (UTC+8). A HoYoverse indica aproximadamente **4,24 GB no PC** e **2,93 GB no celular**. Após a manutenção, confira o correio do jogo e a janela de login de Astra Yao separadamente.

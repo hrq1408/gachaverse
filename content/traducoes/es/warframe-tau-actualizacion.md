@@ -3,7 +3,7 @@ editorialId: warframe-tau-atualizacao
 slug: warframe-tau-actualizacion
 status: published
 reviewed: true
-sourceRevision: a918cd5b266de308d5c18b74f47b34f90a4c3a302e6e624fded800ddd9ef08e4
+sourceRevision: 60e11779194592c39ca577fd45a0c6e1c1fab52e84de1c7adcd9b978af5856f2
 title: "Warframe Tau: fecha del 9 de diciembre y novedades confirmadas"
 description: Consulta el lanzamiento de Tau, las zonas de Fornax y Perita y cómo preparar el Camino de Acero.
 imageAlt: Nave y ruinas bajo dos lunas y un mapa estelar luminoso.
@@ -29,3 +29,7 @@ Avanza primero en la historia si quieres acceder a Perita. Para jugar Tau en el 
 La emisión de The Game Awards estaba anunciada para el **10 de diciembre a las 18:30 en Ciudad de México y a las 21:30 en Buenos Aires** (11 de diciembre a la 01:30 en la España peninsular). Vincula tu cuenta de Warframe a Twitch antes de ver la emisión. Digital Extremes pide **30 minutos** de visualización en Twitch para recibir **a Caliban y un espacio de Warframe**. Si buscas la recompensa, elige Twitch en lugar de otra plataforma.
 
 Si te pierdes la emisión, cuatro alertas del juego ofrecen los sistemas, las neurópticas, el chasis y el plano de Caliban **del 11 al 18 de diciembre**. Consulta en el juego los horarios y requisitos de cada alerta. El anuncio enumera las piezas y el plano para esta vía, sin confirmar un espacio adicional.
+
+## Alertas festivas Gift of the Lotus en Origen y Tau
+
+Hasta el **26 de diciembre a las 16:00 UTC**, las alertas del Sistema Origen ofrecen una Forma Umbra ya construida y un adaptador arcano primario. En Tau, la primera ronda ofrece una carta Fornax Alliance Ace y 20.000 fichas. La segunda va del **26 de diciembre al 3 de enero**, con ambos cambios a las **16:00 UTC**. En Origen incluye una Forma construida, un reactor Orokin y un catalizador Orokin. En Tau incluye Vespidae Lashalus y 150 unidades de Distilled Lashali. Si aún no has completado la aventura de Tau, empieza por las alertas de Origen. Comprueba la misión y su recompensa en la lista de alertas antes de entrar.
