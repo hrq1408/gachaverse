@@ -3,7 +3,7 @@ editorialId: silver-palace-guia-lancamento
 slug: silver-palace-guia-lanzamiento
 status: published
 reviewed: true
-sourceRevision: 2124c0643ea5d49f6284d8d62026b853adc6a3b5cc3d82998c6444b72e083057
+sourceRevision: f1b5e3ed521c51e3a4495c1ba01687ddbd40dc73979191bc86f24d5adcce4aaf
 title: "Silver Palace: guía de lanzamiento, recompensas y primeros banners"
 description: Aprende a instalar Silver Palace, elegir servidor, reclamar a
   Cordelia por correo y revisar los banners de estreno.
@@ -31,3 +31,7 @@ Confirma la región al crear el personaje, abre el correo cuando esté disponibl
 ## Cómo desbloquear el regalo de la carta de Silver Studio
 
 Silver Studio anunció el envío por correo del juego de **Assistant Résumé Folder de 5 estrellas** y **Mysteries of the Unwitting de 5 estrellas** a partir del 19 de diciembre a las 18:00 (UTC+8), las 10:00 UTC. Completa la escena II, «Case File», del acto I de «Burned to Cinders» y desbloquea Revelation. La carta también incluye a quienes cumplan los requisitos más adelante. Si el buzón está vacío, revisa el progreso de la historia y el desbloqueo de Revelation antes de buscar un código. La carta no indica fecha de caducidad. Planifica tus próximas tiradas con la [calculadora de Silver Palace](https://gachaversehub.com/es/calculadora-pity/#silver-palace).
+
+## Cinderella: cómo separar las dos garantías
+
+The Ant’s Revenge usa Judgement Shots y destaca a Cinderella, Bentham, Argos y Firtho. El aviso garantiza al menos un personaje limitado de cinco estrellas en un máximo de 100 Revelaciones. El contador pasa a futuros banners limitados de personajes de la misma categoría. Si el historial confirma 35 tiradas desde el último reinicio, faltan como máximo 65 para el límite. Calcula las tiradas de Motives por separado. El aviso indica el 4 de enero a las 11:59:59, hora del servidor. Comprueba en el juego cuándo termina en tu región.
