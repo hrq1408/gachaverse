@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { collectAudience } from '../scripts/editorial-intelligence/audience';
-import { collectDailySearch } from '../scripts/editorial-intelligence/search-console';
+import { collectDailySearch, discoverSearchConsoleProperty, domainProperty } from '../scripts/editorial-intelligence/search-console';
 
 const range = { startDate: '2026-12-14', endDate: '2026-12-20' };
 
@@ -43,3 +43,18 @@ test('usa a propriedade atual e mantém dias sem linhas ausentes', async () => {
   });
   assert.deepEqual(result, []);
 });
+
+test('sites.list escolhe o domínio autorizado e nunca promove o legado', async () => {
+  const result = await discoverSearchConsoleProperty('test', async (url, options) => {
+    assert.equal(String(url), 'https://www.googleapis.com/webmasters/v3/sites');
+    assert.equal(options?.method, 'GET');
+    return Response.json({ siteEntry: [
+      { siteUrl: 'https://gachaverse.pages.dev/', permissionLevel: 'siteOwner' },
+      { siteUrl: 'https://gachaversehub.com/', permissionLevel: 'siteUnverifiedUser' },
+      { siteUrl: domainProperty, permissionLevel: 'siteRestrictedUser' },
+    ] });
+  });
+  assert.equal(result.selected, domainProperty);
+  assert.equal(result.legacyPermission, 'siteOwner');
+});
+

@@ -1,7 +1,19 @@
 import { z } from 'zod';
 
 export const property = 'https://gachaversehub.com/';
-const endpoint = 'https://www.googleapis.com/webmasters/v3/sites/' + encodeURIComponent(property);
+const endpoint = 'https://www.googleapis.com/webmasters/v3/sites';
+export const domainProperty = 'sc-domain:gachaversehub.com';
+const siteEntry = z.object({ siteUrl: z.string(), permissionLevel: z.string() });
+
+export async function discoverSearchConsoleProperty(token: string, request = fetch) {
+  const read = searchConsoleReader(token, request, null);
+  const { siteEntry: sites } = z.object({ siteEntry: z.array(siteEntry).default([]) }).parse(await read(''));
+  const candidates = sites.filter(site => site.siteUrl === property || site.siteUrl === domainProperty);
+  const selected = [property, domainProperty].find(siteUrl => candidates.some(site =>
+    site.siteUrl === siteUrl && ['siteOwner', 'siteFullUser', 'siteRestrictedUser'].includes(site.permissionLevel)));
+  const legacy = sites.find(site => site.siteUrl === 'https://gachaverse.pages.dev/');
+  return { selected: selected ?? null, candidates, legacyPermission: legacy?.permissionLevel ?? null };
+}
 const day = 86_400_000;
 const metrics = z.object({
   keys: z.array(z.string()).default([]),
@@ -50,10 +62,10 @@ export function comparisonWindows(now: Date) {
   }));
 }
 
-function searchConsoleReader(token: string, request: typeof fetch) {
+function searchConsoleReader(token: string, request: typeof fetch, site: string | null = property) {
   if (!token.trim()) throw new Error('Configure um token temporário do Search Console.');
   async function read(path: string, body?: object) {
-    const response = await request(endpoint + path, {
+    const response = await request(endpoint + (site === null ? '' : '/' + encodeURIComponent(site)) + path, {
       method: body ? 'POST' : 'GET', redirect: 'error', signal: AbortSignal.timeout(20_000),
       headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
       body: body && JSON.stringify(body),
@@ -65,16 +77,20 @@ function searchConsoleReader(token: string, request: typeof fetch) {
 }
 
 type Filter = { dimension: 'page' | 'country'; operator: 'equals' | 'includingRegex' | 'excludingRegex'; expression: string };
+const mainHost = '^https://gachaversehub\\.com/';
+function hostFilters(site: string): Filter[] {
+  return site === domainProperty ? [{ dimension: 'page', operator: 'includingRegex', expression: mainHost }] : [];
+}
 const dimensions = { total: [], queries: ['query'], pages: ['page'], queryPages: ['query', 'page'] } as const;
 
-function analyticsPeriod(read: ReturnType<typeof searchConsoleReader>, filters: Filter[]) {
+function analyticsPeriod(read: ReturnType<typeof searchConsoleReader>, filters: Filter[], site: string) {
   return async function period(range: { startDate: string; endDate: string }) {
     const breakdowns = {} as Record<keyof typeof dimensions, { rows: Metrics[]; reachedRowLimit: boolean }>;
     for (const key of Object.keys(dimensions) as (keyof typeof dimensions)[]) {
       const rowLimit = key === 'total' ? 1 : 5_000;
       const raw = await read('/searchAnalytics/query', {
         ...range, type: 'web', dataState: 'final', dimensions: dimensions[key], rowLimit,
-        dimensionFilterGroups: [{ filters }],
+        dimensionFilterGroups: [{ filters: [...hostFilters(site), ...filters] }],
       });
       const result = z.object({ rows: z.array(metrics).default([]) }).safeParse(raw);
       if (!result.success || result.data.rows.some(row => row.keys.length !== dimensions[key].length)) {
@@ -86,9 +102,9 @@ function analyticsPeriod(read: ReturnType<typeof searchConsoleReader>, filters: 
   };
 }
 
-export async function collectSearchConsole(token: string, now: Date, request = fetch) {
-  const read = searchConsoleReader(token, request);
-  const period = analyticsPeriod(read, [{ dimension: 'country', operator: 'equals', expression: 'bra' }]);
+export async function collectSearchConsole(token: string, now: Date, request = fetch, site = property) {
+  const read = searchConsoleReader(token, request, site);
+  const period = analyticsPeriod(read, [{ dimension: 'country', operator: 'equals', expression: 'bra' }], site);
   const windows = [];
   for (const window of comparisonWindows(now)) {
     const current = await period(window.current);
@@ -100,7 +116,7 @@ export async function collectSearchConsole(token: string, now: Date, request = f
   }
   const sitemaps = z.object({ sitemap: z.array(sitemap).default([]) }).safeParse(await read('/sitemaps'));
   if (!sitemaps.success) throw new Error('Status de sitemaps em formato inesperado.');
-  return { property, country: 'BRA', windows, sitemaps: sitemaps.data.sitemap };
+  return { property: site, country: 'BRA', windows, sitemaps: sitemaps.data.sitemap };
 }
 
 export type SearchConsoleReport = Awaited<ReturnType<typeof collectSearchConsole>>;
@@ -116,16 +132,16 @@ export function parseInternationalMarkets(input = 'en:usa,es:mex') {
 }
 
 export async function collectInternationalSearchConsole(token: string, now: Date,
-  markets = parseInternationalMarkets(), request = fetch) {
+  markets = parseInternationalMarkets(), request = fetch, site = property) {
   const read = searchConsoleReader(token, request);
   const window = comparisonWindows(now).find(item => item.days === 28)!;
   const reports = [];
   for (const market of markets) {
     const filter: Filter = { dimension: 'page', operator: market.locale === 'pt-br' ? 'excludingRegex' : 'includingRegex',
-      expression: '^https://gachaverse\\.pages\\.dev/' + (market.locale === 'pt-br' ? '(en|es)' : market.locale) + '/' };
+      expression: mainHost + (market.locale === 'pt-br' ? '(en|es)' : market.locale) + '/' };
     const period = analyticsPeriod(read, [filter, ...(market.country ? [
       { dimension: 'country' as const, operator: 'equals' as const, expression: market.country.toLowerCase() },
-    ] : [])]);
+    ] : [])], site);
     try {
       const current = await period(window.current);
       const previous = await period(window.previous);
@@ -141,10 +157,11 @@ export async function collectInternationalSearchConsole(token: string, now: Date
   return reports;
 }
 
-export async function collectDailySearch(token: string, range: { startDate: string; endDate: string }, request = fetch) {
+export async function collectDailySearch(token: string, range: { startDate: string; endDate: string }, request = fetch, site = property) {
   const read = searchConsoleReader(token, request);
   const result = z.object({ rows: z.array(metrics).default([]) }).parse(await read('/searchAnalytics/query', {
     ...range, type: 'web', dataState: 'final', dimensions: ['date'], rowLimit: 31,
+    ...(site === domainProperty ? { dimensionFilterGroups: [{ filters: hostFilters(site) }] } : {}),
   }));
   return result.rows;
 }
