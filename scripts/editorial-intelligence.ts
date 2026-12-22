@@ -3,7 +3,7 @@ import { isAbsolute, join, relative, sep } from 'node:path';
 import { parseArgs } from 'node:util';
 import { articles } from '../src/content/articles';
 import { officialChannels, scanFeeds } from './redemption-sources';
-import { collectDailySearch, collectInternationalSearchConsole, collectSearchConsole, comparisonWindows, discoverSearchConsoleProperty, parseInternationalMarkets } from './editorial-intelligence/search-console';
+import { collectDailySearch, collectInternationalSearchConsole, collectSearchConsole, comparisonWindows, discoverSearchConsoleProperty, parseInternationalMarkets, SearchConsoleHttpError } from './editorial-intelligence/search-console';
 import { collectAudience } from './editorial-intelligence/audience';
 import { seoOpportunities } from './editorial-intelligence/opportunities';
 import { editorialQueue } from './editorial-intelligence/queue';
@@ -40,10 +40,19 @@ async function main() {
   const token = values.public ? undefined : process.env.GSC_ACCESS_TOKEN;
   const searchConsoleAccess = token ? await discoverSearchConsoleProperty(token) : null;
   const site = searchConsoleAccess?.selected;
-  const searchConsole = token && site ? await collectSearchConsole(token, now, fetch, site) : null;
-  const international = token && site ? await collectInternationalSearchConsole(token, now, parseInternationalMarkets(values.markets), fetch, site) : null;
+  const diagnostics: { permissionError?: { httpStatus: number; apiStatus: string | null; endpoint: string } } = {};
+  const searchConsole = token && site ? await collectSearchConsole(token, now, fetch, site).catch(error => {
+    if (!(error instanceof SearchConsoleHttpError) || error.status !== 403 || error.endpoint !== '/searchAnalytics/query') throw error;
+    diagnostics.permissionError = { httpStatus: error.status, apiStatus: error.apiStatus, endpoint: error.endpoint };
+    return null;
+  }) : null;
+  const international = token && site && searchConsole ? await collectInternationalSearchConsole(token, now, parseInternationalMarkets(values.markets), fetch, site) : null;
   const dailyRange = comparisonWindows(now)[0].current;
-  const dailySearch = token && site ? await collectDailySearch(token, dailyRange, fetch, site) : null;
+  const dailySearch = token && site && searchConsole ? await collectDailySearch(token, dailyRange, fetch, site).catch(error => {
+    if (!(error instanceof SearchConsoleHttpError) || error.status !== 403) throw error;
+    diagnostics.permissionError = { httpStatus: error.status, apiStatus: error.apiStatus, endpoint: 'daily:' + error.endpoint };
+    return null;
+  }) : null;
   const audience = output ? await collectAudience(process.env.GA4_PROPERTY_ID, process.env.GA4_ACCESS_TOKEN, dailyRange) : null;
   const trends = values.trends ? importTrends(await readFile(values.trends, 'utf8')) : null;
   const apiOnly = Boolean(process.env.YOUTUBE_DATA_API_KEY);
@@ -59,7 +68,7 @@ async function main() {
   const queue = editorialQueue(articles, sources?.announcements ?? [], now, seo ?? undefined, trends ?? undefined);
   const report = {
     generatedAt: now.toISOString(), catalogArticles: articles.length,
-    searchConsole, searchConsoleAccess, international, dailySearch, audience, seo, trends, youtube: sources ? { mode: snapshotPath ? 'snapshot' : apiOnly ? 'api' : 'atom',
+    searchConsole, searchConsoleAccess, searchAnalyticsPermissionError: diagnostics.permissionError ?? null, international, dailySearch, audience, seo, trends, youtube: sources ? { mode: snapshotPath ? 'snapshot' : apiOnly ? 'api' : 'atom',
       videosChecked: sources.announcements.length, unavailableGames: sources.failures,
       collectedAt: 'collectedAt' in sources ? sources.collectedAt : null } : null,
     queue,
@@ -72,7 +81,12 @@ async function main() {
   lines.push('', '## Search Console — resultados da Pesquisa Web no Brasil', '');
   if (!searchConsole) lines.push(searchConsoleAccess && !site ? 'A conta OIDC não possui propriedade atual autorizada em sites.list.' : 'Coleta não executada.');
   for (const candidate of searchConsoleAccess?.candidates ?? []) lines.push('- ' + md(candidate.siteUrl) + ' — ' + md(candidate.permissionLevel));
-  if (site) lines.push('- Propriedade consultada — ' + md(site));
+  if (site) lines.push('- Propriedade selecionada — ' + md(site));
+  if (report.searchAnalyticsPermissionError) {
+    const error = report.searchAnalyticsPermissionError;
+    lines.push('- Search Analytics — HTTP ' + error.httpStatus + (error.apiStatus ? ' / ' + error.apiStatus : '') +
+      '. Métricas indisponíveis. O workflow solicita webmasters.readonly por OIDC.');
+  }
   for (const window of searchConsole?.windows ?? []) {
     lines.push('', '### ' + window.days + ' dias', '');
     for (const [label, period] of [['Atual', window.current], ['Anterior', window.previous]] as const) {
