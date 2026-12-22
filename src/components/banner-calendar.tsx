@@ -25,6 +25,11 @@ const filters = {
   en: { game: 'Game', allGames: 'All games', status: 'Status', allStatuses: 'All statuses', empty: 'No banners match these filters.' },
   es: { game: 'Juego', allGames: 'Todos los juegos', status: 'Estado', allStatuses: 'Todos los estados', empty: 'Ningún banner coincide con los filtros.' },
 } as const;
+const deadlineCopy = {
+  'pt-BR': ['No seu fuso', 'Faltam cerca de'],
+  en: ['In your time zone', 'Approximately remaining'],
+  es: ['En tu zona horaria', 'Quedan aproximadamente'],
+} as const;
 const bannerStatuses = ['Em andamento', 'Programado', 'Encerrado', 'Confira no servidor'] as const;
 
 function subscribe(listener: () => void) {
@@ -39,6 +44,9 @@ export function BannerCalendar({ entries, snapshot, home = false, locale = 'pt-B
   const formatDate = (date: string) => locale === 'pt-BR' ? date.split('-').reverse().join('/') : dateFormat.format(new Date(date));
   const index = toolPath('calendar', locale);
   const now = useSyncExternalStore(subscribe, () => Math.floor(Date.now() / 60_000) * 60_000, () => snapshot);
+  const browserReady = useSyncExternalStore(subscribe, () => true, () => false);
+  const localDeadline = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' });
+  const duration = new Intl.NumberFormat(locale, { style: 'unit', unit: 'minute', unitDisplay: 'long' });
   const filterId = useId();
   const [gameFilter, setGameFilter] = useState('');
   const [statusFilter, setStatusFilter] = useState('');
@@ -82,6 +90,8 @@ export function BannerCalendar({ entries, snapshot, home = false, locale = 'pt-B
     <div className="card-grid">{listed.map(banner => {
       const game = games.find(item => item.slug === banner.game)!;
       const status = bannerStatus(banner, now);
+      const endAt = banner.endInstant ? Date.parse(banner.endInstant) : null;
+      const minutesLeft = endAt === null ? 0 : Math.max(0, Math.ceil((endAt - now) / 60_000));
       return <article key={banner.id} id={locale !== 'pt-BR' && listed.find(item => item.game === banner.game) === banner ? banner.game : undefined} className="panel banner-record">
         <p className="eyebrow">{game.name} · {banner.version}</p>
         <h3>{banner.highlights.map(name => localizedBannerName(name, locale)).join(' · ')}</h3>
@@ -89,7 +99,11 @@ export function BannerCalendar({ entries, snapshot, home = false, locale = 'pt-B
         {!home && <p>{banner.startTime
           ? <>{from} <time dateTime={banner.start}>{formatDate(banner.start)}</time> {at} {banner.startTime}</>
           : <>{after} <time dateTime={banner.start}>{formatDate(banner.start)}</time></>}
-          {' ' + until + ' '}<time dateTime={banner.end}>{formatDate(banner.end)}</time> {at} {banner.endTime}.</p>}
+          {' ' + until + ' '}<time dateTime={banner.end}>{formatDate(banner.end)}</time> {at} {banner.endTime}{banner.endInstant && " (" + banner.endInstant.slice(-6) + ")"}.</p>}
+        {!home && browserReady && endAt !== null && <p>
+          {deadlineCopy[locale][0]}: <time dateTime={banner.endInstant}>{localDeadline.format(endAt)}</time>
+          {status === 'Em andamento' && minutesLeft > 0 && <> · {deadlineCopy[locale][1]} {duration.format(minutesLeft)}</>}
+        </p>}
         {!home && banner.verifiedOn && <p>{checked} <time dateTime={banner.verifiedOn}>{formatDate(banner.verifiedOn)}</time></p>}
         {home ? <p><Link href={locale === 'pt-BR' ? sectionPath(calendar, game) : index + '#' + game.slug}>{dates}</Link></p> : <p><a href={banner.source}>{official}</a></p>}
         {banner.pityFamily && status !== 'Encerrado' && <p><Link href={toolPath('pity', locale) + '?banner=' + banner.pityFamily + '#planejamento'}>{plan}</Link></p>}
