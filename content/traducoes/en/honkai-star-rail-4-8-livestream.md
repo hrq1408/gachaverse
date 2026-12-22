@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-livestream
 status: published
 reviewed: true
-sourceRevision: 0107f1b522db9ef53fd05673cd2d889fc8158f41dab9510783cb5a49d4d7b56e
+sourceRevision: e400139b07bb07c2788ad59358c5837d128a9d301f1deaa2a80fea6d9cba2452
 title: "Honkai: Star Rail 4.8 livestream date, time and where to watch"
 description: Find the official Traveler from the Film Reel broadcast and convert the December 11 start time to your region.
 imageAlt: Space railway observation deck facing a luminous spiral.
@@ -26,3 +26,7 @@ HoYoverse released a teaser pointing to a new course on **December 11**, the dat
 ## Version 4.8 maintenance and preload
 
 Maintenance starts on **December 23 at 06:00 (UTC+8)**, which is **December 22 at 5 p.m. ET / 2 p.m. PT**. The five-hour estimate puts the expected end at 10 p.m. ET / 7 p.m. PT. Finish any activity that requires a connection before maintenance. Preloading opened on December 21 at 14:00 (UTC+8). HoYoverse lists approximate download sizes of **4.24 GB on PC** and **2.93 GB on mobile**. After the update, check in-game mail and Astra Yao’s login reward separately.
+
+## 300 Stellar Jade maintenance compensation
+
+HoYoverse will send **300 Stellar Jade** by in-game mail to players who reached **Trailblaze Level 4** before December 23 at 06:00 (UTC+8), or December 22 at 5 p.m. ET. The mail is due within five hours of the update finishing. Claim it before Version 4.8 ends. Astra Yao’s login reward has separate rules.

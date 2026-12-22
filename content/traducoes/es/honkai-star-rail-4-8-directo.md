@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-directo
 status: published
 reviewed: true
-sourceRevision: 0107f1b522db9ef53fd05673cd2d889fc8158f41dab9510783cb5a49d4d7b56e
+sourceRevision: e400139b07bb07c2788ad59358c5837d128a9d301f1deaa2a80fea6d9cba2452
 title: "Honkai: Star Rail 4.8: fecha, hora y dónde ver el directo"
 description: "Consulta el horario del programa especial del 11 de diciembre y los canales oficiales de Honkai: Star Rail."
 imageAlt: Mirador de una estación ferroviaria espacial frente a una espiral luminosa.
@@ -26,3 +26,7 @@ HoYoverse publicó un avance que apunta a un nuevo rumbo el **11 de diciembre**,
 ## Mantenimiento y descarga anticipada de la versión 4.8
 
 El mantenimiento comienza el **23 de diciembre a las 06:00 (UTC+8)**, es decir, el **22 de diciembre a las 23:00 en España peninsular, 16:00 en Ciudad de México y 19:00 en Buenos Aires**. Está previsto que dure unas cinco horas. Completa antes las actividades que requieran conexión. La descarga anticipada empezó el 21 de diciembre a las 14:00 (UTC+8). HoYoverse indica aproximadamente **4,24 GB en PC** y **2,93 GB en móviles**. Después de actualizar, revisa por separado el correo del juego y la recompensa de inicio de sesión de Astra Yao.
+
+## Compensación de 300 Jades estelares
+
+HoYoverse enviará **300 Jades estelares** por correo del juego a quienes hayan alcanzado el **nivel trazacaminos 4** antes del 23 de diciembre a las 06:00 (UTC+8), es decir, el 22 de diciembre a las 23:00 en España peninsular. El correo debe llegar en las cinco horas siguientes al final de la actualización. Reclámalo antes de que termine la versión 4.8. La recompensa de inicio de sesión de Astra Yao tiene sus propias condiciones.
