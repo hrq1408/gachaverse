@@ -28,6 +28,8 @@ fontes:
     url: https://www.hoyolab.com/article/47758481
   - titulo: HoYoverse — aviso de atualização da versão 4.8
     url: https://www.hoyolab.com/article/47893861
+  - titulo: HoYoverse — prévias oficiais de Ellen e Astra Yao
+    url: https://www.hoyolab.com/accountcenter/postList?id=172534910
 relacionados:
   - honkai-star-rail-astra-yao-gratis
   - honkai-star-rail-guia-iniciantes
@@ -54,3 +56,7 @@ A manutenção está marcada para **23 de dezembro às 06h (UTC+8)**, ou **22 de
 ## Compensação de 300 Jades Estelares
 
 A HoYoverse vai enviar **300 Jades Estelares** pelo correio a quem atingiu o **nível de Desbravamento 4** antes de 23 de dezembro às 06h (UTC+8), ou 22 de dezembro às 19h de Brasília. O envio está previsto para até cinco horas após a conclusão da atualização. Abra o correio e resgate as Jades antes do fim da versão 4.8. A recompensa de login de Astra Yao segue regras próprias.
+
+## Ellen e Astra Yao na colaboração com ZZZ
+
+Ellen vem da Victoria Housekeeping e estreia em Star Rail como personagem de **Gelo, do Caminho da Destruição**, com o Cone de Luz *No Shifts on Rainy Days*. Astra Yao, cantora de Nova Eridu, é de **elemento Quântico, do Caminho da Harmonia**. Sua prévia também apresenta o Cone de Luz *Shine Bright Like Her*. No jogo, confira separadamente os avisos de Salto de personagem e de Cone de Luz. Se Astra é seu único objetivo, confira primeiro o guia de obtenção por login nos artigos relacionados. Para decidir quanto reservar para Ellen, consulte a calculadora de pity de Star Rail.

@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-directo
 status: published
 reviewed: true
-sourceRevision: e400139b07bb07c2788ad59358c5837d128a9d301f1deaa2a80fea6d9cba2452
+sourceRevision: d467f1711b805c145fb72ce377b1ccee59fa09a6952319381864d276eef9a348
 title: "Honkai: Star Rail 4.8: fecha, hora y dónde ver el directo"
 description: "Consulta el horario del programa especial del 11 de diciembre y los canales oficiales de Honkai: Star Rail."
 imageAlt: Mirador de una estación ferroviaria espacial frente a una espiral luminosa.
@@ -30,3 +30,7 @@ El mantenimiento comienza el **23 de diciembre a las 06:00 (UTC+8)**, es decir, 
 ## Compensación de 300 Jades estelares
 
 HoYoverse enviará **300 Jades estelares** por correo del juego a quienes hayan alcanzado el **nivel trazacaminos 4** antes del 23 de diciembre a las 06:00 (UTC+8), es decir, el 22 de diciembre a las 23:00 en España peninsular. El correo debe llegar en las cinco horas siguientes al final de la actualización. Reclámalo antes de que termine la versión 4.8. La recompensa de inicio de sesión de Astra Yao tiene sus propias condiciones.
+
+## Ellen y Astra Yao en la colaboración con ZZZ
+
+Ellen, de Servicios Domésticos Victoria, llega a Star Rail como personaje de **Hielo, de la Vía de la Destrucción**, con el cono de luz *No Shifts on Rainy Days*. Astra Yao, cantante de Nueva Eridu, es de **tipo Cuántico y de la Vía de la Armonía**. Su presentación también muestra el cono *Shine Bright Like Her*. Consulta por separado los avisos de Salto de personaje y de cono de luz. Si solo te interesa Astra, consulta primero la guía de la recompensa de inicio de sesión. Usa la calculadora de pity de Star Rail para decidir cuántas tiradas reservar para Ellen.
