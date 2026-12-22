@@ -86,7 +86,7 @@ test('international Search Console uses page path and country filters without as
   });
   assert.equal(seen.length, 40);
   assert.deepEqual(seen[16], [
-    { dimension: 'page', operator: 'includingRegex', expression: '^https://gachaverse\\.pages\\.dev/en/' },
+    { dimension: 'page', operator: 'includingRegex', expression: '^https://gachaversehub\\.com/en/' },
     { dimension: 'country', operator: 'equals', expression: 'gbr' },
   ]);
   assert.equal(seen[32][0].operator, 'excludingRegex');
