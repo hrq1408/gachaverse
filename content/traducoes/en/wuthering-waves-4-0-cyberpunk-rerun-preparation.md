@@ -3,7 +3,7 @@ editorialId: wuthering-waves-4-0-cyberpunk-preparacao
 slug: wuthering-waves-4-0-cyberpunk-rerun-preparation
 status: published
 reviewed: true
-sourceRevision: 99c38381e430dd714155c8f5e5fcd6246d91010aa7095998d2bc17253cd7bc9d
+sourceRevision: 9776309a728685e0579c6f757be96180882ea55ca3344cbe5eeab3a6966104c9
 title: "Wuthering Waves 4.0: how to prepare for the Cyberpunk rerun"
 description: "See what Kuro confirmed for the Cyberpunk: Edgerunners rerun in
   Wuthering Waves 4.0 and decide which resources to save before the update."
@@ -31,3 +31,7 @@ The trailer uses UTC+8 for its December 22 date. Check maintenance notices for y
 ## Update timing and maintenance compensation
 
 Kuro Games scheduled maintenance for **December 22 from 04:00 to 11:00 (UTC+8)**, or **December 21 from 3 to 10 p.m. ET**. The maintenance compensation is **300 Astrite and two Crystal Solvents** for players who created a character and unlocked Mail before maintenance began. Claim it before the next version maintenance. Gifts of Wilderness and Dream in the Shell have separate login-event notices. Check each event’s requirements and deadline before including its rewards in your Convene budget.
+
+## How to tell the 4.0 banners from the Cyberpunk reruns
+
+Anna is a Fusion Rectifier Resonator, while Lucielle is a Spectro Pistols Resonator. Kuro lists both in their own Version 4.0 Featured Convene banners, separate from the Cyberpunk reruns. If you’re saving for the crossover, check the featured name and currency on the pull screen before confirming. For Sierra Buffalo exploration, progress through Chapter V Act I of the main quest.

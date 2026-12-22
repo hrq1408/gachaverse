@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-livestream
 status: published
 reviewed: true
-sourceRevision: d467f1711b805c145fb72ce377b1ccee59fa09a6952319381864d276eef9a348
+sourceRevision: 2b08902f57f71425ffc703733ffd1336b9c79b561df9b25b8203090551c5cb3f
 title: "Honkai: Star Rail 4.8 livestream date, time and where to watch"
 description: Find the official Traveler from the Film Reel broadcast and convert the December 11 start time to your region.
 imageAlt: Space railway observation deck facing a luminous spiral.
@@ -34,3 +34,7 @@ HoYoverse will send **300 Stellar Jade** by in-game mail to players who reached 
 ## Ellen and Astra Yao in the ZZZ crossover
 
 Victoria Housekeeping’s Ellen joins Star Rail as an **Ice Destruction** character, with the Light Cone *No Shifts on Rainy Days*. New Eridu singer Astra Yao is a **Quantum Harmony** character. Her preview also introduces *Shine Bright Like Her*. Check the in-game character and Light Cone Warp notices separately. If Astra is your only priority, check the related login reward guide first. Use the Star Rail pity calculator to decide how many pulls to reserve for Ellen.
+
+## Phase 1 Warp deadlines and shared pity
+
+Ellen and Astra Yao’s character and Light Cone Warps end on **February 1, 2027 at 03:59 (UTC+8)**, or **January 31 at 2:59 p.m. ET**. Robin • Summeretto and Rise and Sing end on **January 13 at 11:59 server time**. The three Character Event Warps share one guarantee counter. Light Cone Event Warps share a separate counter. If you want both a character and her Light Cone, check the two histories before budgeting.

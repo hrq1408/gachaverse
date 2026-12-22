@@ -30,6 +30,8 @@ fontes:
     url: https://www.hoyolab.com/article/47893861
   - titulo: HoYoverse — prévias oficiais de Ellen e Astra Yao
     url: https://www.hoyolab.com/accountcenter/postList?id=172534910
+  - titulo: HoYoverse — Saltos da fase 1
+    url: https://www.hoyolab.com/article/47904098
 relacionados:
   - honkai-star-rail-astra-yao-gratis
   - honkai-star-rail-guia-iniciantes
@@ -60,3 +62,7 @@ A HoYoverse vai enviar **300 Jades Estelares** pelo correio a quem atingiu o **n
 ## Ellen e Astra Yao na colaboração com ZZZ
 
 Ellen vem da Victoria Housekeeping e estreia em Star Rail como personagem de **Gelo, do Caminho da Destruição**, com o Cone de Luz *No Shifts on Rainy Days*. Astra Yao, cantora de Nova Eridu, é de **elemento Quântico, do Caminho da Harmonia**. Sua prévia também apresenta o Cone de Luz *Shine Bright Like Her*. No jogo, confira separadamente os avisos de Salto de personagem e de Cone de Luz. Se Astra é seu único objetivo, confira primeiro o guia de obtenção por login nos artigos relacionados. Para decidir quanto reservar para Ellen, consulte a calculadora de pity de Star Rail.
+
+## Prazos e garantia dos Saltos da fase 1
+
+Os Saltos de Ellen e Astra Yao e os de seus Cones de Luz terminam em **1º de fevereiro de 2027 às 03h59 (UTC+8)**, ou **31 de janeiro às 16h59 em Brasília**. Robin • Summeretto e o Cone Rise and Sing ficam até **13 de janeiro às 11h59, no horário do servidor**. Os três Saltos de personagem compartilham o contador de garantia. Os Saltos de Cone de Luz compartilham outro. Se planeja obter uma personagem e seu Cone, anote o progresso de cada família separadamente.

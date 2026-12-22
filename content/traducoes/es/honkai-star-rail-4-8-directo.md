@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-directo
 status: published
 reviewed: true
-sourceRevision: d467f1711b805c145fb72ce377b1ccee59fa09a6952319381864d276eef9a348
+sourceRevision: 2b08902f57f71425ffc703733ffd1336b9c79b561df9b25b8203090551c5cb3f
 title: "Honkai: Star Rail 4.8: fecha, hora y dónde ver el directo"
 description: "Consulta el horario del programa especial del 11 de diciembre y los canales oficiales de Honkai: Star Rail."
 imageAlt: Mirador de una estación ferroviaria espacial frente a una espiral luminosa.
@@ -34,3 +34,7 @@ HoYoverse enviará **300 Jades estelares** por correo del juego a quienes hayan 
 ## Ellen y Astra Yao en la colaboración con ZZZ
 
 Ellen, de Servicios Domésticos Victoria, llega a Star Rail como personaje de **Hielo, de la Vía de la Destrucción**, con el cono de luz *No Shifts on Rainy Days*. Astra Yao, cantante de Nueva Eridu, es de **tipo Cuántico y de la Vía de la Armonía**. Su presentación también muestra el cono *Shine Bright Like Her*. Consulta por separado los avisos de Salto de personaje y de cono de luz. Si solo te interesa Astra, consulta primero la guía de la recompensa de inicio de sesión. Usa la calculadora de pity de Star Rail para decidir cuántas tiradas reservar para Ellen.
+
+## Plazos y garantía de los Saltos de la fase 1
+
+Los Saltos de Ellen y Astra Yao y los de sus conos terminan el **1 de febrero de 2027 a las 03:59 (UTC+8)**, es decir, el **31 de enero a las 20:59 en España peninsular**. Robin • Summeretto y Rise and Sing terminan el **13 de enero a las 11:59, hora del servidor**. Los tres Saltos de personaje comparten el contador de garantía. Los de conos comparten otro. Si quieres un personaje y su cono, consulta ambos historiales antes de preparar tus tiradas.
