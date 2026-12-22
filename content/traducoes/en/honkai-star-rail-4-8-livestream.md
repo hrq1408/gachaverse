@@ -3,7 +3,7 @@ editorialId: honkai-star-rail-4-8-transmissao
 slug: honkai-star-rail-4-8-livestream
 status: published
 reviewed: true
-sourceRevision: 09ae6a0e4342b44af83c54d1be5d1d6a722c6cc386c6a158f2a351593fe4839c
+sourceRevision: 0107f1b522db9ef53fd05673cd2d889fc8158f41dab9510783cb5a49d4d7b56e
 title: "Honkai: Star Rail 4.8 livestream date, time and where to watch"
 description: Find the official Traveler from the Film Reel broadcast and convert the December 11 start time to your region.
 imageAlt: Space railway observation deck facing a luminous spiral.
@@ -22,3 +22,7 @@ The Zenless Zone Zero crossover brings Ellen and Astra Yao to Star Rail in 4.8. 
 ## What the Terra Innominata teaser says
 
 HoYoverse released a teaser pointing to a new course on **December 11**, the date of the Special Program. The teaser leaves character roles, banner dates and redemption codes unconfirmed. Watch the official replay to revisit the reveal.
+
+## Version 4.8 maintenance and preload
+
+Maintenance starts on **December 23 at 06:00 (UTC+8)**, which is **December 22 at 5 p.m. ET / 2 p.m. PT**. The five-hour estimate puts the expected end at 10 p.m. ET / 7 p.m. PT. Finish any activity that requires a connection before maintenance. Preloading opened on December 21 at 14:00 (UTC+8). HoYoverse lists approximate download sizes of **4.24 GB on PC** and **2.93 GB on mobile**. After the update, check in-game mail and Astra Yao’s login reward separately.
