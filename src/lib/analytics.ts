@@ -23,6 +23,8 @@ let lastPath = '';
 let currentLocation = '';
 let currentTitle = '';
 let previousLocation = '';
+let currentReferrer = '';
+let currentPageUrl = '';
 let entry: ReturnType<typeof entryAttribution> | undefined;
 let entrySent = false;
 let lastMeasuredPath = '';
@@ -34,8 +36,8 @@ function syncEngagement() {
   activeSince = undefined;
   if (elapsed > 0 && currentLocation && readPreference() === 'accepted') {
     command('event', 'user_engagement', {
-      engagement_time_msec: elapsed, page_location: currentLocation,
-      page_title: currentTitle, page_referrer: previousLocation,
+      engagement_time_msec: elapsed, page_location: currentPageUrl,
+      page_title: currentTitle, page_referrer: currentReferrer,
     });
   }
 }
@@ -62,7 +64,7 @@ function command(...args: unknown[]) {
 }
 
 export function startAnalytics() {
-  if (frame || !measurementId || !/^G-[A-Z0-9]+$/.test(measurementId)) return;
+  if (frame || readPreference() !== 'accepted' || !measurementId || !/^G-[A-Z0-9]+$/.test(measurementId)) return;
   if (!entrySent) {
     const navigation = performance.getEntriesByType('navigation')[0];
     entry = entryAttribution(location.origin, navigation?.name ?? location.href, document.referrer);
@@ -86,7 +88,7 @@ export function startAnalytics() {
 
 function initializeTag() {
   const win = tracker();
-  if (!win || !measurementId) return;
+  if (!win || !measurementId || readPreference() !== 'accepted') return;
   const doc = win.document;
   const policy = doc.createElement('meta');
   policy.name = 'referrer';
@@ -100,12 +102,9 @@ function initializeTag() {
   });
   command('consent', 'update', { analytics_storage: 'granted' });
   win.gtag('js', new Date());
-  const landing = pending.find(args => args[0] === 'event' && args[1] === 'page_view')?.[2] as
-    { page_location: string; page_referrer: string; page_title: string } | undefined;
   command('config', measurementId, {
     send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
-    cookie_domain: location.hostname, page_location: location.origin + '/', page_referrer: '',
-    page_title: 'GachaVerse', ...landing,
+    cookie_domain: location.hostname,
   });
   const script = doc.createElement('script');
   script.async = true;
@@ -133,7 +132,7 @@ export function stopAnalytics() {
   ready = false;
   pending = [];
   entry = undefined;
-  lastPath = currentLocation = previousLocation = currentTitle = '';
+  lastPath = currentLocation = previousLocation = currentTitle = currentReferrer = currentPageUrl = '';
   for (const cookie of document.cookie.split(';')) {
     const name = cookie.trim().split('=')[0];
     if (name === '_ga' || name === '_ga_' + measurementId?.slice(2)) {
@@ -144,7 +143,7 @@ export function stopAnalytics() {
 }
 
 export function trackPage(path: string, allowedPaths: readonly string[]) {
-  if (!tracker() || lastPath === path) return;
+  if (!tracker() || readPreference() !== 'accepted' || lastPath === path) return;
   syncEngagement();
   lastPath = path;
   previousLocation = currentLocation;
@@ -155,13 +154,14 @@ export function trackPage(path: string, allowedPaths: readonly string[]) {
   }
   currentTitle = document.title;
   resumeEngagement();
-  const context = { page_location: currentLocation, page_title: currentTitle, page_referrer: previousLocation };
-  command('set', context);
+  currentPageUrl = currentLocation + (entry?.campaign ?? '');
+  currentReferrer = entry?.referrer ?? previousLocation;
+  // Set the same context for automatic and manual events. A destination config
+  // would override later global context updates and pin it to the first route.
+  const fields = { page_location: currentPageUrl, page_title: currentTitle, page_referrer: currentReferrer };
+  command('set', fields);
   if (lastMeasuredPath === path) return;
   lastMeasuredPath = path;
-  const fields = entry
-    ? { ...context, page_location: currentLocation + entry.campaign, page_referrer: entry.referrer }
-    : context;
   command('event', 'page_view', fields);
   entrySent = true;
   entry = undefined;
@@ -178,6 +178,6 @@ export function trackPage(path: string, allowedPaths: readonly string[]) {
 
 export function trackAction(name: 'game_click' | 'article_read' | 'redemption_click' | 'redemption_code_copy' | 'redemption_game_select' | 'pity_calculation' | 'pity_banner_change' | 'pity_calculator_reset' | 'commercial_offer_click' | 'article_link_click' | 'editorial_headline_click' | 'editorial_card_click' | 'tool_link_click' | 'calendar_link_click', fields: Record<string, string>) {
   if (currentLocation && readPreference() === 'accepted') command('event', name, {
-    ...fields, page_location: currentLocation, page_title: currentTitle, page_referrer: previousLocation,
+    ...fields, page_location: currentPageUrl, page_title: currentTitle, page_referrer: currentReferrer,
   });
 }

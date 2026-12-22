@@ -3,7 +3,8 @@ import { isAbsolute, join, relative, sep } from 'node:path';
 import { parseArgs } from 'node:util';
 import { articles } from '../src/content/articles';
 import { officialChannels, scanFeeds } from './redemption-sources';
-import { collectInternationalSearchConsole, collectSearchConsole, parseInternationalMarkets } from './editorial-intelligence/search-console';
+import { collectDailySearch, collectInternationalSearchConsole, collectSearchConsole, comparisonWindows, parseInternationalMarkets } from './editorial-intelligence/search-console';
+import { collectAudience } from './editorial-intelligence/audience';
 import { seoOpportunities } from './editorial-intelligence/opportunities';
 import { editorialQueue } from './editorial-intelligence/queue';
 import { importTrends } from './editorial-intelligence/trends';
@@ -39,6 +40,9 @@ async function main() {
   const token = values.public ? undefined : process.env.GSC_ACCESS_TOKEN;
   const searchConsole = token ? await collectSearchConsole(token, now) : null;
   const international = token ? await collectInternationalSearchConsole(token, now, parseInternationalMarkets(values.markets)) : null;
+  const dailyRange = comparisonWindows(now)[0].current;
+  const dailySearch = token ? await collectDailySearch(token, dailyRange) : null;
+  const audience = output ? await collectAudience(process.env.GA4_PROPERTY_ID, process.env.GA4_ACCESS_TOKEN, dailyRange) : null;
   const trends = values.trends ? importTrends(await readFile(values.trends, 'utf8')) : null;
   const apiOnly = Boolean(process.env.YOUTUBE_DATA_API_KEY);
   const snapshotPath = process.env.EDITORIAL_YOUTUBE_SNAPSHOT;
@@ -53,7 +57,7 @@ async function main() {
   const queue = editorialQueue(articles, sources?.announcements ?? [], now, seo ?? undefined, trends ?? undefined);
   const report = {
     generatedAt: now.toISOString(), catalogArticles: articles.length,
-    searchConsole, international, seo, trends, youtube: sources ? { mode: snapshotPath ? 'snapshot' : apiOnly ? 'api' : 'atom',
+    searchConsole, international, dailySearch, audience, seo, trends, youtube: sources ? { mode: snapshotPath ? 'snapshot' : apiOnly ? 'api' : 'atom',
       videosChecked: sources.announcements.length, unavailableGames: sources.failures,
       collectedAt: 'collectedAt' in sources ? sources.collectedAt : null } : null,
     queue,
@@ -94,6 +98,13 @@ async function main() {
       (row ? n(row.clicks) + ' cliques e ' + n(row.impressions) + ' impressões' :
         market.status === 'unavailable' ? 'coleta interrompida neste recorte' : 'sem linhas disponíveis'));
   }
+  lines.push('', '## Comparação diária de audiência', '',
+    'Search Console usa horário do Pacífico. GA4 usa o fuso da propriedade. Cliques e sessões são métricas diferentes.',
+    'O JSON inclui os recortes completos. Sessões por hostname podem se sobrepor.',
+    'Search Console — ' + (dailySearch?.length ? dailySearch.length + ' linhas diárias finalizadas' : 'sem linhas diárias disponíveis'),
+    'GA4 — ' + (audience?.status ?? 'não executado'));
+  for (const row of dailySearch ?? []) lines.push('- ' + md(row.keys[0]) + ' — ' + n(row.impressions) + ' impressões, ' + n(row.clicks) + ' cliques e CTR de ' + n(row.ctr * 100) + '%.');
+  if (audience?.status === 'queried') for (const report of audience.reports) lines.push('- GA4 ' + report.name + ' — ' + report.status + ('httpStatus' in report ? ', HTTP ' + report.httpStatus : ''));
   lines.push('', '## Oportunidades observadas em 28 dias', '',
     'Os limiares são critérios de triagem. O JSON contém as linhas de evidência e os dados comparativos.', '');
   for (const item of seo?.keywords ?? []) lines.push('- Consulta **' + md(item.query) + '** — posição ' +
