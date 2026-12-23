@@ -3,8 +3,7 @@ status: publicado
 revisado: true
 titulo: "Fortnite Crew: tabela de V-Bucks e regras para reativar em dezembro"
 slug: fortnite-crew-niveis-v-bucks
-descricao: Compare os níveis Core, Bronze, Silver e Gold do Fortnite Crew e
-  confira o prazo para aproveitar a regra de reativação.
+descricao: "Confira quanto cada nível do Fortnite Crew paga, a regra de reativação de dezembro e como verificar se o Game Pass Ultimate já inclui o benefício."
 jogos: []
 categoria: noticias
 noticia: true
@@ -13,7 +12,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
-atualizacao: 2026-12-22
+atualizacao: 2026-12-23
 imagem: /images/artigos/fortnite-crew-niveis-v-bucks.webp
 textoAlternativo: Ilustração geométrica original de uma vitrine em órbita verde.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -24,11 +23,15 @@ fontes:
     url: https://www.epicgames.com/help/c-34254770/c-39884448/what-is-changing-in-fortnite-crew-on-december-5-2026-a19484226
   - titulo: Epic Games — cancelamento da renovação
     url: https://www.epicgames.com/help/c-34254770/c-39884448/a10258427
+  - titulo: Xbox Wire — Fortnite Crew no Game Pass Ultimate
+    url: https://news.xbox.com/en-us/2025/11/14/fortnite-crew-xbox-game-pass-ultimate-pc-play-anywhere/
 relacionados:
   - fortnite-infinite-como-funciona-sequencia
 ---
 
 O Fortnite Crew mudou em 5 de dezembro de 2026. Agora a quantidade mensal de V-Bucks depende do tempo consecutivo de assinatura. Confira qual nível se aplica antes de reativar ou renovar.
+
+Se você já assina o Xbox Game Pass Ultimate, o Fortnite Crew está incluído. Abra o Fortnite com a conta Epic vinculada ao perfil Xbox e confira a aba Crew antes de comprar outra assinatura. Se você já paga pelo Crew separadamente, confira onde a cobrança é gerenciada antes de alterar a renovação.
 
 ## Quanto cada nível entrega
 
