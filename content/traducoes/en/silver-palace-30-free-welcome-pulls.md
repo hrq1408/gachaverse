@@ -3,12 +3,13 @@ editorialId: silver-palace-30-invocacoes-boas-vindas
 slug: silver-palace-30-free-welcome-pulls
 status: published
 reviewed: true
-sourceRevision: 95cb2378d2f192a1176c6dd7a04391fbbed44755feeed75367678190164fdbb5
-title: "Silver Palace: how to claim 30 free welcome pulls"
-description: See when Silver Palace delivers its three welcome gifts, how to
-  unlock Mail and when the free pulls expire.
+sourceRevision: d207e9142435ca283a522ceffbdd04c7950360cde60ee296226a1275eaf59f70
+title: "Silver Palace: claim 30 free pulls from your mailbox"
+description: "Unlock Mail before the January 25 maintenance to receive 20 Judgement Shots and 10 Deduction Shots. Check each delivery’s expiry."
 imageAlt: Geometric illustration of welcome gifts.
 ---
+
+If you started after December 17, you can still receive all three welcome mail deliveries. Unlock Mail before January 25, 2027 at 05:59:59 (UTC+8), then open each message separately and check its expiry.
 
 Elementa announced thirty Silver Palace welcome pulls through in-game Mail from December 15 to 17, 2026. The gift includes twenty Judgement Shots for characters and ten Deduction Shots for Motives. The delivery schedule and the Mail unlock deadline use different time references. Here is how to read them and keep all three rewards.
 
