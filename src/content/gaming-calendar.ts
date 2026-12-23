@@ -18,6 +18,9 @@ export const freeGameSchema = base.extend({ kind:z.enum(accessKinds), stores:z.r
   .refine(row=>['keep','weekend','trial'].includes(row.kind) ? !!row.endsAt : row.kind !== 'permanent' || !row.endsAt);
 
 const dates = [
+  { article:'fortnite-festival-invernal-2026-presentes', title:'Fortnite · Winterfest 2026', platform:'Fortnite',
+    source:'https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home',
+    startsAt:'2026-12-17', endsAt:'2027-01-08', kind:'event', verifiedOn:'2026-12-23' },
   ...silverPalaceWelcomeMail.map(mail => ({
     article: 'silver-palace-30-invocacoes-boas-vindas', title: 'Silver Palace · 10 ' + mail.ticket, platform: 'Silver Palace',
     source: silverPalaceWelcomeSource, startsAt: mail.date, kind: 'event', verifiedOn: '2026-12-15',
