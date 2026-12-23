@@ -3,7 +3,7 @@ editorialId: fortnite-infinite-como-funciona-sequencia
 slug: fortnite-infinite-how-runs-work
 status: published
 reviewed: true
-sourceRevision: 8e55ad9ed1afe222d6ae568fb593d941e13cea879e4a0d13eee24e64b20dafa9
+sourceRevision: c826da31f7f9e66cdf85b5b0d3440e27e7ab6834c5b59ec0c6d6d55c37b9301c
 title: "Fortnite Infinite explained: how to start, pause and resume a run"
 description: Win an eligible match to start an Infinite run. Learn when returning to the lobby saves it and what changes for other players.
 imageAlt: Original geometric emblem in a violet orbit.
@@ -26,3 +26,7 @@ Check the mode in the lobby before playing for your next win. Epic introduced fi
 ## What to do when another Infinite joins
 
 If you entered without an active run, an Infinite joining still changes your options. Epic says anyone can find the Infinite-rarity weapons unlocked by the arrival. You can hunt for that loot without chasing the Infinite. If your goal is the mastery track, eliminating Infinites is what counts. Decide which goal matters before leaving cover to chase a player.
+
+## How to find an Infinite Anchor during Winterfest
+
+Epic says some presents in Crackshot’s Cabin include an Infinite Anchor as a bonus. Open presents on the account you use for Battle Royale and check the reward shown. The announcement does not identify a particular present that always gives you an Anchor. See our [Winterfest gifts guide](https://gachaversehub.com/en/guides/fortnite-winterfest-2026-gifts/) for event dates and outfit requirements.
