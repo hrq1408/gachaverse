@@ -3,7 +3,7 @@ editorialId: steam-lancamentos-promocoes-dezembro-2026
 slug: steam-lanzamientos-ofertas-diciembre-2026
 status: published
 reviewed: true
-sourceRevision: 268cb1ca6ba3dc2ca8cc3b6903fd9720bf751554efc70c0992ab379dfc2fc26e
+sourceRevision: 8b55393d2e5fcf672a0f2b33b86ded0e61ce5af1171aaade42d90994fe6bbd33
 title: "Steam en diciembre de 2026: lanzamientos y rebajas de invierno"
 description: Consulta los próximos estrenos de Steam y distingue las ofertas de reserva de las rebajas de invierno.
 imageAlt: Tienda de videojuegos futurista iluminada entre la nieve.
@@ -26,3 +26,7 @@ El desarrollador de Citystate Metropolis incluye la zonificación libre y un edi
 Consulta cuánto cuesta la edición que quieres y cuándo caduca su oferta. Valve confirma el periodo general de las rebajas, pero la participación y los precios dependen de cada juego. Guarda los títulos que quieras comparar en la lista de deseados y consulta nuestro [calendario de lanzamientos](/es/lanzamientos/).
 
 **Cómo comprobar una oferta de la Winter Sale:** Valve fijó la promoción del 17/12/2026 al 04/01/2027 a las 10:00 del Pacífico en ambas fechas. Antes de pagar, abre la página del producto con tu cuenta y revisa la edición, el contenido del paquete y la fecha límite. Si ya tienes el juego base y solo quieres una expansión, compara el total de la cesta con el precio de la expansión por separado. Si compras para otra persona, comprueba la opción de regalo y las condiciones para la cuenta de destino.
+
+## Antes de pagar: comprueba el lote y la cuenta de destino
+
+Las rebajas ya están en marcha y terminan el **4 de enero a las 19:00 en la España peninsular**. Si ya tienes el juego base, compara la expansión por separado con el total de la edición completa en el carrito. Antes de regalar un DLC, comprueba si la otra persona tiene el juego base. Steam también puede limitar el envío por región o tipo de lote. Si no puedes seleccionar a la persona en el carrito, revisa esas condiciones antes de cambiar de edición. Consulta también el plazo de la oferta en la página del producto.

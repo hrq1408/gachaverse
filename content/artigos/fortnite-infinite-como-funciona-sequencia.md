@@ -13,7 +13,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
-atualizacao: 2026-12-21
+atualizacao: 2026-12-23
 imagem: /images/artigos/fortnite-infinite-como-funciona-sequencia.webp
 textoAlternativo: Emblema geométrico original em uma órbita violeta.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -22,6 +22,8 @@ fontes:
     url: https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning
   - titulo: Epic Games — Fortnite Infinite v44.00 update notes
     url: https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80?lang=en-US
+  - titulo: Epic Games — presentes do Festival Invernal
+    url: https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home
 relacionados:
   - the-game-awards-2026
 ---
@@ -43,3 +45,7 @@ Confira o modo no lobby antes de jogar pela próxima vitória. A Epic anunciou Z
 ## Como jogar quando outro Infinite entra
 
 Se você entrou na partida sem uma sequência, a chegada de um Infinite também muda suas opções. A Epic confirma que as armas de raridade Infinite liberadas pela entrada ficam disponíveis para qualquer jogador. Você pode procurar esse saque sem perseguir o Infinite. Se a meta for a trilha de maestria, a regra é diferente: o avanço vem das eliminações de Infinites. Decida qual é sua meta antes de abandonar a posição para perseguir alguém.
+
+## Como conseguir uma Âncora Infinita no Festival Invernal
+
+A Epic informa que alguns presentes do Chalé do Atira-nozes incluem uma Âncora Infinita como bônus. Abra os presentes na conta em que você joga Battle Royale e confira a recompensa exibida. O anúncio não identifica um presente específico que sempre entregue a Âncora. Veja o [guia de presentes do Festival Invernal](/artigos/fortnite-festival-invernal-2026-presentes/) para conferir as datas do evento e os requisitos dos trajes.
