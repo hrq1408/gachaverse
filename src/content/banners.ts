@@ -22,6 +22,7 @@ const entry = z.object({
   startTime: z.iso.time({ precision: -1 }).optional(),
   end: z.iso.date(),
   endTime: z.union([z.iso.time({ precision: -1 }), z.iso.time({ precision: 0 })]),
+  endInstant: z.iso.datetime({ offset: true }).optional(),
   verifiedOn: z.iso.date().optional(),
   pityFamily: z.enum(['personagem', 'cone']).optional(),
 }).strict().refine(row => (new URL(row.source).hostname === new URL(sources[row.game]).hostname ||
@@ -47,7 +48,14 @@ const wuwa = { game: 'wuthering-waves', source: sources['wuthering-waves'], vers
 const wuwaPhase2 = { ...wuwa, source: 'https://wutheringwaves.kurogames.com/en/main/news/detail/5830',
   start: '2026-12-03', startTime: '10:00', end: '2026-12-21', endTime: '11:59' } as const;
 
+const hsr48 = { ...hsr, source: 'https://www.hoyolab.com/article/47904098', version: '4.8', start: '2026-12-23' } as const;
+const hsrCollabEnd = { end: '2027-02-01', endTime: '03:59', endInstant: '2027-02-01T03:59:00+08:00' } as const;
+
 export const banners = validateBanners([
+  { ...hsr48, ...hsrCollabEnd, id: 'hsr-48-colab-personagens', kind: 'personagem', highlights: ['Ellen', 'Astra Yao'], pityFamily: 'personagem' },
+  { ...hsr48, ...hsrCollabEnd, id: 'hsr-48-colab-cones', kind: 'equipamento', highlights: ['No Shifts on Rainy Days', 'Shine Bright Like Her'], pityFamily: 'cone' },
+  { ...hsr48, id: 'hsr-48-robin-summeretto', kind: 'personagem', highlights: ['Robin • Summeretto'], end: '2027-01-13', endTime: '11:59', pityFamily: 'personagem' },
+  { ...hsr48, id: 'hsr-48-rise-and-sing', kind: 'equipamento', highlights: ['Rise and Sing'], end: '2027-01-13', endTime: '11:59', pityFamily: 'cone' },
   { ...hsr, id: 'hsr-47-aha', kind: 'personagem', highlights: ['Aeon ★ Aha'], end: '2026-12-22', endTime: '15:00', pityFamily: 'personagem' },
   { ...hsr, id: 'hsr-47-cone-aha', kind: 'equipamento', highlights: ['Upon the First Echo of Aha'], end: '2026-12-22', endTime: '15:00', pityFamily: 'cone' },
   { ...hsr, id: 'hsr-47-retornos', kind: 'personagem', highlights: ['Silver Wolf LV.999', 'Sparxie', 'Yao Guang'], end: '2026-12-02', endTime: '11:59' },
@@ -100,8 +108,8 @@ export function bannerStatus(banner: Banner, now: number) {
   const hour = 3600000;
   const start = Date.parse(banner.start + 'T' + (banner.startTime ?? '00:00') + 'Z');
   const end = Date.parse(banner.end + 'T' + banner.endTime + 'Z');
-  if (now >= end + 12 * hour) return 'Encerrado';
+  if (banner.endInstant ? now >= Date.parse(banner.endInstant) : now >= end + 12 * hour) return 'Encerrado';
   if (now < start - 14 * hour) return 'Programado';
-  if (now >= start + (banner.startTime ? 12 : 36) * hour && now < end - 14 * hour) return 'Em andamento';
+  if (now >= start + (banner.startTime ? 12 : 36) * hour && now < (banner.endInstant ? Date.parse(banner.endInstant) : end - 14 * hour)) return 'Em andamento';
   return 'Confira no servidor';
 }

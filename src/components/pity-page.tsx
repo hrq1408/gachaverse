@@ -4,6 +4,7 @@ import { AdSlot } from '@/features/advertising/components';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { Calculator, CalculatorForm } from '@/features/pity/components/calculator';
+import { genshinCharacters, genshinCharacterCopy } from '@/features/pity/config/genshin-characters';
 import { starRail } from '@/features/pity/config/games';
 import type { Locale } from '@/i18n/locales';
 import { localizedArticlePath, toolsDirectoryPath } from '@/i18n/visual-content';
@@ -93,6 +94,17 @@ export function PityPage({ locale }: { locale: Locale }) {
       <p className="eyebrow mt-5">Honkai: Star Rail</p><h1>{locale === "en" ? <><em>Pity</em> calculator</> : <>{c.title} <em>pity</em></>}</h1>
       <p className="intro">{c.intro}</p></header>
     <Suspense fallback={<CalculatorForm game={rules} locale={locale} />}><Calculator game={rules} locale={locale}/></Suspense>
+    <section id="genshin-impact" className="my-8" aria-labelledby="genshin-planner-title">
+      <h2 id="genshin-planner-title">{genshinCharacterCopy[locale].title}</h2>
+      <p>{genshinCharacterCopy[locale].scope}</p>
+      <CalculatorForm locale={locale} game={locale === 'pt-BR' ? genshinCharacters : {
+        ...genshinCharacters,
+        ...(locale === 'en' ? { currency: 'Primogems', currencySingular: 'Primogem', tickets: 'Intertwined Fates' }
+          : { currency: 'Protogemas', currencySingular: 'Protogema', tickets: 'Destinos entrelazados' }),
+        banners: genshinCharacters.banners.map(banner => ({ ...banner, label: locale === 'en' ? 'Character Event Wish' : 'Gachapón promocional de personaje' })),
+      }} />
+      <p><a href="https://support.hoyoverse.com/hc/en-us/articles/50333940684953-How-does-the-Wish-guarantee-system-work">{genshinCharacterCopy[locale].source}</a></p>
+    </section>
     <SilverPalaceCalculator locale={locale} />
     <SupportCallout locale={locale} />
     <section className="prose pity-guide"><h2>{c.usage}</h2>

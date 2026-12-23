@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
-atualizacao: 2026-12-15
+atualizacao: 2026-12-18
 imagem: /images/artigos/petit-planet-erros-iniciantes.webp
 textoAlternativo: Bolsa de viagem aberta com relógio e envelope num banco de estação.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
@@ -24,6 +24,8 @@ fontes:
     url: https://planet.hoyoverse.com/en-us/?shareCode=CJ73QZ2N
   - titulo: HoYoverse — Resgate oficial
     url: https://planet.hoyoverse.com/en-us/redeem
+  - titulo: HoYoverse — aviso de segurança de conta
+    url: https://planet.hoyoverse.com/en-us/news/168410
 relacionados:
   - petit-planet-guia-iniciantes
   - petit-planet-starsea-call
@@ -54,3 +56,7 @@ Abra a oferta antes de gastar. Se quer uma peça específica, confira o resgate 
 Distinga **UTC+8** de **horário do servidor**. Um aviso com UTC+8 pode ser convertido diretamente para Brasília. Quando o aviso usa o relógio do servidor, siga a hora exibida no jogo. Anote os prazos separadamente na [Central de Petit Planet](/ferramentas/petit-planet/), com uma tarefa para participar e outra para recolher o prêmio.
 
 Se você participou do evento web **Launch a Planet**, o bônus tem uma regra diferente de um código comum. O evento já encerrou e o prêmio é enviado em lotes pelo correio do jogo. Para se qualificar, use a mesma conta HoYoverse da participação e crie um personagem até 30/12/2026 às 23h59 (UTC+8). Exemplo: se o código comum entrou mas o bônus do evento ainda não chegou, verifique a conta e o prazo do evento separadamente antes de tentar resgatar o código de novo.
+
+## Uma oferta de recompensa pede acesso à sua conta
+
+Se alguém promete recuperar seu planeta ou entregar um prêmio em troca de acesso à conta, interrompa o contato. Para progresso ausente, confira sua conta e seu servidor e procure o suporte dentro do jogo. Informe o que viu e quando aconteceu, sem compartilhar senha ou código de autenticação. [Comunicado oficial](https://planet.hoyoverse.com/en-us/news/168410).

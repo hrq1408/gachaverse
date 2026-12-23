@@ -3,13 +3,15 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-events
 status: published
 reviewed: true
-sourceRevision: c11fa9b233594ee73c526c861f4b9893d91d4158d5ec4382473f511676c2ae4f
-title: "Genshin Impact 7.3: confirmed characters, banners and events"
-description: See the December 16 release, both Event Wish phases, and what the Version 7.3 preview confirmed.
+sourceRevision: 0cf2e72362b9386d847c32280f5d8a591203f3c14ec5382f83dbbd170822d592
+title: "Genshin Impact 7.3 banners: Anastasya, Danica and Phase 1 end date"
+description: "See when Phase 1 ends, which four-stars appear on both banners, and how character banner pity is shared."
 imageAlt: Two banners above a lantern-lit alpine square.
 ---
 
-Genshin Impact **7.3**, *The World She Loves*, launches **December 16**. The official preview separates two debut characters from two reruns. Check your server’s Event Wish screen for exact cutoff times.
+**Anastasya (Cryo) and Danica (Electro)** run together in Phase 1 through **January 5, 2027**. Check the in-game countdown for your server. Both Character Event Wishes feature Alyosha, Layla and Sucrose and share a pity counter. Weapon Wishes use a separate counter.
+
+Genshin Impact **7.3**, *The World She Loves*, launched on **December 16**. The official preview separates two debut characters from two reruns. Check your server’s Event Wish screen for exact cutoff times.
 
 ## Which characters are in each phase?
 
@@ -26,7 +28,7 @@ The preview highlighted “The Wind’s Refrain, the Flower’s Name”, “A St
 
 ## Maintenance and preparation
 
-Maintenance starts at **06:00 UTC+8 on December 16** (**22:00 UTC on December 15**). HoYoverse estimates five hours, which puts the expected reopening at 03:00 UTC on December 16. Finish any activities with approaching deadlines beforehand and check the [maintenance notice](https://www.hoyolab.com/article/47787792) for the reopening.
+Maintenance was scheduled to start at **06:00 UTC+8 on December 16** (**22:00 UTC on December 15**). HoYoverse estimates five hours, which puts the expected reopening at 03:00 UTC on December 16. Finish any activities with approaching deadlines beforehand and check the [maintenance notice](https://www.hoyolab.com/article/47787792) for the reopening.
 
 After the update, use the [official Phase I preview](https://www.hoyolab.com/article/47788213) to separate permanent activities from limited-time rewards. Check the individual notices for eligibility and server deadlines.
 

@@ -3,7 +3,7 @@ editorialId: fortnite-crew-niveis-v-bucks
 slug: fortnite-crew-niveles-pavos
 status: published
 reviewed: true
-sourceRevision: 4c08e0cf7aa73ab02f59e412bc0405b8831dba17971d4ac644cef10937a5a09c
+sourceRevision: aaff44de4a14cba6cccc880d73385a868cc07d26f166ed242405cd9455bcb927
 title: "Club de Fortnite: niveles de paVos y reactivación en diciembre"
 description: Compara los cuatro niveles mensuales de paVos del Club de Fortnite
   y comprueba el plazo para recuperar tu nivel al reactivar.
@@ -30,3 +30,7 @@ La transición va del 6 de diciembre hasta el 31 de diciembre a las 23:59 ET (1 
 ## Pases, lotes y XP de grupo
 
 El pase de batalla, el pase musical, el pase LEGO y Rocket Pass Premium siguen incluidos. El pase de Orígenes terminó el 5 de diciembre y el último lote del Club llega en diciembre. Los estilos de legado de los lotes que ya tienes se entregan en diciembre aunque no tengas una suscripción activa. El miembro recibe un 20% más de XP de Fortnite; los compañeros sin Club reciben un 10% cuando juegan con él. Los bonos de grupo no se acumulan.
+
+## Cómo cancelar la renovación y comprobar tu nivel
+
+Compara el fin de tu período pagado con el plazo de reactivación indicado arriba. Desactiva la renovación en la plataforma donde contrataste la suscripción. Los beneficios siguen disponibles hasta el final del período pagado. Si tuviste seis meses consecutivos y después volviste durante dos, la regla de diciembre toma el tramo continuo más reciente. Comprueba el nivel en la pestaña del Club antes de pagar.

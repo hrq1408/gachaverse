@@ -3,7 +3,7 @@ editorialId: petit-planet-erros-iniciantes
 slug: petit-planet-errores-principiantes
 status: published
 reviewed: true
-sourceRevision: 0ee7817bd7f229af0c7c3a41d0db0519eb99a3e9bb16b147d873e1288725c220
+sourceRevision: 09eecc5b230522db2c8bdf7f773e017859b9c5d1dcea07da7a8cd2bd2e5f91a4
 title: "Errores de principiantes en Petit Planet: servidores, premios y silbatos"
 description: Diagnostica el progreso perdido, los premios pendientes y los silbatos incompatibles antes de gastar recursos.
 imageAlt: Bolsa de viaje abierta con reloj y sobre en el banco de una estación.
@@ -33,3 +33,7 @@ Abre la selección antes de gastar. Si buscas una pieza concreta, consulta el ca
 Distingue **UTC+8** de la **hora del servidor**. Si el aviso indica UTC+8, puedes convertir la hora a tu zona. Si usa la hora del servidor, sigue el reloj del juego. Anota los plazos en el [centro de Petit Planet](/ferramentas/petit-planet/) con tareas separadas para participar y cobrar el premio.
 
 Si participaste en el evento web **Launch a Planet**, su recompensa sigue reglas distintas a las de un código normal. El evento terminó y los premios se envían por lotes al correo del juego. Para reunir los requisitos, usa la misma cuenta de HoYoverse con la que participaste y crea un personaje antes del 30/12/2026 a las 23:59 (UTC+8). Por ejemplo, si un código normal funcionó pero sigue faltando la recompensa del evento, comprueba la cuenta y el plazo del evento por separado antes de volver a probar el código.
+
+## Una oferta de recompensa pide acceso a tu cuenta
+
+Si alguien promete recuperar tu planeta o entregarte un premio a cambio de acceso a tu cuenta, corta el contacto. Si no aparece tu progreso, verifica la cuenta y el servidor y acude al soporte dentro del juego. Describe qué ocurrió y cuándo, y mantén en privado la contraseña y los códigos de acceso. [Aviso oficial](https://planet.hoyoverse.com/en-us/news/168410).

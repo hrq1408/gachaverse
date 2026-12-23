@@ -2,7 +2,7 @@ import { finding, has, text, type Rule } from './schema';
 const woo35 = 'https://wutheringwaves.kurogames.com/en/main/news/detail/5091';
 
 export default [
-    finding('baizhi-starter', 'survival', 'positive', 'https://wutheringwaves.fandom.com/wiki/Outro_Skill',
+    finding('baizhi-starter', 'survival', 'positive', 'https://www.prydwen.gg/wuthering-waves/characters/baizhi',
       text('Baizhi oferece cura ao trocar de personagem com a Habilidade de Saída. Acumule Energia Concerto com ela antes de passar para Rover quando precisar da cura.',
         'Baizhi can heal through her Outro Skill. Build Concerto Energy on her before switching to Rover when healing is needed.',
         'Baizhi puede curar con su Habilidad Outro. Acumula Energía de Concierto antes de cambiar a Rover cuando necesites curación.'), has('baizhi','rover-spectro')),
@@ -10,10 +10,10 @@ export default [
       text('Hsin causa dano Electro e de Habilidade de Ressonância. Suoming oferece amplificação desses dois tipos. Planeje a troca para Hsin após preparar a amplificação.',
         'Hsin deals Electro and Resonance Skill damage. Suoming amplifies both. Prepare the amplification before switching to Hsin.',
         'Hsin inflige daño Electro y de Habilidad de Resonancia. Suoming amplifica ambos. Prepara la amplificación antes de cambiar a Hsin.'), has('hsin','suoming')),
-    finding('mortefi-jiyan', 'rotation', 'positive', 'https://wuwaguide.kurogames.com/en/?role_id=1204&strategy_id=14105',
-      text('A Habilidade de Saída de Mortefi beneficia Ataques Pesados. Acumule Energia Concerto e troque diretamente para Jiyan antes da janela de dano.',
-        'Mortefi’s Outro benefits Heavy Attacks. Build Concerto Energy and switch straight to Jiyan before his damage window.',
-        'La Habilidad Outro de Mortefi beneficia los Ataques Fuertes. Acumula Energía de Concierto y cambia directamente a Jiyan antes de su ventana de daño.'), has('mortefi','jiyan')),
+    finding('mortefi-jiyan', 'rotation', 'positive', 'https://www.prydwen.gg/wuthering-waves/characters/mortefi',
+      text('A Habilidade de Saída de Mortefi beneficia Ataques Pesados. Acumule Energia Concerto e troque diretamente para Jiyan antes da janela de dano. Sair de Jiyan encerra o bônus.',
+        'Mortefi’s Outro benefits Heavy Attacks. Build Concerto Energy and switch straight to Jiyan before his damage window. Switching away from Jiyan ends the buff.',
+        'La Habilidad Outro de Mortefi beneficia los Ataques Fuertes. Acumula Energía de Concierto y cambia directamente a Jiyan antes de su ventana de daño. Cambiar de nuevo termina la bonificación.'), has('mortefi','jiyan')),
     finding('suisui-yangyang', 'synergy', 'conditional', woo35,
       text('A Kuro descreve Yangyang: Xuanling como atacante principal de Ataque Pesado e Suisui como suporte com amplificação de dano. Confira o alvo e as condições da amplificação antes de fixar a ordem das trocas.',
         'Kuro describes Yangyang: Xuanling as a Heavy Attack main damage dealer and Suisui as a support with damage amplification. Check the buff target and conditions before locking in swap order.',

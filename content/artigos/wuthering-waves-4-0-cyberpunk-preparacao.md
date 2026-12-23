@@ -15,7 +15,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-14
-atualizacao: 2026-12-14
+atualizacao: 2026-12-22
 imagem: /images/artigos/wuthering-waves-4-0-cyberpunk-preparacao.webp
 textoAlternativo: Estandarte geométrico em um fundo estrelado rosa e roxo.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -25,6 +25,10 @@ fontes:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5878
   - titulo: Wuthering Waves — trailer oficial Time to Dream
     url: https://www.youtube.com/watch?v=N5bYI5AH5as
+  - titulo: Kuro Games — manutenção de Wuthering Waves 4.0
+    url: https://wutheringwaves.kurogames.com/pt-BR/main/news/detail/5917
+  - titulo: Kuro Games — conteúdo e banners da versão 4.0
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5930
 relacionados:
   - wuthering-waves-3-8-eventos-dezembro
 ---
@@ -46,3 +50,11 @@ Imagine que você tem interesse tanto no banner atual quanto na colaboração e 
 ## O que conferir no jogo depois da atualização
 
 O dia 22 foi divulgado em UTC+8. Consulte o horário local de manutenção no aviso da sua plataforma antes de organizar a sessão. Ao entrar, confira o início e o fim de cada Convene, o histórico e as regras exibidas para o banner escolhido. Faça a mesma conferência antes de usar recursos na troca. Os códigos distribuídos na transmissão de 11 de dezembro já expiraram. Para conferir outras recompensas, abra a [central de códigos de Wuthering Waves](/jogos/wuthering-waves/codigos/) e veja o prazo de cada registro.
+
+## Horário da atualização e compensação
+
+A Kuro Games programou a manutenção entre **04h e 11h de 22 de dezembro (UTC+8)**, das **17h de 21 de dezembro à meia-noite de 22 de dezembro em Brasília**. A compensação de manutenção é de **300 Astrites e dois Solventes Cristalinos** para quem criou o personagem e desbloqueou o correio antes do início. Resgate pelo correio antes da próxima manutenção de versão. Os eventos de login Gifts of Wilderness e Dream in the Shell têm avisos próprios. Confira os requisitos e os prazos de cada um antes de incluir suas recompensas no orçamento do Convene.
+
+## Como separar os banners da colaboração e da versão 4.0
+
+Anna é uma Ressonadora Fusion que usa retificador, e Lucielle é Spectro e usa pistolas. A Kuro lista ambas em Convocações próprias da versão 4.0, separadas das Convocações de Cyberpunk. Se você guarda recursos para a colaboração, confira o nome do destaque e o tipo de moeda na tela antes de confirmar. Para explorar Sierra Buffalo, avance pelo Ato I do Capítulo V da missão principal.

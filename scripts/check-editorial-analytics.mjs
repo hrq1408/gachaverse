@@ -53,13 +53,25 @@ try {
             const commands = iframe.contentWindow.dataLayer.map(args => Array.from(args));
             return {
               views: commands.filter(args => args[0] === 'event' && args[1] === 'page_view').map(args => args[2]),
-              engagement: commands.find(args => args[1] === 'user_engagement')?.[2]?.engagement_time_msec,
+              engagement: commands.find(args => args[1] === 'user_engagement')?.[2],
+              context: commands.find(args => args[0] === 'set' && args[1]?.page_location)?.[1],
+              config: commands.find(args => args[0] === 'config')?.[2],
             };
           });
           assert.equal(measurement.views.length, 1);
           assert.equal(measurement.views[0].page_referrer, 'https://example.org/');
           assert.equal(measurement.views[0].page_location, origin + home + '?utm_source=editorial&utm_medium=test&utm_campaign=meta_center');
-          assert.ok(measurement.engagement > 0);
+          assert.ok(measurement.engagement.engagement_time_msec > 0);
+          for (const key of ['page_location', 'page_referrer', 'page_title']) {
+            assert.equal(measurement.engagement[key], measurement.views[0][key]);
+            assert.equal(measurement.context[key], measurement.views[0][key]);
+            assert.equal(measurement.config[key], undefined);
+          }
+          await page.evaluate(path => history.pushState({}, '', path), locale === 'pt-BR' ? '/noticias/' : locale === 'en' ? '/en/news/' : '/es/noticias/');
+          await page.waitForFunction(sel => document.querySelector(sel)?.contentWindow?.dataLayer?.filter(args => args[1] === 'page_view').length === 2, selector);
+          const nextView = await page.locator(selector).evaluate(iframe => iframe.contentWindow.dataLayer.filter(args => args[1] === 'page_view')[1][2]);
+          assert.equal(nextView.page_referrer, origin + home);
+          assert.equal(new URL(nextView.page_location).search, '');
           const metaPath = { 'pt-BR': '/ferramentas/build-lab/', en: '/en/meta-center/', es: '/es/centro-meta/' }[locale];
           await page.clock.install();
           await page.goto(origin + metaPath + '?utm_source=editorial&utm_medium=test&utm_campaign=meta_center');

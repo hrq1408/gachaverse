@@ -3,13 +3,13 @@ editorialId: genshin-anastasya-ou-danica
 slug: genshin-anastasya-o-danica
 status: published
 reviewed: true
-sourceRevision: 7bd06cc5e6acbb35d96bb1f42a6c6a1eb5f545af6ca5ee7d69eb963e4581bb12
-title: "Anastasya o Danica: comparativa preliminar de Genshin Impact 7.3"
-description: Compara las funciones anunciadas de Anastasya y Danica y elige qué probar antes de gastar protogemas.
+sourceRevision: 08449decb5d2329a2f1c46f013dce01978b17b300aaca66b92241aae6dd95bc1
+title: "Anastasya o Danica: daño o apoyo en Genshin Impact 7.3"
+description: Compara las funciones de Anastasya y Danica, qué observar en sus pruebas y cómo planificar los deseos de la fase I.
 imageAlt: Balanza morada de dos platillos
 ---
 
-**Anastasya y Danica** debutan tras la actualización del 16 de diciembre. Las presentaciones permiten comparar su papel anunciado. Para decidir, espera a probar sus versiones finales y revisa qué hueco tienes en tu equipo.
+**Anastasya y Danica** debutaron en la fase I de Genshin 7.3. Anastasya puede infligir daño dentro y fuera del campo. Danica aporta apoyo Electro. Empieza por la función que necesita tu equipo.
 
 ## Qué aporta cada una
 
@@ -25,3 +25,7 @@ La presentación describe dos estilos para Anastasya: al pulsar la Habilidad Ele
 Parte de un equipo que ya tengas. Fíjate en el tiempo en campo y en las condiciones de activación de cada efecto. Después consulta la [guía de pity de Genshin](https://gachaversehub.com/es/guias/genshin-impact-pity-gachapones/) y las [fases de la 7.3](https://gachaversehub.com/es/guias/genshin-impact-7-3-banners-eventos/).
 
 **¿Cómo elegir sin gastar por impulso?** Empieza por identificar el puesto que quieres cubrir. Si tu equipo ya tiene una rotación que funciona, apunta quién saldría y qué tarea debe seguir cubierta. Compara las condiciones de ambos talentos oficiales antes de asumir que basta con cambiar de elemento. Si pruebas los dos personajes, usa el mismo objetivo en cada prueba: entender el orden de las habilidades, observar si se cumple la condición del talento y comprobar si el cambio encaja en el tiempo en campo del equipo. Si ninguno resuelve el problema, guarda los Destinos para una necesidad más clara.
+
+## Calcula el presupuesto antes de tirar
+
+Los dos gachapones de personaje de la fase I comparten el contador de garantía. El aviso oficial fija el cierre el 5 de enero a las 17:59. Confirma la hora de tu servidor en Detalles. Si puedes reservar deseos para un solo destacado, abre el [planificador de Genshin](https://gachaversehub.com/es/calculadora-pity/#genshin-impact) antes de cambiar de gachapón. Si te preocupa el tiempo en campo, prueba primero a Anastasya. Si te falta apoyo Electro, empieza por Danica.

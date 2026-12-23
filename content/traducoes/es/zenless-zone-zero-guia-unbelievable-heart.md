@@ -3,7 +3,7 @@ editorialId: zenless-zone-zero-unbelievable-heart
 slug: zenless-zone-zero-guia-unbelievable-heart
 status: published
 reviewed: true
-sourceRevision: 4ca3d84ca79f02991927ee404a1d39ef6ec2cd59af17db1db5c3dfc0e2b58c31
+sourceRevision: c35ba4e6fc443a8007f7ba59f2dc2656e3b3384d23d90f80697ec2cd406d14d3
 title: "Unbelievable Heart en Zenless Zone Zero: cómo leer las 14 notas"
 description: Consulta fechas, requisitos, Heart Cards, Battery Charge y
   recompensas del evento Unbelievable Heart de Zenless Zone Zero.
@@ -27,3 +27,7 @@ Con dos lecturas al día, siete días de progreso bastan para completar las 14 n
 ## Dónde comprobar las recompensas
 
 Al leer las notas y revisar sus insignias de avatar obtienes los Heartfelt Gifts correspondientes. Los obsequios cambian según la nota. Sus detalles aparecen en la esquina inferior izquierda del panel del evento, donde puedes identificar qué falta por recoger. HoYoverse confirma Películas, Boopons y materiales de mejora, sin publicar una suma total en el texto. Usa la [central de códigos de Zenless Zone Zero](/es/codigos/zenless-zone-zero/) para las recompensas de canje, que tienen plazos propios.
+
+## Cómo organizar los eventos del 23 de diciembre
+
+HoYoverse anunció que En-Nah Into Your Lap y Operation Maximum Decibels estarán disponibles del 23 de diciembre a las 10:00 al 12 de enero a las 03:59, hora del servidor. El primero entrega 10 Bangbupones por siete días de inicio de sesión y exige nivel 5, terminar el prólogo y desbloquear Eventos. Maximum Decibels requiere nivel 20 y el intermedio del capítulo 1. Consulta cada panel durante la misma sesión. Unbelievable Heart termina antes que los otros dos.
