@@ -3,6 +3,7 @@
 import {useEffect, useId, useState, useSyncExternalStore} from 'react';
 import type {freeGameCalendar, gamingCalendar} from '@/content/gaming-calendar';
 import type {Locale} from '@/i18n/locales';
+import {calendarFile} from '@/lib/gaming-ics';
 import {availability, platformMatches} from '@/lib/gaming-availability';
 
 type Entry = (typeof freeGameCalendar | typeof gamingCalendar)[number];
@@ -79,6 +80,11 @@ export function ScheduleGrid({ entries, locale, free, compact, snapshot, article
        {(free || row.endsAt) && <p><strong>{copy[state]}</strong>{deadline !== undefined && <> · {copy.left}: {hours.format(Math.max(1,Math.ceil((deadline-now)/3_600_000)))}</>}</p>}
        {row.verifiedOn && <p>{copy.checked} <time dateTime={row.verifiedOn}>{fmt(row.verifiedOn)}</time></p>}
        <a href={row.source}>{copy.source}<span className="sr-only"> · {row.title}</span></a>
+       {!compact && !row.precision && <p><a download={row.article + '.ics'}
+         href={'data:text/calendar;charset=utf-8,' + encodeURIComponent(calendarFile(row, snapshot))}>
+         {{ 'pt-BR': 'Salvar no calendário (.ics)', en: 'Save to calendar (.ics)', es: 'Guardar en el calendario (.ics)' }[locale]}
+         <span className="sr-only"> · {row.title}</span>
+       </a></p>}
        {articleLinks[row.article] && <p><a href={articleLinks[row.article]}>{guideLabels[locale]}<span className="sr-only"> · {row.title}</span></a></p>}
        {'stores' in row && row.stores && Object.entries(row.stores).map(([name,url])=><p key={name}><a href={url}>{name}<span className="sr-only"> · {row.title}</span></a></p>)}
      </li>;
