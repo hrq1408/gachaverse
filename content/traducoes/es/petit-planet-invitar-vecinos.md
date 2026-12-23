@@ -3,7 +3,7 @@ editorialId: petit-planet-convidar-vizinhos
 slug: petit-planet-invitar-vecinos
 status: published
 reviewed: true
-sourceRevision: 90827277e443c7b171273d654174b592c28fdf07fee91710b51fa8b80f8c9580
+sourceRevision: f060ef7ee6eb467685fd20bfdfedf4e936955126ebad3bf1638693d0ee653b65
 title: Cómo encontrar e invitar vecinos en Petit Planet
 description: Registra encuentros, distingue residentes de visitantes y comprueba los requisitos de invitación en Petit Planet.
 imageAlt: Un sendero iluminado entre dos casas de un pequeño planeta.
@@ -27,3 +27,7 @@ imageAlt: Un sendero iluminado entre dos casas de un pequeño planeta.
 Registra los encuentros en la categoría Vecinos del [centro de Petit Planet](/ferramentas/petit-planet/).
 
 Después de conocer a un vecino en un islote, abre **Starcove** en el teléfono del juego y busca su perfil. La guía oficial indica que puedes invitarlo a mudarse al alcanzar el nivel 3 de vínculo, desde Starcove o en persona. Si la opción aún no aparece, revisa el perfil y mejora el vínculo hablando con el vecino, reencontrándolo en viajes o eligiendo un regalo adecuado. Si ya alcanzaste el nivel 3, comprueba si queda espacio en el planeta antes de gastar otro regalo. Por ejemplo, si aparece el contacto pero la mudanza sigue sin confirmarse, registra el encuentro y deja la mudanza pendiente.
+
+## Los vecinos de temporada tienen un plazo
+
+Para Heyu, Medowlyn y Rebella, HoYoverse indica que debes encontrarte dos veces con cada vecino en la Starsea y alcanzar el nivel de vínculo 2 o superior antes del final de la temporada. Así conservarás la opción de invitarlo después. Si ya tienes nivel 2 pero solo lo has visto una vez, prioriza el segundo encuentro antes de dedicar más recursos al vínculo. [Aviso oficial](https://planet.hoyoverse.com/en-us/news/168255).

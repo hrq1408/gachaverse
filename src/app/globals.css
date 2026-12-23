@@ -194,7 +194,7 @@ h1 em { color: var(--color-highlight); font-style: normal; }
 .redemption-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
 .redemption-filters > div { flex: 1 1 13rem; min-width: 0; }
 .redemption-filters label { color: var(--heading); font-weight: 650; }
-.redemption-filters select { display: block; width: 100%; min-height: 44px; margin-top: .4rem; padding: .5rem .65rem; border: 1px solid var(--control-border); border-radius: .55rem; color: var(--heading); background: var(--subtle); }
+.redemption-filters select, .redemption-filters input[type="search"] { display: block; width: 100%; min-height: 44px; margin-top: .4rem; padding: .5rem .65rem; border: 1px solid var(--control-border); border-radius: .55rem; color: var(--heading); background: var(--subtle); }
 .redemption-filters p { flex: 0 0 auto; margin: 0; padding-block: .6rem; }
 .redemption-note, .redemption-notice { color: var(--text); }
 .redemption-notice:empty { margin-top: -1rem; }

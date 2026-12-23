@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "slug": "steam-lancamentos-promocoes-dezembro-2026",
+  "base": {
+    "pt-BR": "4e71764c869ebd39462ee03aa8a4483df6475c0788a301b064b181a8fa0f2cf1",
+    "en": "a55ccf889b05f0df83ca7239e89b7ab1ff538b06e740192a78cb2646283ce625",
+    "es": "1a04eefe4b7d595b29d20dc7bf3442a33796fc95badfc17f6bf301cdb592f670"
+  },
+  "reason": "Registrar o calendário da promoção e orientar a compra por edição.",
+  "evidence": [
+    {
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale",
+      "title": "Steamworks — Winter Sale",
+      "claim": "Registrar o calendário da promoção e orientar a compra por edição.",
+      "finding": "A Valve indica 17/12 a 04/01 às 10:00 do Pacífico."
+    },
+    {
+      "url": "https://store.steampowered.com/specials/",
+      "title": "Steam — Ofertas",
+      "claim": "Registrar o calendário da promoção e orientar a compra por edição.",
+      "finding": "A loja é o local para conferir a oferta vigente e o produto exato."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "after": "**Como conferir a oferta na Winter Sale:** a janela anunciada pela Valve é de 17/12/2026 a 04/01/2027, às 10:00 no horário do Pacífico em ambas as datas. Antes de pagar, abra a página do produto na sua conta e confira a edição, os itens do pacote e o prazo da oferta. Se você já tem o jogo base e quer apenas uma expansão, compare o total do carrinho com o preço da expansão avulsa. Se está comprando para outra pessoa, confira a opção de presente e as condições mostradas para a conta de destino."
+    },
+    "en": {
+      "after": "**How to check a Winter Sale deal:** Valve scheduled the sale from 17/12/2026 to 04/01/2027 at 10:00 Pacific on both dates. Before paying, open the product page while signed in and check the edition, bundle contents and offer deadline. If you already own the base game and only want an expansion, compare the cart total with the standalone expansion. If you are buying for someone else, check the gift option and the conditions shown for the recipient’s account."
+    },
+    "es": {
+      "after": "**Cómo comprobar una oferta de la Winter Sale:** Valve fijó la promoción del 17/12/2026 al 04/01/2027 a las 10:00 del Pacífico en ambas fechas. Antes de pagar, abre la página del producto con tu cuenta y revisa la edición, el contenido del paquete y la fecha límite. Si ya tienes el juego base y solo quieres una expansión, compara el total de la cesta con el precio de la expansión por separado. Si compras para otra persona, comprueba la opción de regalo y las condiciones para la cuenta de destino."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "7514bf59902d033fb493b475d35dc534b560f373bbbff7c310bf3448a9f07e7b"
+  }
+}

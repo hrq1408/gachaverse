@@ -14,7 +14,7 @@ editorial:
   importance: major
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-15
-atualizacao: 2026-12-15
+atualizacao: 2026-12-22
 imagem: /images/artigos/silver-palace-guia-lancamento.webp
 textoAlternativo: Um estandarte geométrico em fundo estrelado.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -26,6 +26,8 @@ fontes:
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=292
   - titulo: Elementa — Cinderella
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=256
+  - titulo: Silver Studio — carta aos Detetives
+    url: https://silverpalace.elementagames.com/en-us/newsDetail?id=376
 relacionados:
   - the-game-awards-2026-anuncios-trailers
 ---
@@ -47,3 +49,11 @@ O anúncio de Cinderella e o aviso de The Burning Stone Mystery apresentam pools
 ## Checklist para a primeira sessão
 
 Confirme a região ao criar o personagem, abra o correio quando estiver disponível e verifique os avisos de login e banners. Se você pretende jogar sem gastar, recolha primeiro os recursos já disponíveis para sua conta e só depois decida se precisa complementar o saldo. Os prazos das estreias são publicados no horário do servidor. Use as datas exibidas no jogo se estiver planejando gastar perto do encerramento. Acompanhe os links da [central de Silver Palace](/jogos/silver-palace/) para voltar às instruções da produtora.
+
+## Carta do Silver Studio: como desbloquear o presente
+
+O estúdio anunciou o envio de **Assistant Résumé Folder (5 estrelas)** e **Mysteries of the Unwitting (5 estrelas)** pelo correio do jogo a partir de 19 de dezembro às 18h (UTC+8), 7h de Brasília. Para receber, conclua a Cena II, «Case File», do Ato I de «Burned to Cinders» e desbloqueie Revelation. A carta inclui quem cumprir os requisitos depois do envio inicial. Se o correio estiver vazio, confira a etapa da história e o desbloqueio de Revelation antes de procurar um código. A carta não informa prazo de expiração. Para planejar seus próximos gastos, use a [calculadora de Silver Palace](https://gachaversehub.com/ferramentas/calculadora-pity/#silver-palace).
+
+## Cinderella: como separar as duas garantias
+
+The Ant’s Revenge usa Judgement Shots e destaca Cinderella, Bentham, Argos e Firtho. O comunicado garante pelo menos um personagem limitado de cinco estrelas em até 100 invocações. O contador passa para outros banners limitados de personagem da mesma família. Se já fez 35 invocações desde a última garantia e seu histórico confirma esse contador, faltam no máximo 65 para atingir o limite. Faça a conta de Motives separadamente. O anúncio marca 4 de janeiro às 11h59min59s no horário do servidor. Confira o encerramento exibido no jogo para sua região.

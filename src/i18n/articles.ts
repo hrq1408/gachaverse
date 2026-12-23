@@ -45,7 +45,8 @@ export function readTranslation(raw: string, locale: TranslationLocale, collecti
       const href = child.attrGet('href');
       if (typeof href === 'string' && href.startsWith('/')) {
         const fallback = portuguesePaths.has(href);
-        const local = toolPages.some(page => toolPath(page, locale) === href) ||
+        const local = href === toolPath('pity', locale) + '#silver-palace' ||
+          toolPages.some(page => toolPath(page, locale) === href) ||
           games.some(game => gameHubPath(game.slug, locale) === href || toolPath('codes', locale) + game.slug + '/' === href);
         if (fallback) {
           const translated = legacyToolAlternates(href)[locale];

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "slug": "genshin-anastasya-ou-danica",
+  "base": {
+    "pt-BR": "e32ad8f89b9a18bdca125798b0ea3888734155c05801f78e0a9419d418801854",
+    "en": "4db6113ef2441695f6ac32ea1a789ea1f057a7272425520c80cecc7b3b150d56",
+    "es": "48548e6ffcca193f3144487f5c691ac761db175e52c12fae498ab760057648dd"
+  },
+  "reason": "Oferecer um método de comparação baseado nos perfis oficiais e nas lacunas da equipe.",
+  "evidence": [
+    {
+      "url": "https://genshin.hoyoverse.com/pt/news/detail/167566",
+      "title": "Comunicado oficial",
+      "claim": "Oferecer um método de comparação baseado nos perfis oficiais e nas lacunas da equipe.",
+      "finding": "Referência para as atividades ou habilidades usadas na comparação."
+    },
+    {
+      "url": "https://genshin.hoyoverse.com/en/news/detail/167656",
+      "title": "Segundo comunicado oficial",
+      "claim": "Oferecer um método de comparação baseado nos perfis oficiais e nas lacunas da equipe.",
+      "finding": "Referência complementar para as condições e atividades descritas."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "after": "**Como escolher sem gastar no impulso?** Comece identificando a vaga que você quer preencher. Se a equipe já tem uma sequência que funciona, anote quem perderia espaço com a troca e qual tarefa precisa ser mantida. Compare as condições dos talentos oficiais antes de assumir que trocar de elemento basta. Se decidir testar os dois, use a mesma meta em cada teste: entender a ordem das habilidades, observar se a condição do talento aparece e verificar se a troca cabe no tempo em campo de que sua equipe precisa. Se nenhuma opção resolver a vaga, guarde os Destinos para uma necessidade mais clara."
+    },
+    "en": {
+      "after": "**How do you choose without rushing your pulls?** Start by identifying the slot you want to fill. If your team already has a working rotation, write down who would leave the lineup and which job still needs doing. Compare the conditions in each official talent description before assuming a different element is enough. If you try both characters, use the same goal in each trial: understand their skill order, observe whether the talent condition is met and check whether the swap fits your team’s field time. If neither solves the problem, save your Fates for a clearer need."
+    },
+    "es": {
+      "after": "**¿Cómo elegir sin gastar por impulso?** Empieza por identificar el puesto que quieres cubrir. Si tu equipo ya tiene una rotación que funciona, apunta quién saldría y qué tarea debe seguir cubierta. Compara las condiciones de ambos talentos oficiales antes de asumir que basta con cambiar de elemento. Si pruebas los dos personajes, usa el mismo objetivo en cada prueba: entender el orden de las habilidades, observar si se cumple la condición del talento y comprobar si el cambio encaja en el tiempo en campo del equipo. Si ninguno resuelve el problema, guarda los Destinos para una necesidad más clara."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "e033735fe2d38d0340d8698f6928265a7d3f1fc385f29b0e374a72f493bc8fd1"
+  }
+}

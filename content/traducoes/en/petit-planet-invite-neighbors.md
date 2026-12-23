@@ -3,7 +3,7 @@ editorialId: petit-planet-convidar-vizinhos
 slug: petit-planet-invite-neighbors
 status: published
 reviewed: true
-sourceRevision: 90827277e443c7b171273d654174b592c28fdf07fee91710b51fa8b80f8c9580
+sourceRevision: f060ef7ee6eb467685fd20bfdfedf4e936955126ebad3bf1638693d0ee653b65
 title: How to find and invite Neighbors in Petit Planet
 description: Track encounters, tell residents from visitors, and check the requirements for inviting a Neighbor in Petit Planet.
 imageAlt: A lit path between two cottages on a small planet.
@@ -27,3 +27,7 @@ imageAlt: A lit path between two cottages on a small planet.
 Use Neighbors in the [Petit Planet Center](/ferramentas/petit-planet/) to log encounters and the latest requirement shown in your game.
 
 After meeting a Neighbor on an islet, open **Starcove** on the in-game phone and find their profile. The official guide says you can invite them to move in at Bond level 3, either through Starcove or in person. If the option is missing, check the profile and build Bond by talking, meeting them again on voyages or choosing a suitable gift. If Bond is already at level 3, check your planet’s housing space before using another gift. For example, if you can see the contact but the move hasn’t been confirmed, record the encounter and leave the move pending.
+
+## Seasonal neighbors have a deadline
+
+For Heyu, Medowlyn, and Rebella, HoYoverse says to meet the neighbor twice in the Starsea and reach Bond Level 2 or higher before the Season of Snowfall ends. This preserves the option to invite them after the season. If you are already at Level 2 but have only met the neighbor once, prioritize the second encounter before spending more on Bond. [Official notice](https://planet.hoyoverse.com/en-us/news/168255).

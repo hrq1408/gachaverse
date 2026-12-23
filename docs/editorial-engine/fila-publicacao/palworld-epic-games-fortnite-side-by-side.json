@@ -1,0 +1,112 @@
+{
+  "id": "palworld-epic-games-fortnite-side-by-side",
+  "category": "noticias",
+  "subject": "palworld",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-17",
+  "publishBy": "2026-12-23",
+  "cover": "release",
+  "related": [
+    "steam-lancamentos-promocoes-dezembro-2026"
+  ],
+  "sources": [
+    {
+      "url": "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
+      "title": "Pocketpair — notas oficiais da versão 1.1"
+    },
+    {
+      "url": "https://store.epicgames.com/p/palworld-faq-90cf12/",
+      "title": "Epic Games Store — FAQ da colaboração"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
+      "claim": "Pocketpair — notas oficiais da versão 1.1",
+      "finding": "A versão Side by Side acrescenta missões, chefes de torre recrutáveis e recursos de gestão da base."
+    },
+    {
+      "url": "https://store.epicgames.com/p/palworld-faq-90cf12/",
+      "claim": "Epic Games Store — FAQ da colaboração",
+      "finding": "Compra elegível na Epic libera o traje e o gesto a partir de 17/12 às 19h ET, com acesso em plataformas vinculadas."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "palworld-epic-games-fortnite-side-by-side",
+      "title": "Palworld na Epic Games Store: atualização Side by Side e recompensas de Fortnite",
+      "description": "Confira as novidades da versão 1.1, o horário dos cosméticos e quais compras e contas são elegíveis.",
+      "intro": "Palworld chegou à Epic Games Store com a versão 1.1, **Side by Side**. A atualização amplia a história dos chefes de torre e adiciona missões para recrutá-los como companheiros. A colaboração com Fortnite é um benefício separado, vinculado à compra elegível de Palworld na Epic Games Store. Antes de decidir onde jogar, confira qual conta receberá os cosméticos e se você pretende aproveitar a atualização no Palworld ou apenas obter os itens de Fortnite.",
+      "alt": "Foguete estilizado em um painel azul",
+      "sections": [
+        {
+          "title": "O que mudou em Side by Side",
+          "body": "A Pocketpair acrescentou conteúdo de história, missões dos chefes de torre, 22 visuais para Pals e novos móveis. Certos chefes também ganharam a dificuldade Extreme, acima de Hard. Se você está voltando por causa dos personagens, comece pelas novas missões e acompanhe os objetivos que o jogo mostrar. Se prefere administrar a base, confira a fila de produção e a troca em lote dos Pals da base. A fila ajuda a organizar pedidos consecutivos, enquanto a troca em lote faz sentido quando você quer revisar vários trabalhadores em uma mesma sessão."
+        },
+        {
+          "title": "O que a compra na Epic libera",
+          "body": "O FAQ da Epic informa que a pré-compra ou compra de Palworld na Epic Games Store dá acesso ao **traje Depresso** e ao gesto **Depresso’s Espresso** em Fortnite a partir de **17 de dezembro às 19h no horário do leste dos EUA**, ou **21h de Brasília**. A atualização do jogo e o horário de liberação dos itens são diferentes. A Epic também anuncia os cosméticos separadamente na loja de Fortnite. Se você só quer usar o visual ou o gesto, compare essa opção com a compra do jogo antes de pagar."
+        },
+        {
+          "title": "Como escolher a conta certa",
+          "body": "Confira a conta Epic usada na compra e a conta em que você abre Fortnite. No PC e no celular, entre com essa mesma conta Epic. No console, confirme o vínculo da conta da plataforma com a Epic antes de procurar os itens no Vestiário. Se divide o console com outra pessoa, abra Fortnite no seu perfil e confira qual conta aparece conectada. A oferta anunciada se aplica à compra de Palworld pela Epic. Quem já joga em outra loja pode consultar as notas da atualização, mas não deve presumir que uma licença de outra loja concede o bônus de Fortnite."
+        },
+        {
+          "title": "Antes de comprar",
+          "body": "Abra o FAQ oficial e confira as condições da oferta enquanto decide. O anúncio vincula a duração do benefício à disponibilidade de Palworld para venda na Epic Games Store, sem informar uma data final fixa para os cosméticos incluídos na compra."
+        }
+      ]
+    },
+    "en": {
+      "slug": "palworld-epic-games-fortnite-side-by-side",
+      "title": "Palworld on Epic Games Store: Side by Side update and Fortnite rewards",
+      "description": "See what changed in Palworld 1.1 and which Epic purchases and linked accounts qualify for the Fortnite cosmetics.",
+      "intro": "Palworld reached the Epic Games Store with its **Side by Side** update, version 1.1. The update expands the tower bosses’ stories and adds missions that let players recruit them as companions. The Fortnite collaboration is a separate purchase benefit tied to eligible Palworld orders on the Epic Games Store. Before choosing a store, check whether you want the game, the Fortnite cosmetics, or both, and identify which Epic account you use to play Fortnite.",
+      "alt": "Stylized rocket on a blue panel",
+      "sections": [
+        {
+          "title": "What is new in Side by Side?",
+          "body": "Pocketpair added story content, tower boss missions, 22 Pal skins and new furniture. Some bosses also have an Extreme difficulty beyond Hard. If you are returning for the characters, start with the new missions and follow the objectives shown in the game. If you spend more time at your base, look at the Production Queue and Batch Change Base Pals features. The queue is relevant when you want to plan consecutive tasks, while the batch option is useful when you need to review several base workers in one session."
+        },
+        {
+          "title": "When the Fortnite items become available",
+          "body": "Epic’s FAQ says an eligible preorder or purchase of Palworld on the Epic Games Store grants the **Depresso Outfit** and **Depresso’s Espresso Emote** in Fortnite from **December 17 at 7 p.m. ET**, or **December 18 at 00:00 UTC**. The update release and the cosmetics unlock have separate schedules. Epic also lists the cosmetics as separate purchases in the Fortnite Item Shop from that time. If you only want the outfit or emote, compare that route with buying Palworld before you decide."
+        },
+        {
+          "title": "Which account should you check?",
+          "body": "Verify the Epic account that bought Palworld and the account you use for Fortnite. On PC or mobile, sign in with that Epic account. On console, check that your platform account is linked to it before looking in the Locker. For example, if two people share a console, open Fortnite from your own profile and check the connected account first. The purchase offer specifically applies to Palworld on the Epic Games Store. Players who own it elsewhere can check the update notes for game features, but should not assume a purchase from another store grants the Fortnite bonus."
+        },
+        {
+          "title": "Before you make a purchase",
+          "body": "Open the official FAQ and check the offer terms while deciding. Epic ties the purchase bonus to Palworld remaining available for sale on the Epic Games Store. It does not list a fixed end date for the included cosmetics."
+        }
+      ]
+    },
+    "es": {
+      "slug": "palworld-epic-games-fortnite-side-by-side",
+      "title": "Palworld en Epic Games Store: Side by Side y recompensas de Fortnite",
+      "description": "Descubre las novedades de Palworld 1.1 y qué compras y cuentas vinculadas permiten recibir los cosméticos de Fortnite.",
+      "intro": "Palworld llegó a Epic Games Store con la versión 1.1, **Side by Side**. La actualización amplía la historia de los jefes de torre y añade misiones para reclutarlos como compañeros. La colaboración con Fortnite es un beneficio aparte que depende de una compra elegible de Palworld en Epic Games Store. Antes de elegir tienda, decide si buscas el juego, los cosméticos de Fortnite o ambos y comprueba qué cuenta de Epic utilizas para jugar a Fortnite.",
+      "alt": "Cohete estilizado sobre un panel azul",
+      "sections": [
+        {
+          "title": "Qué cambia en Side by Side",
+          "body": "Pocketpair añadió contenido de historia, misiones de jefes de torre, 22 aspectos de Pals y nuevos muebles. Algunos jefes también tienen una dificultad Extreme por encima de Hard. Si vuelves por los personajes, empieza por las misiones nuevas y sigue los objetivos que aparecen en el juego. Si pasas más tiempo en la base, revisa la cola de producción y el cambio de Pals de la base por lotes. La cola sirve para organizar tareas consecutivas y el cambio por lotes ayuda cuando quieres revisar varios trabajadores en una misma sesión."
+        },
+        {
+          "title": "Cuándo se desbloquean los objetos de Fortnite",
+          "body": "Según el FAQ de Epic, la reserva o compra elegible de Palworld en Epic Games Store concede el **traje de Depresso** y el gesto **Depresso’s Espresso** en Fortnite a partir del **17 de diciembre a las 19:00 ET**, es decir, el **18 de diciembre a las 00:00 UTC**. La actualización del juego y el desbloqueo de los objetos siguen calendarios distintos. Epic también anuncia la venta por separado en la tienda de Fortnite a partir de esa hora. Si solo te interesa un cosmético, compara esa opción con comprar Palworld antes de decidir."
+        },
+        {
+          "title": "Qué cuenta debes comprobar",
+          "body": "Comprueba la cuenta de Epic con la que compraste Palworld y la que utilizas en Fortnite. En PC o móvil, inicia sesión con esa misma cuenta. En consola, verifica primero que tu cuenta de plataforma esté vinculada a Epic y después busca los objetos en la taquilla. Si compartes consola con otra persona, abre Fortnite con tu propio perfil y comprueba qué cuenta está conectada. El beneficio de compra se aplica a Palworld en Epic Games Store. Si ya tienes el juego en otra tienda, consulta las notas de la actualización para las novedades y comprueba la elegibilidad del cosmético por separado."
+        },
+        {
+          "title": "Antes de comprar",
+          "body": "Abre el FAQ oficial y consulta las condiciones de la oferta. Epic vincula la duración del beneficio a que Palworld siga a la venta en Epic Games Store. El aviso no fija una fecha final para recibir los cosméticos con la compra."
+        }
+      ]
+    }
+  }
+}

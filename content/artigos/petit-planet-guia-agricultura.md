@@ -3,14 +3,13 @@ status: publicado
 revisado: true
 titulo: "Petit Planet: guia de agricultura, sementes e plantações"
 slug: petit-planet-guia-agricultura
-descricao: Desbloqueie a agricultura, plante com Yunguo e organize a colheita
-  entre pedidos, cozinha e venda.
+descricao: Desbloqueie a agricultura, plante com Yunguo e organize a colheita entre pedidos, cozinha e venda.
 jogos:
   - petit-planet
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-10
+atualizacao: 2026-12-17
 versao: "1.0"
 imagem: /images/artigos/petit-planet-guia-agricultura.webp
 textoAlternativo: Broto verde de duas folhas
@@ -44,3 +43,5 @@ Separe primeiro o que já tem destino, como arroz do Memo ou ingredientes de um 
 Divida sua lista em três destinos: entregar, cozinhar e vender. Separe primeiro a quantidade exigida pelo pedido e pela receita. Venda apenas o excedente e compare os preços disponíveis no jogo.
 
 Exemplo hipotético: você tem nove unidades de um cultivo e vai usar quatro num pedido e três na cozinha. O excedente é de duas unidades. Antes de semear de novo, confira o tempo indicado pelo jogo e quanto espaço você consegue regar na próxima visita. Comece com um plantio menor se ainda não souber quando voltará.
+
+**Quando vale ampliar o canteiro?** Termine a primeira colheita de Yunguo e confira o próximo pedido antes de comprar mais sementes. Para decidir, separe a área que consegue regar na próxima visita da área livre no planeta. Se você já tem o suficiente para um pedido, reserve essa parte antes de precificar a sobra. Se ainda falta produção, plante primeiro o que o pedido exige e deixe o restante do terreno disponível para o próximo objetivo. Use a lista da Central de Petit Planet para anotar o que reservou.

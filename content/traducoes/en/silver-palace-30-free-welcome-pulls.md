@@ -3,7 +3,7 @@ editorialId: silver-palace-30-invocacoes-boas-vindas
 slug: silver-palace-30-free-welcome-pulls
 status: published
 reviewed: true
-sourceRevision: c5b55e53c05f6abb0ddac991dae6a1271fba567672ec7b598864cef8500ca47e
+sourceRevision: 95cb2378d2f192a1176c6dd7a04391fbbed44755feeed75367678190164fdbb5
 title: "Silver Palace: how to claim 30 free welcome pulls"
 description: See when Silver Palace delivers its three welcome gifts, how to
   unlock Mail and when the free pulls expire.
@@ -26,4 +26,4 @@ Each message expires after 30 days. Once Mail is available, open each reward mes
 
 ## Which banner each ticket can cover
 
-The twenty Judgement Shots are for limited character banners. The ten Deduction Shots are for limited Motive banners. For example, if your character banner history shows eighty pulls since the last limited five-star, twenty more pulls cover the maximum remaining on the launch banner. Deduction Shots go to a different counter. Before spending, check the banner history and set aside only the tickets that apply to that category. The reward can arrive before the guarantee. Visit the [Silver Palace hub](/en/games/silver-palace/) for the launch guide and calculator.
+The twenty Judgement Shots are for limited character banners. The ten Deduction Shots are for limited Motive banners. For example, if your character banner history shows eighty pulls since the last limited five-star, twenty more pulls cover the maximum remaining on the launch banner. Deduction Shots go to a different counter. Before spending, check the banner history and set aside only the tickets that apply to that category. The reward can arrive before the guarantee. Visit the [Silver Palace hub](/en/games/silver-palace/) for the launch guide. To see how far your tickets go in either category, open the [Silver Palace calculator](/en/pity-calculator/#silver-palace).

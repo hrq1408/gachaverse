@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "slug": "petit-planet-guia-agricultura",
+  "base": {
+    "pt-BR": "f542657985efd07bbf9de05bb6249e036ee35085b97c53d701580c47e4c83023",
+    "en": "9a0a58aadf21aa0110f6f73a2dabca1bbcbfe7fb093038ec5151f13a6b9a61eb",
+    "es": "db49261c4a686456b2a2037835a3517a23df6c52a31b4f08ba37786230014805"
+  },
+  "reason": "Separar a colheita do tutorial da decisão de ampliar o canteiro.",
+  "evidence": [
+    {
+      "url": "https://www.youtube.com/watch?v=ypg1DfW5gOI",
+      "title": "Comunicado oficial",
+      "claim": "Separar a colheita do tutorial da decisão de ampliar o canteiro.",
+      "finding": "Referência para as atividades ou habilidades usadas na comparação."
+    },
+    {
+      "url": "https://www.hoyolab.com/article/47694070",
+      "title": "Segundo comunicado oficial",
+      "claim": "Separar a colheita do tutorial da decisão de ampliar o canteiro.",
+      "finding": "Referência complementar para as condições e atividades descritas."
+    }
+  ],
+  "edits": {
+    "pt-BR": {
+      "after": "**Quando vale ampliar o canteiro?** Termine a primeira colheita de Yunguo e confira o próximo pedido antes de comprar mais sementes. Para decidir, separe a área que consegue regar na próxima visita da área livre no planeta. Se você já tem o suficiente para um pedido, reserve essa parte antes de precificar a sobra. Se ainda falta produção, plante primeiro o que o pedido exige e deixe o restante do terreno disponível para o próximo objetivo. Use a lista da Central de Petit Planet para anotar o que reservou."
+    },
+    "en": {
+      "after": "**When should you expand the plot?** Finish Yunguo’s first harvest and check your next request before buying more seeds. Separate the space you can water on your next visit from the space your planet has available. If you have enough produce for a request, set it aside before pricing the surplus. If you are short, plant what the request needs first and keep the remaining space free for the next goal. Use the Petit Planet Center checklist to record what you set aside."
+    },
+    "es": {
+      "after": "**¿Cuándo conviene ampliar el huerto?** Completa la primera cosecha de Yunguo y consulta el siguiente encargo antes de comprar más semillas. Distingue el espacio que puedes regar en tu próxima visita del terreno que tienes libre. Si ya tienes suficiente para un encargo, aparta esa parte antes de poner precio al excedente. Si aún te falta producción, planta primero lo que pide el encargo y deja libre el resto para el siguiente objetivo. Usa la lista del centro de Petit Planet para anotar lo que reservaste."
+    }
+  },
+  "conflicts": false,
+  "imageRights": "unchanged",
+  "review": {
+    "decision": "approve",
+    "sha256": "cf23d46820d040a3273ba1542b81b4cf5e33a0eecb5ce5ceeda8aac82a5dc278"
+  }
+}

@@ -3,11 +3,10 @@ editorialId: steam-lancamentos-promocoes-dezembro-2026
 slug: steam-december-2026-releases-sales
 status: published
 reviewed: true
-sourceRevision: "df47a00113c327c541e3616f4a2382be3561c851152b46d1d3e3ece13fc49faf"
+sourceRevision: 268cb1ca6ba3dc2ca8cc3b6903fd9720bf751554efc70c0992ab379dfc2fc26e
 title: "Steam December 2026: upcoming releases and Winter Sale dates"
-description: Plan around the Steam Winter Sale, check December’s upcoming
-  releases and compare pre-purchase offers with seasonal discounts.
-imageAlt: "Glowing futuristic game shop amid snow."
+description: Plan around the Steam Winter Sale, check December’s upcoming releases and compare pre-purchase offers with seasonal discounts.
+imageAlt: Glowing futuristic game shop amid snow.
 ---
 
 The **2026 Steam Winter Sale** runs from **December 17 to January 4, 2027**, beginning and ending at **10 a.m. Pacific / 18:00 UTC**. Separate publisher sales and new releases appear on Steam before the seasonal event.
@@ -25,3 +24,5 @@ The Citystate Metropolis developer lists gridless zoning and a terrain editor fo
 ## Compare the offer you can actually use
 
 Check the store page for the final price in your region, the edition offered and the cutoff. A Steam-wide sale has set dates, but each game’s eligibility and price can differ. Wishlist the games you want to compare and use the [release calendar](/en/releases/) to track dates separately from prices.
+
+**How to check a Winter Sale deal:** Valve scheduled the sale from 17/12/2026 to 04/01/2027 at 10:00 Pacific on both dates. Before paying, open the product page while signed in and check the edition, bundle contents and offer deadline. If you already own the base game and only want an expansion, compare the cart total with the standalone expansion. If you are buying for someone else, check the gift option and the conditions shown for the recipient’s account.

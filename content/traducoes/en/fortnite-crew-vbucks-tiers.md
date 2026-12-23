@@ -3,7 +3,7 @@ editorialId: fortnite-crew-niveis-v-bucks
 slug: fortnite-crew-vbucks-tiers
 status: published
 reviewed: true
-sourceRevision: 4c08e0cf7aa73ab02f59e412bc0405b8831dba17971d4ac644cef10937a5a09c
+sourceRevision: aaff44de4a14cba6cccc880d73385a868cc07d26f166ed242405cd9455bcb927
 title: Fortnite Crew V-Bucks tiers and December resubscription rules
 description: Compare Fortnite Crew’s four monthly V-Bucks tiers and see how the
   December resubscription window affects your starting tier.
@@ -30,3 +30,7 @@ The transition window runs from December 6 until December 31 at 11:59 p.m. ET. D
 ## Passes, packs and party XP
 
 The Battle Pass, Music Pass, LEGO Pass and Rocket Pass Premium remain included. The OG Pass ended on December 5, and December brings the final Crew Pack. Legacy Styles for packs you already own are granted in December even without an active subscription. Crew members get 20% extra Fortnite XP; teammates without Crew get 10% while playing with a subscriber. Extra subscribers do not stack the party bonus.
+
+## How to cancel renewal and check your tier
+
+Compare your paid-through date with the rejoin deadline above. Turn off renewal on the platform where you subscribed. Benefits remain available through the current paid period. If you once subscribed for six consecutive months and later returned for two, the December rule considers your most recent continuous stretch. Check the Crew tab to confirm your tier before paying.

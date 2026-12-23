@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
-atualizacao: 2026-12-15
+atualizacao: 2026-12-18
 imagem: /images/artigos/petit-planet-convidar-vizinhos.webp
 textoAlternativo: Uma passagem iluminada entre duas casas de um pequeno planeta.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
@@ -22,6 +22,8 @@ fontes:
     url: https://petitplanethq.com/neighbors/
   - titulo: HoYoverse — Guia de vizinhos
     url: https://www.hoyolab.com/article/47725262
+  - titulo: HoYoverse — Season of Snowfall
+    url: https://planet.hoyoverse.com/en-us/news/168255
 relacionados:
   - petit-planet-amizade-presentes
   - petit-planet-evoluir-expandir-planeta
@@ -47,3 +49,7 @@ relacionados:
 Use Vizinhos na [Central de Petit Planet](/ferramentas/petit-planet/) para registrar encontros e a última condição indicada no seu jogo.
 
 Depois de encontrar um vizinho em uma ilhota, abra o **Starcove** no celular do jogo e procure o perfil dele. O guia oficial indica que, no nível 3 de vínculo, você pode convidá-lo a morar pelo Starcove ou pessoalmente. Se a opção ainda não estiver disponível, acompanhe o nível no perfil e converse com o personagem, reencontre-o nas viagens ou escolha presentes adequados. Se o vínculo já chegou ao nível 3, confira se há vaga no planeta antes de gastar outro presente. Exemplo: se o perfil mostra um contato mas não há moradia confirmada, registre o encontro e deixe a mudança em aberto.
+
+## Vizinhos sazonais têm um prazo
+
+Para Heyu, Medowlyn e Rebella, a HoYoverse orienta completar dois encontros na Starsea e alcançar vínculo 2 ou superior antes do fim da Season of Snowfall. Esse é o requisito sazonal para preservar a possibilidade de convite depois da temporada. Se já atingiu o nível 2 mas só encontrou o personagem uma vez, priorize o segundo encontro antes de dedicar mais recursos ao vínculo. [Comunicado oficial](https://planet.hoyoverse.com/en-us/news/168255).

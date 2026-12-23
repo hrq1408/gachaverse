@@ -3,7 +3,7 @@ editorialId: wuthering-waves-4-0-cyberpunk-preparacao
 slug: wuthering-waves-4-0-cyberpunk-preparacion
 status: published
 reviewed: true
-sourceRevision: 06e92aaf0c037cdd7ec61f730cade7849b983c29db3f6196c46b9f8dc1937e21
+sourceRevision: 9776309a728685e0579c6f757be96180882ea55ca3344cbe5eeab3a6966104c9
 title: "Wuthering Waves 4.0: cómo prepararte para el regreso de Cyberpunk"
 description: "Consulta lo confirmado sobre el regreso de Cyberpunk: Edgerunners
   en Wuthering Waves 4.0 y decide qué recursos guardar antes de la
@@ -28,3 +28,11 @@ Imagina que te interesan tanto el banner actual como la colaboración y solo qui
 ## Qué consultar después del mantenimiento
 
 La fecha del 22 de diciembre se anunció en UTC+8. Antes de organizar tu sesión, consulta el aviso de mantenimiento de tu plataforma. Cuando puedas entrar, lee los horarios de cada Convene, revisa el historial y consulta las reglas del banner que piensas usar. Haz la misma comprobación antes de gastar recursos en el intercambio. Los códigos de la transmisión del 11 de diciembre ya vencieron. En la [central de códigos de Wuthering Waves](/es/codigos/wuthering-waves/) puedes revisar las fechas de los demás registros.
+
+## Horario de la actualización y compensación
+
+Kuro Games programó el mantenimiento del **22 de diciembre de 04:00 a 11:00 (UTC+8)**. En España peninsular va de las **21:00 del 21 a las 04:00 del 22**. La compensación de **300 astritas y dos disolventes cristalinos** corresponde a quienes crearon un personaje y desbloquearon el correo antes del mantenimiento. Reclámala antes del mantenimiento de la siguiente versión. Consulta por separado las condiciones y el plazo de los eventos Gifts of Wilderness y Dream in the Shell antes de contar con sus recompensas para el Convene.
+
+## Cómo distinguir los banners de la 4.0 y los regresos de Cyberpunk
+
+Anna es una resonadora Fusion que usa rectificador y Lucielle es Spectro y usa pistolas. Kuro las presenta en convocatorias destacadas propias de la versión 4.0, separadas de los regresos de Cyberpunk. Si guardas recursos para el cruce, comprueba el personaje destacado y la moneda antes de confirmar. Para explorar Sierra Buffalo, avanza por el acto I del capítulo V de la misión principal.

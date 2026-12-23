@@ -1,0 +1,111 @@
+{
+  "id": "genshin-impact-7-3-discord-quest",
+  "game": "genshin-impact",
+  "kind": "evento",
+  "reviewed": true,
+  "reviewedOn": "2026-12-17",
+  "publishBy": "2026-12-30",
+  "cover": "quest",
+  "related": [
+    "genshin-impact-7-3-banners-eventos"
+  ],
+  "sources": [
+    {
+      "url": "https://www.hoyolab.com/article/47832778",
+      "title": "HoYoverse — missão oficial"
+    },
+    {
+      "url": "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ",
+      "title": "Discord — Quests FAQ"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.hoyolab.com/article/47832778",
+      "claim": "Evento, requisitos, estoque e prazos do pacote",
+      "finding": "O aviso detalha os 15 minutos no PC, os 900.000 códigos, o conteúdo do pacote e os dois prazos."
+    },
+    {
+      "url": "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ",
+      "claim": "Discord explica a aceitação e o acompanhamento de missões",
+      "finding": "O FAQ explica a interface de missões e a solicitação da recompensa."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "genshin-impact-7-3-discord-quest",
+      "title": "Genshin 7.3: como ganhar 20 Gemas Essenciais na missão do Discord",
+      "description": "Veja como registrar os 15 minutos no PC, conferir os dois prazos e resgatar o código se houver estoque.",
+      "intro": "A missão de Genshin Impact 7.3 no Discord oferece 20 Gemas Essenciais, 20.000 Mora, 5 Minérios de Refinamento Místico e 3 EXP do Herói. A HoYoverse anunciou um limite de 900.000 códigos, distribuídos por ordem de solicitação após concluir a missão. Verifique se ela aparece na sua conta antes de contar com o pacote.",
+      "alt": "Emblema geométrico de missão em fundo violeta",
+      "sections": [
+        {
+          "title": "Como iniciar e acompanhar os 15 minutos",
+          "body": "Abra a seção Missões no Discord ou expanda o aviso da campanha e aceite a missão de Genshin 7.3. O navegador permite aceitar, mas o registro da partida depende do aplicativo do Discord para computador. Entre no aplicativo com a mesma conta que aceitou a missão, abra Genshin no PC e mantenha o Discord aberto em segundo plano. Jogue por pelo menos 15 minutos e consulte o indicador de progresso antes de encerrar a sessão. Se começou pelo navegador, confirme que a missão também aparece no aplicativo."
+        },
+        {
+          "title": "O que fazer se o progresso não avançar",
+          "body": "Confira a atividade de jogo nas configurações do Discord. Genshin precisa aparecer entre os jogos detectados. Se estiver aberto e ainda não aparecer, use a opção de adicionar o jogo manualmente e depois confira novamente a barra de progresso. Se a missão não estiver disponível para a sua conta, consulte a seção Missões e as condições regionais. O prazo anunciado e o estoque são condições diferentes. Mesmo dentro da janela, o limite de códigos pode ser atingido."
+        },
+        {
+          "title": "Quando participar e quando resgatar",
+          "body": "A participação termina em 30 de dezembro às 23h59 UTC+8, ou 12h59 de Brasília no mesmo dia. O código expira em 26 de janeiro de 2027 às 23h59min59s UTC+8, ou 12h59min59s de Brasília. Use o primeiro prazo para jogar e concluir a missão. O segundo serve para usar um código já obtido. Planeje concluir e solicitar a recompensa na mesma sessão para diminuir a chance de esquecer a solicitação ou encontrar o estoque esgotado."
+        },
+        {
+          "title": "Como levar o pacote ao personagem certo",
+          "body": "Ao concluir, use o botão de solicitar recompensa e abra o Inventário de Presentes do Discord. Na [página oficial de resgate](https://genshin.hoyoverse.com/gift), confira a conta e o servidor antes de inserir o código. A recompensa chega pelo correio do jogo, disponível a partir do Rank de Aventura 2 para esse pacote. Se você joga em mais de um servidor, confira o personagem antes de enviar. Consulte o [guia da versão](/artigos/genshin-impact-7-3-banners-eventos/) e a [central de códigos](/jogos/genshin-impact/codigos/) para acompanhar separadamente eventos e códigos públicos. Veja também a [calculadora de pity](/ferramentas/calculadora-pity/)."
+        }
+      ]
+    },
+    "en": {
+      "slug": "genshin-7-3-discord-quest",
+      "title": "Genshin Impact 7.3 Discord Quest: how to claim 20 Primogems",
+      "description": "Learn how to track 15 minutes on PC, check both deadlines and redeem your code while supplies last.",
+      "intro": "The Genshin Impact 7.3 Discord Quest offers 20 Primogems, 20,000 Mora, 5 Mystic Enhancement Ore and 3 Hero’s Wit. HoYoverse announced a pool of 900,000 codes, claimed on a first-come basis after completing the Quest. Check whether it appears on your account before budgeting for the reward.",
+      "alt": "Geometric quest badge on a violet background",
+      "sections": [
+        {
+          "title": "Accept the Quest and track 15 minutes",
+          "body": "Find the Genshin Impact 7.3 Quest in Discord’s Quests area or expand the campaign prompt and select Accept Quest. You can accept in a browser, but playtime tracking requires the Discord desktop app. Sign into that app with the account that accepted the Quest, launch Genshin on PC and leave Discord running in the background. Play for at least 15 minutes and check the progress indicator before quitting. If you started in the browser, make sure the same Quest is visible in the desktop app."
+        },
+        {
+          "title": "If the progress bar does not move",
+          "body": "Open Discord’s game activity settings and check whether it has detected Genshin Impact. If the game is running but missing from the list, use the option to add it manually and then check Quest progress again. If the Quest itself is missing, check the Quests area and its regional eligibility terms. The deadline and the stock limit are separate conditions. Codes may run out while the participation window is still open."
+        },
+        {
+          "title": "Participation closes before codes expire",
+          "body": "Participation ends on December 30 at 23:59 UTC+8, or 15:59 UTC that day. The code expires on January 26, 2027 at 23:59:59 UTC+8, or 15:59:59 UTC. Use the first deadline to finish the Quest. The second applies to a code you already obtained. Plan to complete the Quest and claim the reward in the same session so you spend less time between recording your playtime and checking whether there is still stock."
+        },
+        {
+          "title": "Redeem on the account you actually play",
+          "body": "After completion, choose Claim Reward and open Discord’s Gift Inventory. On the [official redemption page](https://genshin.hoyoverse.com/gift), verify your game account and server before entering the code. The bundle comes through in-game mail, and HoYoverse lists Adventure Rank 2 as the requirement for receiving it. If you play on more than one server, double-check the character before submitting. Use the [version guide](https://gachaversehub.com/en/guides/genshin-impact-7-3-banners-events/) and [code hub](/en/codes/genshin-impact/) to track update activities and public codes separately from your personal Quest reward. See also the [pity calculator](/en/pity-calculator/)."
+        }
+      ]
+    },
+    "es": {
+      "slug": "genshin-7-3-mision-discord",
+      "title": "Genshin Impact 7.3: cómo conseguir 20 Protogemas en Discord",
+      "description": "Consulta cómo registrar 15 minutos en PC, distinguir los dos plazos y canjear el código si hay existencias.",
+      "intro": "La misión de Discord de Genshin Impact 7.3 ofrece 20 Protogemas, 20.000 Mora, 5 Minerales de refinamiento místico y 3 Ingenios del héroe. HoYoverse anunció un total de 900.000 códigos, que se solicitan por orden de llegada tras completar la misión. Comprueba que está disponible en tu cuenta antes de contar con la recompensa.",
+      "alt": "Insignia geométrica de misión sobre fondo violeta",
+      "sections": [
+        {
+          "title": "Acepta la misión y registra 15 minutos",
+          "body": "Busca la misión de Genshin Impact 7.3 en la sección de misiones de Discord o abre el aviso de la campaña y acepta la invitación. Puedes aceptarla desde el navegador, pero el registro requiere la aplicación de escritorio. Inicia sesión en la aplicación con la cuenta que aceptó la misión, abre Genshin en PC y deja Discord abierto en segundo plano. Juega al menos 15 minutos y consulta el progreso antes de cerrar el juego. Si empezaste desde el navegador, comprueba que la misión también aparece en la aplicación."
+        },
+        {
+          "title": "Qué hacer si la barra no avanza",
+          "body": "Abre los ajustes de actividad de juego de Discord y comprueba si detecta Genshin Impact. Si el juego está abierto y no figura en la lista, usa la opción para añadirlo manualmente y revisa otra vez el progreso. Si no aparece la misión, consulta la sección de misiones y las condiciones regionales. El plazo y las existencias son condiciones distintas. Los códigos pueden agotarse aunque la participación siga abierta."
+        },
+        {
+          "title": "La participación termina antes que el canje",
+          "body": "La participación termina el 30 de diciembre a las 23:59 UTC+8, o a las 15:59 UTC del mismo día. El código caduca el 26 de enero de 2027 a las 23:59:59 UTC+8, o a las 15:59:59 UTC. Usa el primer plazo para completar la misión. El segundo se aplica a un código que ya hayas obtenido. Intenta terminar y solicitar la recompensa en la misma sesión para evitar olvidos y comprobar cuanto antes si quedan códigos disponibles."
+        },
+        {
+          "title": "Canjea el código en la cuenta correcta",
+          "body": "Al completar la misión, solicita la recompensa y abre el inventario de regalos de Discord. En la [página oficial de canje](https://genshin.hoyoverse.com/gift), comprueba la cuenta y el servidor antes de introducir el código. El lote llega por correo dentro del juego, y HoYoverse indica el Rango de Aventura 2 como requisito para recibirlo. Si juegas en varios servidores, verifica el personaje antes de enviar el código. Usa la [guía de la versión](https://gachaversehub.com/es/guias/genshin-impact-7-3-banners-eventos/) y el [centro de códigos](/es/codigos/genshin-impact/) para seguir las actividades y los códigos públicos por separado. Consulta también la [calculadora de pity](/es/calculadora-pity/)."
+        }
+      ]
+    }
+  }
+}

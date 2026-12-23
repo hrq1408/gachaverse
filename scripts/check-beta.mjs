@@ -17,7 +17,7 @@ async function request(url) {
 }
 async function deployed(check) {
   for(let i=0;;i++) {
-    try { await check(); return; }
+    try { return await check(); }
     catch(error) { if(i===14) throw error; await delay(4000); }
   }
 }
@@ -122,7 +122,8 @@ try {
   }else{
     const guide='/ferramentas/warp-tracker/';
     await deployed(async()=>assert((await (await request(portal+guide)).text()).includes(tracker+'/')));
-    const sitemap=await checkSitemaps(portal,page);
+    // O sitemap pode chegar à borda alguns segundos depois do HTML; espera como nas outras conferências.
+    const sitemap=await deployed(()=>checkSitemaps(portal,page));
     const articles=(await readdir('out/artigos',{withFileTypes:true})).filter(x=>x.isDirectory());
     assert(articles.length>=11);
     for(const a of articles){
@@ -152,7 +153,10 @@ try {
       .map(file => relative('out', file.parentPath).split(sep).filter(Boolean))
       .filter(parts => !['404', '_not-found'].includes(parts[0]))
       .map(parts => portal + '/' + (parts.length ? parts.join('/') + '/' : ''));
-    for (const url of routes) {
+    // Falhas de transporte entre o runner e o Cloudflare (HTTP/2 reiniciado, conexão fechada) não são erros do site:
+    // a página é carregada de novo uma vez. Qualquer outro erro, ou o mesmo erro na segunda vez, reprova o deploy.
+    const transport = /net::ERR_(HTTP2_PROTOCOL_ERROR|CONNECTION_CLOSED|CONNECTION_RESET|EMPTY_RESPONSE|TIMED_OUT)\b/;
+    for (const url of routes) for (let attempt = 1; ; attempt++) {
       const response = await page.goto(url);
       assert.equal(response.status(), 200, url);
       const local = await readFile('out' + new URL(url).pathname + 'index.html');
@@ -164,8 +168,15 @@ try {
       await page.locator('main').waitFor({ state:'visible' });
       const brokenImages = await page.locator('main img').evaluateAll(images =>
         images.filter(image => image.complete && image.currentSrc && !image.naturalWidth).map(image => image.currentSrc));
+      if (attempt === 1 && assetErrors.length && assetErrors.every(error => transport.test(error))) {
+        console.warn('Falha de rede em ' + url + ', carregando de novo:\n  ' + assetErrors.join('\n  '));
+        assetErrors.length = 0;
+        await page.waitForTimeout(2000);
+        continue;
+      }
       assert.deepEqual(brokenImages, [], 'Imagens quebradas em ' + url);
       assert.deepEqual(assetErrors, [], 'Erros no console ou nos assets em ' + url);
+      break;
     }
     await page.goto(portal);
     await page.getByRole('button',{name:'Preferências de cookies'}).click();
@@ -176,8 +187,9 @@ try {
     await page.getByRole('main').getByRole('link',{name:/Calculadora de pity/}).click();
     await page.waitForURL(portal + '/ferramentas/calculadora-pity/');
     assert.equal(await page.locator('body').getAttribute('data-navigation-check'), 'gachaverse-navigation-check');
-    await page.locator('#pity').fill('70');await page.locator('.guarantee input').check();
-    await page.locator('.pity-wallet input').first().fill('2879');await page.locator('.pity-wallet input').last().fill('2');
+    const starRailPlanner = page.locator('#planejamento');
+    await starRailPlanner.locator('#pity').fill('70');await starRailPlanner.locator('.guarantee input').check();
+    await starRailPlanner.locator('.pity-wallet input').first().fill('2879');await starRailPlanner.locator('.pity-wallet input').last().fill('2');
     await page.getByRole('status').filter({hasText:'1 Jade Estelar'}).waitFor();
     for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:900});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
     assert.equal(await page.locator('meta[name="google-adsense-account"]').getAttribute('content'),'ca-pub-6914991641652412');

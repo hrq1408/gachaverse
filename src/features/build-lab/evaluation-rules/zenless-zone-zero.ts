@@ -2,7 +2,7 @@ import { finding, has, text, type Rule } from './schema';
 import { metaRoster } from '../meta';
 
 const zhuSource = 'https://zzz.gachabase.net/agents/1241/zhu-yuan/release/3.2.0/18404427?lang=en';
-const zhuFull = 'https://zzz.gachabase.net/agents/1241/zhu-yuan/release/1.0.0/3463098?branch=creator&lang=en';
+const zhuFull = 'https://zzz.gachabase.net/agents/1241/zhu-yuan/release/3.2.0/18404427?lang=en-gb';
 const zhuPartners = new Set(metaRoster.filter(row => row.game === 'zenless-zone-zero' && row.role?.en === 'Support').map(row => row.id));
 for (const id of ['qingyi','jane-doe','seth-lowell']) zhuPartners.add(id);
 export default [

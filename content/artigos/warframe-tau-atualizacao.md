@@ -12,7 +12,7 @@ editorial:
   importance: major
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
-atualizacao: 2026-12-10
+atualizacao: 2026-12-22
 imagem: /images/artigos/warframe-tau-atualizacao-editorial.webp
 textoAlternativo: Nave e ruínas sob duas luas, cercadas por um mapa estelar luminoso.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
@@ -29,6 +29,8 @@ fontes:
     url: https://www.warframe.com/en/news/warframe-ai-the-game-awards-2026
   - titulo: "Digital Extremes — Tau: Hotfix 45.0.1"
     url: https://www.warframe.com/uk/patch-notes/pc/45-0-1
+  - titulo: Digital Extremes — Gift of the Lotus de fim de ano
+    url: https://forums.warframe.com/topic/1539370-holiday-break-gift-of-the-lotus-alerts/
 relacionados:
   - the-game-awards-2026
 ---
@@ -41,7 +43,7 @@ A campanha leva a Fornax, cidade orbital que também abriga o jogo de cartas Por
 
 ## O que fazer antes da atualização
 
-Se seu objetivo é Steel Path em Tau, desbloqueie primeiro o modo no Sistema de Origem. Para começar pela história, siga a missão principal antes de planejar as atividades de Perita. Em 10 de dezembro haverá um trailer no The Game Awards e a Digital Extremes anunciou Caliban e um espaço de Warframe para quem assistir na Twitch com conta vinculada. Veja o [guia da transmissão](/artigos/the-game-awards-2026/).
+Se seu objetivo é Steel Path em Tau, desbloqueie primeiro o modo no Sistema de Origem. Para começar pela história, siga a missão principal antes de planejar as atividades de Perita. A transmissão de 10 de dezembro já terminou. Se Tau ainda não aparece no Códice, confira primeiro o Prólogo e os requisitos do Railjack abaixo. Veja o [guia da transmissão](/artigos/the-game-awards-2026/).
 
 ## Depois do lançamento, confira a missão antes de procurar Perita
 
@@ -49,6 +51,10 @@ O que falta para você iniciar Tau e liberar Perita? Para iniciar a missão Tau 
 
 ## Caliban grátis: Twitch ou quatro Alertas
 
-Em 10 de dezembro, a transmissão começa às **21h30 de Brasília** (19h30 no horário do leste dos EUA). Vincule sua conta Warframe à Twitch antes de assistir. A Digital Extremes pede **30 minutos** de audiência na Twitch para o Drop que dá **Caliban e um espaço de Warframe**. Se a prioridade é a recompensa, abra a Twitch: assistir por outra plataforma não atende à instrução do anúncio.
+Em 10 de dezembro, a transmissão foi anunciada para às **21h30 de Brasília** (19h30 no horário do leste dos EUA). Vincule sua conta Warframe à Twitch antes de assistir. A Digital Extremes pede **30 minutos** de audiência na Twitch para o Drop que dá **Caliban e um espaço de Warframe**. Se a prioridade é a recompensa, abra a Twitch: assistir por outra plataforma não atende à instrução do anúncio.
 
 Perdeu a transmissão? Entre **11 e 18 de dezembro**, a alternativa anunciada são quatro Alertas no jogo, com Sistemas, Neuróptica, Chassi e Diagrama de Caliban. A recompensa publicada para os Alertas são as peças e o diagrama. Consulte os Alertas no cliente para conferir horários e requisitos; o anúncio não confirma um espaço extra por esse caminho.
+
+## Alertas de fim de ano no Sistema de Origem e em Tau
+
+Até **26 de dezembro às 13h de Brasília**, os alertas Gift of the Lotus oferecem uma Forma Umbra pronta e um Adaptador Arcano Primário no Sistema de Origem. Em Tau, a primeira rodada oferece o cartão Fornax Alliance Ace e 20.000 fichas. A segunda rodada vai de **26 de dezembro a 3 de janeiro, sempre às 13h**. No Sistema de Origem, ela inclui Forma pronta, Reator Orokin e Catalisador Orokin. Em Tau, inclui Vespidae Lashalus e 150 Distilled Lashali. Se você ainda não terminou a missão Tau, priorize os alertas de Origem. Abra a lista de alertas no jogo para conferir a missão e a recompensa antes de entrar.

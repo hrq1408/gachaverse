@@ -3,14 +3,13 @@ editorialId: genshin-anastasya-ou-danica
 slug: genshin-anastasya-vs-danica
 status: published
 reviewed: true
-sourceRevision: 6c57d9b4e698b82701f7c35c1b0ad18da078bb3c1f24f6547ac138300127242c
-title: "Anastasya vs Danica: a preliminary Genshin Impact 7.3 comparison"
-description: Compare the announced Cryo bow and Electro claymore roles, then use
-  the character trials to refine your choice.
+sourceRevision: 08449decb5d2329a2f1c46f013dce01978b17b300aaca66b92241aae6dd95bc1
+title: "Anastasya vs Danica: damage or support in Genshin Impact 7.3?"
+description: Compare Anastasya and Danica by team role, trial priorities and the shared Phase I wish budget.
 imageAlt: Purple scale with two pans
 ---
 
-**Anastasya and Danica** debut after the December 16 update. The published previews establish what each is intended to do. Use the final trial and the rest of your roster to decide where to spend.
+**Anastasya and Danica** debuted in Genshin 7.3 Phase I. Anastasya can deal damage on or off field. Danica provides Electro support. Start with the role your roster needs.
 
 ## Which gap does each character fill?
 
@@ -24,3 +23,9 @@ The preview describes two styles for Anastasya: tapping her Skill enables period
 ## What to check when the trials open
 
 Pick an existing lineup and watch each character’s field time and effect triggers. Compare their fit first, then check your resource budget in the [Genshin pity guide](https://gachaversehub.com/en/guides/genshin-impact-wish-pity/) and read the [7.3 schedule](https://gachaversehub.com/en/guides/genshin-impact-7-3-banners-events/).
+
+**How do you choose without rushing your pulls?** Start by identifying the slot you want to fill. If your team already has a working rotation, write down who would leave the lineup and which job still needs doing. Compare the conditions in each official talent description before assuming a different element is enough. If you try both characters, use the same goal in each trial: understand their skill order, observe whether the talent condition is met and check whether the swap fits your team’s field time. If neither solves the problem, save your Fates for a clearer need.
+
+## Set a wish budget first
+
+Both Phase I Character Event Wishes share pity. The official notice lists January 5 at 17:59 as the cutoff. Check your server clock in Wish Details. If you can budget for one featured character, use the [Genshin planner](https://gachaversehub.com/en/pity-calculator/#genshin-impact) before switching banners. Trial Anastasya first if field time is the question. Start with Danica if your team needs Electro support.

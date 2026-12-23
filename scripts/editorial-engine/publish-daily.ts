@@ -1,3 +1,6 @@
+import MarkdownIt from 'markdown-it';
+import { publicPaths } from '../../src/content/editorial';
+import { gameHubPath, toolPages, toolPath } from '../../src/i18n/tools';
 import { editorialDay, slotsForPublished } from './daily-budget';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
@@ -11,7 +14,7 @@ import { redemptionCodes } from '../../src/content/redemption';
 import { gameEvents } from '../../src/content/petit-planet';
 import { banners } from '../../src/content/banners';
 import { freeGameCalendar, gamingCalendar } from '../../src/content/gaming-calendar';
-import { loadTranslations, publishedTranslations, sourceRevision } from '../../src/i18n/articles';
+import { loadTranslations, publishedTranslations, readTranslation, sourceRevision, translationPath } from '../../src/i18n/articles';
 import { codeStatus } from '../../src/lib/redemption-status';
 import { similar } from './draft';
 import { collectTrends, discoverVideos, monitorStorefronts, normalize, sourceKey } from './daily';
@@ -96,18 +99,51 @@ async function cover(pack: Pack) {
 
 const markdown = (meta: object, copy: Pack['locales']['en']) => '---\n'+stringify(meta)+'---\n\n'+
   [copy.intro,...copy.sections.flatMap(section=>['## '+section.title,section.body])].join('\n\n')+'\n';
+const linkParser = new MarkdownIt();
+const portalOrigins = new Set(['https://gachaversehub.com', 'https://gachaverse.pages.dev']);
+const publicLinkPaths = new Set([
+  ...publicPaths(),
+  ...publishedTranslations.map(translationPath),
+  ...locales.flatMap(locale => [
+    ...toolPages.map(tool => toolPath(tool, locale)),
+    ...games.flatMap(game => [gameHubPath(game.slug, locale), toolPath('codes', locale) + game.slug + '/']),
+  ]),
+]);
+
+export function validateEditorialLinks(copy: Pack['locales']['en'], locale: typeof locales[number]) {
+  const raw = [copy.intro, ...copy.sections.map(section => section.body)].join('\n\n');
+  const known = new Set([...publicLinkPaths, '/', '/en/', '/es/', '/en/guides/', '/es/guias/', '/jogos/', '/en/games/', '/es/juegos/']);
+  for (const token of linkParser.parse(raw, {})) {
+    for (const child of token.children ?? []) {
+      const href = child.type === 'link_open' ? child.attrGet('href') : null;
+      if (typeof href !== 'string' || !href || href.startsWith('#')) continue;
+      const url = new URL(href, 'https://gachaversehub.com/');
+      if (portalOrigins.has(url.origin) && (!href.startsWith('/') && !URL.canParse(href) || !known.has(url.pathname))) {
+        throw new Error('Link interno inválido (' + locale + '): ' + href);
+      }
+    }
+  }
+  if (locale === 'pt-BR') return;
+  const original = articles[0];
+  readTranslation(markdown({
+    editorialId: original.slug, slug: copy.slug, status: 'published', reviewed: true,
+    sourceRevision: sourceRevision(original), title: copy.title, description: copy.description, imageAlt: copy.alt,
+  }, copy), locale, [original]);
+}
+
 const filesMade: string[] = [];
 async function create(file: string, value: string | Buffer) {
   await writeFile(file,value,{flag:'wx'});
   filesMade.push(file);
 }
 
-async function queue(today: string, trending: Set<string>, proposed?: Pack) {
+async function queue(today: string, trending: Set<string>, proposed?: Pack, retained: { id: string; reason: string }[] = []) {
   const entries = await Promise.all((await readdir(queueDir)).filter(file=>file.endsWith('.json')).sort()
     .map(async file=>packSchema.parse(JSON.parse(await readFile(join(queueDir,file),'utf8')))));
   const slots = slotsForPublished(articles, today);
   if (!slots) {
     if (proposed) throw new Error('Limite editorial diário alcançado.');
+    retained.push({ id: '*', reason: 'limite-diario' });
     return [];
   }
   if(new Set(entries.map(entry=>entry.id)).size!==entries.length) throw new Error('Pauta duplicada na fila.');
@@ -129,24 +165,37 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack) {
   for(const entry of entries.sort((a,b)=>priority(b)-priority(a) || catalog(a)-catalog(b) ||
     kindOrder[a.kind]-kindOrder[b.kind] || a.publishBy.localeCompare(b.publishBy))) {
     const pt = entry.locales['pt-BR'];
-    if(files.has(entry.id+'.md') || entry.reviewedOn>today || entry.publishBy<today) continue;
+    if (files.has(entry.id + '.md')) continue;
+    const reason = entry.reviewedOn > today ? 'revisao-futura' : entry.publishBy < today ? 'prazo-editorial-encerrado' : undefined;
+    if (reason) {
+      retained.push({ id: entry.id, reason });
+      continue;
+    }
+    if (selected.length === slots) {
+      retained.push({ id: entry.id, reason: 'limite-diario' });
+      continue;
+    }
     if(!entry.related.every(id=>articles.some(article=>article.slug===id))) throw new Error('Pauta com artigo relacionado ausente: '+entry.id);
     const primary = sourceKey(entry.sources[0].url);
     if(publishedSources.has(primary) || selected.some(row => row.game === entry.game && similar(row.locales["pt-BR"].title, pt.title, 0.85)) || articles.some(article=>(entry.game?article.jogos.includes(entry.game):!article.jogos.length) &&
-      (normalize(article.titulo)===normalize(pt.title) || similar(article.titulo,pt.title,0.85)))) continue;
+      (normalize(article.titulo)===normalize(pt.title) || similar(article.titulo,pt.title,0.85)))) {
+      retained.push({ id: entry.id, reason: 'pauta-ou-fonte-duplicada' });
+      continue;
+    }
     for(const lang of ['en','es'] as const){
       if(publishedTranslations.some(row=>row.locale===lang&&row.slug===entry.locales[lang].slug) ||
         selected.some(row=>row.locales[lang].slug===entry.locales[lang].slug)) throw new Error('Slug localizado duplicado: '+entry.id);
     }
     selected.push(entry);
     publishedSources.add(primary);
-    if(selected.length===slots) break;
+
   }
   return selected;
 }
 
 async function publish(packs: Pack[], today: string) {
   for(const pack of packs) {
+    if (pack.evidence) for (const locale of locales) validateEditorialLinks(pack.locales[locale], locale);
     const image='/images/artigos/'+pack.id+'.webp';
     await create('public'+image,await cover(pack));
     const pt=pack.locales['pt-BR'];
@@ -183,6 +232,7 @@ async function main() {
     if (!candidate.evidence) throw new Error('Informe as evidências factuais antes de enfileirar um novo pacote.');
     const short = locales.filter(lang => packWords(candidate.locales[lang], lang) < minimumNewArticleWords);
     if (short.length) throw new Error('Matéria curta em ' + short.join(', ') + ': cada idioma precisa de ' + minimumNewArticleWords + ' palavras ou mais.');
+    for (const locale of locales) validateEditorialLinks(candidate.locales[locale], locale);
     if (candidate.coverArt) await cover(candidate);
     if (candidate.reviewedOn !== today) throw new Error('O pacote precisa da data de revisão atual.');
     if ((await queue(today, new Set(), candidate)).length !== 1) throw new Error('Pacote duplicado ou fora da validade.');
@@ -192,7 +242,8 @@ async function main() {
   const used=new Set(articles.flatMap(row=>row.fontes.map(source=>sourceKey(source.url))));
   const [trends,video,stores]=await Promise.all([collectTrends(),discoverVideos(process.env.EDITORIAL_YOUTUBE_SNAPSHOT,now,used),monitorStorefronts()]);
   const trending=new Set(trends.flatMap(market=>market.items.flatMap(item=>item.games)));
-  const selected=await queue(today,trending);
+  const retained: { id: string; reason: string }[] = [];
+  const selected=await queue(today,trending,undefined,retained);
   const recentCodes=redemptionCodes.filter(row=>row.publishedOn&&Date.parse(row.publishedOn)>=now.getTime()-7*86_400_000)
     .map(row=>({game:row.game,code:row.code,status:codeStatus(row,now.getTime())}));
   const upcomingEvents=gameEvents.filter(row=>row.start&&Date.parse(row.start)>=now.getTime()&&
@@ -204,7 +255,7 @@ async function main() {
   const knownPetitCodes = new Set(redemptionCodes.filter(row => row.game === 'petit-planet').map(row => row.code.toUpperCase()));
   video.petitPlanetCodes = video.petitPlanetCodes.filter(candidate => !knownPetitCodes.has(candidate.code.toUpperCase()));
   const report={collection:{date:today,slot:process.env.EDITORIAL_COLLECTION_SLOT ?? 'avulsa'},trends,video,stores,catalog:{recentCodes,upcomingEvents,relevantBanners,gamingCalendar,freeGames},
-    selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),published:[] as string[]};
+    selected:selected.map(row=>({id:row.id,game:row.game,category:row.category,kind:row.kind})),retained,published:[] as string[]};
   if(process.argv.includes('--publish')){
     await publish(selected,today);
     report.published=selected.map(row=>row.id);
@@ -219,4 +270,4 @@ async function main() {
     video:video.status,candidates:video.items.length,selected:report.selected,published:report.published}));
 }
 
-main().catch(error=>{console.error(error);process.exitCode=1;});
+if (process.argv[1]?.endsWith('publish-daily.ts')) main().catch(error=>{console.error(error);process.exitCode=1;});

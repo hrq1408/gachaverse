@@ -65,6 +65,9 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
   const date = new Intl.DateTimeFormat(locale, { dateStyle: 'short', timeZone: 'UTC' });
   const deadline = new Intl.DateTimeFormat(locale, { dateStyle: 'short', timeStyle: 'short', timeZone: 'America/Sao_Paulo' });
   const [gameFilter, setGameFilter] = useState<Game['slug'] | ''>(game?.slug ?? '');
+  const [query, setQuery] = useState('');
+  const codeSearch = { 'pt-BR': 'Buscar pelo código', en: 'Search by code', es: 'Buscar por código' }[locale];
+  const normalizedQuery = query.trim().toUpperCase();
   const [statusFilter, setStatusFilter] = useState('todos');
   const [now, setNow] = useState(snapshot);
   const [notice, setNotice] = useState('');
@@ -94,7 +97,7 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
   }, []);
   const statusOrder = { "no-prazo": 0, "sem-prazo": 1, revisao: 2, expirado: 3 };
   const listed = entries.map(entry => ({ entry, status: codeStatus(entry, now) }))
-    .filter(({ entry, status }) => (!gameFilter || entry.game === gameFilter) && (!hideUsed || !used.includes(codeKey(entry))) &&
+    .filter(({ entry, status }) => entry.code.toUpperCase().includes(normalizedQuery) && (!gameFilter || entry.game === gameFilter) && (!hideUsed || !used.includes(codeKey(entry))) &&
       (statusFilter === 'todos' || statusFilter === status ||
         (statusFilter === 'disponiveis' && (status === 'no-prazo' || status === 'sem-prazo'))))
     .sort((a, b) => statusOrder[a.status] - statusOrder[b.status] || (confirmedTimeLeft(a.entry, now) || Infinity) - (confirmedTimeLeft(b.entry, now) || Infinity) ||
@@ -134,6 +137,9 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
         <option value="">{c.all}</option>
         {games.map(item => <option key={item.slug} value={item.slug}>{item.name}</option>)}
       </select></div>}
+      <div><label htmlFor="redemption-code-search">{codeSearch}</label>
+        <input id="redemption-code-search" type="search" value={query} autoComplete="off"
+          onChange={event => setQuery(event.target.value)} /></div>
       <div><label htmlFor="redemption-status-filter">{c.available}</label><select id="redemption-status-filter" value={statusFilter} onChange={event => setStatusFilter(event.target.value)}>
         <option value="disponiveis">{c.try}</option>
         <option value="todos">{c.records}</option>

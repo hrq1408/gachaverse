@@ -3,7 +3,7 @@ editorialId: petit-planet-erros-iniciantes
 slug: petit-planet-beginner-mistakes
 status: published
 reviewed: true
-sourceRevision: 0ee7817bd7f229af0c7c3a41d0db0519eb99a3e9bb16b147d873e1288725c220
+sourceRevision: 09eecc5b230522db2c8bdf7f773e017859b9c5d1dcea07da7a8cd2bd2e5f91a4
 title: "Petit Planet beginner mistakes: servers, rewards and whistles"
 description: Diagnose missing progress, unclaimed rewards and mismatched whistles before spending resources in Petit Planet.
 imageAlt: An open travel bag with a watch and envelope on a station bench.
@@ -33,3 +33,7 @@ Open the specific offer before spending. If you want one piece, check its redemp
 Distinguish **UTC+8** from **server time**. Convert an explicit UTC+8 timestamp to your time zone. For a server-time notice, follow the clock shown in the game. Track deadlines in the [Petit Planet Center](/ferramentas/petit-planet/), with separate tasks for participating and claiming a reward.
 
 If you joined the **Launch a Planet** web event, its reward follows different rules from a regular code. The event has ended and rewards are sent in batches through in-game mail. To qualify, use the HoYoverse account you entered with and create a character by 30/12/2026 at 23:59 (UTC+8). For example, if a regular code worked but the event reward is still missing, check your event account and deadline separately before trying the code again.
+
+## A reward offer asks for access to your account
+
+If someone promises to restore your planet or deliver a reward in exchange for account access, stop the conversation. For missing progress, check your account and server, then use in-game Customer Support. Describe what happened and when, keeping your password and sign-in codes private. [Official notice](https://planet.hoyoverse.com/en-us/news/168410).
