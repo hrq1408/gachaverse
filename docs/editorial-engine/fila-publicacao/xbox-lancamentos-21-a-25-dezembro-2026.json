@@ -1,0 +1,121 @@
+{
+  "id": "xbox-lancamentos-21-a-25-dezembro-2026",
+  "subject": "xbox",
+  "category": "lancamentos",
+  "kind": "noticia",
+  "reviewed": true,
+  "reviewedOn": "2026-12-23",
+  "publishBy": "2026-12-25",
+  "cover": "release",
+  "related": [
+    "xbox-game-pass-dezembro-2026"
+  ],
+  "sources": [
+    {
+      "title": "Xbox Wire — calendário semanal",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
+    },
+    {
+      "title": "Microsoft — Xbox Play Anywhere",
+      "url": "https://www.xbox.com/en-us/games/xbox-play-anywhere"
+    },
+    {
+      "title": "Wombat Brawler — lançamento de Cast n Chill no Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "O calendário tem nove jogos, com datas de 21 a 24/12.",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+      "finding": "Xbox Wire lista as datas individuais e sinaliza os títulos Play Anywhere."
+    },
+    {
+      "claim": "Compras digitais elegíveis compartilham progresso.",
+      "url": "https://www.xbox.com/en-us/games/xbox-play-anywhere",
+      "finding": "A Microsoft documenta a biblioteca e os saves compartilhados com a mesma conta."
+    },
+    {
+      "claim": "Cast n Chill está disponível no Series X|S e tem cooperativo local.",
+      "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+      "finding": "A nota do estúdio confirma a disponibilidade e os modos."
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "slug": "xbox-lancamentos-21-a-25-dezembro-2026",
+      "title": "Lançamentos do Xbox de 21 a 25 de dezembro de 2026",
+      "description": "Veja o calendário do Xbox, opções de jogos para o Natal e quais lançamentos têm selo Play Anywhere.",
+      "intro": "O Xbox Wire divulgou nove lançamentos na semana de 21 a 25 de dezembro. A lista tem jogos de pesca, quebra-cabeças e estratégia, com lançamentos anunciados até dia 24. Para decidir o que jogar, vale cruzar o gênero com o tempo que você tem e a plataforma em que pretende continuar a partida. A programação é uma referência para conferir cada ficha, pois a loja pode mudar datas ou disponibilidade.",
+      "alt": "Ilustração geométrica de lançamento.",
+      "sections": [
+        {
+          "title": "Calendário de lançamentos",
+          "body": "| Data | Jogos |\n| --- | --- |\n| 21/12 | Cast n Chill · SOMBRAS: Negative Frames |\n| 22/12 | Gold Mining Simulator: Definitive Edition · Sokobear Goo |\n| 23/12 | Infernal Reaper · Merge Match March · Warhounds |\n| 24/12 | Die in the Dungeon · Just a Stupid Room |\n\nO resumo semanal traz Cast n Chill no dia 21. Já a nota do próprio estúdio no Xbox Wire, publicada dia 22, confirma que o jogo está disponível no Series X|S. Use essa confirmação e a ficha da sua região para saber se já pode instalar. Não há lançamento listado para o dia 25 nesse comunicado."
+        },
+        {
+          "title": "O que escolher para uma sessão curta",
+          "body": "Sokobear Goo é a opção para quem quer resolver um problema por vez. O objetivo envolve empurrar gosmas pelo cenário e pensar na ordem dos movimentos. Cast n Chill é uma escolha diferente para a mesma noite: a pesca é mais tranquila e a nota do estúdio confirma opções de jogo passivo e cooperação local. Se quiser jogar com alguém no mesmo sofá, confira primeiro o modo local na ficha da edição que pretende comprar. Se preferir resolver salas independentes, considere Just a Stupid Room, previsto para o dia 24."
+        },
+        {
+          "title": "Estratégia, ação ou os dois",
+          "body": "Warhounds segue pelo combate tático em turnos. Merge Match March combina a preparação de tropas com uma grade de peças. Se seu interesse é montar combinações ao longo de uma partida, Die in the Dungeon usa dados como base da construção do conjunto. Já Infernal Reaper põe a execução em tempo real no centro do jogo. Uma forma de escolher entre eles é pensar se você quer revisar uma decisão antes de agir ou reagir durante o combate."
+        },
+        {
+          "title": "O que conferir antes de comprar",
+          "body": "O Xbox Wire indica Play Anywhere para Gold Mining Simulator, Infernal Reaper, Merge Match March, Warhounds e Die in the Dungeon. A Microsoft explica que títulos digitais elegíveis podem compartilhar progresso entre Xbox e PC na mesma conta. Abra a ficha, confirme o selo e veja os dispositivos compatíveis. A inclusão na programação semanal também não estabelece disponibilidade no Game Pass. Se você assina, confira o catálogo da sua modalidade antes de comprar e compare a edição incluída com a que aparece na loja."
+        }
+      ]
+    },
+    "en": {
+      "slug": "xbox-releases-december-21-25-2026",
+      "title": "Xbox releases for December 21–25, 2026",
+      "description": "Dates, genres and Play Anywhere labels for the holiday week’s Xbox releases.",
+      "intro": "Xbox Wire lists nine games for the week of December 21–25. The lineup covers relaxed fishing, compact puzzles and turn-based tactics, with the last listed dates falling on December 24. Use the calendar to narrow your choices, then open the store listing for your region and device. That matters if you are buying a gift, switching between Xbox and PC, or counting on a subscription you already have.",
+      "alt": "Geometric launch illustration.",
+      "sections": [
+        {
+          "title": "Release dates",
+          "body": "| Date | Games |\n| --- | --- |\n| 21 Dec | Cast n Chill · SOMBRAS: Negative Frames |\n| 22 Dec | Gold Mining Simulator: Definitive Edition · Sokobear Goo |\n| 23 Dec | Infernal Reaper · Merge Match March · Warhounds |\n| 24 Dec | Die in the Dungeon · Just a Stupid Room |\n\nThe weekly schedule places Cast n Chill on December 21. The studio’s separate Xbox Wire announcement, published December 22, confirms it is available on Xbox Series X|S. Check the regional store listing if you need to know whether you can install it now. The weekly article lists no release dated December 25."
+        },
+        {
+          "title": "What to pick for a short session",
+          "body": "Start with Sokobear Goo if you want a puzzle about position and move order. You push slime around the board and can focus on one problem at a time. Cast n Chill offers a slower pace instead. Its developer confirms a passive mode and local co-op, two different reasons to pick it up for a quiet evening. If you want something with individual rooms to figure out, the weekly schedule places Just a Stupid Room on December 24. Check the local multiplayer label separately if you plan to share the screen."
+        },
+        {
+          "title": "Compare turn-based choices with action",
+          "body": "Warhounds is the choice to investigate if you like squad tactics and want time to think before acting. Merge Match March mixes a tile grid with deploying troops from a deck. Die in the Dungeon is another option if building a set of synergies matters more to you than commanding a squad. It builds its runs around dice. Infernal Reaper belongs in a different category because it emphasizes fast movement and real-time combat. Decide which kind of decision you want to make before comparing store prices."
+        },
+        {
+          "title": "Avoid buying the wrong edition",
+          "body": "Xbox Wire marks Gold Mining Simulator, Infernal Reaper, Merge Match March, Warhounds and Die in the Dungeon as Play Anywhere. Microsoft says supported digital purchases can carry progress across Xbox and PC with the same account. Check the store badge and compatible devices first. The release calendar alone gives no Game Pass entitlement. If you subscribe, check your plan’s catalog and confirm that the edition there matches the one you are considering before paying for a separate license."
+        }
+      ]
+    },
+    "es": {
+      "slug": "xbox-lanzamientos-21-a-25-diciembre-2026",
+      "title": "Lanzamientos de Xbox del 21 al 25 de diciembre de 2026",
+      "description": "Consulta fechas, géneros y juegos con Xbox Play Anywhere durante la semana de Navidad.",
+      "intro": "Xbox Wire recoge nueve lanzamientos para la semana del 21 al 25 de diciembre. Hay pesca tranquila, puzles y estrategia por turnos. Las últimas fechas de la lista caen el día 24. Usa el calendario para escoger lo que te interesa y abre después la ficha de tu región. Es un paso útil si vas a regalar un juego, alternar entre consola y PC o aprovechar una suscripción que ya tienes.",
+      "alt": "Ilustración geométrica de lanzamiento.",
+      "sections": [
+        {
+          "title": "Calendario de lanzamientos",
+          "body": "| Fecha | Juegos |\n| --- | --- |\n| 21/12 | Cast n Chill · SOMBRAS: Negative Frames |\n| 22/12 | Gold Mining Simulator: Definitive Edition · Sokobear Goo |\n| 23/12 | Infernal Reaper · Merge Match March · Warhounds |\n| 24/12 | Die in the Dungeon · Just a Stupid Room |\n\nEl calendario semanal sitúa Cast n Chill el 21. La nota del estudio, publicada el día 22 en Xbox Wire, confirma que el juego ya está disponible en Xbox Series X|S. Comprueba la ficha regional antes de hacer planes para instalarlo. El comunicado semanal no incluye ningún lanzamiento fechado el 25."
+        },
+        {
+          "title": "Qué elegir para una partida corta",
+          "body": "Sokobear Goo sirve para quien quiere resolver un problema cada vez. Los puzles consisten en empujar criaturas viscosas y pensar en el orden de los movimientos. Cast n Chill propone un ritmo más relajado. Su estudio confirma un modo pasivo y la posibilidad de compartir la pesca en cooperativo local. Si vas a jugar con otra persona en la misma consola, comprueba el modo en la ficha de tu edición. Para resolver una sala independiente cada vez, echa un vistazo a Just a Stupid Room, anunciado para el día 24."
+        },
+        {
+          "title": "Estrategia por turnos y acción",
+          "body": "Warhounds se centra en la táctica por turnos. Merge Match March combina un tablero de fichas con el despliegue de tropas. Si te gusta construir combinaciones durante cada partida, Die in the Dungeon propone hacerlo con dados. Infernal Reaper ofrece otra clase de desafío, con movimiento rápido y combate en tiempo real. Para elegir, piensa si te divierte más revisar opciones antes de actuar o reaccionar a lo que ocurre en pantalla. Así comparas géneros en función de cómo quieres pasar la sesión."
+        },
+        {
+          "title": "Cómo comprobar la licencia y la plataforma",
+          "body": "Xbox Wire señala Play Anywhere en Gold Mining Simulator, Infernal Reaper, Merge Match March, Warhounds y Die in the Dungeon. Microsoft explica que una compra digital compatible puede compartir el progreso en Xbox y PC con la misma cuenta. Comprueba el sello y los dispositivos admitidos en la ficha. Una fecha en el calendario no garantiza acceso mediante Game Pass. Si tienes una suscripción, revisa su catálogo y confirma que la edición incluida es la que quieres antes de pagar por otra licencia."
+        }
+      ]
+    }
+  }
+}
