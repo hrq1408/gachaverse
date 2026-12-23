@@ -169,7 +169,15 @@ try {
     // a página é carregada de novo uma vez. Qualquer outro erro, ou o mesmo erro na segunda vez, reprova o deploy.
     const transport = /net::ERR_(HTTP2_PROTOCOL_ERROR|CONNECTION_CLOSED|CONNECTION_RESET|EMPTY_RESPONSE|TIMED_OUT)\b/;
     for (const url of routes) for (let attempt = 1; ; attempt++) {
-      const response = await page.goto(url);
+      let response;
+      try { response = await page.goto(url); }
+      catch (error) {
+        // Carga que passa de 30 s também é falha de rede quando acontece uma vez só.
+        if (attempt > 1 || error?.name !== 'TimeoutError') throw error;
+        console.warn('Tempo esgotado ao abrir ' + url + ', carregando de novo.');
+        assetErrors.length = 0;
+        continue;
+      }
       assert.equal(response.status(), 200, url);
       const local = await readFile('out' + new URL(url).pathname + 'index.html');
       assert(matchesPortalHtml(local, await response.body()), url + ' diverge do HTML do build');
