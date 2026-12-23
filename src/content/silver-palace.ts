@@ -1,6 +1,8 @@
+export const silverPalaceRatesSource = 'https://silverpalace.elementagames.com/en-us/newsDetail?id=376';
+
 export const silverPalaceBanners = {
-  character: { maximum: 100, base: 0.4, consolidated: 1.4, ticket: 'Judgement Shots', source: 'https://silverpalace.elementagames.com/en-us/newsDetail?id=256' },
-  motive: { maximum: 80, base: 0.4, consolidated: 1.5, ticket: 'Deduction Shots', source: 'https://silverpalace.elementagames.com/en-us/newsDetail?id=292' },
+  character: { maximum: 100, increaseFrom: 66, lastChance: 30, base: 0.4, consolidated: 1.4, ticket: 'Judgement Shots', source: 'https://silverpalace.elementagames.com/en-us/newsDetail?id=256' },
+  motive: { maximum: 80, increaseFrom: 66, lastChance: 14.4, base: 0.4, consolidated: 1.5, ticket: 'Deduction Shots', source: 'https://silverpalace.elementagames.com/en-us/newsDetail?id=292' },
 } as const;
 
 export const silverPalaceWelcomeSource = 'https://silverpalace.elementagames.com/en-us/newsDetail?id=316';
