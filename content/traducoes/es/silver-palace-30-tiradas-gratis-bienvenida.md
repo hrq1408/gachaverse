@@ -3,12 +3,13 @@ editorialId: silver-palace-30-invocacoes-boas-vindas
 slug: silver-palace-30-tiradas-gratis-bienvenida
 status: published
 reviewed: true
-sourceRevision: 95cb2378d2f192a1176c6dd7a04391fbbed44755feeed75367678190164fdbb5
-title: "Silver Palace: cómo conseguir 30 tiradas gratis de bienvenida"
-description: Consulta las tres entregas de bienvenida, cómo desbloquear el
-  correo y cuándo caducan las tiradas gratis de Silver Palace.
+sourceRevision: d207e9142435ca283a522ceffbdd04c7950360cde60ee296226a1275eaf59f70
+title: "Silver Palace: cómo reclamar 30 tiradas gratis por correo"
+description: "Desbloquea el correo antes del mantenimiento del 25 de enero para recibir 20 Judgement Shots y 10 Deduction Shots."
 imageAlt: Ilustración geométrica de los regalos de bienvenida.
 ---
+
+Si empezaste después del 17 de diciembre, aún puedes recibir los tres envíos de bienvenida. Desbloquea el correo antes del 25 de enero de 2027 a las 05:59:59 (UTC+8) y comprueba por separado el vencimiento de cada mensaje.
 
 Elementa anunció treinta tiradas de bienvenida de Silver Palace por correo del juego del 15 al 17 de diciembre de 2026. El regalo incluye veinte Judgement Shots para personajes y diez Deduction Shots para Motives. El horario de envío y el plazo para desbloquear el correo se expresan de forma diferente. Así puedes comprobar las entregas y recoger los tres lotes.
 

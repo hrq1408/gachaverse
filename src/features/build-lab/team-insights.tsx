@@ -58,13 +58,14 @@ export function TeamInsights({ game, locale, slots, roster, collection, apply }:
   game: MetaGame; locale: Locale; slots: string[]; roster: RosterMember[]; collection: Collection; apply: (slots: string[]) => void;
 }) {
   const c = copy[locale];
+  const [ownedSwaps, setOwnedSwaps] = useState(false);
   const [baseline, setBaseline] = useState<string[]>([]);
   const [required, setRequired] = useState('');
   const [excluded, setExcluded] = useState('');
   const [generated, setGenerated] = useState<ReturnType<typeof generateTeams> | null>(null);
   const upgrades = Object.fromEntries(Object.entries(collection).map(([id, row]) => [id, row.upgrades]));
   const analysis = evaluateTeam(game, slots, upgrades);
-  const swaps = suggestReplacements(game, slots, upgrades);
+  const swaps = suggestReplacements(game, slots, upgrades, ownedSwaps ? new Set(Object.keys(collection)) : undefined);
   const name = (id: string) => { const row = roster.find(entry => entry.id === id); return row ? displayedName(row, locale) : id; };
   const score = (value: number | null) => value === null ? c.pending : value + '/100';
   const grade = (value: number) => c.grades[[40,60,75,90].filter(boundary => value >= boundary).length];
@@ -100,6 +101,13 @@ export function TeamInsights({ game, locale, slots, roster, collection, apply }:
           <ul>{lineup.filter(Boolean).map(id => <li key={id}>{portrait(id)}<span>{name(id)}</span></li>)}</ul>
         </section>)}
     </div>}
+    {analysis.status !== 'invalid' && analysis.status !== 'incomplete' && <label>
+      <input type="checkbox" checked={ownedSwaps} onChange={event => setOwnedSwaps(event.target.checked)} />
+      {{ 'pt-BR': 'Sugerir apenas personagens da minha coleção', en: 'Suggest only characters in my collection', es: 'Sugerir solo personajes de mi colección' }[locale]}
+    </label>}
+    {ownedSwaps && !swaps.length && analysis.status !== 'invalid' && analysis.status !== 'incomplete' && <p role="status">
+      {{ 'pt-BR': 'Nenhuma substituição verificada na coleção para esta equipe.', en: 'No verified replacements in your collection for this team.', es: 'No hay sustituciones verificadas en tu colección para este equipo.' }[locale]}
+    </p>}
     {swaps.length > 0 && <details><summary>{c.swaps}</summary>
       <ul>{swaps.map(row => <li key={row.removed + row.id}>
         <div className={styles.swap}>{portrait(row.removed)}<span>{name(row.removed)}</span><span aria-hidden="true">→</span>

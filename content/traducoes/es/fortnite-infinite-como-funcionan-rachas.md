@@ -3,7 +3,7 @@ editorialId: fortnite-infinite-como-funciona-sequencia
 slug: fortnite-infinite-como-funcionan-rachas
 status: published
 reviewed: true
-sourceRevision: 8e55ad9ed1afe222d6ae568fb593d941e13cea879e4a0d13eee24e64b20dafa9
+sourceRevision: c826da31f7f9e66cdf85b5b0d3440e27e7ab6834c5b59ec0c6d6d55c37b9301c
 title: "Fortnite Infinite: cómo funcionan las rachas y cómo pausarlas"
 description: Descubre cómo iniciar y pausar una racha en Fortnite Infinite, qué
   pasa con tu equipo y qué cambia al enfrentarte a un Infinite.
@@ -27,3 +27,7 @@ Comprueba el modo en la sala antes de buscar la siguiente victoria. Epic present
 ## Qué hacer cuando entra otro Infinite
 
 Si entraste sin una racha activa, la llegada de otro Infinite también cambia tus opciones. Epic confirma que las armas de rareza Infinite que se desbloquean quedan disponibles para todos. Puedes buscar ese botín sin perseguir al Infinite. Si quieres avanzar en la senda de maestría, lo que cuenta es eliminar Infinites. Decide qué objetivo te interesa antes de dejar tu posición para perseguir a alguien.
+
+## Cómo conseguir un ancla infinita en el Festival de Invierno
+
+Epic indica que algunos regalos de la cabaña de Cascanueces incluyen un ancla infinita como extra. Abre los regalos en la cuenta que usas para Battle Royale y revisa la recompensa que aparece. El anuncio no señala un regalo concreto que siempre dé un ancla. Consulta la [guía de regalos del Festival de Invierno](https://gachaversehub.com/es/guias/fortnite-festival-invierno-2026-regalos/) para ver las fechas y los requisitos de los trajes.
