@@ -168,7 +168,7 @@ try {
     // Falhas de transporte entre o runner e o Cloudflare (HTTP/2 reiniciado, conexão fechada) não são erros do site:
     // a página é carregada de novo uma vez. Qualquer outro erro, ou o mesmo erro na segunda vez, reprova o deploy.
     const transport = /net::ERR_(HTTP2_PROTOCOL_ERROR|CONNECTION_CLOSED|CONNECTION_RESET|EMPTY_RESPONSE|TIMED_OUT)\b/;
-    for (const url of routes) for (let attempt = 1; ; attempt++) {
+    for (const url of routes) for (let attempt = 1, stale = 0; ; attempt++) {
       let response;
       try { response = await page.goto(url); }
       catch (error) {
@@ -180,7 +180,20 @@ try {
       }
       assert.equal(response.status(), 200, url);
       const local = await readFile('out' + new URL(url).pathname + 'index.html');
-      assert(matchesPortalHtml(local, await response.body()), url + ' diverge do HTML do build');
+      const served = await response.body();
+      if (!matchesPortalHtml(local, served)) {
+        // Logo após publicar, o navegador ainda pode receber o HTML anterior de parte da borda do Cloudflare
+        // (aconteceu em 23/12, com o fetch já vendo o novo). Espera como nas outras conferências antes de reprovar.
+        if (stale < 5) {
+          stale++; attempt--;
+          console.warn(url + ' ainda serve outro HTML, esperando a publicação chegar (' + stale + '/5).');
+          assetErrors.length = 0;
+          await page.waitForTimeout(4000);
+          continue;
+        }
+        const title = /<title>([^<]*)<\/title>/.exec(served.toString('utf8'))?.[1] ?? 'sem título';
+        assert.fail(url + ' diverge do HTML do build (recebido: ' + title.slice(0, 120) + ')');
+      }
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
         const robots = await page.locator('meta[name="robots" i], meta[name="googlebot" i]')
