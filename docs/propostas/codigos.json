@@ -43,7 +43,16 @@
     }
   ],
   "calendar": {
-    "candidates": [],
+    "candidates": [
+      {
+        "game": "arknights-endfield",
+        "version": "2.0",
+        "event": "programa-especial",
+        "sources": [
+          "https://www.youtube.com/watch?v=-VuvS4nX5qs"
+        ]
+      }
+    ],
     "expired": [
       {
         "id": "hsr-47-aha",
