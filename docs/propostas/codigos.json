@@ -1,0 +1,152 @@
+{
+  "candidates": [],
+  "recentlyExpired": [
+    {
+      "game": "genshin-impact",
+      "code": "ArchonsAnswers",
+      "expiresAt": "2026-11-28T13:00:00-03:00"
+    },
+    {
+      "game": "honkai-star-rail",
+      "code": "HT4DV8SBYFTB",
+      "expiresAt": "2026-12-13T16:00:00Z"
+    },
+    {
+      "game": "honkai-star-rail",
+      "code": "7SLDDQTSZESF",
+      "expiresAt": "2026-12-13T16:00:00Z"
+    },
+    {
+      "game": "honkai-star-rail",
+      "code": "4A5DU8BBHXT3",
+      "expiresAt": "2026-12-13T16:00:00Z"
+    },
+    {
+      "game": "wuthering-waves",
+      "code": "NEWFEDERATION",
+      "expiresAt": "2026-12-13T16:00:00Z"
+    },
+    {
+      "game": "wuthering-waves",
+      "code": "CHAPTEROFTHEYEAR",
+      "expiresAt": "2026-12-13T16:00:00Z"
+    },
+    {
+      "game": "wuthering-waves",
+      "code": "MECHREADY",
+      "expiresAt": "2026-12-13T16:00:00Z"
+    },
+    {
+      "game": "petit-planet",
+      "code": "8BPTGJZNWM8Z",
+      "expiresAt": "2026-12-17T23:59:00+08:00"
+    }
+  ],
+  "calendar": {
+    "candidates": [
+      {
+        "game": "arknights-endfield",
+        "version": "2.0",
+        "event": "programa-especial",
+        "sources": [
+          "https://www.youtube.com/watch?v=-VuvS4nX5qs"
+        ]
+      }
+    ],
+    "expired": [
+      {
+        "id": "hsr-47-aha",
+        "game": "honkai-star-rail",
+        "end": "2026-12-22",
+        "endTime": "15:00"
+      },
+      {
+        "id": "hsr-47-cone-aha",
+        "game": "honkai-star-rail",
+        "end": "2026-12-22",
+        "endTime": "15:00"
+      },
+      {
+        "id": "hsr-47-retornos",
+        "game": "honkai-star-rail",
+        "end": "2026-12-02",
+        "endTime": "11:59"
+      },
+      {
+        "id": "hsr-47-cones-retornos",
+        "game": "honkai-star-rail",
+        "end": "2026-12-02",
+        "endTime": "11:59"
+      },
+      {
+        "id": "hsr-47-fase-2-personagens",
+        "game": "honkai-star-rail",
+        "end": "2026-12-22",
+        "endTime": "15:00"
+      },
+      {
+        "id": "hsr-47-fase-2-cones",
+        "game": "honkai-star-rail",
+        "end": "2026-12-22",
+        "endTime": "15:00"
+      },
+      {
+        "id": "gi-72-personagens",
+        "game": "genshin-impact",
+        "end": "2026-12-15",
+        "endTime": "14:59"
+      },
+      {
+        "id": "gi-72-armas",
+        "game": "genshin-impact",
+        "end": "2026-12-15",
+        "endTime": "14:59"
+      },
+      {
+        "id": "gi-72-tematico",
+        "game": "genshin-impact",
+        "end": "2026-12-15",
+        "endTime": "14:59"
+      },
+      {
+        "id": "zzz-33-agentes",
+        "game": "zenless-zone-zero",
+        "end": "2026-12-01",
+        "endTime": "14:59"
+      },
+      {
+        "id": "zzz-33-equipamentos",
+        "game": "zenless-zone-zero",
+        "end": "2026-12-01",
+        "endTime": "14:59"
+      },
+      {
+        "id": "wuwa-38-ressonadores",
+        "game": "wuthering-waves",
+        "end": "2026-12-03",
+        "endTime": "09:59"
+      },
+      {
+        "id": "wuwa-38-armas",
+        "game": "wuthering-waves",
+        "end": "2026-12-03",
+        "endTime": "09:59"
+      },
+      {
+        "id": "wuwa-38-fase-2-ressonadores",
+        "game": "wuthering-waves",
+        "end": "2026-12-21",
+        "endTime": "11:59"
+      },
+      {
+        "id": "wuwa-38-fase-2-armas",
+        "game": "wuthering-waves",
+        "end": "2026-12-21",
+        "endTime": "11:59"
+      }
+    ],
+    "uncovered": [
+      "wuthering-waves"
+    ]
+  }
+}
