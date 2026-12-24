@@ -25,6 +25,8 @@ export async function collectAudience(
   const reports = [
     { name: 'acquisition', dimensions: ['date', 'hostName', 'sessionDefaultChannelGroup', 'sessionSourceMedium'], metric: 'sessions' },
     { name: 'markets', dimensions: ['date', 'hostName', 'country', 'deviceCategory'], metric: 'sessions' },
+    { name: 'landingPages', dimensions: ['date', 'landingPage', 'sessionSourceMedium'], metric: 'sessions' },
+    { name: 'activeUsers', dimensions: ['date', 'hostName'], metric: 'activeUsers' },
     { name: 'events', dimensions: ['date', 'hostName', 'eventName'], metric: 'eventCount' },
   ];
   const results = await Promise.all(reports.map(async ({ name, dimensions, metric }) => {

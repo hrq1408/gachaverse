@@ -183,6 +183,11 @@ try {
       assert(matchesPortalHtml(local, await response.body()), url + ' diverge do HTML do build');
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
+        const robots = await page.locator('meta[name="robots" i], meta[name="googlebot" i]')
+          .evaluateAll(tags => tags.map(tag => tag.getAttribute('content') ?? ''));
+        robots.push(response.headers()['x-robots-tag'] ?? '');
+        assert(!robots.some(value => /\b(?:noindex|none)\b/i.test(value)),
+          url + ' está no sitemap mas tem uma diretiva que impede a indexação.');
       }
       // goto waits for the document load. Verify rendered content and assets, independent of background prefetches.
       await page.locator('main').waitFor({ state:'visible' });

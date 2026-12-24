@@ -90,3 +90,11 @@ test('a revisão vale apenas para a versão registrada e preserva a expiração'
   assert.equal(indexingDecision({ ...article, html: '<p></p>' }, 'en', now).index, false);
   assert.equal(indexingDecision({ ...article, categoria: 'jogos-gratuitos' }, 'en', now).index, false);
 });
+
+test('preserva a elegibilidade e alternância do guia de instalação de Petit Planet', async () => {
+  const { searchAlternates, searchIndexableArticle } = await load();
+  assert(searchIndexableArticle('petit-planet-como-baixar'));
+  const alternates = searchAlternates('petit-planet-como-baixar');
+  assert.equal(alternates.en, '/en/guides/how-to-download-petit-planet/');
+  assert.equal(alternates.es, '/es/guias/como-descargar-petit-planet/');
+});

@@ -3,14 +3,15 @@ editorialId: fortnite-crew-niveis-v-bucks
 slug: fortnite-crew-vbucks-tiers
 status: published
 reviewed: true
-sourceRevision: aaff44de4a14cba6cccc880d73385a868cc07d26f166ed242405cd9455bcb927
+sourceRevision: 89e8bf61d5f32909db5e31ddcd7c4626fda5481e308415b522df61a5836bfb94
 title: Fortnite Crew V-Bucks tiers and December resubscription rules
-description: Compare Fortnite Crew’s four monthly V-Bucks tiers and see how the
-  December resubscription window affects your starting tier.
+description: "See the monthly V-Bucks for each Fortnite Crew tier, the December 31 resubscription deadline and what Xbox Game Pass Ultimate already includes."
 imageAlt: Original geometric storefront in a green orbit.
 ---
 
 Fortnite Crew changed on December 5, 2026. Your monthly V-Bucks now depend on how long you have been subscribed without a break. Check your tier before you resubscribe or renew.
+
+If you already have Xbox Game Pass Ultimate, Fortnite Crew is included. Open Fortnite with the Epic account linked to your Xbox profile and check the Crew tab before paying for a separate subscription. If you already pay for Crew separately, check which platform manages the charge before changing renewal.
 
 ## Monthly V-Bucks by tier
 

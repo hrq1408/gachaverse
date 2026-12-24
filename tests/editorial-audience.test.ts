@@ -15,6 +15,14 @@ test('coleta GA4 opcional, com estados distintos e sem inventar sessões', async
     const dimensions = body.dimensions.map(({ name }: { name: string }) => name);
     requests.push(dimensions);
     if (dimensions.includes('country')) return new Response(null, { status: 403 });
+    if (dimensions.includes('landingPage')) {
+      assert.deepEqual(body.metrics, [{ name: 'sessions' }]);
+      return Response.json({});
+    }
+    if (body.metrics[0].name === 'activeUsers') {
+      assert.deepEqual(dimensions, ['date', 'hostName']);
+      return Response.json({});
+    }
     if (dimensions.includes('eventName')) return Response.json({});
     return Response.json({ rowCount: 2, rows: [{
       dimensionValues: ['20261214', 'gachaverse.pages.dev', 'Organic Search', 'google / organic'].map(value => ({ value })),
@@ -23,8 +31,8 @@ test('coleta GA4 opcional, com estados distintos e sem inventar sessões', async
   });
   assert.equal(result.status, 'queried');
   if (result.status !== 'queried') return;
-  assert.ok(requests.every(dimensions => dimensions.includes('hostName')));
-  assert.deepEqual(result.reports.map(report => report.status), ['available', 'http-error', 'empty']);
+  assert.ok(requests.every(dimensions => dimensions.includes('hostName') || dimensions.includes('landingPage')));
+  assert.deepEqual(result.reports.map(report => report.status), ['available', 'http-error', 'empty', 'empty', 'empty']);
   const acquisition = result.reports[0];
   assert.equal(acquisition.status, 'available');
   if (acquisition.status === 'available') {
