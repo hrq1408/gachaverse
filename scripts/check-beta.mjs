@@ -10,10 +10,22 @@ const tracker = 'https://gachaverse-tracker.pages.dev';
 const portal = 'https://gachaversehub.com';
 const mode = process.argv[2];
 assert(['tracker', 'portal'].includes(mode));
+// Tempo esgotado ou conexão perdida entre o runner e o Cloudflare não é defeito do site:
+// tenta de novo até três vezes. Status diferente de 200 continua reprovando na hora.
 async function request(url) {
-  const res = await fetch(url, {redirect:'error',signal:AbortSignal.timeout(15000)});
-  assert.equal(res.status,200,url);
-  return res;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(url, {redirect:'error',signal:AbortSignal.timeout(15000)});
+      assert.equal(res.status,200,url);
+      const body = await res.arrayBuffer();
+      return new Response(body, {status: res.status, headers: res.headers});
+    } catch (error) {
+      const transient = error?.name === 'TimeoutError' || (error instanceof TypeError && error.message === 'fetch failed');
+      if (!transient || attempt === 3) throw error;
+      console.warn('Falha de rede em ' + url + ' (' + (error.cause?.code || error.name) + '), tentando de novo.');
+      await delay(2000);
+    }
+  }
 }
 async function deployed(check) {
   for(let i=0;;i++) {
@@ -156,11 +168,32 @@ try {
     // Falhas de transporte entre o runner e o Cloudflare (HTTP/2 reiniciado, conexão fechada) não são erros do site:
     // a página é carregada de novo uma vez. Qualquer outro erro, ou o mesmo erro na segunda vez, reprova o deploy.
     const transport = /net::ERR_(HTTP2_PROTOCOL_ERROR|CONNECTION_CLOSED|CONNECTION_RESET|EMPTY_RESPONSE|TIMED_OUT)\b/;
-    for (const url of routes) for (let attempt = 1; ; attempt++) {
-      const response = await page.goto(url);
+    for (const url of routes) for (let attempt = 1, stale = 0; ; attempt++) {
+      let response;
+      try { response = await page.goto(url); }
+      catch (error) {
+        // Carga que passa de 30 s também é falha de rede quando acontece uma vez só.
+        if (attempt > 1 || error?.name !== 'TimeoutError') throw error;
+        console.warn('Tempo esgotado ao abrir ' + url + ', carregando de novo.');
+        assetErrors.length = 0;
+        continue;
+      }
       assert.equal(response.status(), 200, url);
       const local = await readFile('out' + new URL(url).pathname + 'index.html');
-      assert(matchesPortalHtml(local, await response.body()), url + ' diverge do HTML do build');
+      const served = await response.body();
+      if (!matchesPortalHtml(local, served)) {
+        // Logo após publicar, o navegador ainda pode receber o HTML anterior de parte da borda do Cloudflare
+        // (aconteceu em 23/12, com o fetch já vendo o novo). Espera como nas outras conferências antes de reprovar.
+        if (stale < 5) {
+          stale++; attempt--;
+          console.warn(url + ' ainda serve outro HTML, esperando a publicação chegar (' + stale + '/5).');
+          assetErrors.length = 0;
+          await page.waitForTimeout(4000);
+          continue;
+        }
+        const title = /<title>([^<]*)<\/title>/.exec(served.toString('utf8'))?.[1] ?? 'sem título';
+        assert.fail(url + ' diverge do HTML do build (recebido: ' + title.slice(0, 120) + ')');
+      }
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
         const robots = await page.locator('meta[name="robots" i], meta[name="googlebot" i]')
