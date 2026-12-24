@@ -1,10 +1,9 @@
 ---
 status: publicado
 revisado: true
-titulo: "Silver Palace: como receber 30 invocações grátis pelo correio"
+titulo: "Silver Palace: como resgatar 30 invocações grátis pelo correio"
 slug: silver-palace-30-invocacoes-boas-vindas
-descricao: Confira os três horários de entrega, como desbloquear o correio e até
-  quando resgatar as invocações grátis de Silver Palace.
+descricao: "Desbloqueie o correio até 25 de janeiro de 2027 para receber 20 Judgement Shots e 10 Deduction Shots. Veja os prazos e onde resgatar."
 jogos:
   - silver-palace
 categoria: artigos
@@ -29,6 +28,8 @@ fontes:
 relacionados:
   - silver-palace-guia-lancamento
 ---
+
+Se ainda não recebeu as 30 invocações de boas-vindas, desbloqueie o correio antes da manutenção de 25 de janeiro de 2027 às 05h59min59s (UTC+8). Os três envios chegam separadamente. Assim que abrir o correio, confira a validade de cada mensagem antes de sair do jogo.
 
 A Elementa anunciou 30 invocações de boas-vindas em Silver Palace, distribuídas pelo correio do jogo de 15 a 17 de dezembro de 2026. O presente combina 20 Judgement Shots para personagens e 10 Deduction Shots para Motives. Confira quais datas dependem do relógio do servidor e o que fazer para receber todos os envios.
 

@@ -1,8 +1,9 @@
 'use client';
 
-import {useEffect, useId, useState} from 'react';
+import {useEffect, useId, useState, useSyncExternalStore} from 'react';
 import type {freeGameCalendar, gamingCalendar} from '@/content/gaming-calendar';
 import type {Locale} from '@/i18n/locales';
+import {calendarFile} from '@/lib/gaming-ics';
 import {availability, platformMatches} from '@/lib/gaming-availability';
 
 type Entry = (typeof freeGameCalendar | typeof gamingCalendar)[number];
@@ -14,18 +15,23 @@ const words = {
 } as const;
 const keys = ['all','platform','mode','month','genre','status','empty','source','checked','left','window','available','announced','expired','free','paid','action','rpg','simulation','permanent','keep','demo','weekend','trial','release','update','event','sale'] as const;
 
-export function ScheduleGrid({ entries, locale, free, compact, snapshot }: {
-  entries: Entry[]; locale: Locale; free: boolean; compact: boolean; snapshot: number;
+const subscribeToTimeZone = () => () => {};
+const localTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
+const serverTimeZone = () => 'UTC';
+const guideLabels = { 'pt-BR': 'Ler guia', en: 'Read guide', es: 'Leer guía' } as const;
+
+export function ScheduleGrid({ entries, locale, free, compact, snapshot, articleLinks }: {
+  entries: Entry[]; locale: Locale; free: boolean; compact: boolean; snapshot: number; articleLinks: Record<string, string>;
 }) {
  const copy = Object.fromEntries(keys.map((key, i) => [key, words[locale][i]])) as Record<typeof keys[number], string>;
  const id = useId();
+ const timeZone = useSyncExternalStore(subscribeToTimeZone, localTimeZone, serverTimeZone);
  const [now, setNow] = useState(snapshot);
  const [filters, setFilters] = useState<Record<string,string>>({});
  useEffect(() => {
-   if (!free) return;
    const timer = setInterval(() => setNow(Date.now()), 30_000);
    return () => clearInterval(timer);
- }, [free]);
+ }, []);
  const months = [...new Set(entries.filter(row => !row.precision).map(row => row.startsAt.slice(0,7)))].sort();
  const filterGroups = [
    { key:'platform', values:platforms },
@@ -34,7 +40,7 @@ export function ScheduleGrid({ entries, locale, free, compact, snapshot }: {
  ] as const;
  const month = new Intl.DateTimeFormat(locale,{month:'long',year:'numeric',timeZone:'UTC'});
  const day = new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeZone:'UTC'});
- const instant = new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'});
+ const instant = new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeStyle:'short',timeZone});
  const hours = new Intl.NumberFormat(locale,{style:'unit',unit:'hour',unitDisplay:'short'});
  const fmt = (value:string) => (value.length === 10 ? day : instant).format(new Date(value));
  const rows = entries.filter(row => {
@@ -68,12 +74,18 @@ export function ScheduleGrid({ entries, locale, free, compact, snapshot }: {
        {row.precision ? <p>{copy.window} · {row.startsAt.slice(0,4)}</p> : (!row.verifiedOn || row.endsAt || !free) && <p>
          <time dateTime={row.startsAt}>{fmt(row.startsAt)}</time>
          {row.endsAt && <> – <time dateTime={row.endsAt}>{fmt(row.endsAt)}</time></>}
-         {(row.startsAt.length > 10 || (row.endsAt?.length ?? 0) > 10) && ' UTC'}
+         {(row.startsAt.length > 10 || (row.endsAt?.length ?? 0) > 10) && (' · ' + timeZone)}
        </p>}
        {row.access && <p>{copy[row.access]}</p>}
-       {free && <p><strong>{copy[state]}</strong>{deadline !== undefined && <> · {copy.left}: {hours.format(Math.max(1,Math.ceil((deadline-now)/3_600_000)))}</>}</p>}
+       {(free || row.endsAt) && <p><strong>{copy[state]}</strong>{deadline !== undefined && <> · {copy.left}: {hours.format(Math.max(1,Math.ceil((deadline-now)/3_600_000)))}</>}</p>}
        {row.verifiedOn && <p>{copy.checked} <time dateTime={row.verifiedOn}>{fmt(row.verifiedOn)}</time></p>}
        <a href={row.source}>{copy.source}<span className="sr-only"> · {row.title}</span></a>
+       {!compact && !row.precision && <p><a download={row.article + '.ics'}
+         href={'data:text/calendar;charset=utf-8,' + encodeURIComponent(calendarFile(row, snapshot))}>
+         {{ 'pt-BR': 'Salvar no calendário (.ics)', en: 'Save to calendar (.ics)', es: 'Guardar en el calendario (.ics)' }[locale]}
+         <span className="sr-only"> · {row.title}</span>
+       </a></p>}
+       {articleLinks[row.article] && <p><a href={articleLinks[row.article]}>{guideLabels[locale]}<span className="sr-only"> · {row.title}</span></a></p>}
        {'stores' in row && row.stores && Object.entries(row.stores).map(([name,url])=><p key={name}><a href={url}>{name}<span className="sr-only"> · {row.title}</span></a></p>)}
      </li>;
    })}</ul>

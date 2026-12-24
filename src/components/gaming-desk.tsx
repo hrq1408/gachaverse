@@ -3,6 +3,7 @@ import { ScheduleGrid } from './gaming-schedule';
 import Link from 'next/link';
 import { ArticleCard } from './article';
 import { SectionPage } from './page-frames';
+import { articles } from '@/content/articles';
 import { freeGameCalendar, gamingCalendar } from '@/content/gaming-calendar';
 import { gamingCategories, gamingDesks, type GamingCategory } from '@/lib/gaming-editorial';
 import type { Locale } from '@/i18n/locales';
@@ -39,7 +40,9 @@ function ScheduleCards({ category, locale, compact = false }: {category: GamingC
  const free = category === 'jogos-gratuitos';
  const entries = free ? freeGameCalendar : category === 'eventos' ? gamingCalendar.filter(row=>row.kind==='event')
    : category === 'lancamentos' ? gamingCalendar.filter(row=>row.kind!=='event') : [];
- return entries.length ? <ScheduleGrid entries={entries} locale={locale} free={free} compact={compact} snapshot={scheduleSnapshot} /> : null;
+ const articleLinks = compact ? {} : Object.fromEntries(entries.filter(({ article }) => articles.some(({ slug }) => slug === article))
+   .map(({ article }) => [article, localizedArticlePath(article, locale)]));
+ return entries.length ? <ScheduleGrid entries={entries} locale={locale} free={free} compact={compact} snapshot={scheduleSnapshot} articleLinks={articleLinks} /> : null;
 }
 
 export function GamingDesk({ category, locale }: { category: GamingCategory; locale: Locale }) {

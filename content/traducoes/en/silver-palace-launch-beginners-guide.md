@@ -3,7 +3,7 @@ editorialId: silver-palace-guia-lancamento
 slug: silver-palace-launch-beginners-guide
 status: published
 reviewed: true
-sourceRevision: f1b5e3ed521c51e3a4495c1ba01687ddbd40dc73979191bc86f24d5adcce4aaf
+sourceRevision: e5620dd78c7718553879e649b7a04bf702d3d665565f8fe4143c2545d5c02aed
 title: "Silver Palace launch guide: installation, rewards and first banners"
 description: Learn how to install Silver Palace, choose a server, claim Cordelia
   by mail and check the launch banner rules.
@@ -30,7 +30,7 @@ Confirm your region when creating a character, open your mail when it becomes av
 
 ## How to unlock the Silver Studio mail gift
 
-Silver Studio announced that the **5-star Assistant Résumé Folder** and **5-star Mysteries of the Unwitting** would arrive by in-game mail starting December 19 at 18:00 (UTC+8), or 10:00 UTC. Complete Scene II, “Case File,” in Act I of “Burned to Cinders” and unlock Revelation. The letter also covers players who meet those requirements later. If your inbox is empty, check the story milestone and Revelation access before looking for a code. The letter gives no expiry date. Use the [Silver Palace calculator](https://gachaversehub.com/en/pity-calculator/#silver-palace) to plan your next pulls.
+Silver Studio announced that the **5-star Assistant Résumé Folder** and **5-star Mysteries of the Unwitting** would arrive by in-game mail starting December 19 at 18:00 (UTC+8), or 10:00 UTC. Complete Scene II, “Case File,” in Act I of “Burned to Cinders” and unlock Revelation. The letter also covers players who meet those requirements later. If your inbox is empty, check the story milestone and Revelation access before looking for a code. The five-star gift stays in your mailbox for **180 days from receipt**. Guarantee-counter compensation comes separately: 10 Judgement Shots, 10 Deduction Shots and 10 Simulation Shots. Meet the same requirements before maintenance on **January 25, 2027 at 05:59 (UTC+8)**. That second message expires 30 days after receipt. Use the [Silver Palace calculator](https://gachaversehub.com/en/pity-calculator/#silver-palace) to plan your next pulls.
 
 ## Cinderella: how to keep the two guarantees separate
 
