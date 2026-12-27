@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-jades-estelares-sem-texto.webp
 textoAlternativo: Gema luminosa facetada.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -65,3 +65,7 @@ Depende da versão, dos eventos, das atividades liberadas e da sua capacidade de
 Use a [calculadora de pity do GachaVerse](/ferramentas/calculadora-pity/) para conferir quantos Saltos sua reserva cobre.
 
 Confira as fontes, o prazo e as recompensas na [lista de códigos de Honkai: Star Rail](/jogos/honkai-star-rail/codigos/) antes de incluir um resgate no seu orçamento.
+
+## Um saldo separado para o próximo Salto
+
+Exemplo: com 1.150 Jades e dois Passes Especiais, você tem nove tentativas de evento e 30 Jades restantes. Se sua meta no planejador for 12, faltam três tentativas, mas apenas 450 Jades: os 30 que sobraram já contam. Não inclua Passes comuns nessa conta. Se sua recompensa ainda depende de uma missão ou de um código, registre-a como prevista até que entre no saldo.

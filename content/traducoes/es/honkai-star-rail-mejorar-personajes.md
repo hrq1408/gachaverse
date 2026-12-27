@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-evoluir-personagens"
 slug: "honkai-star-rail-mejorar-personajes"
 status: "published"
 reviewed: true
-sourceRevision: 8458b1a9dfbb95325ec8a6349025120c3f2c627608249cddc3d0530172c7a436
+sourceRevision: ef9f74a0ac488ad64349fc27aab2a23a806cefdf18588d2a34aaf27a4efa1ef0
 title: "Cómo mejorar personajes en Honkai: Star Rail sin desperdiciar materiales"
 description: "Planifica los niveles, la ascensión, los Rastros y el equipo según la función de cada personaje."
 imageAlt: Escalones con una flecha de progreso.
@@ -38,3 +38,7 @@ Mantén un grupo prioritario y una reserva de materiales. Cuando consigas un per
 ## ¿Cuándo has mejorado lo suficiente?
 
 Cuando el personaje cumpla su función de forma constante en el contenido que te interesa, pasa al siguiente obstáculo. Mejorarlo todo al máximo puede ser una meta personal. Puedes avanzar por las distintas etapas sin hacerlo.
+
+## Empieza por la mejora que desbloquea la siguiente
+
+Si un Rastro requiere una ascensión, anota por separado los materiales de ascensión. Imagina que tienes ocho unidades de un material, necesitas seis para ascender y cuatro para el Rastro posterior. El inventario cubre la ascensión, pero faltan dos unidades para completar ambas mejoras. Si aún no puedes entrar en la actividad que entrega el material, prioriza desbloquearla antes de gastar Poder en materiales que ya tienes.

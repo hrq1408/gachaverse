@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-evoluir-personagens"
 slug: "honkai-star-rail-upgrade-characters"
 status: "published"
 reviewed: true
-sourceRevision: 8458b1a9dfbb95325ec8a6349025120c3f2c627608249cddc3d0530172c7a436
+sourceRevision: ef9f74a0ac488ad64349fc27aab2a23a806cefdf18588d2a34aaf27a4efa1ef0
 title: "How to upgrade characters in Honkai: Star Rail without wasting materials"
 description: "Plan levels, Ascension, Traces, and gear around each character's role."
 imageAlt: Steps with a progression arrow.
@@ -38,3 +38,7 @@ Keep a priority team and set some materials aside. When you get a new character,
 ## When have you upgraded enough?
 
 Once the character consistently fulfills their role in the content you want to clear, move on to the next bottleneck. Maxing everything out can be a personal goal. You can progress through individual stages without doing it.
+
+## Handle the upgrade that unlocks the next one first
+
+If a Trace requires an Ascension, list the Ascension materials separately. Say you have eight units of a material, need six to ascend and four for the Trace afterward. Your stock covers Ascension, but you are two units short of completing both upgrades. If you cannot yet enter the activity that drops the material, prioritize unlocking it before spending Power on materials you already have.
