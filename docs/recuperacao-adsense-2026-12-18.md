@@ -50,3 +50,13 @@ Fontes: [AdSense](https://support.google.com/adsense/answer/81904), [conteúdo �
 Triagem dos 96 originais e 192 traduções publicadas. Ao remover marcação e normalizar espaços, nenhum corpo inteiro se repetiu no mesmo idioma. Os 96 originais têm 96 capas com hashes de arquivo distintos e legenda de crédito. Nenhuma tradução estava marcada como desatualizada pelo hash editorial. Esses controles detectam cópia literal, arquivos idênticos e divergência do original. A revisão semântica entre pautas semelhantes, a naturalidade das traduções e a comprovação de licença continuam como verificações individuais.
 
 O [guia de criações de fãs de Petit Planet](https://planet.hoyoverse.com/en-us/news/168315) estabelece condições para obras derivadas do jogo. O crédito editorial dos guias de convite e de erros de iniciantes identifica sua origem declarada. O guia de fãs e a legenda não servem como autorização geral para republicar artes oficiais.
+
+## Segunda recusa — 27/12/2026
+
+- [x] Reexecutar a triagem automatizada dos 294 documentos editoriais. A triagem orienta a leitura individual e não equivale a revisão factual.
+- [x] Aplicar o piso editorial existente e exigir evidências também no fluxo agendado. Pacotes com seções reiteradas literalmente ficam retidos, com o idioma registrado no relatório.
+- [ ] Revisar cada versão publicada, confirmar direitos de ativos de terceiros e registrar decisões por URL.
+- [ ] Cruzar a data da segunda recusa com dados consolidados das propriedades autorizadas.
+- [ ] Validar novamente as jornadas de ferramentas, navegação e acessibilidade antes de considerar uma nova avaliação.
+
+Referência: [preparação do site segundo o AdSense](https://support.google.com/adsense/answer/7299563).
