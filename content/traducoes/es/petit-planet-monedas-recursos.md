@@ -3,7 +3,7 @@ editorialId: "petit-planet-moedas-recursos"
 slug: "petit-planet-monedas-recursos"
 status: "published"
 reviewed: true
-sourceRevision: "fd2a7484e89e7467fffc751f7c7d7dd379118fad387d05ff27a6c5965af89ea7"
+sourceRevision: "16f08b7855ccd7695cbfa2c44ae7ce02fed2ad9c32a7807e5852801ea7b236f7"
 title: "Monedas y recursos de Petit Planet: para qué sirve cada saldo"
 description: "Separa Dough, Lucasprouts, silbatos, Yarn y Curio Cloth al planificar compras, canjes y materiales."
 imageAlt: "Un mostrador con semillas, carretes y fichas de colores."
@@ -29,3 +29,7 @@ imageAlt: "Un mostrador con semillas, carretes y fichas de colores."
 4. Confirma la selección antes del canje. La [guía de Starsea Call](/artigos/petit-planet-starsea-call/) detalla las reglas de duplicados documentadas.
 
 Los valores de conversión, los precios por región y el inventario completo de cada tienda requieren una verificación específica.
+
+## Ejemplo: ¿qué saldo te falta?
+
+Imagina que un atuendo pide 12 Yarn y tienes 8 Yarn y 5 Curio Cloth. Te faltan 4 Yarn. Apunta el Curio Cloth aparte: el aviso de Dreamseeker describe su uso para canjear piezas de esa selección, mientras que el atuendo del ejemplo pide Yarn. Si en cambio quieres construir algo que cuesta 18 unidades de madera y tienes 11, te faltan 7. Abre la calculadora de materiales del centro para ese objetivo, en vez de buscar más silbatos.
