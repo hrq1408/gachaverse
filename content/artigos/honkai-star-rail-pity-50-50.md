@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-pity-50-50-sem-texto.webp
 textoAlternativo: Trajeto ascendente com uma seta e uma linha de referência.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -72,3 +72,7 @@ Consulte o [calendário de Saltos de Honkai: Star Rail](/jogos/honkai-star-rail/
 A HoYoverse informa que registros novos podem demorar até uma hora para aparecer. O histórico comum exibe seis meses, enquanto o de Saltos de colaboração de personagem e de cone exibe 24 meses. A central de ajuda esclarece que Saltos mais antigos continuam contando para o pity.
 
 Exemplo hipotético. Se você vê 12 Saltos de personagem, sem um cinco estrelas no início do trecho, esses 12 formam apenas um mínimo observável. Evite usar esse número como contagem exata ou presumir a garantia. Registre a família e o resultado do último cinco estrelas antes de comparar planos na calculadora.
+
+## Quanto falta se você já tem Jades e passes?
+
+No exemplo de 145 Saltos, imagine que você tem 20 Passes Especiais e 12.800 Jades Estelares. A 160 Jades por Salto, são mais 80 tentativas, para um total de 100. Faltam 45 Saltos ou 7.200 Jades para cobrir o pior cenário sem garantia. Com garantia ativa, o teto de 55 já está coberto. Conte apenas os passes válidos para a família escolhida e só inclua recompensas futuras depois de confirmar que poderá obtê-las antes de o banner fechar.

@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-poder-desbravamento"
 slug: "honkai-star-rail-trailblaze-power"
 status: "published"
 reviewed: true
-sourceRevision: c23519392b92a7982b94e607cfb42e5e3d6620c82522393b8b2b5ef8d19fcd8a
+sourceRevision: b912b8277e2f1a6cead99d915ad5c881c4048d3f40e3e06e077cda78e015c469
 title: "Where to spend Trailblaze Power in Honkai: Star Rail"
 description: "Choose farming activities based on the materials you’re missing and avoid wasting energy."
 imageAlt: Stylized lightning bolt.
@@ -50,3 +50,7 @@ AI-generated editorial illustration for GachaVerse. The artwork depicts a fictio
 - [Prydwen — Game systems](https://www.prydwen.gg/star-rail/guides/game-systems)
 - [Prydwen — Early progression](https://www.prydwen.gg/star-rail/guides/early-progression/)
 - [Prydwen — Character progression](https://www.prydwen.gg/star-rail/guides/character-progression)
+
+## Plan a session with two different goals
+
+Suppose the activity screen shows 30 Power per claim and you have 100. That covers three claims with 10 left. Start where you can address your biggest bottleneck and check your inventory after each claim. If the first two already cover the upgrade, put the third toward your next goal if its displayed cost fits the remaining balance. For activities with randomized stats, this calculation only gives your claim budget. It cannot tell you which piece will drop. Use the [Relics guide](https://gachaversehub.com/en/guides/honkai-star-rail-relics/) to decide whether you need another piece or can progress with one you own.

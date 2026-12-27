@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-montar-equipes"
 slug: "honkai-star-rail-build-teams"
 status: "published"
 reviewed: true
-sourceRevision: b943b9f4dfe83dc584c8dedd120cc1bba28d257f7a868013cb9c020421c799e5
+sourceRevision: 23ff9e2337fada7bd1407091333095c9ed1a4c968030ec4da2e7ad8a5e47ec10
 title: "How to build teams in Honkai: Star Rail with complementary roles"
 description: "Learn how to choose damage, support, and sustain characters and solve Skill Point problems."
 imageAlt: Three positions joined by a triangle.
@@ -47,3 +47,7 @@ There is no universal list of must-have characters. Use the characters you own a
 Hypothetical example: starting with three Skill Points, a Basic ATK that generates one point leaves four. If each of the next three actions costs one point, one remains. If the first unit also spends a point, the fourth action cannot do the same without another source of points.
 
 Write down the actual action order. A support who acts after the damage dealer can only generate points for later actions. Compare both orders before replacing gear or dropping your sustain unit. Check each skill for exceptions.
+
+## When the points add up on paper but the rotation stalls
+
+Start a sequence with one Skill Point. If an ally spends it before your attacker goes, the balance is zero. A third ally can generate a point later, but that will not fund the Skill your attacker needed on the previous turn. Try opening with a Basic ATK from the first ally and check whether your attacker can now use their Skill on time. If the support must trigger their effect on turn one, adjust the sequence another way or try a character who fills the same role. Use the [Meta Center](/ferramentas/build-lab/) to see which team interactions have documented conditions and sources.

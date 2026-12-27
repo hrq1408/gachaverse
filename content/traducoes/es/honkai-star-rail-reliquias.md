@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-reliquias"
 status: "published"
 reviewed: true
-sourceRevision: 8d11b574c2ba0cbe3f9b4fdadec6f699e2499406b14590a7779c6b8a827fc374
+sourceRevision: 2011d91d97f7a0fc988e542839fd75aa9e0ef15c131a8d987e55c9b8258934c0
 title: "Reliquias en Honkai: Star Rail: atributos, conjuntos y síntesis personalizada"
 description: "Compara atributos y conjuntos de Reliquias y decide cuándo usar resina en la síntesis personalizada de Honkai: Star Rail."
 imageAlt: "Un cristal lila suspendido dentro de un anillo luminoso de calibración."
@@ -47,3 +47,7 @@ El evento de recompensas dobles de la versión 4.7 terminó el **7 de diciembre 
 Consulta el límite en la pantalla del evento. El contador no se reinicia y el anuncio no indica la cifra. Prioriza el conjunto que resuelva la mayor carencia de tu equipo. El evento aumenta las recompensas elegibles sin modificar los atributos que salen en cada pieza.
 
 El evento de noviembre a diciembre ya terminó. Úsalo como ejemplo para revisar la próxima edición: comprueba qué recompensas cuentan y si el contador se reinicia antes de gastar Poder trazacaminos.
+
+## Decide qué pieza cambiar primero
+
+Elige un problema visible: el apoyo actúa después del aliado que necesita la mejora, alguien cae pronto o una unidad se queda sin su habilidad clave durante la rotación. Cambia una pieza cada vez y mantén el equipo, el enemigo y el resto del equipamiento. Compara el orden de turnos o el momento en que reaparece el problema. Si ambas piezas resuelven el atasco, guarda la resina para otra ranura. Si el problema es el requisito de activación de una bonificación, consulta el [Centro Meta](/ferramentas/build-lab/) antes de invertir en atributos.

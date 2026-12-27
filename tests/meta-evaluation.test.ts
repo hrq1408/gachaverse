@@ -91,3 +91,13 @@ test('formações de início recebem explicações específicas e o gerador resp
     assert.equal(generateTeams(game, new Set(members), [members[0]], new Set()).length, 1);
   }
 });
+
+test('prioriza parceiros documentados para iniciantes mesmo em coleções grandes', () => {
+  const members = ['hsr-1001','hsr-1002','hsr-8001','asta'];
+  const extras = metaRoster.filter(entry => entry.game === hsr && entry.availability === 'released' &&
+    !members.includes(entry.id) && !['aventurine','hsr-1301','acheron','pela','jiaoqiu'].includes(entry.id))
+    .map(entry => entry.id).sort().slice(0, 30);
+  assert(extras.length > 20);
+  const teams = generateTeams(hsr, new Set([...extras, ...members]), [members[0]], new Set());
+  assert(teams.some(team => team.findings.some(item => item.id === 'march-starter')));
+});

@@ -9,7 +9,7 @@ jogos:
 categoria: equipes
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-montar-equipes-sem-texto.webp
 textoAlternativo: Três posições ligadas por um triângulo.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -67,3 +67,7 @@ Não há uma lista universal de unidades obrigatórias. Use os personagens que p
 Exemplo hipotético: com três pontos de perícia, um Ataque Básico que gere um ponto deixa quatro. Se as três ações seguintes consumirem um ponto cada, sobra um. Se o primeiro integrante também gastar um ponto, a quarta ação não pode repetir esse gasto sem outra fonte de pontos.
 
 Anote a ordem real das ações. Um suporte que age depois do atacante só pode gerar pontos para as ações seguintes. Compare as duas ordens antes de trocar equipamento ou tirar a proteção da equipe. Confira exceções na descrição de cada habilidade.
+
+## Quando sobra um ponto no papel, mas a rotação trava
+
+Se começar uma sequência com um Ponto de Perícia, um aliado que consome um ponto antes do atacante deixa o saldo em zero. Um terceiro aliado pode repor um ponto depois, mas isso não libera a Perícia que já faltou no turno anterior. Teste uma abertura com Ataque Básico do primeiro aliado e compare se o atacante passa a usar a Perícia no momento certo. Se o apoio precisa ativar o efeito no primeiro turno, procure outra forma de ajustar a sequência ou teste outro personagem que cumpra a mesma função. Use o [Meta Center](/ferramentas/build-lab/) para conferir quais sinergias da formação têm condições e fontes documentadas.

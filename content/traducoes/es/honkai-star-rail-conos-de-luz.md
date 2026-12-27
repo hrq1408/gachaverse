@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-cones-de-luz"
 slug: "honkai-star-rail-conos-de-luz"
 status: "published"
 reviewed: true
-sourceRevision: eeedfe251afdf15f331cdd6a783f9556f1fdc3957012f7b7e206cad4cb54a35e
+sourceRevision: c4265f7529865175176904afb85228203cab29e4e410b97187fd91f4b87cd295
 title: "Conos de luz en Honkai: Star Rail: cómo elegirlos y mejorarlos"
 description: "Revisa la Vía, la habilidad pasiva, los atributos y la Superposición antes de invertir en un cono de luz de Honkai: Star Rail."
 imageAlt: Carta con una estrella de cuatro puntas.
@@ -43,3 +43,7 @@ Comprueba si el cono actual te permite ejecutar tu estrategia y si el exclusivo 
 Bloquea el equipamiento importante para evitar descartarlo por accidente y revisa las copias y los materiales disponibles. Si dudas entre mejorar el cono o una habilidad, elige lo que tenga un efecto inmediato en tu rotación.
 
 Consulta el [calendario de Saltos de Honkai: Star Rail en portugués](/jogos/honkai-star-rail/calendario/) para ver los conos destacados y sus fechas.
+
+## Compara los turnos en los que importa el efecto
+
+Imagina dos conos de la Vía correcta para un apoyo que alterna ATQ básicos y habilidades básicas. Uno concede una mejora solo cuando el apoyo usa la habilidad básica. El otro aporta un efecto útil en ambos turnos. Comprueba cuándo actúa tu atacante principal y si puede aprovechar la mejora del primer cono en el turno decisivo. Si tendrías que gastar un punto de habilidad básica adicional solo para activarla, apunta qué aliado dejaría de disponer de ese punto. Antes de consumir una copia para la Superposición, repite la comparación con tu segundo equipo. Un cono adicional equipado puede resolver un problema mayor que mejorar el efecto en un solo personaje.

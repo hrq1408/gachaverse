@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-pity-50-50"
 slug: "honkai-star-rail-pity-y-garantia"
 status: "published"
 reviewed: true
-sourceRevision: eee142c13c0efe46fe06c23b9bfddae1b225a5db5690477fd75b115a11564e81
+sourceRevision: e21f6feff09441096b90e1079b2794107a16a7b2f86d31127e2b4e4b889e3e48
 title: "Pity y 50/50 en Honkai: Star Rail: cómo funciona la garantía"
 description: "Aprende a contar Saltos, separar los banners y calcular una reserva para el peor caso."
 imageAlt: Trayectoria ascendente con una flecha y una línea de referencia.
@@ -44,3 +44,7 @@ Consulta la [calculadora de pity](/ferramentas/calculadora-pity/) y el [calendar
 HoYoverse indica que los registros nuevos pueden tardar hasta una hora en aparecer. El historial habitual abarca seis meses y el de los Saltos de colaboración de personajes y conos de luz abarca 24 meses. Los registros más antiguos siguen contando para la garantía.
 
 Ejemplo hipotético. Si ves 12 Saltos de personaje y ningún resultado de cinco estrellas al principio del tramo, 12 es solo un mínimo observable. Evita usarlo como cifra exacta o dar por activa la garantía. Anota el tipo de Salto y el último resultado de cinco estrellas antes de comparar planes en la calculadora.
+
+## Cuánto te falta si ya tienes Jades y pases
+
+En el ejemplo de 145 Saltos, imagina que tienes 20 Pases Especiales y 12.800 Jades Estelares. A 160 Jades por Salto, consigues 80 intentos más, para un total de 100. Te faltan 45 Saltos o 7.200 Jades para cubrir el peor caso sin garantía. Con la garantía activa, ya cubres el tope de 55. Cuenta solo los pases válidos para ese tipo de Salto e incluye recompensas futuras solo si puedes conseguirlas antes de que termine el banner.

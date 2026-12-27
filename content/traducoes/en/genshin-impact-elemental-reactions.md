@@ -3,7 +3,7 @@ editorialId: "genshin-impact-reacoes-elementais"
 slug: "genshin-impact-elemental-reactions"
 status: "published"
 reviewed: true
-sourceRevision: "5d01f8087a24a17ca5a4ef9b328e92f7d75324ec1d3389bee7ae4ea703837491"
+sourceRevision: "bd1d842690b49cfe03b0d07aea847b7f17fd2081c0aee065bbb5608c1dbd1815"
 title: "How to test elemental reactions in Genshin Impact"
 description: "Spot the element already on your target and check which attack triggers a reaction."
 imageAlt: "A four-point geometric spark on a green background."
@@ -23,3 +23,7 @@ Pick a reaction you have already unlocked in the in-game tutorials. Record the e
 ## If the reaction stops happening
 
 Reduce the rotation to two skills. Check whether the target moved, a third element was applied, or the original aura disappeared. Add one skill back at a time. Look up an unfamiliar reaction in the in-game tutorials or browse the [Genshin Impact guides](/en/games/genshin-impact/).
+
+## Separate application, reaction and damage
+
+For a Vaporize test, apply Hydro, check the icon on the enemy, then hit with Pyro. In the reverse trial, check that Pyro is on the target before applying Hydro. Both orders can produce the same reaction, but a different hit triggered it. Before interpreting the damage, compare each hit with the **same** hit against a target without an aura. Comparing two different characters is not a controlled test of the reaction. If the message appears only on the first of several hits, check the aura between hits before assuming each hit applies an element.

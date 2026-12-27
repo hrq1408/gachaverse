@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-astrites"
 slug: "wuthering-waves-free-astrite"
 status: "published"
 reviewed: true
-sourceRevision: "c21a2b4f1290dd1dadf3c743afca34538cbb9d73611e658d07cd8b0114a9428f"
+sourceRevision: "608f6d8e2405e3f339cd252a725131160b4b2d8e75582bf604ce95a5087402c9"
 title: "How to Save Up Astrite in Wuthering Waves Without Spending"
 description: "Prioritize Astrite sources by availability and deadline, and count only rewards you can claim before the next Convene."
 imageAlt: "A faceted crystal against a light blue background."
@@ -28,3 +28,7 @@ When planning, note which items you can already use for the type of Convene youâ
 Kuro has announced return events that award Astrite. Treat these rewards as conditional, especially when the event requires you to invite another account, and check in-game to see whether you can still participate.
 
 See the [redemption guide for all four games](/artigos/onde-resgatar-codigos/) to find the official channels.
+
+## Close the budget before exchanging currency
+
+Suppose your target still calls for a budget of 18 pulls. You have 11 Radiant Tides, two Forging Tides, and an event that could award Astrite. Record **seven character pulls still to cover**. Keep the two weapon Tides in another column and convert your Astrite balance into pulls only after checking the in-game cost. If the event requires a quest your account has not unlocked, leave that reward out of your budget until you claim it.

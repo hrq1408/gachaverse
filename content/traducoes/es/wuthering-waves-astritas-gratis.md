@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-astrites"
 slug: "wuthering-waves-astritas-gratis"
 status: "published"
 reviewed: true
-sourceRevision: "c21a2b4f1290dd1dadf3c743afca34538cbb9d73611e658d07cd8b0114a9428f"
+sourceRevision: "608f6d8e2405e3f339cd252a725131160b4b2d8e75582bf604ce95a5087402c9"
 title: "Cómo ahorrar astritas sin gastar en Wuthering Waves"
 description: "Prioriza las fuentes de astritas según su disponibilidad y plazo. Cuenta solo las recompensas que puedas reclamar antes de la próxima Invocación."
 imageAlt: "Un cristal facetado sobre un fondo azul claro."
@@ -28,3 +28,7 @@ Al planificar, anota los objetos que ya sirven para el tipo de Invocación que t
 Kuro ya ha anunciado eventos de regreso que dan astritas. Cuenta con estas recompensas solo si cumples las condiciones del evento, sobre todo cuando te pide invitar a otra cuenta. Comprueba en el juego si todavía puedes participar.
 
 Consulta también la [guía de canje de los cuatro juegos](/artigos/onde-resgatar-codigos/) para encontrar los canales oficiales.
+
+## Cierra el presupuesto antes de cambiar moneda
+
+Imagina que aún necesitas un presupuesto de 18 tiradas para tu objetivo. Tienes 11 Radiant Tides, dos Forging Tides y un evento que podría darte astritas. Anota **siete tiradas de personaje todavía por cubrir**. Apunta las dos mareas de arma en otra columna y convierte tus astritas en tiradas solo después de comprobar el coste en el juego. Si el evento exige una misión que tu cuenta todavía no ha desbloqueado, deja esa recompensa fuera del presupuesto hasta cobrarla.

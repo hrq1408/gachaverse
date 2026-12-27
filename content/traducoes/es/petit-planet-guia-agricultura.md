@@ -3,7 +3,7 @@ editorialId: petit-planet-guia-agricultura
 slug: petit-planet-guia-agricultura
 status: published
 reviewed: true
-sourceRevision: 2f278bc6286090c6b79954391ba5d17e1caefea39658eab67455f67ee6a42c61
+sourceRevision: 6c7dc7283cd936907d446a9b3aea82405ec496876024e9a79d53f8149fd2007d
 title: "Guía de agricultura de Petit Planet: semillas y cosechas"
 description: Desbloquea la agricultura, recoge la primera cosecha con Yunguo y decide qué guardar o vender.
 imageAlt: Brote verde de dos hojas
@@ -27,4 +27,6 @@ Divide tu lista en entregas, cocina y venta. Reserva primero las cantidades que 
 
 Ejemplo hipotético: tienes nueve unidades de un cultivo y vas a usar cuatro para un encargo y tres en la cocina. Quedan dos para vender. Antes de sembrar de nuevo, consulta el tiempo que indica el juego y cuánto podrás regar en tu próxima visita. Empieza por una parcela pequeña si aún no sabes cuándo volverás.
 
-**¿Cuándo conviene ampliar el huerto?** Completa la primera cosecha de Yunguo y consulta el siguiente encargo antes de comprar más semillas. Distingue el espacio que puedes regar en tu próxima visita del terreno que tienes libre. Si ya tienes suficiente para un encargo, aparta esa parte antes de poner precio al excedente. Si aún te falta producción, planta primero lo que pide el encargo y deja libre el resto para el siguiente objetivo. Usa la lista del centro de Petit Planet para anotar lo que reservaste.
+## ¿Cuándo merece la pena ampliar el huerto?
+
+Empieza por lo que podrás cuidar en la próxima visita. Si tienes terreno libre pero solo te faltan dos unidades para un encargo, planta un lote pequeño y consulta el rendimiento en el juego antes de ocupar el resto. Si un cultivo aparece en varios encargos y puedes volver a regarlo, apunta ese patrón antes de comprar más semillas. Si el almacén está lleno de un cultivo que apenas usas, aplaza la ampliación y compara el precio de venta del sobrante en Greenmarket o Starmigo Market.

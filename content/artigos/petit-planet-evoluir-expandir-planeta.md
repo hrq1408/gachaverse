@@ -8,7 +8,7 @@ jogos: ["petit-planet"]
 categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
-atualizacao: "2026-12-04"
+atualizacao: 2026-12-27
 imagem: "/images/artigos/petit-planet-evoluir-expandir-planeta.webp"
 textoAlternativo: "Árvore luminosa em um pequeno planeta, com caminhos entre uma casa e um jardim."
 legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
@@ -28,3 +28,13 @@ relacionados: ["petit-planet-moedas-recursos","petit-planet-convidar-vizinhos","
 Conclua **Miracle Parade Station** para acessar a Central de Eventos. O evento **Planet Growth Rewards** concede recompensas ao chegar aos níveis indicados da Luca Arbor. Até o nível 30 estão previstos **dez Sea Whistles no total**. Recolha cada etapa disponível na tela do evento. Seu evento termina no dia seguinte à coleta de todos os prêmios.
 
 O nível 30 nessa fonte é um marco de recompensa. Os níveis exatos para liberar cada terreno, limite de moradores e requisitos completos de expansão seguem sem confirmação nas fontes citadas. Registre a condição que aparece no seu jogo na [Central de Petit Planet](/ferramentas/petit-planet/) e consulte as [15 dicas](/artigos/petit-planet-guia-iniciantes/) para montar a próxima sessão.
+
+## Escolha o que fazer primeiro na próxima sessão
+
+| O que o jogo mostra | Próxima ação |
+| --- | --- |
+| A área desejada ainda está bloqueada | Anote a condição exibida e avance a tarefa indicada antes de gastar em decoração para a área. |
+| A melhoria pede um material que você também usa em receitas | Reserve primeiro o custo da melhoria e leve à cozinha só o excedente. |
+| Um prêmio da Luca Arbor já está disponível | Recolha na Central de Eventos e confira o próximo marco na própria tela. |
+
+Se pretende abrir espaço para cultivar, escolha a próxima plantação antes de reorganizar o jardim inteiro. O [guia de agricultura](/artigos/petit-planet-guia-agricultura/) ajuda a calcular o que vale plantar, guardar e vender.

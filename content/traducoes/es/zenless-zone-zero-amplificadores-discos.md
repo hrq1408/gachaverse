@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-w-engines-discos"
 slug: "zenless-zone-zero-amplificadores-discos"
 status: "published"
 reviewed: true
-sourceRevision: "08e06722763864824d1b5e3c51b05f503b5d8a032278c7b4cb7fba9217297d58"
+sourceRevision: "4e30c0b4c2564b09710205c59a0cfaf38e242d6eb0bb72bade709d0d1652a47d"
 title: "¿Qué mejorar primero en Zenless Zone Zero, los amplificadores o las pistas de disco?"
 description: "Compara la compatibilidad, los efectos y los atributos de amplificadores y pistas de disco antes de invertir en equipo en Zenless Zone Zero."
 imageAlt: "Disco geométrico con anillos concéntricos dentro de un círculo morado."
@@ -28,3 +28,7 @@ Si un efecto depende de una anomalía, elige un combate en el que puedas ver cu�
 La herramienta de guías de HoYoLAB reúne los atributos de agentes, pistas de disco y amplificadores. Para decidir con el menor gasto posible, compara un objeto que ya tengas en el inventario con la opción recomendada y lee la condición en el cliente del juego.
 
 El [calendario de Zenless Zone Zero](/jogos/zenless-zone-zero/calendario/) identifica los amplificadores promocionales y te remite a las reglas del canal.
+
+## Si el atributo no aparece en el menú
+
+Antes de descartar un amplificador, lee su condición de activación y comprueba la especialidad del agente. Si el efecto depende de una acción en combate, compara dos intentos en el mismo encuentro: realiza esa acción en uno y observa el mismo momento sin activarla en el otro. Consulta el indicador de la habilidad o el atributo en combate, si aparece. Si casi nunca cumples la condición en tu rotación, prioriza una pieza que aproveche las acciones que sí repites.

@@ -31,7 +31,7 @@ O inventário identifica o que os arquivos públicos e os briefings permitem est
 | petit-planet-amizade-presentes | `/images/artigos/petit-planet-amizade-presentes.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
 | petit-planet-cloud-waltz-unfallen-rain | `/images/artigos/petit-planet-cloud-waltz-unfallen-rain.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
 | petit-planet-codigos-dezembro-2026 | `/images/artigos/petit-planet-codigos-dezembro-2026-editorial.webp` | Crédito editorial geométrico declarado; nenhuma captura de jogo identificada na revisão anterior. |
-| petit-planet-como-baixar | `/images/jogos/petit-planet.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
+| petit-planet-como-baixar | `/images/artigos/petit-planet-como-baixar-editorial.webp` | Geometria vetorial própria reproduzível. [SVG-fonte](editorial-engine/capas/fonte/petit-planet-como-baixar.svg), composto exclusivamente por formas e traços, sem imagens, marcas ou personagens de terceiros. |
 | petit-planet-convidar-vizinhos | `/images/artigos/petit-planet-convidar-vizinhos.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
 | petit-planet-erros-iniciantes | `/images/artigos/petit-planet-erros-iniciantes.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
 | petit-planet-evoluir-expandir-planeta | `/images/artigos/petit-planet-evoluir-expandir-planeta.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
@@ -43,7 +43,7 @@ O inventário identifica o que os arquivos públicos e os briefings permitem est
 | petit-planet-vizinhos-documentados | `/images/artigos/petit-planet-vizinhos-documentados.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
 | genshin-starlight-voyage-composicao | `/images/artigos/genshin-starlight-voyage-composicao-editorial.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
 | hsr-4-7-banners-fase-2 | `/images/artigos/hsr-4-7-banners-fase-2-editorial.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
-| zzz-alvorada-guia | `/images/jogos/zenless-zone-zero.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
+| zzz-alvorada-guia | `/images/artigos/zzz-alvorada-guia-editorial.webp` | Geometria vetorial própria reproduzível. [SVG-fonte](editorial-engine/capas/fonte/zzz-alvorada-guia.svg), composto exclusivamente por formas e traços, sem imagens, marcas ou personagens de terceiros. |
 | zzz-kafka-colaboracao | `/images/artigos/zzz-kafka-colaboracao-editorial.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |
 | zzz-robin-guia | `/images/artigos/zzz-robin-guia-editorial.webp` | Crédito editorial geométrico declarado; nenhuma captura de jogo identificada na revisão anterior. |
 | genshin-miliastra-moments-to-treasure | `/images/artigos/genshin-miliastra-moments-to-treasure-editorial.webp` | Crédito de ilustração gerada declarado; autorização externa não inferida. |

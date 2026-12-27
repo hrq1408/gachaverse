@@ -3,7 +3,7 @@ editorialId: "genshin-impact-evoluir-armas"
 slug: "genshin-impact-mejorar-armas"
 status: "published"
 reviewed: true
-sourceRevision: "2a3f5d1e035e9e70c9731675c60fe5e55d16f9a51cf83d98f6e4f9d80d6fb0da"
+sourceRevision: "ee79987dba78cbebed13019a5000273c198f14bd52dc037cf9645d8662166682"
 title: "Cómo subir de nivel, ascender y refinar armas en Genshin Impact"
 description: "Planifica los minerales, los materiales de ascensión y el refinamiento sin gastar Mora ni una copia de más."
 imageAlt: "Una espada geométrica inclinada dentro de un círculo verde."
@@ -23,4 +23,8 @@ Por ejemplo, un efecto que se activa al comienzo de la pelea puede terminar ante
 
 ## Prepara la próxima ascensión
 
-Abre los detalles del material, apunta cuándo aparece en el dominio y localiza a los enemigos cercanos que lo sueltan. Resta lo que ya tengas, incluidas las recompensas de eventos cobradas. Para ascender armas, revisa los dominios. Para el mineral de refinamiento, comprueba la forja y las expediciones. Consulta las armas promocionales anunciadas en el [calendario de banners](/es/calendario/).
+Abre los detalles del material, apunta cuándo aparece en el dominio y localiza a los enemigos cercanos que lo sueltan. Resta lo que ya tengas, incluidas las recompensas de eventos cobradas. Para ascender armas, revisa los dominios. Para el mineral de mejora, comprueba la forja y las expediciones. Consulta las armas promocionales anunciadas en el [calendario de banners](/es/calendario/).
+
+## Cuando dos personajes necesitan la misma arma
+
+Antes de gastar un duplicado en un refinamiento, compara dos planes: un personaje obtiene una pasiva más potente o cada personaje conserva una copia. Si ambos están en el mismo equipo, fíjate en qué efecto puede activar cada uno con regularidad. Si el segundo pierde una pasiva que sostiene la rotación, conserva ambas copias hasta encontrar un reemplazo. Descarta las armas de un tipo que el personaje no pueda equipar. La forja y las expediciones aportan minerales de mejora para subir de nivel el arma. En la pantalla de refinamiento verás el material necesario para mejorar la pasiva.

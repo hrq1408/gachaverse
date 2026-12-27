@@ -23,7 +23,7 @@ relacionados:
   - zenless-zone-zero-guia-iniciantes
   - zenless-zone-zero-canais-garantia
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Comece verificando recompensas que você ainda pode reivindicar. O anúncio do Guia de Iniciantes lista Policromos entre as recompensas de suas etapas, e a atualização 2.8 descreve um guia de Policromos na aba de eventos. Use a interface atual para checar a disponibilidade na sua conta.
@@ -47,3 +47,7 @@ Consulte os [códigos em revisão e disponíveis](/jogos/zenless-zone-zero/codig
 Procure o Guia de Policromos na aba de eventos quando ele estiver disponível. Consulte a recompensa e depois o requisito de participação. A presença do evento na tela não significa que a conta já possa resgatar os Policromos.
 
 Consulte também o [guia de resgate dos quatro jogos](/artigos/onde-resgatar-codigos/) para localizar os canais oficiais.
+
+## Um orçamento antes de fechar o canal
+
+Imagine que faltem 600 Policromos para o saldo que você quer guardar. Há 200 em tarefas prontas para resgatar e 150 num evento cujo requisito você já cumpriu. Se confirmar ambos no cliente e puder coletá-los a tempo, ainda faltam 250. Ignore códigos em verificação e marcos que não terá tempo de desbloquear. Rode a conta outra vez depois de resgatar, movendo o valor da coluna pendente para a carteira para não somá-lo duas vezes.

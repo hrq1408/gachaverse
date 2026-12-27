@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-policromos"
 slug: "zenless-zone-zero-peliculas-gratis"
 status: "published"
 reviewed: true
-sourceRevision: "cec7f0ec2b44b0a3656a11c017dac20e7e0b7adf32f2a94e93d1193d41c36704"
+sourceRevision: "7760bbfe64bf0aaaee4da309dcf75589d4391066ebf836ef777206426af10c3e"
 title: "Cómo conseguir películas sin pagar en Zenless Zone Zero"
 description: "Ordena las recompensas de películas por progreso, eventos y códigos de canje para saber cuáles puedes reclamar en Zenless Zone Zero."
 imageAlt: "Un cristal facetado dentro de un círculo morado."
@@ -30,3 +30,7 @@ Consulta los [códigos en revisión y los disponibles](/jogos/zenless-zone-zero/
 Busca la guía de películas en la pestaña de eventos cuando esté disponible. Revisa la recompensa y luego el requisito de participación. El evento puede aparecer en pantalla antes de que tu cuenta cumpla las condiciones para reclamar las películas.
 
 Consulta también la [guía de canje de los cuatro juegos](/artigos/onde-resgatar-codigos/) para encontrar los canales oficiales.
+
+## Calcula el saldo antes de que cierre el canal
+
+Imagina que te faltan 600 de Película para tu objetivo. Puedes reclamar 200 de tareas completadas y 150 de un evento para el que ya cumples los requisitos. Si confirmas ambos importes en el juego y puedes recogerlos a tiempo, aún te faltan 250. Deja fuera los códigos sin verificar y los hitos que no podrás desbloquear a tiempo. Tras reclamar los premios, pasa el importe de la lista de pendientes al saldo antes de repetir la cuenta.

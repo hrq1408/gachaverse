@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-jades-estelares"
 slug: "honkai-star-rail-jades-estelares"
 status: "published"
 reviewed: true
-sourceRevision: bd338f200e7f474cfb7477b17b6c146710368b87338e5f67a144e6b1d569a689
+sourceRevision: 9094c7251a44b990ea4926677dbbb2c278b83ac7d9d43a56426d130a1ab8132d
 title: "Cómo conseguir Jade estelar en Honkai: Star Rail"
 description: "Descubre fuentes gratuitas de Jade estelar y aprende a organizar tus recompensas sin depender de compras."
 imageAlt: Gema luminosa facetada.
@@ -45,3 +45,7 @@ Depende de la versión, los eventos, las actividades que hayas desbloqueado y lo
 Usa la [calculadora de pity de GachaVerse](/ferramentas/calculadora-pity/) para comprobar cuántos Saltos cubren tus ahorros.
 
 Consulta las fuentes, los plazos y las recompensas en la [lista de códigos de Honkai: Star Rail](/jogos/honkai-star-rail/codigos/) antes de incluir una recompensa de canje en tu presupuesto.
+
+## Separa el saldo para el próximo Salto
+
+Con 1.150 Jades Estelares y dos Pases Especiales, tienes nueve intentos de evento y te sobran 30 Jades. Si tu objetivo es llegar a 12, faltan tres intentos, pero solo 450 Jades adicionales: los 30 restantes ya cuentan. Deja los Pases normales fuera de esa cuenta. Si una recompensa aún depende de una misión o de un código, apúntala como prevista hasta que llegue al saldo.
