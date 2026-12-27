@@ -3,10 +3,10 @@ editorialId: xbox-lancamentos-21-a-25-dezembro-2026
 slug: xbox-releases-december-21-25-2026
 status: published
 reviewed: true
-sourceRevision: 29416f87e9405a3a61d81e4c72258d86e22a9d75567b5d5d19346939d7b2e6bc
+sourceRevision: d88e958e5ccf5f32d71e46b2a145caba6bd2e051b07ad62ecfd5018e6199f3a5
 title: Xbox releases for December 21–25, 2026
 description: Dates, genres and Play Anywhere labels for the holiday week’s Xbox releases.
-imageAlt: Geometric launch illustration.
+imageAlt: "A stylized calendar with six marks against a green background."
 ---
 
 Xbox Wire lists nine games for the week of December 21–25. The lineup covers relaxed fishing, compact puzzles and turn-based tactics, with the last listed dates falling on December 24. Use the calendar to narrow your choices, then open the store listing for your region and device. That matters if you are buying a gift, switching between Xbox and PC, or counting on a subscription you already have.

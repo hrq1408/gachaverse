@@ -14,9 +14,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-23
 atualizacao: 2026-12-23
-imagem: /images/artigos/xbox-lancamentos-21-a-25-dezembro-2026.webp
-textoAlternativo: Ilustração geométrica de lançamento.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/xbox-lancamentos-21-a-25-dezembro-2026-arte-propria.webp
+textoAlternativo: "Calendário estilizado com seis marcações sobre fundo verde."
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Xbox Wire — calendário semanal
     url: https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/
