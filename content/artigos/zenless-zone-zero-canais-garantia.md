@@ -19,7 +19,7 @@ relacionados:
   - zenless-zone-zero-policromos
   - zenless-zone-zero-w-engines-discos
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Os detalhes oficiais distinguem os dois canais exclusivos de agentes e os dois canais de Motores-W. Dentro de cada tipo, a contagem é compartilhada. Entre os dois tipos, a contagem é independente.
@@ -40,3 +40,7 @@ O anúncio consultado descreve a escolha de seis resultados S fora do destaque n
 A fonte em português chama a família de equipamento de Canal Motor-W. O anúncio 3.3 descreve também a personalização dos resultados fora do destaque. Reabra as regras quando estiver diante de uma modalidade especial.
 
 Use o [calendário de Zenless Zone Zero](/jogos/zenless-zone-zero/calendario/) para abrir a fonte oficial de cada janela.
+
+## Como identificar o histórico certo
+
+Imagine que você tenha feito 42 buscas no canal de agentes compatível desde o último resultado de classe S e outras 18 no canal de Motores-W. Antes de trocar de agente em destaque, confirme nos detalhes que os dois canais de agentes compartilham o histórico. Se compartilharem, use 42 como contagem dessa família, sem somar as 18 buscas de equipamento. Registre separadamente o último resultado S e a garantia de destaque de cada família. Se estiver diante de um canal especial, confira as regras dele antes de usar a contagem como orçamento.

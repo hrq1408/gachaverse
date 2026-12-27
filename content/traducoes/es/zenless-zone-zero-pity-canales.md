@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-canais-garantia"
 slug: "zenless-zone-zero-pity-canales"
 status: "published"
 reviewed: true
-sourceRevision: "4f3477db2ecd7d0e3293220c84d520aacf49f497f8997c32b22c93db890257fa"
+sourceRevision: "633182450f6aec2fbd01d2fcf1a115b656333b2ed04ab08040f2ccbd038c170c"
 title: "¿Se conserva el pity entre canales de Zenless Zone Zero?"
 description: "Compara el Canal Exclusivo y el canal de amplificadores y consulta el historial correspondiente."
 imageAlt: "Dos trayectorias geométricas se cruzan dentro de un círculo violeta."
@@ -25,3 +25,7 @@ Por ejemplo, si hiciste 20 búsquedas en el Canal Exclusivo desde el último gra
 El anuncio consultado de la versión 3.3 describe la selección de seis resultados de grado S que pueden aparecer cuando no sale el destacado, en los canales elegibles. Lee el detalle del banner para distinguir ese conjunto de la garantía promocional. Las modalidades especiales pueden tener condiciones propias.
 
 Usa el [calendario de Zenless Zone Zero en portugués](/jogos/zenless-zone-zero/calendario/) para abrir el anuncio oficial de cada evento.
+
+## Cómo identificar el historial correcto
+
+Imagina que has hecho 42 búsquedas en un canal de agentes compatible desde el último resultado de grado S y otras 18 en un canal de amplificadores. Antes de cambiar de agente destacado, comprueba en los detalles que ambos canales de agentes comparten historial. Si lo comparten, usa 42 para ese tipo de canal y deja fuera las 18 búsquedas de equipo. Anota por separado el último resultado de grado S y la garantía del destacado de cada tipo. Si el canal es especial, comprueba sus reglas antes de usar el historial para calcular tu presupuesto.

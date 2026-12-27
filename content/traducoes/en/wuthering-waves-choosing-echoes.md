@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-escolher-ecos"
 slug: "wuthering-waves-choosing-echoes"
 status: "published"
 reviewed: true
-sourceRevision: 40285644aa4887457dc0f6e496b47265358e2aa3427f4c04d912eb5a61269bac
+sourceRevision: db951a7c48c064ba349ee5c769b742fbeb650975aab61519ada4563f201be84a
 title: "How to choose Echoes in Wuthering Waves: cost, stats, and Sonata Effects"
 description: "Compare Echo Cost, main stats, and Sonata Effects before spending upgrade materials in Wuthering Waves."
 imageAlt: "Two faceted outlines in a blue circle."
@@ -29,3 +29,7 @@ The update notes also describe staged Echo upgrades. Use the options available i
 ## Before discarding in bulk
 
 Kuro’s official notes say that changing Batch Management filters clears the current selection and that Echoes are sorted by rarity by default. After adjusting the filters, select your pieces again and check their stats. Rarity alone will not identify a piece that fits both your cost budget and the stat you need.
+
+## When should you spend more materials?
+
+Compare two hypothetical Echoes of the same cost. One keeps the set but has a main stat that does not suit the Resonator’s role. The other has the stat you want but breaks the effect you planned around. Check both combinations on the equipment screen, then see whether your rotation actually triggered the effect you would lose. If the effect was reaching the wrong character, fix the swap order before spending upgrade materials. Once the combination does its job, save the remaining materials for the next piece that needs work.

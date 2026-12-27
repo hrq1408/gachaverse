@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-montar-equipe"
 slug: "wuthering-waves-team-building"
 status: "published"
 reviewed: true
-sourceRevision: "d9b86b6da42a36fc85d4d26a9d3059cb7148e97f2f233b866344be0416a0b58d"
+sourceRevision: "0c2657a211e464639fa615aeb8382d9a88bf55ab585ebcc1ad4cbc91a16f09a7"
 title: "How to Build a Wuthering Waves Team Around Intro and Outro Skills"
 description: "Build a Wuthering Waves rotation by tracking Concerto Energy, planning Resonator swaps, and checking who receives each buff."
 imageAlt: "Three positions connected within a blue circle."
@@ -26,3 +26,7 @@ Choose the same encounter and compare two swap orders. Watch how often the Intro
 The official description distinguishes the trigger for the swap skills from the effect applied to the next Resonator. Before testing the sequence, write down who each skill is meant to benefit and use the Concerto gauge to tell when you’re ready. The number of hits can vary.
 
 Check the [Wuthering Waves calendar](/jogos/wuthering-waves/calendario/) for Resonator and weapon announcements.
+
+## Find where the team loses the buff
+
+In a repeatable encounter, note whether the outgoing character’s gauge was ready, who entered next, and whether the attack you wanted to buff happened before the next swap. If the gauge was not full yet, change the setup. If the wrong character received the buff, keep the actions and change the recipient. If the rotation falls apart because a teammate goes down, test a survival option before replacing the attacker. Use the documented synergies in the [Meta Center](/ferramentas/build-lab/) to choose what to test, then check the result against the in-game skill description.

@@ -21,7 +21,7 @@ relacionados:
   - wuthering-waves-banners-garantias
   - wuthering-waves-guia-iniciantes
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Comece registrando o saldo atual e separando as recompensas em três grupos: o que já pode coletar, o que precisa terminar e o que depende de um evento ou requisito. Anúncios oficiais descrevem eventos que entregam Astrites, mas o conteúdo e os prazos variam.
@@ -42,4 +42,8 @@ Na hora de planejar, anote os itens que já servem para o tipo pretendido de Con
 
 A Kuro já anunciou eventos de retorno com Astrites. Trate esse tipo de recompensa como condicionado aos critérios do evento, sobretudo quando ele exige convidar outra conta, e verifique no cliente se a participação continua disponível.
 
-Consulte também o [guia de resgate dos quatro jogos](/artigos/onde-resgatar-codigos/) para localizar os canais oficiais.
+Consulte também o [guia de resgate](/artigos/onde-resgatar-codigos/) para localizar os canais oficiais.
+
+## Feche o orçamento antes de trocar a moeda
+
+Imagine que o seu alvo ainda exija um orçamento de 18 tentativas. Você tem 11 Marés Radiantes, duas Marés de Forja e um evento que pode render Astrites. Anote **sete tentativas de personagem ainda a cobrir**. Mantenha as duas marés de arma em outra coluna e só converta o saldo de Astrites em tentativas depois de conferir o custo exibido no jogo. Se o evento exige uma missão que sua conta ainda não liberou, deixe essa recompensa fora da conta até recebê-la.
