@@ -21,7 +21,7 @@ relacionados:
   - zenless-zone-zero-montar-equipe
   - zenless-zone-zero-policromos
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Comece pelas missões principais disponíveis e use o Guia de Iniciantes para identificar a próxima melhora da equipe. O anúncio que apresentou o recurso descreve duas áreas: orientações de evolução e missões do manual. Use o progresso indicado na sua conta para escolher a próxima tarefa.
@@ -45,3 +45,7 @@ O [hub de Zenless Zone Zero](/jogos/zenless-zone-zero/) reúne os atalhos do jog
 A localização indicada no anúncio fica entre os botões à direita da tela principal. No Guia para Proxies Iniciantes, compare o Guia de Aprimoramento com as Missões do Manual: um organiza a evolução e o outro ajuda a identificar recompensas pendentes.
 
 Consulte também o [guia de resgate dos quatro jogos](/artigos/onde-resgatar-codigos/) para localizar os canais oficiais.
+
+## O que fazer nas próximas três sessões
+
+Na primeira sessão, anote o requisito que impede seu próximo objetivo. Na segunda, repita um combate acessível com a equipe atual e observe se você perde a janela de dano ou sofre golpes antes de conseguir trocar. Melhore apenas o agente ou equipamento ligado ao problema. Na terceira, repita o confronto e tente o objetivo novamente. Se o bloqueio ainda for uma missão da história ou um nível da conta, avance esse requisito antes de gastar em outros agentes.

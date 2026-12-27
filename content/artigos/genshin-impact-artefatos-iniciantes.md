@@ -21,7 +21,7 @@ relacionados:
   - genshin-impact-resina-original
   - genshin-impact-primeira-equipe
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Para uma equipe inicial, comece conferindo se o atributo principal ajuda a função do personagem. Depois compare o bônus de conjunto. Uma peça de conjunto só resolve seu problema quando o efeito realmente ativa durante a rotação.
@@ -43,3 +43,7 @@ O suporte explica que obtenção e evolução envolvem aleatoriedade. Para efeit
 Se o problema for sobreviver a um confronto, experimente primeiro uma peça que ajude a função defensiva da equipe. Se a dificuldade for completar a rotação, compare o comportamento com um atributo voltado à energia. Observe a luta antes de gastar materiais tentando obter subatributos específicos.
 
 Acompanhe os [guias do portal](/conteudo/artigos/) para outras rotinas de progressão.
+
+## Compare as peças no pós-luta
+
+Suponha que sua unidade de apoio falhe em usar a habilidade principal no segundo ciclo. Entre na mesma luta com a mesma equipe e observe se isso sempre acontece. Em outra tentativa, troque só a peça que você quer comparar. Veja se o Supremo fica disponível no mesmo ponto da sequência e confirme o que aconteceu com o bônus de conjunto. Se você resolveu a falta de energia, mas abriu mão de um bônus que outro integrante precisa, teste uma troca em outro espaço antes de aprimorar a peça. Se a hora do Supremo não mudou, revise a [ordem da equipe](/artigos/genshin-impact-primeira-equipe/) antes de voltar ao domínio.

@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-policromos"
 slug: "zenless-zone-zero-free-polychrome"
 status: "published"
 reviewed: true
-sourceRevision: "cec7f0ec2b44b0a3656a11c017dac20e7e0b7adf32f2a94e93d1193d41c36704"
+sourceRevision: "7760bbfe64bf0aaaee4da309dcf75589d4391066ebf836ef777206426af10c3e"
 title: "How to Get Polychrome in Zenless Zone Zero Without Spending"
 description: "Sort Polychrome rewards from progression, events, and redemption codes, and identify which ones your account can claim."
 imageAlt: "A faceted crystal inside a purple circle."
@@ -30,3 +30,7 @@ Check the [codes under review and available codes](/jogos/zenless-zone-zero/codi
 Look for the Polychrome guide in the Events tab when it’s available. Check the reward, then read the participation requirements. An event can appear on screen before your account qualifies to claim its Polychrome.
 
 See the [redemption guide for all four games](/artigos/onde-resgatar-codigos/) to find the official channels.
+
+## Budget before the channel closes
+
+Suppose you are 600 Polychrome short of the balance you want to save. You have 200 ready to claim from completed tasks and 150 in an event whose requirements you already meet. If both are visible in the client and you can collect them before the deadline, you still need 250. Leave out unconfirmed codes and milestones you cannot unlock in time. After claiming, move the amount from the pending column into your wallet before checking the budget again.

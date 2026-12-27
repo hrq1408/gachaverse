@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-poder-desbravamento"
 slug: "honkai-star-rail-poder-trazacaminos"
 status: "published"
 reviewed: true
-sourceRevision: c23519392b92a7982b94e607cfb42e5e3d6620c82522393b8b2b5ef8d19fcd8a
+sourceRevision: b912b8277e2f1a6cead99d915ad5c881c4048d3f40e3e06e077cda78e015c469
 title: "Dónde gastar el Poder trazacaminos en Honkai: Star Rail"
 description: "Elige las actividades según los materiales que te faltan y evita desperdiciar energía."
 imageAlt: Rayo estilizado.
@@ -50,3 +50,7 @@ Ilustración editorial generada por IA para GachaVerse. La imagen representa una
 - [Prydwen — Sistemas del juego](https://www.prydwen.gg/star-rail/guides/game-systems)
 - [Prydwen — Progresión inicial](https://www.prydwen.gg/star-rail/guides/early-progression/)
 - [Prydwen — Progresión de personajes](https://www.prydwen.gg/star-rail/guides/character-progression)
+
+## Planifica una sesión con dos objetivos
+
+Imagina que la actividad muestra un coste de 30 de Poder por recompensa y tienes 100. Puedes reclamar tres veces y te sobran 10. Empieza por la actividad que resuelva el problema principal y comprueba el inventario después de cada cobro. Si con los dos primeros ya completas la mejora, usa el tercero para el siguiente objetivo si su coste encaja en el saldo. En actividades con atributos aleatorios, esta cuenta solo indica cuántas recompensas puedes reclamar. No predice qué pieza aparecerá. Consulta la [guía de Reliquias](https://gachaversehub.com/es/guias/honkai-star-rail-reliquias/) para decidir si necesitas otra pieza o puedes avanzar con una que ya tienes.

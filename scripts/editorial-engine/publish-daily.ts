@@ -68,6 +68,17 @@ function packWords(copy: Pack['locales']['en'], locale: string) {
   return textWords(prose, locale);
 }
 
+export function publicationQualityIssues(pack: Pick<Pack, 'locales' | 'evidence'>) {
+  const issues = pack.evidence ? [] : ['evidencias-factuais-ausentes'];
+  for (const locale of locales) {
+    const copy = pack.locales[locale];
+    if (packWords(copy, locale) < minimumNewArticleWords) issues.push('texto-abaixo-do-piso:' + locale);
+    const prose = [copy.intro, ...copy.sections.map(section => section.body)].map(normalize);
+    if (new Set(prose).size !== prose.length) issues.push('secao-repetida:' + locale);
+  }
+  return issues;
+}
+
 async function cover(pack: Pack) {
   if (pack.coverArt) {
     const bytes = await readFile(join('public', 'images', 'artigos', pack.coverArt.asset + '.webp'));
@@ -167,8 +178,9 @@ async function queue(today: string, trending: Set<string>, proposed?: Pack, reta
     const pt = entry.locales['pt-BR'];
     if (files.has(entry.id + '.md')) continue;
     const reason = entry.reviewedOn > today ? 'revisao-futura' : entry.publishBy < today ? 'prazo-editorial-encerrado' : undefined;
-    if (reason) {
-      retained.push({ id: entry.id, reason });
+    const qualityIssues = reason ? [] : publicationQualityIssues(entry);
+    if (reason || qualityIssues.length) {
+      retained.push({ id: entry.id, reason: reason ?? qualityIssues.join(', ') });
       continue;
     }
     if (selected.length === slots) {
@@ -229,9 +241,8 @@ async function main() {
     const file = process.argv[3];
     if (!file || (await stat(file)).size > 128_000) throw new Error('Arquivo do pacote inválido.');
     const candidate = packSchema.parse(JSON.parse(await readFile(file, 'utf8')));
-    if (!candidate.evidence) throw new Error('Informe as evidências factuais antes de enfileirar um novo pacote.');
-    const short = locales.filter(lang => packWords(candidate.locales[lang], lang) < minimumNewArticleWords);
-    if (short.length) throw new Error('Matéria curta em ' + short.join(', ') + ': cada idioma precisa de ' + minimumNewArticleWords + ' palavras ou mais.');
+    const issues = publicationQualityIssues(candidate);
+    if (issues.length) throw new Error('Qualidade editorial: ' + issues.join(', '));
     for (const locale of locales) validateEditorialLinks(candidate.locales[locale], locale);
     if (candidate.coverArt) await cover(candidate);
     if (candidate.reviewedOn !== today) throw new Error('O pacote precisa da data de revisão atual.');

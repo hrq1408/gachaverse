@@ -21,7 +21,7 @@ relacionados:
   - genshin-impact-reacoes-elementais
   - genshin-impact-guia-iniciantes
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Uma primeira equipe precisa acertar o alvo com regularidade e sobreviver tempo suficiente para repetir a rotação. Comece com os personagens disponíveis na conta e decida quem fica em campo, quem prepara o alvo e quem cobre os momentos em que você não consegue atacar.
@@ -44,3 +44,7 @@ Escolha um inimigo sem aura elemental permanente e repita a sequência de habili
 Se a sua equipe depende de uma reação, abra o Arquivo de Tutoriais para verificar o nome e a condição. Comece com dois elementos e acrescente o terceiro integrante apenas depois de entender quem prepara o alvo e quem ativa a reação.
 
 Consulte o [calendário de Genshin](/jogos/genshin-impact/calendario/) se quiser comparar futuros personagens por função.
+
+## Diagnostique a segunda rotação
+
+Faça dois ciclos completos. Depois do primeiro, confira se o apoio está pronto para preparar de novo o alvo, se o atacante ainda pode aproveitar a mesma janela e se a equipe sobrevive sem interromper a sequência. Se a primeira volta funciona e a segunda perde o Supremo, trocar o atacante pode mascarar o problema. Mantenha o atacante e teste um apoio que cubra a lacuna de energia ou uma sequência que funcione sem o Supremo naquela volta. Se a rotação para porque você precisa curar ou se afastar, teste a troca no slot defensivo. Compare equipes no [Meta Center](/ferramentas/build-lab/) e confira a fonte e as condições das interações exibidas.

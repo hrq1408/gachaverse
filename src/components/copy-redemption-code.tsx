@@ -3,6 +3,7 @@
 import { Copy } from 'lucide-react';
 import { useState } from 'react';
 import type { RedemptionCode } from '@/content/redemption';
+import { redemptionExpired } from '@/lib/redemption-status';
 import { trackAction } from '@/lib/analytics';
 import type { Locale } from '@/i18n/locales';
 
@@ -21,7 +22,7 @@ export function CopyRedemptionCode({ entry, locale = 'pt-BR' }: { entry: Pick<Re
   const [expired, copied, failed, label, button] = copyText[locale];
   const [notice, setNotice] = useState('');
   async function copy() {
-    if (entry.expiresAt && Date.parse(entry.expiresAt) <= Date.now()) {
+    if (redemptionExpired(entry)) {
       setNotice(expired);
       return;
     }

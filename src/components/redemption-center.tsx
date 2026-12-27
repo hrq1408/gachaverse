@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react';
 import { games, gamePath, type Game } from '@/content/catalog';
 import { trackAction } from '@/lib/analytics';
 import type { RedemptionCode } from '@/content/redemption';
-import { codeStatus, confirmedTimeLeft, isRecent } from '@/lib/redemption-status';
+import { codeStatus, confirmedTimeLeft, isRecent, redemptionExpired } from '@/lib/redemption-status';
 import { copyRedemptionCode } from './copy-redemption-code';
 import type { Locale } from '@/i18n/locales';
 import { redemptionCopy } from '@/i18n/redemption';
@@ -105,6 +105,10 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
   const displayGames = game ? [game] : games.filter(item => !gameFilter || item.slug === gameFilter);
 
   async function copy(entry: RedemptionCode) {
+    if (redemptionExpired(entry)) {
+      setNotice(statuses[locale].expirado);
+      return;
+    }
     try {
       await copyRedemptionCode(entry);
       setNotice(c.copied + ': ' + entry.code);
@@ -199,7 +203,10 @@ export function RedemptionCenter({ entries, game, snapshot, locale = 'pt-BR' }: 
               </button>}
               {canTry && <a className="button secondary"
                 href={redemptionUrl.href} target="_blank" rel="noreferrer" data-game={item.slug} data-redemption=""
-                onClick={inGame ? undefined : () => void copy(entry)}>{inGame ? c.instructions : c.copyAndRedeem} <ExternalLink size={15} aria-hidden="true" /></a>}
+                onClick={inGame ? undefined : event => {
+                  if (redemptionExpired(entry)) event.preventDefault();
+                  void copy(entry);
+                }}>{inGame ? c.instructions : c.copyAndRedeem} <ExternalLink size={15} aria-hidden="true" /></a>}
               <label><input type="checkbox" checked={marked} onChange={() => savePreferences(
                 marked ? used.filter(key => key !== codeKey(entry)) : [...used, codeKey(entry)], hideUsed
               )} /> {c.used}</label>

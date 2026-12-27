@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import { relative, sep } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
@@ -10,6 +11,27 @@ const tracker = 'https://gachaverse-tracker.pages.dev';
 const portal = 'https://gachaversehub.com';
 const mode = process.argv[2];
 assert(['tracker', 'portal'].includes(mode));
+function htmlMismatch(url, expected, served, headers) {
+  const describe = body => ({
+    sha256: createHash('sha256').update(body).digest('hex'),
+    bytes: body.length,
+    nextBuildId: /\\"b\\":\\"([A-Za-z0-9_-]{1,80})\\"/.exec(body.toString('utf8'))?.[1] ?? null,
+  });
+  const headerPatterns = {
+    'cf-ray': /^[a-f0-9]+-[a-z0-9]+$/i,
+    'cf-cache-status': /^[a-z_]{1,32}$/i,
+    age: /^\d{1,12}$/,
+    etag: /^(?:W\/)?"[A-Za-z0-9_./=-]{1,100}"$/,
+  };
+  const edge = {};
+  for (const [key, pattern] of Object.entries(headerPatterns)) {
+    const value = headers.get(key);
+    if (value && pattern.test(value)) edge[key] = value;
+  }
+  // O corpo pode conter dados dinâmicos. Registre somente as assinaturas e os campos de borda conhecidos.
+  return url + ' diverge do HTML do build. ' + JSON.stringify({ expected: describe(expected), served: describe(served), edge });
+}
+
 // Tempo esgotado ou conexão perdida entre o runner e o Cloudflare não é defeito do site:
 // tenta de novo até três vezes. Status diferente de 200 continua reprovando na hora.
 async function request(url) {
@@ -191,8 +213,7 @@ try {
           await page.waitForTimeout(4000);
           continue;
         }
-        const title = /<title>([^<]*)<\/title>/.exec(served.toString('utf8'))?.[1] ?? 'sem título';
-        assert.fail(url + ' diverge do HTML do build (recebido: ' + title.slice(0, 120) + ')');
+        assert.fail(htmlMismatch(url, local, served, new Headers(response.headers())));
       }
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);

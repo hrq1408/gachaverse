@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-cones-de-luz-sem-texto.webp
 textoAlternativo: Carta com uma estrela de quatro pontas.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -61,3 +61,7 @@ Não necessariamente. Avalie se o cone atual permite executar a estratégia e se
 Bloqueie equipamentos importantes contra descarte acidental, verifique as cópias disponíveis e confira os materiais necessários. Se estiver em dúvida entre aprimorar o cone ou uma habilidade do personagem, priorize a mudança que terá efeito imediato na sua rotação.
 
 Para conferir quais Cones de Luz estão em destaque e quando o período termina, veja o [calendário de Saltos de Honkai: Star Rail](/jogos/honkai-star-rail/calendario/).
+
+## Compare os turnos em que o bônus importa
+
+Imagine dois cones do Caminho correto para um suporte que alterna Ataque Básico e Perícia. Um concede um bônus apenas quando o suporte usa a Perícia. O outro oferece um efeito relevante nos dois turnos. Confira quando o aliado principal age e se ele consegue aproveitar o bônus do primeiro cone nos turnos decisivos. Se você teria de gastar um Ponto de Perícia extra só para ativá-lo, anote de qual aliado esse ponto sairia. Antes de sobrepor uma cópia, repita a comparação com a segunda equipe: um cone adicional equipado pode resolver uma lacuna maior do que um efeito mais forte em um único personagem.

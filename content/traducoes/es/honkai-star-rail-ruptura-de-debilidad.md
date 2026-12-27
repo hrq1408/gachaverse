@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-quebra-fraqueza"
 slug: "honkai-star-rail-ruptura-de-debilidad"
 status: "published"
 reviewed: true
-sourceRevision: a8cbcdf2e052a0020a8853a0e8ef7a2af1c089fbdd74053ff8da40c6644288cc
+sourceRevision: 9719cbce029515706be416ae859c206a3e5fba54863c7771cfe81ca0c4de02a7
 title: "Cómo funciona la Ruptura de Debilidad en Honkai: Star Rail y cómo aprovecharla"
 description: "Entiende la barra de Firmeza, los siete elementos y cuándo conviene reducir la Firmeza de los enemigos."
 imageAlt: Escudo con una grieta central.
@@ -44,6 +44,10 @@ Imagina dos enemigos. A uno le queda poca Firmeza y está preparando una acción
 ## Errores comunes
 
 Evita dar por hecho que todos los golpes de un elemento al que el enemigo es débil producen el mismo efecto. Presta atención a los enemigos protegidos por mecánicas especiales. Y antes de cambiar un equipo que ya funciona solo para cubrir más elementos, ten en cuenta cómo se complementan sus integrantes y si pueden sobrevivir.
+
+## Qué personaje debe vaciar la barra
+
+Imagina un enemigo débil a Hielo e Imaginario que actuará antes de la siguiente ronda de tus aliados. Comprueba quién actúa ahora y si el ataque elegido puede agotar la Firmeza. La ruptura de Hielo congela y la de Imaginario aplica Prisión. Elige según el efecto que necesites y el orden que muestra el combate. Si esperar al segundo personaje permite que el enemigo lance el ataque que quieres evitar, prueba a romper con el primero. Si solo puedes reducir parte de la barra, reserva curación o protección para el turno enemigo. Si el objetivo tiene la Firmeza protegida, comprueba antes la condición para quitar esa protección.
 
 ## Crédito de la imagen y fuentes
 

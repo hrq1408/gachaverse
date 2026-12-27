@@ -3,7 +3,7 @@ editorialId: petit-planet-guia-agricultura
 slug: petit-planet-farming-guide
 status: published
 reviewed: true
-sourceRevision: 2f278bc6286090c6b79954391ba5d17e1caefea39658eab67455f67ee6a42c61
+sourceRevision: 6c7dc7283cd936907d446a9b3aea82405ec496876024e9a79d53f8149fd2007d
 title: "Petit Planet farming guide: plant, water and sell crops"
 description: Unlock farming at Luca Arbor level 2, follow Yunguo’s first harvest and decide what produce to keep or sell.
 imageAlt: Green seedling with two leaves
@@ -27,4 +27,6 @@ Split your list into deliveries, cooking and sales. Set aside the quantities nee
 
 Hypothetical example: you have nine units of one crop, need four for a request and three for cooking. That leaves two to sell. Before sowing again, check the timing shown in the game and how much you can water on your next visit. Start with a smaller plot if you do not know when you will be back.
 
-**When should you expand the plot?** Finish Yunguo’s first harvest and check your next request before buying more seeds. Separate the space you can water on your next visit from the space your planet has available. If you have enough produce for a request, set it aside before pricing the surplus. If you are short, plant what the request needs first and keep the remaining space free for the next goal. Use the Petit Planet Center checklist to record what you set aside.
+## When is a bigger plot worth it?
+
+Start with what you can tend on your next visit. If you have spare space but need only two more units for a request, plant a small batch and check the in-game yield before committing the rest of the plot. If the same crop keeps coming up in requests and you can return to water it, note that pattern before buying more seed. If your storage is full of a crop you rarely use, postpone expansion and compare sale prices for the surplus in Greenmarket or Starmigo Market.

@@ -3,7 +3,7 @@ editorialId: petit-planet-guia-culinaria
 slug: petit-planet-cooking-guide
 status: published
 reviewed: true
-sourceRevision: 85364cdba40db4dba9a33c98049cd639dd35cb6128a6e848fbea3c2b08b87706
+sourceRevision: 4d285336875cb59038eb0e0522ea29c21ebf35d2821df3ad1c53139d7ca5f9d2
 title: "Petit Planet cooking guide: make dishes and learn recipes"
 description: Use the Cooking Counter, make Mushroom Soup and check ingredient
   requirements before experimenting.
@@ -27,3 +27,13 @@ Set new fish aside until you have checked collection and donation needs. Reserve
 - **Finish the Memo.** Select the learned soup recipe, check the pot and keep the ingredients aside until you finish.
 - **Discover a dish.** Try one serving and check ingredient categories, equipment and stock. If an ingredient is missing, do another task while you restock.
 - **Cook in batches.** Multiply each ingredient cost by the number of servings. With six mushrooms and two reserved for another task, four remain for two soups. This example uses a hypothetical inventory.
+
+## If you still cannot make the dish you want
+
+| What you see | What to check before spending more ingredients |
+| --- | --- |
+| The dish appears in learned recipes | Compare the utensil and ingredient list on the counter with what you have. |
+| The dish is still missing from the list | Check whether you received a recipe item. If experimenting, try one portion to check the combination. |
+| The dish calls for a fish of a particular habitat or quality | Read the catch description before using it in another meal. |
+
+For your next session, group missing ingredients by activity. The [fishing guide](https://gachaversehub.com/en/guides/petit-planet-fishing-guide/) helps you decide where to look, and the [farming guide](https://gachaversehub.com/en/guides/petit-planet-farming-guide/) helps you set aside your harvest.

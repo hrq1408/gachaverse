@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-montar-equipes"
 slug: "honkai-star-rail-formar-equipos"
 status: "published"
 reviewed: true
-sourceRevision: b943b9f4dfe83dc584c8dedd120cc1bba28d257f7a868013cb9c020421c799e5
+sourceRevision: 23ff9e2337fada7bd1407091333095c9ed1a4c968030ec4da2e7ad8a5e47ec10
 title: "Cómo formar equipos en Honkai: Star Rail con funciones que se complementan"
 description: "Aprende a elegir personajes de daño, apoyo y supervivencia y a resolver problemas con los puntos de habilidad básica."
 imageAlt: Tres posiciones unidas por un triángulo.
@@ -47,3 +47,7 @@ No hay una lista universal de personajes imprescindibles. Usa los que ya tienes 
 Ejemplo hipotético: con tres puntos de habilidad básica, un ATQ básico que genere uno te deja con cuatro. Si las tres acciones siguientes consumen un punto cada una, sobra uno. Si el primer integrante también gasta un punto, la cuarta acción no puede hacerlo sin otra fuente de puntos.
 
 Anota el orden real de acciones. Un apoyo que actúa después del atacante solo puede generar puntos para las acciones siguientes. Compara los dos órdenes antes de cambiar el equipo o retirar la protección del grupo. Revisa las excepciones en la descripción de cada habilidad.
+
+## Cuando los puntos cuadran, pero la rotación se atasca
+
+Empieza una secuencia con un punto de habilidad básica. Si un aliado lo gasta antes del atacante, el saldo queda en cero. Un tercer aliado puede generar un punto después, pero eso no paga la habilidad que faltó en el turno anterior. Prueba a abrir con el ATQ básico del primer aliado y mira si el atacante puede usar su habilidad a tiempo. Si el apoyo necesita activar su efecto en el primer turno, ajusta la secuencia de otra manera o prueba con otro personaje que cumpla la misma función. En el [Centro Meta](/ferramentas/build-lab/) puedes consultar qué interacciones del equipo tienen condiciones y fuentes documentadas.

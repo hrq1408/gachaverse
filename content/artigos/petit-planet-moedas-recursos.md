@@ -8,7 +8,7 @@ jogos: ["petit-planet"]
 categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
-atualizacao: "2026-12-04"
+atualizacao: 2026-12-27
 imagem: "/images/artigos/petit-planet-moedas-recursos.webp"
 textoAlternativo: "Balcão de mercado com sementes, carretéis e fichas coloridas."
 legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
@@ -36,3 +36,7 @@ relacionados: ["petit-planet-convidar-vizinhos","petit-planet-amizade-presentes"
 4. Confirme a seleção antes de resgatar. O [guia de Starsea Call](/artigos/petit-planet-starsea-call/) explica quais anúncios confirmam o destino dos itens repetidos.
 
 Valores de conversão entre moedas, preços regionais e uma lista completa de itens de cada loja ficaram fora desta tabela até verificação específica.
+
+## Exemplo: qual saldo está faltando?
+
+Imagine que um traje peça 12 Yarn e você tenha 8 Yarn e 5 Curio Cloth. Faltam 4 Yarn. Conte Curio Cloth separadamente: a fonte de Dreamseeker descreve o material para resgatar peças desse conjunto, enquanto o traje do exemplo pede Yarn. Agora imagine que seu objetivo seja construir e que a receita peça 18 unidades de madeira, com 11 no estoque. Faltam 7 unidades, então vale abrir a calculadora de materiais da central em vez de procurar mais apitos.

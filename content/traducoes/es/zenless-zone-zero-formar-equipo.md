@@ -3,7 +3,7 @@ editorialId: "zenless-zone-zero-montar-equipe"
 slug: "zenless-zone-zero-formar-equipo"
 status: "published"
 reviewed: true
-sourceRevision: "aad9fa1b154dffcd86af0d6da5b4bc3bb8bb5dd2551f6ffc95de42db0f20be77"
+sourceRevision: "91f439e7bccf80e5e21fe50eb6716efd443a9603af0782fbe9aa3ae968407244"
 title: "Cómo formar un equipo y activar técnicas adicionales en Zenless Zone Zero"
 description: "Consulta los requisitos de equipo de cada agente y prueba una rotación en Zenless Zone Zero antes de invertir en otro agente."
 imageAlt: "Tres posiciones unidas por un triángulo dentro de un círculo morado."
@@ -26,3 +26,7 @@ Si el modo ofrece una guía de composición de equipos, úsala para comparar fun
 Las notas de HoYoverse recogen distintas condiciones para las técnicas adicionales de los agentes. Al compararlos, abre cada descripción y resume la condición en una sola línea. Así podrás detectar si sustituir a un agente cambia la composición que permitía activar el efecto.
 
 En la [página de Zenless Zone Zero](/jogos/zenless-zone-zero/) encontrarás enlaces a los canales anunciados y otros recursos de consulta.
+
+## Prueba el cambio antes de gastar materiales
+
+Elige una habilidad adicional importante para la rotación y apunta qué integrante cumple el requisito. Prueba una sustitución en el [Centro Meta](/es/centro-meta/) y comprueba la condición en el juego. Si pierdes la bonificación, fíjate en si el cambio resuelve un problema mayor, como entrar tarde en la ventana de aturdimiento. Repite el combate con el mismo equipo de cada agente y comprueba si mejoran la apertura y el momento en que entra el atacante.

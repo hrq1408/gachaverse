@@ -3,7 +3,7 @@ editorialId: "genshin-impact-guia-iniciantes"
 slug: "genshin-impact-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: f823b951cf6a6d22aa780405be89729887d4ef39b65cf91ea20d028b8bf2ba65
+sourceRevision: 915c96e0a066edc47f9a5ff614be353e2ff78a07b7a9787f2f7ef6f8455e2fe8
 title: "¿Qué hacer primero en Genshin Impact?"
 description: "Sigue la historia, desbloquea los gachapones y descubre qué hacer si tu Rango de Aventura deja de subir."
 imageAlt: "Brújula geométrica dentro de un círculo verde."
@@ -33,3 +33,7 @@ Al retomar la historia, elige una mejora concreta, como subir el nivel del arma 
 HoYoverse indica dos requisitos para habilitar la Tienda y los Deseos: alcanzar el Rango de Aventura 5 y completar la misión de Arconte de los Caballeros de Favonius. Si ya tienes el rango, revisa el prólogo en el diario antes de buscar un fallo en el menú.
 
 En límites posteriores, como los rangos 45 y 50, busca la misión de ascensión correspondiente. La EXP de Aventura acumulada se aplica tras completarla. Antes de subir el Nivel del Mundo, comprueba si tu equipo puede superar los combates y conseguir los materiales que necesita.
+
+## Qué hacer si se estancan la misión y el equipo
+
+Si el diario exige un Rango más alto, empieza por una actividad accesible que haga avanzar tu cuenta. Si ya cumples el requisito pero no ganas el combate, decide qué quieres probar antes de gastar: ¿necesitas acertar más golpes, repetir la rotación o sobrevivir al ataque más peligroso? Mantén el mismo encuentro y cambia solo ese factor. Si resuelves el problema, vuelve a la misión antes de invertir en otros personajes. La [guía del primer equipo](https://gachaversehub.com/es/guias/genshin-impact-primer-equipo/) ayuda a identificar qué función conviene cambiar.

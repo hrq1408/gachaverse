@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-17
+atualizacao: 2026-12-27
 versao: "1.0"
 imagem: /images/artigos/petit-planet-guia-agricultura.webp
 textoAlternativo: Broto verde de duas folhas
@@ -44,4 +44,6 @@ Divida sua lista em três destinos: entregar, cozinhar e vender. Separe primeiro
 
 Exemplo hipotético: você tem nove unidades de um cultivo e vai usar quatro num pedido e três na cozinha. O excedente é de duas unidades. Antes de semear de novo, confira o tempo indicado pelo jogo e quanto espaço você consegue regar na próxima visita. Comece com um plantio menor se ainda não souber quando voltará.
 
-**Quando vale ampliar o canteiro?** Termine a primeira colheita de Yunguo e confira o próximo pedido antes de comprar mais sementes. Para decidir, separe a área que consegue regar na próxima visita da área livre no planeta. Se você já tem o suficiente para um pedido, reserve essa parte antes de precificar a sobra. Se ainda falta produção, plante primeiro o que o pedido exige e deixe o restante do terreno disponível para o próximo objetivo. Use a lista da Central de Petit Planet para anotar o que reservou.
+## Quando vale ampliar o canteiro?
+
+Planeje a partir do que consegue cuidar na próxima visita. Se sobram espaços, mas você só precisa de duas unidades para concluir o pedido, plante um lote pequeno e confira no jogo o rendimento antes de ocupar o resto do terreno. Se a mesma cultura aparece em pedidos sucessivos e você consegue voltar para regar, anote esse padrão antes de comprar mais sementes. Se o estoque está cheio de uma cultura que você mal usa, adie a expansão e compare o preço de venda do excedente no Greenmarket ou no Starmigo Market.

@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-relics"
 status: "published"
 reviewed: true
-sourceRevision: 8d11b574c2ba0cbe3f9b4fdadec6f699e2499406b14590a7779c6b8a827fc374
+sourceRevision: 2011d91d97f7a0fc988e542839fd75aa9e0ef15c131a8d987e55c9b8258934c0
 title: "Honkai: Star Rail Relics: stats, sets, and Customized Synthesis"
 description: "Compare Relic stats and set effects, and learn when to spend Self-Modeling Resin on Customized Synthesis in Honkai: Star Rail."
 imageAlt: "A lilac crystal suspended inside a glowing calibration ring."
@@ -47,3 +47,7 @@ Version 4.7's Planar Fissure ended on **December 7, 2026 at 03:59 server time**.
 Check the limited count on the event screen. It does not reset during the event, and the notice does not specify its numerical limit. Prioritize the set that addresses the biggest gap in your team. The event increases eligible rewards without changing the individual stats rolled on a piece.
 
 The November–December window has ended. Use it as an example when checking the next edition: confirm what qualifies and whether the reward counter resets before spending Trailblaze Power.
+
+## Decide which piece to replace first
+
+Pick a problem you can observe: the support acts after the ally who needs the buff, someone goes down early, or the unit misses a key skill during a rotation. Change one piece at a time while keeping the team, enemy, and remaining gear fixed. Compare turn order or the point where the problem returns. If either piece fixes the bottleneck, save the resin for another slot. If the issue is the condition that triggers a team bonus, check the [Meta Center](/ferramentas/build-lab/) before investing in stats.

@@ -68,10 +68,10 @@ export function suggestReplacements(game: MetaGame, slots: string[], upgrades: C
 }
 
 const candidates = {
-  'honkai-star-rail': new Set([...reviewed, 'hsr-1301']),
-  'genshin-impact': new Set(['zibai','linnea','valeriy','mitya']),
-  'zenless-zone-zero': new Set(['anby','sunbringer','nicole-demara','qingyi','zhu-yuan']),
-  'wuthering-waves': new Set(['suisui','yangyang-xuanling','hsin','suoming','mortefi','jiyan']),
+  'honkai-star-rail': new Set([...reviewed, 'hsr-1301', 'hsr-1001', 'hsr-1002', 'hsr-8001']),
+  'genshin-impact': new Set(['zibai','linnea','valeriy','mitya','amber','kaeya','traveler-anemo','gi-10000006']),
+  'zenless-zone-zero': new Set(['anby','sunbringer','nicole-demara','qingyi','zhu-yuan','billy-kid']),
+  'wuthering-waves': new Set(['suisui','yangyang-xuanling','hsin','suoming','mortefi','jiyan','rover-spectro','baizhi','yangyang']),
 } satisfies Record<MetaGame, Set<string>>;
 
 export function generateTeams(game: MetaGame, available: ReadonlySet<string>, required: string[], excluded: ReadonlySet<string>, upgrades: Context['upgrades'] = {}) {
