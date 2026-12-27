@@ -3,7 +3,7 @@ import { compareEvidence, extractDescription, extractFeed, officialChannels, sca
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { redemptionCodes, validateCodes } from '../src/content/redemption';
-import { codeStatus } from '../src/lib/redemption-status';
+import { codeStatus, redemptionExpired } from '../src/lib/redemption-status';
 import { games } from '../src/content/catalog';
 
 const now = Date.parse('2026-11-26T12:00:00Z');
@@ -158,4 +158,12 @@ test('lista de códigos sem uma recompensa por código gera apenas candidatos', 
   const data = extractDescription('🎁 Redemption Codes: CODE111, CODE222\nRewards: 100 Astrite\nExpires at 2026-12-13T16:00:00Z', 'wuthering-waves', 'Example1234');
   assert.deepEqual(data.map(row=>row.code),['CODE111','CODE222']);
   assert.ok(data.every(row=>row.complete===false));
+});
+
+test('a ação de resgate usa o instante atual, mesmo se a lista ainda não atualizou', () => {
+  const expiresAt = '2026-12-13T13:00:00-03:00';
+  const deadline = Date.parse(expiresAt);
+  assert.equal(redemptionExpired({ expiresAt }, deadline - 1), false);
+  assert.equal(redemptionExpired({ expiresAt }, deadline), true);
+  assert.equal(redemptionExpired({}, deadline), false);
 });

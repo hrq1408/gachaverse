@@ -23,7 +23,7 @@ relacionados:
   - wuthering-waves-montar-equipe
   - wuthering-waves-guia-iniciantes
 publicacao: 2026-11-26
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 ---
 
 Compare o custo mostrado na ficha do Eco, o atributo principal e a condição do Efeito Sonata. Faça a comparação no ressonador que usará a peça. O mesmo Eco pode funcionar bem em um personagem e resolver pouco em outro.
@@ -46,3 +46,7 @@ O anúncio de atualizações também descreve a evolução por etapas de Eco. Us
 ## Antes de descartar em lote
 
 As notas oficiais da Kuro informam que mudar os filtros na gestão em lote limpa a seleção atual e que a ordenação padrão passou a ser por raridade. Depois de ajustar a busca, selecione as peças de novo e revise os atributos das selecionadas. Se você procura uma peça que caiba em determinado custo e ofereça o atributo necessário, a raridade sozinha não resolve a decisão.
+
+## Quando uma peça merece mais material?
+
+Compare duas peças hipotéticas de custo igual: a primeira mantém o conjunto, mas tem um atributo principal que não atende ao papel do ressonador. A segunda tem o atributo desejado, mas quebra o efeito que você planejava usar. Monte as duas combinações na tela de equipamento e confira se a vantagem que perde realmente entrava em ação na sua sequência. Se o efeito não chegava ao destinatário, ajuste a troca antes de gastar em melhorias. Quando a combinação já cumpre a função, guarde material e compare a próxima peça problemática.

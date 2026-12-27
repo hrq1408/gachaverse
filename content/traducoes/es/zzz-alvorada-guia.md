@@ -3,10 +3,10 @@ editorialId: zzz-alvorada-guia
 slug: zzz-alvorada-guia
 status: published
 reviewed: true
-sourceRevision: 47431591a9b9b1dcb9b8859d5ad897abc8e71f27d389dc9a8c0df4ba1d3b2025
+sourceRevision: 644f16d18a7bec6a64a81eb6c4f5e8f0b695d5e1982f301f748573ed9b950948
 title: "Alvorada en Zenless Zone Zero: preparación provisional de build"
 description: "Consulta el amplificador anunciado, la especialidad y cómo aprovechar la prueba antes de invertir."
-imageAlt: "Calles urbanas iluminadas con neón."
+imageAlt: "Una llama estilizada rodeada por círculos de calibración."
 ---
 
 Alvorada (Sunbringer) es una agente **de grado S**. El anuncio en inglés indica **Genesis Flare** como atributo y **Armorer** como especialidad. Su canal y el del amplificador **Dragonfire Mirage** están anunciados hasta el **12 de enero de 2027 a las 14:59**, hora del servidor, tras la actualización 3.4.

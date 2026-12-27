@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-quebra-fraqueza-sem-texto.webp
 textoAlternativo: Escudo com uma rachadura central.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -64,3 +64,7 @@ Imagine dois inimigos: um está quase quebrado e prepara uma ação perigosa; o 
 ## Erros comuns
 
 Não presuma que todo golpe de elemento correspondente produz o mesmo efeito. Não ignore inimigos protegidos por mecânicas especiais. E não substitua automaticamente uma equipe funcional por outra apenas porque possui mais elementos compatíveis: sinergia e sobrevivência continuam relevantes.
+
+## Quem deve zerar a barra?
+
+Em um cenário hipotético, o inimigo tem fraquezas a Gelo e Imaginário e ainda precisa agir antes da próxima rodada dos seus aliados. Observe qual personagem age agora e se o ataque escolhido realmente consegue zerar a Tenacidade. A quebra de Gelo congela; a de Imaginário aplica Aprisionamento. Escolha pelo efeito que atende ao seu plano e pela ordem mostrada na batalha. Se esperar pela segunda unidade dá tempo para o inimigo executar o ataque que você quer evitar, tente a quebra com a primeira. Se só dá para reduzir parcialmente a barra, preserve cura ou proteção para a ação inimiga. Em alvos com Tenacidade protegida, confira primeiro a condição para remover a proteção.

@@ -23,7 +23,7 @@ relacionados:
   - wuthering-waves-escolher-ecos
   - wuthering-waves-montar-equipe
 publicacao: 2026-11-26
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 ---
 
 Siga a missão principal enquanto ela abre as funções de que você precisa. Use o guia de regiões e os menus de evolução para decidir a próxima atividade. Quando um recurso estiver bloqueado, procure a condição exibida pelo cliente antes de tentar contornar o requisito.
@@ -45,10 +45,14 @@ O [hub de Wuthering Waves](/jogos/wuthering-waves/) reúne os [códigos](/jogos/
 
 O anúncio dos banners da versão 3.8 dá um exemplo de requisitos alternativos para a Convocação. Compare as condições do evento aberto em vez de presumir que todos os recursos são liberados no mesmo nível de União.
 
-Consulte também o [guia de resgate dos quatro jogos](/artigos/onde-resgatar-codigos/) para localizar os canais oficiais.
+Consulte também o [guia de resgate](/artigos/onde-resgatar-codigos/) para localizar os canais oficiais.
 
 ## Compare duas sequências de troca
 
 Antes de gastar recursos, confira a descrição da Habilidade Outro de quem sai. Alguns efeitos têm destinatário, duração ou condição de fim específicos. As notas oficiais mostram, por exemplo, um conjunto em que o bônus vai para quem entra com Habilidade Intro e termina cedo se esse personagem sair de campo.
 
 Exemplo hipotético: se você sai do suporte para um terceiro integrante e só depois chama seu atacante, faça uma segunda tentativa trocando direto do suporte para o atacante. Confira na descrição se o efeito se aplica a ele e se continua durante o ataque que você quer fortalecer.
+
+## Use uma sessão curta para resolver um problema por vez
+
+Escolha um objetivo antes de abrir o mapa: liberar uma missão, melhorar a arma ou praticar uma troca. Por exemplo, se o combate trava porque o atacante entra antes de o Concerto estar pronto, repita o mesmo encontro acompanhando a barra. Se a troca sai como você planejou, mas a luta ainda demora, abra a evolução da arma e anote o próximo material disponível. Adie procurar um Eco novo até saber qual parte da sua sequência você quer melhorar. Use o [Meta Center](/ferramentas/build-lab/) para experimentar integrantes da sua coleção.

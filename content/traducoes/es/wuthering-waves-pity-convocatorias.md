@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-banners-garantias"
 slug: "wuthering-waves-pity-convocatorias"
 status: "published"
 reviewed: true
-sourceRevision: "8596db7357a6c1038a3113766cf1c5dde780d7362d96fed9515bd5ccfabcd35c"
+sourceRevision: "3a28d867040102a2eadd15b5adce05afa91317a284622dc6909b8b0dacafd6b2"
 title: "¿Se conserva el pity entre banners de Wuthering Waves?"
 description: "Distingue los contadores de Resonadores y armas y consulta las reglas de cada Convocatoria."
 imageAlt: "Dos trayectorias geométricas se cruzan dentro de un círculo azul."
@@ -27,3 +27,7 @@ Por ejemplo, si haces intentos en el banner de Resonador y luego te interesa su 
 En el anuncio de la fase 1 de la versión 3.8, Solsworn Ciphers y Emerald Sentence son los nombres en inglés de dos armas promocionales de ejemplo. La regla se aplica a las Convocatorias descritas por Kuro. Lee la ficha actual antes de usar mareas.
 
 Consulta las normas específicas en banners conmemorativos y de regreso. Suma intentos solo cuando el juego indique que son compatibles. El [calendario de Wuthering Waves en portugués](/jogos/wuthering-waves/calendario/) enlaza a los anuncios oficiales.
+
+## Decide si te conviene cambiar de objetivo
+
+Supón que has hecho 30 tiradas desde tu último cinco estrellas en una Convocatoria promocional de resonador y 12 en una de arma. Si la nueva Convocatoria de resonador confirma que comparte el contador, conservas **30** y tu registro de armas sigue en **12**. Conseguir un cinco estrellas de arma no aumenta el contador de personaje. Si guardas la garantía para otro resonador, evita tirar en el banner actual solo para subir el contador: un cinco estrellas temprano cambia tus planes. Consulta los detalles antes de aplicar este ejemplo a una modalidad especial.

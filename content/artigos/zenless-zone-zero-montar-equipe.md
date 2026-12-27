@@ -21,7 +21,7 @@ relacionados:
   - zenless-zone-zero-guia-iniciantes
   - zenless-zone-zero-w-engines-discos
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Monte a equipe em torno das ações que os agentes conseguem executar juntos. Abra a descrição da Habilidade Adicional de cada integrante e leia a condição completa. Afinidade de atributo ou facção pode ajudar em alguns casos, mas a descrição específica é a referência para aquele agente.
@@ -41,3 +41,7 @@ Quando o modo oferecer um guia de composição, use-o para comparar funções. N
 As notas da HoYoverse registram condições diferentes para habilidades adicionais de agentes. Na comparação, abra a descrição de cada agente e escreva a condição em uma linha curta. Isso ajuda a notar quando uma troca altera a composição que habilitava o efeito.
 
 O [hub de Zenless Zone Zero](/jogos/zenless-zone-zero/) liga para os canais anunciados e outras consultas.
+
+## Teste a troca antes de gastar materiais
+
+Escolha uma Habilidade Adicional que importa para a rotação e anote qual integrante satisfaz o requisito. Simule a troca de um agente no [Meta Center](/ferramentas/build-lab/) e confira a condição no cliente. Se perder o bônus, verifique se a substituição resolve um problema maior, como chegar tarde à janela de atordoamento. Repita o mesmo combate com o equipamento de cada agente mantido e observe se o início da janela e o momento de entrada do atacante melhoraram.

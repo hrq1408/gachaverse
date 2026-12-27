@@ -3,7 +3,7 @@ editorialId: "petit-planet-tentativas-gratuitas"
 slug: "petit-planet-free-starsea-calls"
 status: "published"
 reviewed: true
-sourceRevision: "d267fa927b0a82f6e6684ef77441d5827efe1d60456245e452c8de931d500862"
+sourceRevision: "1ebe1d5f1a7f831c8a6563926803183f55cad9483053f4037f9dfba33555c7f5"
 title: "How to get free Starsea Calls in Petit Planet"
 description: "Earn free Sea Whistles and Curio Sea Whistles through check-ins, Luca Arbor milestones and a redeem code."
 imageAlt: "Two ceramic whistles beside a tin filled with glowing stars."
@@ -33,3 +33,7 @@ Each event ends the day after you collect all of its rewards. The code has its o
 If your goal is an outfit redeemed with Yarn, track your next Luca Arbor milestone in the [Petit Planet Center](/ferramentas/petit-planet/). If you want a Curio, track remaining check-ins and whether you collected the code mail. Keep separate balances so you know which offers you can use.
 
 The whistle count tells you how many opportunities an event supplies. Check the current offer's rules and make sure it includes your target before spending. The [Starsea Call guide](/artigos/petit-planet-starsea-call/) compares the offers and their deadlines.
+
+## Plan your next session without counting a reward twice
+
+Suppose the event shows seven completed check-ins, but the last reward is still unclaimed. Mark it as pending until the whistles appear in your inventory. Do the same with a redeemed code if its reward is still in the PuffPost Box. If your selection takes Curio Sea Whistles and your balance is short, check those two claims before spending any other resource. Move the items from your pending list to your balance when you update your notes.

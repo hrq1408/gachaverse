@@ -1,8 +1,39 @@
 'use client';
 
-import { useId, useState } from 'react';
+import { useId, useState, useSyncExternalStore } from 'react';
 import type { Locale } from '@/i18n/locales';
 import { silverPalaceBanners, silverPalaceGuarantee, silverPalaceRatesSource, type SilverBanner } from '@/content/silver-palace';
+
+import { restoreSilverPlans, type SilverPlan } from '../domain/silver-storage';
+
+const storageKey = 'gachaverse:pity:v1:silver-palace';
+const storageChange = storageKey + ':change';
+const initialSnapshot = () => '{}';
+let memoryOnly: string | undefined;
+
+function readPlans() {
+  if (memoryOnly !== undefined) return memoryOnly;
+  try { return localStorage.getItem(storageKey) ?? initialSnapshot(); } catch { return initialSnapshot(); }
+}
+
+function subscribe(listener: () => void) {
+  function refresh(event: StorageEvent) {
+    if (event.key === storageKey || event.key === null) listener();
+  }
+  window.addEventListener('storage', refresh);
+  window.addEventListener(storageChange, listener);
+  return () => {
+    window.removeEventListener('storage', refresh);
+    window.removeEventListener(storageChange, listener);
+  };
+}
+
+function savePlan(banner: SilverBanner, plan: SilverPlan) {
+  const saved = JSON.stringify({ ...restoreSilverPlans(readPlans()), [banner]: plan });
+  try { localStorage.setItem(storageKey, saved); memoryOnly = undefined; }
+  catch { memoryOnly = saved; }
+  window.dispatchEvent(new Event(storageChange));
+}
 
 const copy = {
   'pt-BR': {
@@ -41,12 +72,22 @@ export function SilverPalaceCalculator({ locale }: { locale: Locale }) {
   const id = useId();
   const c = copy[locale];
   const [banner, setBanner] = useState<SilverBanner>('character');
-  const [plans, setPlans] = useState({ character: { pity: '0', available: '0' }, motive: { pity: '0', available: '0' } });
-  const plan = plans[banner];
+  const saved = useSyncExternalStore(subscribe, readPlans, initialSnapshot);
+  const [drafts, setDrafts] = useState<Partial<Record<SilverBanner, SilverPlan>>>({});
+  const plan = drafts[banner] ?? restoreSilverPlans(saved)[banner];
   const rules = silverPalaceBanners[banner];
   const result = plan.pity !== '' && plan.available !== '' ? silverPalaceGuarantee(banner, Number(plan.pity), Number(plan.available)) : null;
   const format = new Intl.NumberFormat(locale, { style: 'percent', minimumFractionDigits: 1 });
-  const update = (field: keyof typeof plan, value: string) => setPlans({ ...plans, [banner]: { ...plan, [field]: value } });
+  function update(field: keyof SilverPlan, value: string) {
+    const next = { ...plan, [field]: value };
+    if (next.pity !== '' && next.available !== '' &&
+        silverPalaceGuarantee(banner, Number(next.pity), Number(next.available))) {
+      setDrafts({ ...drafts, [banner]: undefined });
+      savePlan(banner, { pity: String(Number(next.pity)), available: String(Number(next.available)) });
+    } else {
+      setDrafts({ ...drafts, [banner]: next });
+    }
+  }
 
   return <section className="pity-panel panel my-8" id="silver-palace" aria-labelledby={id + '-title'}>
     <h2 id={id + '-title'}>{c.title}</h2>

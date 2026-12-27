@@ -3,8 +3,12 @@ export const reviewIntervalDays = 7;
 const day = 86400000;
 export type CodeStatus = 'no-prazo' | 'sem-prazo' | 'expirado' | 'revisao';
 
+export function redemptionExpired(entry: Pick<RedemptionCode, 'expiresAt'>, now = Date.now()) {
+  return entry.expiresAt !== undefined && Date.parse(entry.expiresAt) <= now;
+}
+
 export function codeStatus(entry: RedemptionCode, now: number): CodeStatus {
-  if (entry.expiresAt && Date.parse(entry.expiresAt) <= now) return 'expirado';
+  if (redemptionExpired(entry, now)) return 'expirado';
   if (entry.needsReview || (!entry.expiresAt && now - Date.parse(entry.verifiedOn) >= reviewIntervalDays * day)) return 'revisao';
   return entry.expiresAt ? 'no-prazo' : 'sem-prazo';
 }

@@ -3,7 +3,7 @@ editorialId: genshin-impact-resina-original
 slug: genshin-impact-resina-original
 status: published
 reviewed: true
-sourceRevision: f58017043c3a5421b4273b88738e24bfc7095f9b452708e40b9679781a917bb3
+sourceRevision: f54fdbd5d993d76d4f5ad0037d0bb83f7bcc62e4c1deac71228a1737329048ed
 title: En qué gastar la Resina original en Genshin Impact
 description: Dedica la resina al material que necesitas para la próxima mejora de personaje, arma o talento.
 imageAlt: Una gota trazada dentro de un círculo verde.
@@ -26,6 +26,6 @@ Si el libro de talento aparece mañana, dedica la sesión de hoy a un material d
 
 Por ejemplo, un arma puede necesitar un material de dominio y un objeto de enemigo común. Haz el dominio el día correcto y planea por separado la ruta de enemigos. Retira de la lista los materiales que ya tengas. Consulta la [página de Genshin Impact](/es/juegos/genshin-impact/) para más guías.
 
-## Calcula el tiempo antes de salir
+## Cuánto falta para alcanzar el límite de Resina
 
-A razón de 1 unidad cada 8 minutos, dos horas pueden recuperar hasta 15 de Resina. Si el límite del juego deja espacio para 7, solo caben esas 7. Antes de salir, haz la actividad prioritaria si puedes recoger una recompensa que necesitas.
+HoYoverse indica un límite de 200 y una recuperación de 1 punto cada 8 minutos. Con 185 tienes espacio para 15, unas dos horas de recuperación. Consulta en el mapa cuánto falta para el siguiente punto. En seis horas se recuperarían hasta 45 puntos, pero solo caben 15. Para aprovechar todo ese tiempo, gasta al menos 30 antes de salir. Usa la cuenta para elegir una recompensa que ayude a tu próxima mejora. Si no tienes nada útil que reclamar, puedes dejar que la Resina llegue al límite. La Resina Débil recupera 60 puntos. Antes de usarla, elige las recompensas que piensas reclamar y revisa el saldo resultante.

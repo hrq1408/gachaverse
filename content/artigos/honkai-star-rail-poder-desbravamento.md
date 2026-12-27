@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-poder-desbravamento-sem-texto.webp
 textoAlternativo: Raio estilizado.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -58,3 +58,7 @@ Combustível permite repor energia. Antes de consumir o item, anote qual materia
 ## Faça uma revisão antes de gastar
 
 Abra a ficha da unidade, veja o próximo aprimoramento, confira o inventário e escolha a recompensa correspondente. Pare assim que atingir o objetivo. Na próxima sessão, reavalie a prioridade em vez de repetir a atividade automaticamente.
+
+## Planeje uma sessão com duas metas diferentes
+
+Suponha que a tela da atividade mostre 30 de Poder por resgate e que você tenha 100 de Poder. Cabem três resgates, com 10 restantes. Comece pela atividade que resolve o gargalo mais importante e confira o inventário depois de cada tentativa. Se os dois primeiros resgates já completaram a melhoria, use o terceiro para uma meta diferente, desde que o custo exibido caiba no saldo. Em uma atividade com atributos aleatórios, o cálculo indica quantos resgates cabem no orçamento. Ele não prevê qual peça vai cair. Veja o [guia de Relíquias](/artigos/honkai-star-rail-reliquias/) para decidir se você precisa de outra peça ou consegue avançar com uma que já possui.

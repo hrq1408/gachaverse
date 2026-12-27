@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
-atualizacao: '2026-11-25'
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-evoluir-personagens-sem-texto.webp
 textoAlternativo: Escada com uma seta de progressão.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -54,3 +54,7 @@ Mantenha um grupo prioritário e uma reserva de materiais. Quando obtiver uma un
 ## Quando considerar a evolução suficiente?
 
 Quando a unidade cumpre sua função de forma consistente no conteúdo desejado, passe para o próximo gargalo. Maximizar tudo pode ser uma meta pessoal, mas não é necessário para cada etapa de progressão.
+
+## Resolva primeiro a melhoria que desbloqueia outra
+
+Se a descrição de um Rastro pede uma ascensão, anote os materiais da ascensão separadamente. Exemplo: você tem oito unidades de um material, precisa de seis para ascender e de quatro para o Rastro depois. O estoque cobre a ascensão, mas faltam duas unidades para completar a sequência. Se ainda não consegue entrar na atividade que rende esse material, priorize desbloquear a atividade em vez de gastar energia em mais materiais que já tem.

@@ -23,7 +23,7 @@ relacionados:
   - genshin-impact-evoluir-personagens-talentos
   - genshin-impact-resina-original
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Escolha a arma pela função do personagem e pela condição do efeito passivo. Antes de elevar o investimento, leia se o efeito pede uma ação que você usa com frequência. Uma arma promissora no inventário pode funcionar mal se sua condição nunca acontece.
@@ -45,3 +45,7 @@ Abra o detalhe do material exigido e anote o dia do domínio e a rota dos inimig
 Para identificar o material certo, confira dois caminhos diferentes. Os domínios fornecem recursos de ascensão de armas em dias específicos. Para minérios de fortalecimento, o suporte indica a forja e as expedições.
 
 O [calendário de Genshin](/jogos/genshin-impact/calendario/) mostra as armas promocionais anunciadas e suas fontes.
+
+## Quando duas unidades precisam da mesma arma
+
+Antes de usar a duplicata em um refinamento, compare dois planos: um personagem fica com o efeito refinado ou cada personagem recebe sua própria arma. Para duas unidades na mesma equipe, valorize o que cada uma consegue ativar regularmente. Exemplo hipotético: se o segundo personagem perder um efeito que sustenta a rotação ao ficar sem a cópia, mantenha duas armas até encontrar uma substituta. Uma arma sem o tipo exigido pelo personagem sai da comparação. Para reunir minérios, use forja e expedições; eles servem para fortalecimento, enquanto a tela de refinamento informa o material que altera o efeito passivo.

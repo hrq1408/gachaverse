@@ -10,7 +10,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 versao: "1.0"
 imagem: /images/artigos/petit-planet-guia-culinaria.webp
 textoAlternativo: Tigela quente com vapor
@@ -44,3 +44,13 @@ Guarde uma captura nova até conferir se ela é necessária para o Omnidex. Ante
 - **Terminar o Memo.** Use a receita aprendida de sopa e confira a panela antes de iniciar. Guarde os ingredientes separados até concluir a etapa.
 - **Descobrir um prato.** Experimente uma porção e compare categoria, utensílio e estoque. Se faltar um ingrediente, faça outra tarefa enquanto repõe o estoque.
 - **Cozinhar em lote.** Multiplique o custo de cada ingrediente pelas porções desejadas. Com seis cogumelos e dois reservados para outra tarefa, sobram quatro para duas sopas. Esse exemplo usa quantidades hipotéticas do inventário.
+
+## Se a receita ainda não sai como esperado
+
+| O que você vê | O que conferir antes de gastar mais ingredientes |
+| --- | --- |
+| O prato já aparece entre as receitas aprendidas | Compare o utensílio e a lista exibida na bancada com o que está no estoque. |
+| O prato ainda não está na lista | Confira se recebeu uma receita no inventário. Se for experimentar, use uma porção para verificar a combinação. |
+| O prato pede um peixe específico por habitat ou qualidade | Confira a descrição da captura antes de usá-la em outra refeição. |
+
+Ao organizar a próxima sessão, separe o que falta por atividade. O [guia de pesca](/artigos/petit-planet-guia-pesca/) ajuda a escolher onde procurar e o [guia de agricultura](/artigos/petit-planet-guia-agricultura/) ajuda a reservar a colheita.

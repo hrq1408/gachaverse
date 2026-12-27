@@ -22,7 +22,7 @@ relacionados:
   - genshin-impact-primeira-equipe
   - genshin-impact-evoluir-personagens-talentos
 publicacao: 2026-11-26
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 ---
 
 O primeiro objetivo é liberar as funções do jogo enquanto monta uma equipe capaz de concluir a próxima missão. Siga a história principal quando ela estiver disponível. Se houver um requisito de Rank de Aventura, use o diário e o mapa para escolher atividades que já estão ao alcance da sua conta.
@@ -51,3 +51,7 @@ Abra o [calendário de Genshin](/jogos/genshin-impact/calendario/) antes de gast
 A central de ajuda da HoYoverse lista dois requisitos para abrir a Loja e as Orações: chegar ao Rank de Aventura 5 e concluir a Missão do Arconte “Cavaleiros de Favonius”. Se seu Rank já estiver certo, confira o prólogo no diário antes de procurar um erro no menu.
 
 Em limites posteriores, como os Ranks 45 e 50, procure a Missão de Ascensão correspondente. A EXP acumulada enquanto o Rank está travado é aplicada depois da missão. Antes de subir o Nível do Mundo, confira se a equipe atual consegue concluir as lutas e reunir seus materiais.
+
+## O que fazer quando a missão e a equipe travam ao mesmo tempo
+
+Se o diário pede um Rank maior, comece por uma atividade acessível que avance a conta. Se você já tem o Rank necessário, mas não consegue vencer a luta, escolha o que vai testar antes de gastar recursos: deveria ser mais fácil acertar o inimigo, repetir a rotação ou sobreviver ao ataque mais perigoso? Mantenha o confronto e mude só esse fator. Se a troca resolver o problema, abra o diário e retome a missão antes de investir em outros personagens. O [guia da primeira equipe](/artigos/genshin-impact-primeira-equipe/) ajuda quando você ainda não sabe qual função precisa trocar.
