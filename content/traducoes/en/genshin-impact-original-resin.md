@@ -3,7 +3,7 @@ editorialId: genshin-impact-resina-original
 slug: genshin-impact-original-resin
 status: published
 reviewed: true
-sourceRevision: f58017043c3a5421b4273b88738e24bfc7095f9b452708e40b9679781a917bb3
+sourceRevision: f54fdbd5d993d76d4f5ad0037d0bb83f7bcc62e4c1deac71228a1737329048ed
 title: What to spend Original Resin on in Genshin Impact
 description: Use your Resin on the material holding back your next character, weapon, or Talent upgrade.
 imageAlt: A drop outlined inside a green circle.
@@ -26,6 +26,6 @@ If a Talent book is available tomorrow, you can spend today's session on an avai
 
 For example, a weapon may need both a Domain material and a common enemy drop. Run the Domain on the correct day and plan a separate route for the enemies. Leave items you already own off the list. The [Genshin Impact hub](/en/games/genshin-impact/) has more progression guides.
 
-## Budget time before you log out
+## How long until your Resin reaches the cap?
 
-At 1 unit every 8 minutes, two hours can restore up to 15 Resin. If the in-game cap leaves room for 7, only those 7 fit. Use the highest-priority activity before logging out if you can claim something you need.
+HoYoverse documents a cap of 200 and recovery of 1 point every 8 minutes. At 185 you have space for 15, or about two hours of recovery. Check the map for the time until the next point. Six hours would generate up to 45 points, but only 15 fit. To use that full recovery window, spend at least 30 before logging out. Use the calculation to pick a reward that helps your next upgrade. If there is nothing useful to claim, letting Resin cap is an option. Fragile Resin restores 60. Decide which rewards you intend to claim and check the new balance before using it.

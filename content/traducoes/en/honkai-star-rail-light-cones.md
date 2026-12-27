@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-cones-de-luz"
 slug: "honkai-star-rail-light-cones"
 status: "published"
 reviewed: true
-sourceRevision: eeedfe251afdf15f331cdd6a783f9556f1fdc3957012f7b7e206cad4cb54a35e
+sourceRevision: c4265f7529865175176904afb85228203cab29e4e410b97187fd91f4b87cd295
 title: "Honkai: Star Rail Light Cones: how to choose and upgrade them"
 description: "Check Path compatibility, passive effects, stats, and Superimposition before investing in a Light Cone in Honkai: Star Rail."
 imageAlt: Card with a four-pointed star.
@@ -43,3 +43,7 @@ Consider whether your current Light Cone lets you carry out your plan and whethe
 Lock important gear to avoid discarding it by mistake and check duplicates and material costs. If you are deciding between the Light Cone and a character ability, prioritize the change that helps your combat rotation now.
 
 See the [Honkai: Star Rail Warp calendar in Portuguese](/jogos/honkai-star-rail/calendario/) for featured Light Cones and their banner dates.
+
+## Compare the turns when the bonus matters
+
+Suppose you have two cones on the right Path for a support who alternates Basic ATKs and Skills. One gives a bonus only when that support uses a Skill. The other offers a useful effect on both turns. Check when your main attacker acts and whether they can use the first cone's buff on the turns that matter. If you would need to spend an extra Skill Point just to trigger it, note which ally would lose access to that point. Before consuming a copy for Superimposition, repeat the comparison with your second team. An extra equipped cone may solve a bigger problem than a stronger effect on one character.

@@ -21,7 +21,7 @@ relacionados:
   - genshin-impact-resina-original
   - genshin-impact-evoluir-armas
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Comece pela tela que está bloqueada. Se o personagem não sobe de nível, veja a ascensão. Se o próximo nível de uma habilidade está bloqueado, abra **Talentos** e examine o requisito correspondente. São filas diferentes e podem usar materiais diferentes.
@@ -44,3 +44,7 @@ Avalie a habilidade que mais determina a função do personagem. Se ele entra no
 Quando o jogo ofereça materiais do mesmo tipo em raridades diferentes, confira a bancada de síntese antes de repetir o domínio. A central de ajuda indica que versões de menor raridade podem ser combinadas, o que ajuda quando falta uma unidade para o próximo nível.
 
 Veja os [guias do portal](/conteudo/artigos/) e consulte o [hub de Genshin](/jogos/genshin-impact/) para planejar o próximo investimento.
+
+## Faça o saldo de duas melhorias antes de entrar no domínio
+
+Imagine que duas melhorias pedem quatro livros iguais cada, mas você tem cinco. Se pretende concluir as duas, faltam três livros no total, descontando o que a bancada já permitir sintetizar. Se só uma habilidade faz diferença na rotação, os cinco podem ser suficientes para a próxima sessão. Compare também a Mora e, se faltar uma recompensa semanal para a segunda, trate o restante como uma tarefa separada. Essa separação evita gastar [Resina Original](/artigos/genshin-impact-resina-original/) em um material que ainda não libera a melhoria.
