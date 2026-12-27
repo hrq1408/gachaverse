@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-pity-50-50"
 slug: "honkai-star-rail-pity-and-guarantee"
 status: "published"
 reviewed: true
-sourceRevision: eee142c13c0efe46fe06c23b9bfddae1b225a5db5690477fd75b115a11564e81
+sourceRevision: e21f6feff09441096b90e1079b2794107a16a7b2f86d31127e2b4e4b889e3e48
 title: "Honkai: Star Rail pity and the 50/50 explained"
 description: "Learn how to count Warps, keep banner types separate, and budget for the worst case."
 imageAlt: Rising path with an arrow and a reference line.
@@ -44,3 +44,7 @@ Use the [pity calculator](/ferramentas/calculadora-pity/) and the [Honkai: Star 
 HoYoverse says new records can take up to an hour to appear. Regular records cover six months, while character and Light Cone collaboration records cover 24 months. Older records still count toward pity.
 
 Hypothetical example. If you see 12 character Warps without a five-star at the start of the visible history, 12 is only a lower bound. Avoid treating it as an exact count or assuming a guarantee. Record the Warp family and your previous five-star result before comparing plans in the calculator.
+
+## How much more do you need with Jades and passes saved?
+
+For the 145-Warp example, suppose you have 20 Special Passes and 12,800 Stellar Jade. At 160 Jade per Warp, that buys 80 more attempts for a total of 100. You are 45 Warps, or 7,200 Jade, short of the worst case without a guarantee. With the guarantee active, you already cover the 55-Warp ceiling. Count only passes valid for that Warp type and include future rewards only once you know you can earn them before the banner closes.

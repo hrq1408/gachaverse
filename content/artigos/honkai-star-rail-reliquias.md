@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-25
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 imagem: /images/artigos/honkai-star-rail-reliquias-editorial-web.webp
 textoAlternativo: Um cristal lilás suspenso no centro de um anel luminoso de calibração.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
@@ -71,3 +71,7 @@ A Fenda Planar da versão 4.7 terminou em **7 de dezembro de 2026 às 3h59**, no
 O limite está na tela do evento e o contador **não reinicia durante o período**. A produtora não informa a quantidade no anúncio consultado. Confira o saldo antes de confirmar o resgate. Priorize o conjunto que resolve a maior lacuna da sua equipe e guarde recursos para outras atividades se já tiver peças funcionais. O evento dobra recompensas elegíveis de Ornamentos, sem alterar os atributos sorteados de cada peça.
 
 A janela de novembro a dezembro já encerrou. Use este exemplo para conferir se a próxima edição tem o mesmo tipo de resgate e se a contagem reinicia. Confirme a janela e o saldo na tela do evento atual antes de gastar Poder de Desbravamento.
+
+## Decida qual peça trocar primeiro
+
+Escolha um problema observável: o suporte age depois de quem precisa do bônus, a equipe perde um personagem cedo ou a unidade passa uma rotação sem usar a habilidade decisiva. Troque uma peça de cada vez mantendo equipe, inimigo e restante do equipamento. Compare a ordem de ações ou o ponto em que o problema reaparece. Se duas peças resolvem o gargalo, guarde a resina para outro espaço. Se o problema é a condição de ativação de um bônus de equipe, consulte o [Meta Center](/ferramentas/build-lab/) antes de investir em atributos.
