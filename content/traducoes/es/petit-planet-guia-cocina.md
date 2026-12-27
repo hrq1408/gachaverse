@@ -3,7 +3,7 @@ editorialId: petit-planet-guia-culinaria
 slug: petit-planet-guia-cocina
 status: published
 reviewed: true
-sourceRevision: 85364cdba40db4dba9a33c98049cd639dd35cb6128a6e848fbea3c2b08b87706
+sourceRevision: 4d285336875cb59038eb0e0522ea29c21ebf35d2821df3ad1c53139d7ca5f9d2
 title: "Guía de cocina de Petit Planet: cómo aprender recetas"
 description: Usa la mesa de cocina, prepara tu primera sopa de setas y comprueba
   los ingredientes antes de probar recetas nuevas.
@@ -27,3 +27,13 @@ Reserva capturas nuevas hasta comprobar si sirven para la colección o una donac
 - **Completar el Memo.** Elige la receta aprendida de sopa, comprueba la olla y separa los ingredientes hasta terminar.
 - **Descubrir un plato.** Prueba una porción y revisa las categorías, el utensilio y las existencias. Si falta algo, haz otra tarea mientras repones el ingrediente.
 - **Cocinar varias porciones.** Multiplica el coste de cada ingrediente por el número de raciones. Con seis hongos y dos reservados para otra tarea, quedan cuatro para dos sopas. Este ejemplo usa un inventario hipotético.
+
+## Si todavía no consigues preparar el plato
+
+| Qué ves | Qué revisar antes de gastar más ingredientes |
+| --- | --- |
+| El plato figura entre las recetas aprendidas | Compara el utensilio y la lista de la encimera con tus existencias. |
+| El plato sigue sin aparecer en la lista | Comprueba si recibiste una receta en el inventario. Si vas a experimentar, prueba una sola ración para comprobar la combinación. |
+| El plato pide un pez de cierto hábitat o calidad | Lee la descripción de la captura antes de usarla en otra comida. |
+
+Para la próxima sesión, agrupa los ingredientes que faltan por actividad. La [guía de pesca](https://gachaversehub.com/es/guias/petit-planet-guia-pesca/) te ayuda a elegir dónde buscar, y la [guía de agricultura](https://gachaversehub.com/es/guias/petit-planet-guia-agricultura/) te ayuda a reservar la cosecha.
