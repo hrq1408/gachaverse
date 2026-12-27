@@ -90,3 +90,13 @@ test('probabilidade acumulada: zero, dois ensaios e hard pity', () => {
   assert.equal(probability(79, 1, 80, 0.008), 1);
   assert.throws(() => probability(90, 1, 90, 0.006));
 });
+
+test('dois resultados fora do destaque consecutivos contradizem a garantia', () => {
+  const history = [row(3, '5', false), row(2, '4'), row(1, '5', false)];
+  assert.equal(analyze(history, '11').inconsistent, true);
+  assert.equal(analyze(history, '11').guarantee, 'Indeterminada');
+
+  const interrupted = [history[0], row(2, undefined), history[2]];
+  assert.equal(analyze(interrupted, '11').inconsistent, false);
+  assert.equal(analyze(interrupted, '11').guarantee, 'Ativa');
+});
