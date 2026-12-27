@@ -20,7 +20,7 @@ relacionados:
   - genshin-impact-evoluir-personagens-talentos
   - genshin-impact-artefatos-iniciantes
 publicacao: 2026-11-26
-atualizacao: 2026-12-10
+atualizacao: 2026-12-27
 ---
 
 Gaste Resina Original na atividade que resolve o próximo bloqueio da equipe. Abra o item que falta na tela de evolução e veja a origem antes de entrar no domínio. Essa checagem é especialmente útil quando o material muda conforme o dia.
@@ -44,6 +44,6 @@ A ordem muda quando há uma restrição de dia. Se o domínio da arma estiver ab
 
 O [hub de Genshin Impact](/jogos/genshin-impact/) reúne o acesso ao calendário e aos códigos.
 
-## Faça a conta do tempo antes de deixar a sessão
+## Quanto tempo falta para atingir o limite?
 
-Com a regeneração de 1 unidade a cada 8 minutos, duas horas correspondem a até 15 unidades. Se falta espaço para apenas 7 antes do limite mostrado no jogo, você só tem espaço para essas 7. Use a atividade de maior prioridade antes de sair se puder recolher uma recompensa útil.
+O suporte da HoYoverse documenta o limite de 200 e a recuperação de 1 ponto a cada 8 minutos. Com 185, faltam 15 pontos, ou cerca de duas horas (confira no mapa o tempo até o próximo ponto). Se você só volta em seis horas, o intervalo permitiria recuperar até 45 pontos, mas só 15 cabem. Para aproveitar toda essa regeneração, teria de abrir espaço para mais 30 antes de sair. Use essa conta para escolher uma recompensa que realmente ajude na evolução; se não há nenhuma disponível, perder regeneração é uma opção. Resina Frágil recupera 60. Antes de usar, decida quais recompensas pretende recolher e confira o saldo que a tela vai mostrar.

@@ -3,7 +3,7 @@ editorialId: "genshin-impact-reacoes-elementais"
 slug: "genshin-impact-reacciones-elementales"
 status: "published"
 reviewed: true
-sourceRevision: "5d01f8087a24a17ca5a4ef9b328e92f7d75324ec1d3389bee7ae4ea703837491"
+sourceRevision: "bd1d842690b49cfe03b0d07aea847b7f17fd2081c0aee065bbb5608c1dbd1815"
 title: "Cómo probar las reacciones elementales en Genshin Impact"
 description: "Identifica el elemento que ya tiene el enemigo y comprueba qué golpe activa la reacción."
 imageAlt: "Una chispa geométrica de cuatro puntas sobre fondo verde."
@@ -23,3 +23,7 @@ Elige una reacción que ya hayas desbloqueado en los tutoriales del juego. Anota
 ## Si deja de aparecer una reacción
 
 Reduce la rotación a dos habilidades y comprueba si el enemigo se movió, si se aplicó un tercer elemento o si desapareció el aura. Vuelve a añadir una habilidad cada vez. Consulta los tutoriales del juego cuando aparezca una reacción desconocida. Encuentra más consejos en la [página de Genshin Impact](/es/juegos/genshin-impact/).
+
+## Distingue aplicación, reacción y daño
+
+Para probar Vaporizado, aplica Hydro, comprueba el icono del enemigo y golpea con Pyro. Al invertir el orden, comprueba que Pyro está en el objetivo antes de aplicar Hydro. Las dos secuencias pueden producir la misma reacción, pero cambia el golpe que la activa. Antes de interpretar el daño, compara cada golpe con **ese mismo golpe** sobre un objetivo sin aura. Dos personajes distintos no sirven como control de la reacción. Si el aviso aparece solo en el primer impacto de una serie, revisa el aura entre impactos antes de dar por hecho que cada golpe aplica un elemento.
