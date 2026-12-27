@@ -10,9 +10,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
 atualizacao: 2026-12-10
 versao: "3.4"
-imagem: /images/jogos/zenless-zone-zero.webp
-textoAlternativo: "Ruas urbanas iluminadas com néon."
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: /images/artigos/zzz-alvorada-guia-editorial.webp
+textoAlternativo: "Chama estilizada sobre círculos de calibração."
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: "Comunicado oficial da HoYoverse"
     url: https://zenless.hoyoverse.com/m/en-us/news/167503
