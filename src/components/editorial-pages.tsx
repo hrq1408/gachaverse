@@ -43,6 +43,13 @@ const hubTools = {
   es: { calendar: 'Calendario de banners', meta: 'Centro Meta', pity: 'Calculadora de pity de Silver Palace' },
 } as const;
 
+const planetGuides = ['petit-planet-guia-pesca', 'petit-planet-guia-culinaria', 'petit-planet-guia-agricultura'] as const;
+const planetGuideCopy = {
+  'pt-BR': { heading: 'Escolha uma atividade para a próxima visita', actions: ['Pescar para uma tarefa ou receita', 'Preparar um prato sem desperdiçar ingredientes', 'Planejar o próximo plantio'] },
+  en: { heading: 'Pick a task for your next visit', actions: ['Catch a fish for a task or recipe', 'Prepare a dish without wasting ingredients', 'Plan what to plant next'] },
+  es: { heading: 'Elige una tarea para tu próxima visita', actions: ['Pescar para una tarea o receta', 'Preparar un plato sin desperdiciar ingredientes', 'Planificar la próxima siembra'] },
+} as const;
+
 export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) {
   const c = labels[locale];
   const guides = localizedArticles(locale).filter(article => article.jogos.includes(game.slug));
@@ -65,6 +72,12 @@ export function EditorialGame({ game, locale }: { game: Game; locale: Locale }) 
       {buildCharacters.some(character => character.game === game.slug) && <Link className="button secondary" href={toolPath('meta', locale)}>{hubTools[locale].meta}</Link>}
       {game.slug === 'silver-palace' && <Link className="button secondary" href={toolPath('pity', locale) + '#silver-palace'}>{hubTools[locale].pity}</Link>}
     </nav>
+    {game.slug === 'petit-planet' && <section className="panel my-6" aria-labelledby="planet-guide-heading">
+      <h2 id="planet-guide-heading">{planetGuideCopy[locale].heading}</h2>
+      <ul>{planetGuides.map((slug, index) => <li key={slug}>
+        <Link href={localizedArticlePath(slug, locale)}>{planetGuideCopy[locale].actions[index]}</Link>
+      </li>)}</ul>
+    </section>}
     {game.slug === 'arknights-endfield' && <>
       {site.url && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
         '@context':'https://schema.org', '@type':'VideoGame', name:game.name, inLanguage:locale,
