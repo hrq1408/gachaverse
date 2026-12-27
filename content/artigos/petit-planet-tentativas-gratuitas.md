@@ -8,7 +8,7 @@ jogos: ["petit-planet"]
 categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
-atualizacao: "2026-12-04"
+atualizacao: 2026-12-27
 imagem: "/images/artigos/petit-planet-tentativas-gratuitas.webp"
 textoAlternativo: "Dois apitos de cerâmica ao lado de uma lata iluminada por estrelas."
 legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
@@ -40,3 +40,7 @@ Os dois eventos terminam individualmente no dia seguinte à retirada de todas as
 Se a meta é um traje resgatado com Yarn, marque o próximo marco da Luca Arbor na [Central de Petit Planet](/ferramentas/petit-planet/). Se a meta é um Curio, anote os check-ins ainda pendentes e se o correio do código já foi recolhido. Mantenha os saldos separados para saber o que pode usar em cada seleção.
 
 O número de apitos recebidos mede quantas oportunidades o evento fornece. Para escolher quando gastar, veja as regras da seleção atual e se ela oferece o item desejado. Consulte o [guia de Starsea Call](/artigos/petit-planet-starsea-call/) para comparar as seleções e seus prazos.
+
+## Monte a próxima sessão sem contar a mesma recompensa duas vezes
+
+Imagine que a interface mostre sete check-ins concluídos, mas o último prêmio ainda esteja por recolher. Marque o prêmio como pendente até os apitos aparecerem no inventário. Faça o mesmo com um código já inserido cuja mensagem ainda está na PuffPost Box. Se a seleção pede Curio Sea Whistles e o saldo ainda não cobre a próxima tentativa, confira esses dois resgates antes de gastar outro recurso. Na hora de atualizar suas notas, mova os itens da lista de pendências para o saldo.

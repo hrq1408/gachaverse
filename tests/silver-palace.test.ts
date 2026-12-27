@@ -1,3 +1,4 @@
+import { restoreSilverPlans } from '../src/features/pity/domain/silver-storage';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { silverPalaceBanners, silverPalaceGuarantee, silverPalaceRoster } from '../src/content/silver-palace';
@@ -19,4 +20,15 @@ test('elenco e resgate de Silver Palace apontam para fontes da produtora', () =>
   assert.equal(new Set(silverPalaceRoster.map(character => character.name)).size, silverPalaceRoster.length);
   assert.equal(games.find(game => game.slug === 'silver-palace')?.redemption,
     'https://silverpalace.elementagames.com/special/gift/');
+});
+
+test('restaura reservas de Silver Palace separadamente e rejeita categoria inválida', () => {
+  const good = { pity: '84', available: '12' };
+  const invalid = { pity: '80', available: '19' };
+  const stored = JSON.stringify({ character: good, motive: invalid });
+  assert.deepEqual(restoreSilverPlans(stored), {
+    character: good, motive: { pity: '0', available: '0' },
+  });
+  assert.deepEqual(restoreSilverPlans('{'), restoreSilverPlans('{}'));
+  assert.deepEqual(restoreSilverPlans(JSON.stringify({ character: { pity: '', available: '10' } })), restoreSilverPlans('{}'));
 });

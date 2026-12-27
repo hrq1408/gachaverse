@@ -3,7 +3,7 @@ editorialId: "petit-planet-tentativas-gratuitas"
 slug: "petit-planet-intentos-gratis"
 status: "published"
 reviewed: true
-sourceRevision: "d267fa927b0a82f6e6684ef77441d5827efe1d60456245e452c8de931d500862"
+sourceRevision: "1ebe1d5f1a7f831c8a6563926803183f55cad9483053f4037f9dfba33555c7f5"
 title: "Cómo conseguir intentos gratis en Starsea Call de Petit Planet"
 description: "Consigue Sea Whistles y Curio Sea Whistles gratis con registros diarios, hitos del Luca Arbor y un código."
 imageAlt: "Dos silbatos de cerámica junto a una lata iluminada por estrellas."
@@ -33,3 +33,7 @@ Cada evento termina al día siguiente de recoger todos sus premios. El código t
 Si buscas un atuendo que se canjea con Yarn, apunta el próximo hito del Luca Arbor en el [centro de Petit Planet](/ferramentas/petit-planet/). Si quieres un Curio, anota los registros pendientes y si ya recogiste el correo del código. Lleva los saldos por separado para saber en qué selección puedes participar.
 
 La cantidad de silbatos indica cuántas oportunidades ofrece el evento. Antes de gastar, consulta las reglas de la selección actual y comprueba que contiene el objeto que buscas. La [guía de Starsea Call](/artigos/petit-planet-starsea-call/) compara las selecciones y sus plazos.
+
+## Prepara la próxima sesión sin contar dos veces el mismo premio
+
+Imagina que el evento muestra siete registros completos, pero aún queda un premio por recoger. Márcalo como pendiente hasta que aparezcan los silbatos en tu inventario. Haz lo mismo con un código canjeado si su premio sigue en la PuffPost Box. Si la selección pide Curio Sea Whistles y te faltan, comprueba esos dos premios antes de gastar otro recurso. Al actualizar tus notas, pasa los artículos de la lista de pendientes a tu saldo.
