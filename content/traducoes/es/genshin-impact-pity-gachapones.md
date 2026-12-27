@@ -3,7 +3,7 @@ editorialId: genshin-impact-pity-oracoes
 slug: genshin-impact-pity-gachapones
 status: published
 reviewed: true
-sourceRevision: 2bfe37de224a02964ce3fcb7f0eb0d65868aa4ec46d0b61fb505c0d1ffa645c3
+sourceRevision: dc3726e6d6b2e1adab5d078fda5bb925136debb81894db955c1365e84e5d919d
 title: ¿Se conserva el pity entre banners de Genshin Impact?
 description: Comprueba qué comparten los Gachapones promocionales de personaje y qué cambia con las armas.
 imageAlt: Dos trayectos geométricos se cruzan dentro de un círculo.
@@ -25,8 +25,12 @@ El Centro de ayuda de HoYoverse indica un máximo de 90 intentos para el próxim
 
 Tras 52 intentos desde el último cinco estrellas del Gachapón promocional de personaje, faltan como máximo 38 para el siguiente de esa categoría. Cambiar entre los dos banners simultáneos de personaje conserva la cuenta. Pasar al de armas no traslada esos intentos.
 
-Comprueba el nombre completo del evento en **Detalles**. Revisa por separado los formatos especiales, como el Gachapón recopilatorio (Chronicled Wish). Consulta el [calendario de Genshin Impact en portugués](/jogos/genshin-impact/calendario/) para comparar banners. La [calculadora de GachaVerse](/ferramentas/calculadora-pity/) usa las reglas de Honkai: Star Rail.
+Comprueba el nombre completo del evento en **Detalles**. Revisa por separado los formatos especiales, como el Gachapón recopilatorio (Chronicled Wish). Consulta el [calendario de Genshin Impact en portugués](/jogos/genshin-impact/calendario/) para comparar banners.
 
 ## Si no aparecen los últimos Deseos
 
 HoYoverse indica que el historial puede tardar hasta una hora en actualizarse. Si tienes 52 Deseos registrados y realizaste 10 más, súmalos solo si todavía no aparecen y ninguno dio un resultado de cinco estrellas. En ese ejemplo hipotético, 62 Deseos dejan hasta 28 para el próximo personaje de cinco estrellas.
+
+## Qué puedes cubrir con 60 Deseos guardados
+
+Con 52 de pity, el próximo cinco estrellas puede requerir hasta 38 Deseos. Con la garantía promocional activa, 60 cubren el objetivo y dejan al menos 22. Sin garantía, el peor caso son 128 Deseos: hasta 38 para el primer cinco estrellas y otros 90 si no es el personaje promocional. Te faltarían 68 para cubrir ese escenario. Usa el [planificador de personajes de Genshin](https://gachaversehub.com/es/calculadora-pity/#genshin-impact) con tu saldo. El ejemplo cubre un solo objetivo en un Gachapón promocional de personaje convencional.
