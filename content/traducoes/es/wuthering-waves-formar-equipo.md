@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-montar-equipe"
 slug: "wuthering-waves-formar-equipo"
 status: "published"
 reviewed: true
-sourceRevision: "d9b86b6da42a36fc85d4d26a9d3059cb7148e97f2f233b866344be0416a0b58d"
+sourceRevision: "0c2657a211e464639fa615aeb8382d9a88bf55ab585ebcc1ad4cbc91a16f09a7"
 title: "Cómo formar un equipo en Wuthering Waves con habilidades de entrada y salida"
 description: "Prepara una rotación en Wuthering Waves siguiendo la Energía de Concierto, el orden de cambio de resonadores y quién recibe cada bonificación."
 imageAlt: "Tres posiciones conectadas dentro de un círculo azul."
@@ -26,3 +26,7 @@ Elige el mismo enfrentamiento y compara dos órdenes de cambio. Fíjate en cuán
 La descripción oficial distingue la condición que activa las habilidades al cambiar del efecto que recibe el siguiente resonador. Antes de probar la secuencia, anota a quién va dirigida cada habilidad y usa la barra de Concierto para saber cuándo puedes cambiar. El número de golpes puede variar.
 
 Consulta el [calendario de Wuthering Waves](/jogos/wuthering-waves/calendario/) para ver los anuncios de resonadores y armas.
+
+## Detecta en qué paso pierde la mejora tu equipo
+
+En un combate que puedas repetir, anota si la barra del personaje saliente estaba lista, quién entró después y si el golpe que querías potenciar ocurrió antes del siguiente cambio. Si la barra aún no estaba llena, cambia la preparación. Si la mejora llegó a otra persona, mantén las acciones y cambia al receptor. Si la rotación se corta porque alguien cae, prueba una opción de supervivencia antes de sustituir al atacante. Usa las sinergias documentadas del [Meta Center](/ferramentas/build-lab/) para elegir qué probar y comprueba el resultado con la descripción de la habilidad en el juego.

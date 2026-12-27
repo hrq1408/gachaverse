@@ -21,7 +21,7 @@ relacionados:
   - wuthering-waves-escolher-ecos
   - wuthering-waves-guia-iniciantes
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-27
 ---
 
 Escolha a equipe pela ordem em que os integrantes se beneficiam da troca. Quando a Energia de Concerto atende à condição, a troca pode ativar a habilidade de saída de um ressonador e a habilidade de entrada do próximo. Leia quem recebe o efeito e o que faz o bônus acabar.
@@ -41,3 +41,7 @@ Escolha o mesmo confronto e compare duas ordens de troca. Observe quantas vezes 
 A descrição oficial separa o gatilho da troca do efeito entregue ao próximo ressonador. Antes de testar a sequência, escreva para quem cada habilidade se destina e use a barra de Concerto como sinal de preparação, sem fixar uma contagem universal de golpes.
 
 Veja o [calendário de Wuthering Waves](/jogos/wuthering-waves/calendario/) para consultar anúncios de ressonadores e armas.
+
+## Diagnostique em qual etapa a equipe perde o bônus
+
+Em um confronto repetível, anote três coisas: se a barra do personagem que vai sair estava pronta, quem entrou em seguida e se o golpe que você queria fortalecer aconteceu antes da próxima troca. Se a barra ainda estava incompleta, altere a preparação. Se o beneficiário estava errado, mantenha as ações e troque o destinatário. Se a sequência é interrompida porque alguém cai, teste o integrante que resolve a sobrevivência antes de trocar o atacante. No [Meta Center](/ferramentas/build-lab/), use as sinergias documentadas para formular o teste, e confirme o resultado com a descrição da habilidade no jogo.

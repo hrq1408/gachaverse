@@ -3,7 +3,7 @@ editorialId: "wuthering-waves-escolher-ecos"
 slug: "wuthering-waves-elegir-ecos"
 status: "published"
 reviewed: true
-sourceRevision: 40285644aa4887457dc0f6e496b47265358e2aa3427f4c04d912eb5a61269bac
+sourceRevision: db951a7c48c064ba349ee5c769b742fbeb650975aab61519ada4563f201be84a
 title: "Cómo elegir Ecos en Wuthering Waves por coste, atributos y efecto de Sonata"
 description: "Compara el coste, el atributo principal y el efecto de Sonata antes de usar materiales de mejora en Wuthering Waves."
 imageAlt: "Dos siluetas facetadas dentro de un círculo azul."
@@ -29,3 +29,7 @@ Las notas de actualización también describen la mejora de Ecos por etapas. Usa
 ## Antes de descartar en lote
 
 Las notas oficiales de Kuro indican que cambiar los filtros de gestión por lotes borra la selección actual y que los Ecos se ordenan por rareza de forma predeterminada. Después de ajustar los filtros, vuelve a seleccionar las piezas y revisa sus atributos. La rareza por sí sola no identifica una pieza que encaje en tu límite de coste y tenga el atributo que necesitas.
+
+## ¿Cuándo conviene invertir más materiales?
+
+Compara dos Ecos hipotéticos del mismo coste. Uno conserva el conjunto, pero su atributo principal no ayuda al resonador en su función. El otro tiene el atributo deseado, pero rompe el efecto con el que contabas. Prepara las dos combinaciones en la pantalla de equipo y comprueba si tu rotación realmente activaba el efecto que perderías. Si el efecto llegaba al personaje equivocado, corrige el orden de cambios antes de gastar materiales. Cuando la combinación cumpla su función, guarda el resto para la siguiente pieza que necesite mejoras.
