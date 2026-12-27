@@ -3,7 +3,7 @@ editorialId: "honkai-star-rail-jades-estelares"
 slug: "honkai-star-rail-stellar-jade"
 status: "published"
 reviewed: true
-sourceRevision: bd338f200e7f474cfb7477b17b6c146710368b87338e5f67a144e6b1d569a689
+sourceRevision: 9094c7251a44b990ea4926677dbbb2c278b83ac7d9d43a56426d130a1ab8132d
 title: "How to get Stellar Jade in Honkai: Star Rail"
 description: "Find free sources of Stellar Jade and learn how to track your rewards without relying on purchases."
 imageAlt: Glowing faceted gem.
@@ -45,3 +45,7 @@ It depends on the version, the events, the activities you've unlocked, and which
 Use the [GachaVerse pity calculator](/ferramentas/calculadora-pity/) to see how many Warps your savings cover.
 
 Check the sources, deadlines, and rewards on the [Honkai: Star Rail code list](/jogos/honkai-star-rail/codigos/) before adding a code reward to your budget.
+
+## Separate the balance for your next Warp
+
+With 1,150 Stellar Jade and two Special Passes, you can make nine event pulls and have 30 Jade left. If your planner target is 12, you are three pulls short, but need only 450 more Jade because the remaining 30 still counts. Leave regular Passes out of this budget. If a reward still depends on a mission or a code, list it as expected until it reaches your balance.
