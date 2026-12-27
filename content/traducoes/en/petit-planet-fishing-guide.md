@@ -3,7 +3,7 @@ editorialId: petit-planet-guia-pesca
 slug: petit-planet-fishing-guide
 status: published
 reviewed: true
-sourceRevision: 523fe847bd5434843ed3c9f63a9223b77b3791d1e692cbaebd15503f63835c5d
+sourceRevision: 39cf0f93133984cd6726ce7e8c8324abb66ea0d13ad7d7e22085c3f2652a0e3a
 title: "Petit Planet fishing guide: first catch, habitats and the Omnidex"
 description: Learn how to equip the rod, where to start fishing and how to
   choose between keeping, donating or cooking a catch.
@@ -19,3 +19,9 @@ Equip the rod, look for a fish shadow and cast within its reach. Wait for a clea
 ## What to keep, donate or cook
 
 Check the Omnidex for a new entry before using the catch. If a Memo needs a donation, set that fish aside. For cooking, match the recipe’s habitat category and any quality requirement before committing the ingredient. Track your collections with the [Petit Planet Center](/en/petit-planet-center/).
+
+## When to move or keep a catch
+
+If you are following the freshwater tutorial, look for a fish shadow in that habitat before trying a different patch of coastline. When a species is new in the Omnidex, hold on to the first catch until you check whether a task needs it. If you are fishing for a recipe, open it first and note the habitat, quality and quantity wherever specified. That lets you see what is missing without selling a catch you still need.
+
+Suppose three fish meet a recipe's description and one is reserved for a task. That leaves two for cooking. If the recipe needs three, catch one more before starting. See the [cooking guide](https://gachaversehub.com/en/guides/petit-planet-cooking-guide/) before preparing several portions.

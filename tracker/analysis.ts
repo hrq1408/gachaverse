@@ -11,7 +11,8 @@ export function analyze(rows: Row[], family: Row['family']) {
   const cycles: number[] = [];
   let distance = 0,
     anchored = false,
-    inconsistent = false;
+    inconsistent = false,
+    previousFeatured: boolean | undefined;
   for (const r of [...history].reverse()) {
     const month = (r.source?.time ?? new Date(r.instant).toISOString()).slice(0, 7);
     months[month] = (months[month] ?? 0) + 1;
@@ -23,9 +24,12 @@ export function analyze(rows: Row[], family: Row['family']) {
       inconsistent = true;
     if (!r.rank) {
       anchored = false;
+      previousFeatured = undefined;
       distance = 0;
     }
     if (r.rank === '5') {
+      if (rule && previousFeatured === false && r.featured === false) inconsistent = true;
+      previousFeatured = r.featured;
       if (anchored) cycles.push(distance);
       anchored = true;
       distance = 0;
