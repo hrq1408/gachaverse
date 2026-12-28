@@ -10,7 +10,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
-atualizacao: 2026-12-08
+atualizacao: 2026-12-28
 noticia: true
 imagem: "/images/artigos/petit-planet-recompensas-lancamento-editorial.webp"
 textoAlternativo: "Presente de boas-vindas com conchas e fitas acima de um planeta-jardim."
@@ -35,6 +35,8 @@ relacionados:
 ---
 
 Separe as recompensas de Petit Planet por origem. **Pré-registro**, **check-in** e **código de resgate** têm etapas próprias. Antes de procurar itens, confirme se entrou com a conta usada no pré-registro e se o personagem está no servidor certo.
+
+Se a recompensa não aparece na Central de Eventos, procure primeiro a carta na PuffPost Box. Se for uma recompensa de código, confira a confirmação do resgate separadamente.
 
 ## Pré-registro e marcos
 

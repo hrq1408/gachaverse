@@ -3,13 +3,15 @@ editorialId: "petit-planet-vizinhos-documentados"
 slug: "petit-planet-vecinos-documentados"
 status: "published"
 reviewed: true
-sourceRevision: "430e4acb8a34b2e7fc920c9ee96212d1d5cc1c513a9dc8e2ede88e23440451b8"
+sourceRevision: 853dfbaaab1e3d3b37de89d4319c25d65d97c29877f0f93c00cabab15e0bfb63
 title: "Vecinos de Petit Planet: 11 perfiles y ocupaciones"
 description: "Conoce a 11 vecinos presentados por HoYoverse, descubre sus ocupaciones y comprueba qué se sabe sobre encuentros y regalos."
 imageAlt: "Una plaza con casas iluminadas y un jardín bajo pequeños planetas."
 ---
 
 Estos son **once vecinos documentados**. Petit Planet HQ recoge diez del selector de perfiles de HoYoverse. Glenn tiene una presentación oficial anterior. La ocupación ayuda a reconocerlos en la historia. La disponibilidad, la ubicación, las preferencias y los requisitos de invitación necesitan evidencias propias. Cada ficha usa el nombre como identificación visual provisional.
+
+Usa las fichas de las versiones preliminares para identificar al personaje. Registra su disponibilidad en tu versión cuando lo encuentres o consultes un anuncio que la confirme.
 
 ## Yunguo
 

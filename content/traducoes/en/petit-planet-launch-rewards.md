@@ -3,7 +3,7 @@ editorialId: petit-planet-recompensas-lancamento
 slug: petit-planet-launch-rewards
 status: published
 reviewed: true
-sourceRevision: "b62ca60d6c5589b07ff3db73db29a50b82621064aaf230edbd57e1f361bad10d"
+sourceRevision: f67c4f98663d16497513dfd4cb886e95e84744d6f1e0156e446f10126c821e90
 title: How to claim Petit Planet launch rewards
 description: Find the steps for Petit Planet preregistration rewards, seven-day
   check-ins and PuffPost Box mail.
@@ -11,6 +11,8 @@ imageAlt: "Welcome parcel with seashells and ribbons above a garden planet."
 ---
 
 Treat **preregistration**, **check-ins** and **redeem codes** as separate reward paths. First confirm you signed in with the account you preregistered with and opened the right server.
+
+If the reward is missing from the Event Center, check the PuffPost Box for the letter first. If it is a code reward, check the redemption confirmation separately.
 
 ## Preregistration milestones
 
