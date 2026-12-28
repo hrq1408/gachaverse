@@ -3,7 +3,7 @@ editorialId: xbox-lancamentos-21-a-25-dezembro-2026
 slug: xbox-lanzamientos-21-a-25-diciembre-2026
 status: published
 reviewed: true
-sourceRevision: d88e958e5ccf5f32d71e46b2a145caba6bd2e051b07ad62ecfd5018e6199f3a5
+sourceRevision: 89921b9249b37f8ae22deb4724f0cc73e940cbeaf0a1b5c380486c78f046a0de
 title: Lanzamientos de Xbox del 21 al 25 de diciembre de 2026
 description: Consulta fechas, géneros y juegos con Xbox Play Anywhere durante la
   semana de Navidad.
@@ -34,3 +34,7 @@ Warhounds se centra en la táctica por turnos. Merge Match March combina un tabl
 ## Cómo comprobar la licencia y la plataforma
 
 Xbox Wire señala Play Anywhere en Gold Mining Simulator, Infernal Reaper, Merge Match March, Warhounds y Die in the Dungeon. Microsoft explica que una compra digital compatible puede compartir el progreso en Xbox y PC con la misma cuenta. Comprueba el sello y los dispositivos admitidos en la ficha. Una fecha en el calendario no garantiza acceso mediante Game Pass. Si tienes una suscripción, revisa su catálogo y confirma que la edición incluida es la que quieres antes de pagar por otra licencia.
+
+## Consulta el calendario como archivo
+
+La semana de lanzamientos terminó el 25 de diciembre de 2026. Si vuelves a esta lista, abre la ficha actual en la tienda. Por ejemplo, si empezaste Die in the Dungeon en consola y quieres continuar en PC, comprueba el sello Xbox Play Anywhere y usa en ambos dispositivos la cuenta con acceso a la edición digital. Si solo quieres probar un juego, comprueba por separado si figura en Game Pass. El calendario de estrenos no indica cuánto durará una oferta o la presencia en el catálogo.
