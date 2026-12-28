@@ -539,7 +539,7 @@
     },
     {
       "id": "genshin-impact-7-3-banners-eventos",
-      "status": "pendente",
+      "status": "revisao-validada-localmente",
       "urls": [
         "/artigos/genshin-impact-7-3-banners-eventos/",
         "/en/guides/genshin-impact-7-3-banners-events/",
@@ -559,8 +559,11 @@
           "https://www.hoyolab.com/article/47788213",
           "https://www.hoyolab.com/article/47788145",
           "https://www.hoyolab.com/article/47811352",
-          "https://www.hoyolab.com/article/47811355"
-        ]
+          "https://www.hoyolab.com/article/47811355",
+          "https://genshin.hoyoverse.com/en/news/detail/168308",
+          "https://genshin.hoyoverse.com/m/en/news/detail/168361"
+        ],
+        "revisao": "Horários oficiais das Orações e do resgate web, com decisão prática entre fases nos três idiomas."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
