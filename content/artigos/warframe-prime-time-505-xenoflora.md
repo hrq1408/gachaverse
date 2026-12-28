@@ -1,36 +1,38 @@
 ---
 status: publicado
 revisado: true
-titulo: "Warframe Prime Time #505: horário e como ganhar Xenoflora"
+titulo: "Warframe Prime Time #505: campanha de Xenoflora encerrada"
 slug: warframe-prime-time-505-xenoflora
-descricao: "Veja quando começa o Prime Time #505 e como ganhar o emblema
-  Xenoflora com 30 minutos de transmissão na Twitch."
+descricao: Confira o prazo encerrado e a diferença entre o emblema de chat e
+  recompensas do jogo.
 jogos: []
 categoria: eventos
 noticia: true
-editorial: { subject: warframe, importance: notable }
+editorial:
+  subject: warframe
+  importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
-atualizacao: 2026-12-08
-imagem: "/images/artigos/warframe-prime-time-505-xenoflora-editorial.webp"
-textoAlternativo: "Planta alienígena luminosa sob uma cúpula com ondas de transmissão."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+atualizacao: 2026-12-28
+imagem: /images/artigos/warframe-prime-time-505-xenoflora-editorial.webp
+textoAlternativo: Planta alienígena luminosa sob uma cúpula com ondas de transmissão.
+legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A
+  imagem é conceitual.
 fontes:
-  - titulo: Digital Extremes — programação das transmissões de 7 a 13 de dezembro de
-      2026
+  - titulo: Digital Extremes — programação de transmissões
     url: https://forums.warframe.com/topic/1534442-community-stream-schedule-december-7-13-2026/
-  - titulo: Digital Extremes — campanha de emblemas de chat de Tau na Twitch
-    url: https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-starts-december-9/
+  - titulo: Digital Extremes — campanha encerrada
+    url: https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-concluded/
 relacionados:
   - warframe-tau-atualizacao
 ---
 
-O Prime Time #505 de Warframe vai ao ar na quinta-feira, 10 de dezembro de 2026, às 19h30 no horário de Brasília. A live oficial participa da campanha de emblemas de chat da Twitch que celebra o lançamento de Tau.
+A campanha de emblemas de chat da Twitch para o lançamento de Tau **terminou em 23 de dezembro de 2026 às 14h de Brasília**. O Prime Time #505 foi transmitido em 10/12 às 19h30 de Brasília. Assistir agora não está coberto pela janela original.
 
-## Onde assistir ao Prime Time #505
+## Como funcionava a recompensa
 
-A transmissão acontece no [canal oficial de Warframe na Twitch](https://www.twitch.tv/warframe). A Digital Extremes antecipou o início para 17h30 no horário do leste dos EUA (19h30 em Brasília) porque o The Game Awards acontece mais tarde na mesma noite.
+De 9 a 23 de dezembro, bastava assistir a meia hora de transmissões da categoria Warframe para se qualificar para Xenoflora. Não era obrigatório assistir ao Prime Time #505 especificamente. O emblema era destinado ao chat da Twitch, não ao inventário do personagem. O outro emblema, Brysko, dependia de uma assinatura oferecida ou comprada na categoria durante a campanha; não era obtido pela mesma regra gratuita.
 
-## Como ganhar o emblema Xenoflora
+## Se você participou
 
-Assista a 30 minutos do Prime Time #505 ou de qualquer live na [categoria Warframe da Twitch](https://www.twitch.tv/directory/category/warframe) durante a campanha. Ela começa em 9 de dezembro às 14h e termina em 23 de dezembro às 14h, no horário de Brasília. Você pode equipar Xenoflora como emblema no chat da Twitch.
+Confira as opções de emblemas do seu perfil na Twitch. Se Xenoflora não aparece, consulte o [aviso de encerramento](https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-concluded/) e o suporte da Twitch. A campanha encerrada não confirma a possibilidade de reivindicar um emblema novo. Para as recompensas de Tau dentro do jogo, consulte o [guia da atualização](/artigos/warframe-tau-atualizacao/); é uma progressão independente.

@@ -13,10 +13,10 @@ editorial:
   importance: major
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-11
-atualizacao: 2026-12-11
-imagem: /images/artigos/the-game-awards-2026-vencedores-gta-vi.webp
-textoAlternativo: Troféu geométrico em uma órbita dourada.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/the-game-awards-2026-vencedores-gta-vi-geometria-propria.webp
+textoAlternativo: "Troféu geométrico sobre fundo âmbar"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: The Game Awards — Jogo do Ano
     url: https://thegameawards.com/categories/game-of-the-year?nid=cG9zdDoxODA0
@@ -29,6 +29,8 @@ relacionados:
 ---
 
 Grand Theft Auto VI venceu o prêmio de Jogo do Ano na cerimônia de 10 de dezembro, em Los Angeles. O balanço da Epic registra oito prêmios ligados ao jogo, incluindo o de atuação de Manni L. Perez e o voto do público.
+
+Ao comparar resultados, procure a categoria primeiro. Um prêmio de júri e uma votação popular podem responder a perguntas diferentes, mesmo quando os mesmos jogos aparecem nas duas listas.
 
 ## Onde GTA VI venceu
 

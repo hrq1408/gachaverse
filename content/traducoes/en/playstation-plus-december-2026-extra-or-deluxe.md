@@ -3,14 +3,16 @@ editorialId: playstation-plus-dezembro-2026-extra-ou-deluxe
 slug: playstation-plus-december-2026-extra-or-deluxe
 status: published
 reviewed: true
-sourceRevision: 05186dda1dacb0db2fe5b6dc3ccd3c4add1e7f2187314e3e7a2c03127ccb07f7
+sourceRevision: be51c6ae2f3dccf6a1fcbcc6b712fc42bf8a7f14132d68a3e69cb2666cef0207
 title: "PlayStation Plus in December 2026: Which tier has the games you want?"
 description: Check the announced PS4 and PS5 editions and compare Extra and
   Deluxe before changing your PlayStation Plus plan in Brazil.
-imageAlt: Editorial illustration of a rocket outline against a starry blue background.
+imageAlt: "Two cards for comparing plans"
 ---
 
 Is changing tiers worth it for Astro Bot or December’s classics? Sony announced December 15, 2026 as the general rollout date, with exceptions by market. As of December 10, the announcement gave no Brasília release time or removal date for the games covered here.
+
+Pick the games you plan to play and check each title in your country. If all are already in Extra, compare the Deluxe price only against additional benefits you would use.
 
 ## Check which edition is coming to your console
 

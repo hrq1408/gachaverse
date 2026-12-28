@@ -3,15 +3,17 @@ editorialId: playstation-plus-dezembro-2026-extra-ou-deluxe
 slug: playstation-plus-diciembre-2026-extra-o-deluxe
 status: published
 reviewed: true
-sourceRevision: 05186dda1dacb0db2fe5b6dc3ccd3c4add1e7f2187314e3e7a2c03127ccb07f7
+sourceRevision: be51c6ae2f3dccf6a1fcbcc6b712fc42bf8a7f14132d68a3e69cb2666cef0207
 title: "PlayStation Plus en diciembre de 2026: ¿qué plan incluye los juegos que
   quieres?"
 description: Consulta las ediciones anunciadas para PS4 y PS5 y compara Extra y
   Deluxe antes de cambiar tu suscripción en Brasil.
-imageAlt: Ilustración editorial del contorno de un cohete sobre un fondo azul estrellado.
+imageAlt: "Dos tarjetas para comparar planes"
 ---
 
 ¿Vale la pena cambiar de plan para jugar a Astro Bot o a los clásicos de diciembre? Sony anunció el 15 de diciembre de 2026 como fecha general de incorporación, con excepciones según el mercado. Al 10 de diciembre, el anuncio no indicaba una hora de estreno para Brasilia ni una fecha de salida del catálogo para los títulos citados.
+
+Elige los juegos que quieres probar y comprueba su inclusión en tu país. Si todos están en Extra, compara el precio de Deluxe solo con las ventajas adicionales que aprovecharías.
 
 ## Comprueba qué edición llega a tu consola
 

@@ -12,10 +12,10 @@ editorial:
   importance: routine
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-14
-atualizacao: 2026-12-14
-imagem: /images/artigos/jogos-cozy-gratuitos-palia-sky.webp
-textoAlternativo: Ilustração abstrata de uma bússola em um céu estrelado.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/jogos-cozy-gratuitos-palia-sky-geometria-propria.webp
+textoAlternativo: "Montanhas e sol desenhados com linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Steam — Palia (Singularity 6)
     url: https://store.steampowered.com/app/2707930/Palia/
@@ -26,6 +26,8 @@ relacionados:
 ---
 
 Se você gosta de Petit Planet, vale identificar o que quer levar para outro jogo. Para decorar uma casa, desenvolver uma rotina de coleta e conhecer vizinhos, comece por Palia. Para explorar paisagens com amigos e passar menos tempo organizando um inventário de decoração, considere Sky: Children of the Light. As duas páginas oficiais na Steam oferecem acesso gratuito ao jogo base.
+
+Compare os jogos pelo que você quer fazer na próxima sessão: cuidar de um espaço próprio favorece Palia; combinar uma exploração com um amigo favorece Sky.
 
 ## Palia para quem prefere construir um lugar próprio
 

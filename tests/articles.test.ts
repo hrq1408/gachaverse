@@ -3,7 +3,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
-import { loadArticles, relatedArticles } from '../src/content/articles';
+import { articles, loadArticles, relatedArticles } from '../src/content/articles';
 
 test('drafts stay private and only reviewed, unique publications load', (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'gachaverse-editorial-'));
@@ -20,4 +20,12 @@ test('drafts stay private and only reviewed, unique publications load', (t) => {
   assert.deepEqual(relatedArticles(guide, [guide]), []);
   writeFileSync(join(dir, 'duplicate.md'), original);
   assert.throws(() => loadArticles(dir), /duplicado/);
+});
+
+test('automatic recommendations follow the editorial subject, not merely the news category', () => {
+  const infinite = articles.find(article => article.slug === 'fortnite-infinite-como-funciona-sequencia')!;
+  const subjectMatches = relatedArticles({ ...infinite, relacionados: [] });
+  assert.ok(subjectMatches.some(article => article.slug === 'fortnite-festival-invernal-2026-presentes'));
+  assert.ok(subjectMatches.every(article => article.editorial?.subject === 'fortnite'));
+  assert.deepEqual(relatedArticles({ ...infinite, editorial: undefined, relacionados: [] }), []);
 });

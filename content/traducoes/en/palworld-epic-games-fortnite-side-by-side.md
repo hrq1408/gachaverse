@@ -3,14 +3,16 @@ editorialId: palworld-epic-games-fortnite-side-by-side
 slug: palworld-epic-games-fortnite-side-by-side
 status: published
 reviewed: true
-sourceRevision: 3afa9d7e54897af418c87f6b02ecfbd4c6c27090300017ce1d48c4b248b21d55
+sourceRevision: df7b446bb3e690fe9f4ceeb347482b2403b1f1e6673965cacc1c98ac66a360b4
 title: "Palworld on Epic Games Store: Side by Side update and Fortnite rewards"
 description: See what changed in Palworld 1.1 and which Epic purchases and
   linked accounts qualify for the Fortnite cosmetics.
-imageAlt: Stylized rocket on a blue panel
+imageAlt: "Two connected geometric blocks"
 ---
 
 Palworld reached the Epic Games Store with its **Side by Side** update, version 1.1. The update expands the tower bosses’ stories and adds missions that let players recruit them as companions. The Fortnite collaboration is a separate purchase benefit tied to eligible Palworld orders on the Epic Games Store. Before choosing a store, check whether you want the game, the Fortnite cosmetics, or both, and identify which Epic account you use to play Fortnite.
+
+Before buying, check the price of Palworld and the cosmetic benefit separately. If you only want the cosmetic, confirm that the linked Epic account is the one you use for Fortnite.
 
 ## What is new in Side by Side?
 

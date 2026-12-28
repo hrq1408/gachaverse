@@ -12,6 +12,8 @@ imageAlt: Emblema editorial geométrico en órbita violeta.
 
 El Festival de Invierno 2026 de Fortnite va del 17 de diciembre al 8 de enero de 2027. Los regalos están bajo el árbol en la cabaña de Cascanueces. Si buscas los trajes del evento, cuenta los regalos que ya has abierto: con cuatro desbloqueas a Zampabotín y con ocho, a Tanquestivo.
 
+Para calcular cuántos regalos te faltan, resta los que ya abriste del objetivo de cuatro u ocho, según el atuendo que busques. Si ya alcanzaste el objetivo, revisa la taquilla antes de planear otra visita. Los catorce regalos son el total del evento.
+
 ## Qué hacer al entrar en Fortnite
 
 Usa la cuenta en la que quieras guardar los cosméticos y busca la cabaña de Cascanueces. Revisa los regalos junto al árbol para ver qué puedes abrir ese día. Si llevas tiempo sin entrar, empieza por la cabaña antes de elegir una partida o ir a la tienda. Epic indica que entres a diario para consultar los regalos. El anuncio deja sin explicar qué ocurre si faltas algún día, así que organiza tus próximas visitas según lo que veas disponible en tu cuenta.

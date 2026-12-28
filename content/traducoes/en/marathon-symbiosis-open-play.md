@@ -3,19 +3,19 @@ editorialId: marathon-symbiosis-acesso-aberto
 slug: marathon-symbiosis-open-play
 status: published
 reviewed: true
-sourceRevision: "392aff88365cb2ae0dad24cfcb468bbce23f2597f38b5a8170bb86537d24da14"
-title: "Marathon Symbiosis: free Open Play Week and what changed"
-description: Try Marathon on Steam, PS5 or Xbox Series from December 8 to 15 and
-  learn what Expedition and Bishop add.
-imageAlt: "Industrial outpost on an orange plain, marked by teal lights."
+sourceRevision: 5364ccefb60e7fc0f3eb20a44e8388cf1f8afe41f37c932ca34a1c42d010df2e
+title: "Marathon Symbiosis: free trial ended, what remains"
+description: Open Play Week ended December 15. Check how trial progress carries
+  over and what the update added.
+imageAlt: Industrial outpost on an orange plain, marked by teal lights.
 ---
 
-Bungie scheduled **Symbiosis** and the start of Open Play Week for **December 8, 2026**. The free trial runs through **December 15**. Check your storefront for the local cutoff before arranging a session.
+Marathon's Open Play Week ended on December 15, 2026. Symbiosis arrived December 8. Bungie confirms that players who purchase Marathon afterwards retain the items and progress unlocked during the trial.
 
-## Where to play and what to try first
+## If you played during Open Play Week
 
-Look for Marathon on **Steam for PC**, **PS5** or **Xbox Series X|S**. Start in Expedition if you want to learn movement and coordination against computer-controlled enemies. Then play on the updated Perimeter map to compare the pace with extraction matches.
+Check the license in the store for the platform you used: Steam, PS5 or Xbox Series X|S. Temporary access does not replace a game license. Verify your account and edition before purchasing. The promise of retained progress does not establish that buying on another account transfers items.
 
-## What stays after the trial
+## What the update added
 
-Expedition is the first stage of the permanent PvE mode. Symbiosis adds the Bishop shell, Perimeter changes and gear and rewards. Access without purchase ends with Open Play Week. Crew Up rewards have a separate window. Browse other types of offers in the [free games desk](/en/free-games/).
+Expedition is the first stage of permanent PvE and offers a way to practice coordination against computer-controlled enemies. Bishop, changes to Perimeter and additional gear also arrived. If returning, choose Expedition to practice teamwork or familiarize yourself with the revised map before entering an extraction match. Crew Up was a separate event involving team challenges and cosmetics; consult the official announcement for its distinct conditions. The old trial period does not establish that fresh rewards remain obtainable. See the [free games hub](/en/free-games/) for other opportunities.

@@ -14,9 +14,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-15
 atualizacao: 2026-12-15
-imagem: /images/artigos/silver-palace-30-invocacoes-boas-vindas.webp
-textoAlternativo: Ilustração geométrica de presentes de boas-vindas.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/silver-palace-30-invocacoes-boas-vindas-arte-propria.webp
+textoAlternativo: "Caixa de presente com laço sobre fundo ameixa."
+legendaImagem: Ilustração vetorial original do GachaVerse.
 versao: "1.0"
 fontes:
   - titulo: Elementa — A Welcome Gift for Detectives
@@ -47,4 +47,4 @@ Cada mensagem expira após 30 dias. Abra o correio, confira o prazo mostrado em 
 
 ## O que fazer com cada tipo de tentativa
 
-Separe as 20 Judgement Shots para banners limitados de personagem e as 10 Deduction Shots para banners limitados de Motive. Por exemplo, se o histórico do banner de personagem registra 80 tentativas desde o último cinco estrelas limitado, as 20 Judgement Shots do presente cobrem o máximo restante no banner de estreia. As Deduction Shots pertencem a outro contador. Some apenas as tentativas compatíveis com o banner escolhido e confirme sua situação no histórico antes de gastar. A garantia pode chegar antes do teto oficial. Consulte também a [central de Silver Palace](/jogos/silver-palace/) para encontrar o guia de estreia. Para comparar sua reserva com o limite de cada categoria, abra a [calculadora de Silver Palace](/ferramentas/calculadora-pity/#silver-palace).
+Separe as 20 Judgement Shots para banners limitados de personagem e as 10 Deduction Shots para banners limitados de Motive. Por exemplo, se o histórico do banner de personagem registra 80 tentativas desde o último reinício do contador dessa categoria, conforme o histórico do jogo, as 20 Judgement Shots do presente cobrem o máximo restante no banner de estreia. As Deduction Shots pertencem a outro contador. Some apenas as tentativas compatíveis com o banner escolhido e confirme sua situação no histórico antes de gastar. A garantia pode chegar antes do teto oficial. Consulte também a [central de Silver Palace](/jogos/silver-palace/) para encontrar o guia de estreia. Para comparar sua reserva com o limite de cada categoria, abra a [calculadora de Silver Palace](/ferramentas/calculadora-pity/#silver-palace).

@@ -15,9 +15,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-15
 atualizacao: 2026-12-21
-imagem: /images/artigos/zenless-zone-zero-unbelievable-heart.webp
-textoAlternativo: Ilustração geométrica de um baú em fundo estrelado.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/zenless-zone-zero-unbelievable-heart-arte-propria.webp
+textoAlternativo: "Envelope e coração em traços cor-de-rosa."
+legendaImagem: Ilustração vetorial original do GachaVerse.
 versao: "3.4"
 fontes:
   - titulo: HoYoverse — detalhes de Unbelievable Heart!

@@ -3,13 +3,15 @@ editorialId: petit-planet-codigos-dezembro-2026
 slug: petit-planet-codigos-diciembre-2026
 status: published
 reviewed: true
-sourceRevision: 0bae42bbf01782586221505c7d409afc2ffd7c8b24ff418e41e87c0ef6e7cec7
+sourceRevision: 9499337fdac77df35166b6f7ff567d7e442651109b7bac9bd61d5f54bb7bea07
 title: Códigos de Petit Planet de diciembre de 2026
 description: Consulta los códigos de Petit Planet, las recompensas confirmadas, los plazos y cómo canjearlos en HoYoverse.
 imageAlt: Cupón verde de canje con líneas y una órbita.
 ---
 
 En la revisión del **8 de diciembre de 2026**, separamos los códigos anunciados oficialmente de los que todavía estamos comprobando. En el [centro de códigos de Petit Planet](/es/codigos/petit-planet/) puedes copiar cada código o abrir el canje oficial.
+
+Si la página de canje confirma el envío, revisa el buzón del mismo personaje antes de volver a introducir el código. Un premio ya enviado y un código aún disponible son situaciones distintas.
 
 ## Códigos anunciados oficialmente
 

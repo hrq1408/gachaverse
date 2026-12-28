@@ -10,6 +10,8 @@ description: Consulta cómo registrar 15 minutos en PC, distinguir los dos plazo
 imageAlt: Insignia geométrica de misión sobre fondo violeta
 ---
 
+**¿Qué plazo se aplica en tu caso?** Si aún no tienes un código, registra los 15 minutos antes del cierre del 30 de diciembre a las 15:59 UTC. Si ya tienes el código en el inventario de regalos, ve directamente a canjearlo hasta el 26 de enero a las 15:59:59 UTC. Ese segundo plazo no reabre la misión. HoYoverse indica que el canje está disponible en los servidores de América, Europa, Asia y TW/HK/MO.
+
 La misión de Discord de Genshin Impact 7.3 ofrece 20 Protogemas, 20.000 Mora, 5 Minerales de refinamiento místico y 3 Ingenios del héroe. HoYoverse anunció un total de 900.000 códigos, que se solicitan por orden de llegada tras completar la misión. Comprueba que está disponible en tu cuenta antes de contar con la recompensa.
 
 ## Acepta la misión y registra 15 minutos

@@ -3,10 +3,10 @@ editorialId: xbox-lancamentos-21-a-25-dezembro-2026
 slug: xbox-releases-december-21-25-2026
 status: published
 reviewed: true
-sourceRevision: 29416f87e9405a3a61d81e4c72258d86e22a9d75567b5d5d19346939d7b2e6bc
+sourceRevision: 89921b9249b37f8ae22deb4724f0cc73e940cbeaf0a1b5c380486c78f046a0de
 title: Xbox releases for December 21–25, 2026
 description: Dates, genres and Play Anywhere labels for the holiday week’s Xbox releases.
-imageAlt: Geometric launch illustration.
+imageAlt: "A stylized calendar with six marks against a green background."
 ---
 
 Xbox Wire lists nine games for the week of December 21–25. The lineup covers relaxed fishing, compact puzzles and turn-based tactics, with the last listed dates falling on December 24. Use the calendar to narrow your choices, then open the store listing for your region and device. That matters if you are buying a gift, switching between Xbox and PC, or counting on a subscription you already have.
@@ -33,3 +33,7 @@ Warhounds is the choice to investigate if you like squad tactics and want time t
 ## Avoid buying the wrong edition
 
 Xbox Wire marks Gold Mining Simulator, Infernal Reaper, Merge Match March, Warhounds and Die in the Dungeon as Play Anywhere. Microsoft says supported digital purchases can carry progress across Xbox and PC with the same account. Check the store badge and compatible devices first. The release calendar alone gives no Game Pass entitlement. If you subscribe, check your plan’s catalog and confirm that the edition there matches the one you are considering before paying for a separate license.
+
+## Treat this schedule as an archive
+
+The launch week ended on December 25, 2026. Open the current store page when returning to this list. For example, if you started Die in the Dungeon on console and want to continue on PC, check the Xbox Play Anywhere label and use the account with access to the digital edition on both devices. If you only want to try a game, check Game Pass availability separately. A launch schedule cannot tell you how long a deal or catalog listing will last.

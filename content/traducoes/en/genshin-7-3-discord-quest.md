@@ -10,6 +10,8 @@ description: Learn how to track 15 minutes on PC, check both deadlines and
 imageAlt: Geometric quest badge on a violet background
 ---
 
+**Which deadline applies to you?** If you do not have a code yet, finish the 15 tracked minutes by December 30 at 15:59 UTC. If the code is already in your Gift Inventory, go straight to redemption by January 26 at 15:59:59 UTC. The later deadline does not reopen the Quest. HoYoverse lists the America, Europe, Asia and TW/HK/MO servers.
+
 The Genshin Impact 7.3 Discord Quest offers 20 Primogems, 20,000 Mora, 5 Mystic Enhancement Ore and 3 Hero’s Wit. HoYoverse announced a pool of 900,000 codes, claimed on a first-come basis after completing the Quest. Check whether it appears on your account before budgeting for the reward.
 
 ## Accept the Quest and track 15 minutes

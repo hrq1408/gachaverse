@@ -10,7 +10,7 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-22
+atualizacao: 2026-12-27
 versao: "7.3"
 imagem: /images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp
 textoAlternativo: Dois estandartes sobre uma praça alpina iluminada por lanternas.
@@ -38,6 +38,10 @@ fontes:
     url: https://www.hoyolab.com/article/47811352
   - titulo: A Study in Divergence
     url: https://www.hoyolab.com/article/47811355
+  - titulo: HoYoverse — horários da Fase I
+    url: https://genshin.hoyoverse.com/en/news/detail/168308
+  - titulo: HoYoverse — encerramento do evento web
+    url: https://genshin.hoyoverse.com/m/en/news/detail/168361
 relacionados:
   - genshin-anastasya-ou-danica
   - genshin-miliastra-moments-to-treasure
@@ -69,3 +73,9 @@ A prévia anunciou “The Wind’s Refrain, the Flower’s Name”, “A Study i
 **Quem são os personagens de 4 estrelas da Fase I?** Alyosha, Layla e Sucrose têm taxa aumentada nas Orações de personagem de Anastasya e Danica. Se você quer apenas um deles, compare primeiro os dois destaques de 5 estrelas e faça tentativas apenas no banner cujo resultado de maior raridade você aceitaria. Essa lista pertence à Fase I. Confira o aviso próprio da segunda fase antes de gastar por um personagem específico.
 
 **Qual evento fazer primeiro?** Winter Nears Its End é um evento web a partir do Rank de Aventura 1 e termina em 29 de dezembro às 23:59:59 (UTC+8). Selecione o personagem certo antes de cumprir as missões e recolha as recompensas antes do fim. A Study in Divergence acontece no jogo e exige Rank 20 e o Ato III do Prólogo concluído. Use a câmera para mudar o ângulo e o zoom e localizar as 7 diferenças em cada uma das 5 fases. Se só puder entrar uma vez, consulte as fases já disponíveis antes de planejar a sessão.
+
+## Antes de gastar na Fase I
+
+Confira a contagem regressiva no jogo. O aviso indica 5 de janeiro às 17h59, mas o relógio aplicável é o do seu servidor. Anote uma única contagem para as Orações de Anastasya e Danica. Se você quer Nicole ou Varka, reserve os Destinos e confira o aviso da segunda fase antes de contar com um quatro estrelas específico.
+
+Se já cumpriu uma missão de Winter Nears Its End, confira o personagem selecionado e recolha o prêmio. A participação e o resgate terminam em **29 de dezembro às 12h59min59s de Brasília**.

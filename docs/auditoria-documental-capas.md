@@ -82,3 +82,6 @@ O inventário identifica o que os arquivos públicos e os briefings permitem est
 | honkai-star-rail-quebra-fraqueza | `/images/artigos/honkai-star-rail-quebra-fraqueza-sem-texto.webp` | Geometria original sem texto; criada nesta revisão. |
 | honkai-star-rail-reliquias | `/images/artigos/honkai-star-rail-reliquias-editorial-web.webp` | Briefing e crédito no Editorial Engine; JPEG convertido para WebP. |
 | onde-resgatar-codigos | `/images/artigos/onde-resgatar-codigos-web.webp` | Geometria original sem texto criada na auditoria para substituir a capa sem crédito específico. |
+| silver-palace-30-invocacoes-boas-vindas | `/images/artigos/silver-palace-30-invocacoes-boas-vindas-arte-propria.webp` | Geometria própria sem material externo. [SVG-fonte](editorial-engine/capas/fonte/silver-palace-30-invocacoes-boas-vindas.svg). |
+| zenless-zone-zero-unbelievable-heart | `/images/artigos/zenless-zone-zero-unbelievable-heart-arte-propria.webp` | Geometria própria sem material externo. [SVG-fonte](editorial-engine/capas/fonte/zenless-zone-zero-unbelievable-heart.svg). |
+| xbox-lancamentos-21-a-25-dezembro-2026 | `/images/artigos/xbox-lancamentos-21-a-25-dezembro-2026-arte-propria.webp` | Geometria própria sem material externo. [SVG-fonte](editorial-engine/capas/fonte/xbox-lancamentos-21-a-25-dezembro-2026.svg). |
