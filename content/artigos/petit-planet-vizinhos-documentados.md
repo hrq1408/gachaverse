@@ -8,7 +8,7 @@ jogos: ["petit-planet"]
 categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
-atualizacao: "2026-12-04"
+atualizacao: 2026-12-28
 imagem: "/images/artigos/petit-planet-vizinhos-documentados.webp"
 textoAlternativo: "Uma praça com casas iluminadas e um jardim sob pequenos planetas."
 legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
@@ -17,6 +17,8 @@ relacionados: ["petit-planet-guia-iniciantes","petit-planet-tentativas-gratuitas
 ---
 
 Estes são **onze vizinhos documentados**. Dez aparecem na seleção de perfis descrita pelo Petit Planet HQ a partir do site da HoYoverse. Glenn tem uma apresentação oficial mais antiga. A ocupação ajuda a reconhecer cada vizinho na história. Disponibilidade, localização, preferências e etapas de recrutamento exigem confirmação separada. Cada ficha usa o nome como identificação visual provisória.
+
+Se uma ficha vem de uma prévia, use-a para identificar o personagem. Registre presença na sua versão apenas depois de encontrá-lo ou de conferir um anúncio que confirme sua disponibilidade.
 
 ## Yunguo
 

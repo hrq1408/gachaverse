@@ -3,19 +3,19 @@ editorialId: epic-jogos-gratis-skull-and-bones-endfield
 slug: epic-juegos-gratis-skull-and-bones-endfield
 status: published
 reviewed: true
-sourceRevision: dc504e3161853e572f1a412a2c18384a98d5247872ce0d5b9a5309dc3074fb25
-title: "Epic gratis: Skull and Bones Deluxe y el pack de Endfield"
-description: "Consulta el plazo de Skull and Bones Deluxe y las condiciones del
-  complemento gratuito de Arknights: Endfield."
+sourceRevision: 5fb0c8fa7bdb42a5670d05372a1a9b9a7947d5f5f1061c6a0b015b5a742a1009
+title: "Epic: terminó la oferta de Skull and Bones; pack de Endfield hasta enero"
+description: Terminó la oferta de diciembre. Consulta el plazo del complemento
+  de Endfield y comprueba tu biblioteca.
 imageAlt: Escaparate geométrico en una órbita verde.
 ---
 
-Epic ofrece Skull and Bones Deluxe Edition hasta el 17 de diciembre a las 16:00 UTC. La misma promoción incluye un paquete de Arknights: Endfield, con condiciones distintas.
+La promoción de Skull and Bones Deluxe Edition terminó el 17/12/2026 a las 16:00 UTC. El Epic Special Bundle de Arknights: Endfield tiene otro plazo: **10 de enero de 2027 a las 16:00 UTC**. El complemento de Endfield no equivale a otra copia de Skull and Bones.
 
-## Cómo canjear la edición correcta
+## Qué se puede canjear todavía
 
-Abre la oferta de la edición Deluxe y comprueba que el pedido queda a cero en tu región. Termina el pedido antes del plazo y revisa qué edición figura en la biblioteca. Puedes descargarla más adelante.
+La [ficha oficial del complemento](https://store.epicgames.com/p/arknightsendfield-holiday-sale-983d83) indica 10.000 T-Creds, 10 Intermediate Combat Records y 10 Arms INSP Sets. Endfield es gratuito; el paquete añade recursos, no otro juego. Entra con la cuenta en la que juegas y comprueba que el pedido sigue siendo gratuito antes de finalizarlo. La ficha indica Windows; no des por hecho que otra plataforma o cuenta comparte la licencia.
 
-## Para qué sirve el pack de Endfield
+## Si canjeaste Skull and Bones
 
-El juego base de Endfield es free-to-play. Epic Special Bundle es un complemento e incluye 10.000 T-Creds, 10 Intermediate Combat Records y 10 Arms INSP Sets. Busca el paquete en los complementos. La [central de juegos gratis](/es/juegos-gratis/) distingue los regalos y los juegos gratuitos permanentes.
+Revisa la biblioteca de la cuenta Epic empleada durante la promoción. Si la edición Deluxe figura allí, no necesitas comprarla otra vez. Su ficha oficial incluye un impulso de progreso y advierte que activarlo sustituye permanentemente cualquier impulso activo. Comprueba la consecuencia antes de activarlo. Si no llegaste al plazo anterior, la promoción antigua no te da derecho a una copia ahora. Revisa la edición y el precio actuales, sin confundir regalos temporales con juegos gratuitos permanentes. Consulta la [central de juegos gratis](/es/juegos-gratis/) para otras ofertas.

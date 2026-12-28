@@ -3,14 +3,16 @@ editorialId: marvel-rivals-dracula-doctor-doom-temporadas
 slug: marvel-rivals-dracula-doctor-doom-seasons
 status: published
 reviewed: true
-sourceRevision: 082c8b53ae0c3a71ed88625f3808243555d381e75d1e056cfacbafc0974ab1be
+sourceRevision: 469dffa642300a7dbe59c14efaad0a9bc8cea15ccdc9e84e21abfe7df8a51fbd
 title: "Marvel Rivals: Dracula’s update and when Doctor Doom arrives"
 description: See what to check in Dracula’s Season 11.5, the Twitch Drops window
   and when The Emperor Returns starts.
-imageAlt: A violet geometric emblem in orbit.
+imageAlt: "Illustrated calendar with two slots"
 ---
 
 Dracula joins Marvel Rivals on December 11 in Season 11.5. Season 12, The Emperor Returns, starts January 8, 2027 and follows Doctor Doom. Here is what is available before the next season takes over.
+
+Make two calendar entries: Season 11.5 content you can access now and the January announcement you still need to confirm in-game. A season date should not double as a character release date.
 
 ## What to do in Season 11.5
 

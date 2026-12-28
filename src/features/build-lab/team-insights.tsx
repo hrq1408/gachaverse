@@ -62,8 +62,10 @@ export function TeamInsights({ game, locale, slots, roster, collection, apply }:
   const [baseline, setBaseline] = useState<string[]>([]);
   const [required, setRequired] = useState('');
   const [excluded, setExcluded] = useState('');
-  const [generated, setGenerated] = useState<ReturnType<typeof generateTeams> | null>(null);
+  const [generation, setGeneration] = useState<{ key: string; results: ReturnType<typeof generateTeams> } | null>(null);
   const upgrades = Object.fromEntries(Object.entries(collection).map(([id, row]) => [id, row.upgrades]));
+  const generationKey = JSON.stringify([required, excluded, Object.entries(upgrades).sort(([a], [b]) => a.localeCompare(b))]);
+  const generated = generation?.key === generationKey ? generation.results : null;
   const analysis = evaluateTeam(game, slots, upgrades);
   const swaps = suggestReplacements(game, slots, upgrades, ownedSwaps ? new Set(Object.keys(collection)) : undefined);
   const name = (id: string) => { const row = roster.find(entry => entry.id === id); return row ? displayedName(row, locale) : id; };
@@ -122,7 +124,7 @@ export function TeamInsights({ game, locale, slots, roster, collection, apply }:
         <label key={String(label)}>{String(label)}<select value={String(value)} onChange={event => (setter as (x: string) => void)(event.target.value)}>
           <option value="">{c.any}</option>{Object.keys(collection).map(id => <option key={id} value={id}>{name(id)}</option>)}
         </select></label>)}</div>
-      <button className={styles.inlineAction} onClick={() => setGenerated(generateTeams(game, new Set(Object.keys(collection)), required ? [required] : [], new Set(excluded ? [excluded] : []), upgrades))}>{c.start}</button>
+      <button className={styles.inlineAction} onClick={() => setGeneration({ key: generationKey, results: generateTeams(game, new Set(Object.keys(collection)), required ? [required] : [], new Set(excluded ? [excluded] : []), upgrades) })}>{c.start}</button>
       {generated && (generated.length ? <ol aria-label={c.generated}>{generated.map(row => <li key={row.slots.join('/')}>
         <div className={styles.swap}>{row.slots.map(id => <span key={id}>{portrait(id)}</span>)}</div>
         <p>{row.slots.map(name).join(' · ')} · {comparisonScore(row.score,row.coverage)}</p>

@@ -3,11 +3,13 @@ editorialId: "petit-planet-guia-iniciantes"
 slug: "petit-planet-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: "ba154bd45ab8e10901f5069d316465c0298a3802c72f1e0e9a3a940461680bef"
+sourceRevision: 5654c4e3b0586bb3dfa955b7e33026934a22b78bd5fbd88bf23c21bbba5ddda4
 title: "Petit Planet: 15 consejos esenciales para principiantes"
 description: "Descubre qué hacer primero, cómo desbloquear eventos y cómo organizar cultivos, recompensas y vecinos en Petit Planet."
 imageAlt: "Cuaderno ilustrado, brújula, brotes y flotador de pesca sobre una mesa en un invernadero."
 ---
+
+Si solo tienes tiempo para una actividad, abre Memo y elige un paso con un objetivo claro. Deja los cosméticos y la organización para después, salvo que esté a punto de caducar un premio.
 
 ## Antes de empezar
 

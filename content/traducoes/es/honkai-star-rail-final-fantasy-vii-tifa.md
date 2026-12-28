@@ -3,14 +3,16 @@ editorialId: honkai-star-rail-final-fantasy-vii-tifa
 slug: honkai-star-rail-final-fantasy-vii-tifa
 status: published
 reviewed: true
-sourceRevision: 3b2b8ab86d10493bb4c432d6f396f597cdaa09c1160f01eeb7804ca9a934ac4b
+sourceRevision: bc4e45dadf2713ccf51b1d0f2e0e52f19a9de14a231c207b6046fa38464a36c9
 title: "Honkai: Star Rail x Final Fantasy VII: Tifa y ventana del cruce"
 description: "Consulta la ventana anunciada para Tifa Lockhart y qué detalles
   siguen pendientes en Honkai: Star Rail."
-imageAlt: Estandarte geométrico en una órbita magenta.
+imageAlt: "Línea de tiempo con tres hitos"
 ---
 
 Square Enix confirmó en The Game Awards 2026 que Tifa Lockhart formará parte de la colaboración entre Honkai: Star Rail y la serie Final Fantasy VII Remake. El cruce está previsto para el tercer trimestre de 2027, de julio a septiembre.
+
+Si estás ahorrando para Tifa, separa esa reserva de los gastos de la versión actual. Un anuncio, una retransmisión y el inicio de un banner son hitos distintos.
 
 ## Tres calendarios diferentes
 

@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
-atualizacao: 2026-12-18
+atualizacao: 2026-12-28
 imagem: /images/artigos/petit-planet-convidar-vizinhos.webp
 textoAlternativo: Uma passagem iluminada entre duas casas de um pequeno planeta.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
@@ -30,6 +30,8 @@ relacionados:
   - petit-planet-guia-iniciantes
   - petit-planet-starsea-call
 ---
+
+Anote separadamente o número de encontros e o nível de vínculo. Se o vizinho sazonal já tem vínculo 2, mas só apareceu uma vez, a próxima prioridade é encontrá-lo de novo.
 
 ## Do primeiro encontro ao convite
 

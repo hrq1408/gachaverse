@@ -6,7 +6,7 @@ import { chromium } from 'playwright-core';
 
 const origin = 'https://gachaversehub.com';
 const mime = { '.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.txt':'text/plain', '.webp':'image/webp' };
-const browser = await chromium.launch({ channel: process.env.BETA_BROWSER_CHANNEL || 'chrome' });
+const browser = await chromium.launch({ ...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE } : { channel: process.env.BETA_BROWSER_CHANNEL || 'chrome' }) });
 try {
   for (const [locale, home] of [['pt-BR','/'],['en','/en/'],['es','/es/']]) {
     for (const [preference, width] of [['declined', 390], ['accepted', 390], ['declined', 1440], ['accepted', 1440]]) {
@@ -109,6 +109,15 @@ try {
             window.dispatchEvent(new StorageEvent('storage', { key:'gachaverse:analytics:v1' }));
           });
           await page.locator(selector).waitFor({ state:'detached' });
+          // Reauthorization starts a new measurement context after cookie removal.
+          await page.evaluate(() => {
+            localStorage.setItem('gachaverse:analytics:v1', 'accepted');
+            window.dispatchEvent(new StorageEvent('storage', { key:'gachaverse:analytics:v1' }));
+          });
+          await page.waitForFunction(sel => document.querySelector(sel)?.contentWindow?.dataLayer?.some(args => args[0] === 'config'), selector);
+          const reaccepted = await page.locator(selector).evaluate(iframe => iframe.contentWindow.dataLayer
+            .filter(args => args[0] === 'event' && args[1] === 'page_view'));
+          assert.equal(reaccepted.length, 1, 'Reauthorization on the same path must send the first page_view of the new context');
         }
         console.log(locale + ' GA4 local com ' + preference + ' a ' + width + 'px: OK');
       } finally { await context.close(); }

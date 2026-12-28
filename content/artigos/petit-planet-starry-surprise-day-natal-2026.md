@@ -15,7 +15,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-17
-atualizacao: 2026-12-17
+atualizacao: 2026-12-28
 imagem: /images/artigos/petit-planet-starry-surprise-day-natal-2026.webp
 textoAlternativo: Estandarte geométrico em fundo estrelado
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -28,6 +28,8 @@ relacionados:
   - petit-planet-amizade-presentes
   - petit-planet-season-of-snowfall
 ---
+
+O prazo para enviar cartões no Discord **terminou em 25 de dezembro, às 12h59 de Brasília**. A meta comunitária de 2.000 cartões era a condição anunciada para liberar um código. O comunicado citado não confirma se a meta foi atingida nem informa o prazo de um eventual código. Para recompensas disponíveis agora, confira a [Central de Códigos de Petit Planet](/jogos/petit-planet/codigos/). Os passos abaixo registram como a campanha funcionou.
 
 O Starry Surprise Day começou em Petit Planet em 16 de dezembro, às 06h no horário do servidor. Em paralelo, um desafio no Discord oficial pede cartões comemorativos. Se a comunidade somar 2.000 contribuições no canal da campanha, o evento desbloqueia um código festivo. A meta pertence ao conjunto dos participantes. Quem quer contribuir pode começar com um cartão, sem esperar que o código seja divulgado.
 

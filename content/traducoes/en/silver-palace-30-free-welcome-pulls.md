@@ -3,10 +3,10 @@ editorialId: silver-palace-30-invocacoes-boas-vindas
 slug: silver-palace-30-free-welcome-pulls
 status: published
 reviewed: true
-sourceRevision: d207e9142435ca283a522ceffbdd04c7950360cde60ee296226a1275eaf59f70
+sourceRevision: 00da9dc8ff0ff9fef21c2c7052f524a1a4d9533822c7495321f664ffde050cfa
 title: "Silver Palace: claim 30 free pulls from your mailbox"
 description: "Unlock Mail before the January 25 maintenance to receive 20 Judgement Shots and 10 Deduction Shots. Check each delivery’s expiry."
-imageAlt: Geometric illustration of welcome gifts.
+imageAlt: "A gift box with a ribbon against a plum background."
 ---
 
 If you started after December 17, you can still receive all three welcome mail deliveries. Unlock Mail before January 25, 2027 at 05:59:59 (UTC+8), then open each message separately and check its expiry.
@@ -27,4 +27,4 @@ Each message expires after 30 days. Once Mail is available, open each reward mes
 
 ## Which banner each ticket can cover
 
-The twenty Judgement Shots are for limited character banners. The ten Deduction Shots are for limited Motive banners. For example, if your character banner history shows eighty pulls since the last limited five-star, twenty more pulls cover the maximum remaining on the launch banner. Deduction Shots go to a different counter. Before spending, check the banner history and set aside only the tickets that apply to that category. The reward can arrive before the guarantee. Visit the [Silver Palace hub](/en/games/silver-palace/) for the launch guide. To see how far your tickets go in either category, open the [Silver Palace calculator](/en/pity-calculator/#silver-palace).
+The twenty Judgement Shots are for limited character banners. The ten Deduction Shots are for limited Motive banners. For example, if your character banner history shows eighty pulls since the last reset of that banner counter, twenty more pulls cover the maximum remaining on the launch banner. Deduction Shots go to a different counter. Before spending, check the banner history and set aside only the tickets that apply to that category. The reward can arrive before the guarantee. Visit the [Silver Palace hub](/en/games/silver-palace/) for the launch guide. To see how far your tickets go in either category, open the [Silver Palace calculator](/en/pity-calculator/#silver-palace).

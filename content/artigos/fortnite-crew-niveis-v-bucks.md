@@ -12,10 +12,10 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
-atualizacao: 2026-12-23
-imagem: /images/artigos/fortnite-crew-niveis-v-bucks.webp
-textoAlternativo: Ilustração geométrica original de uma vitrine em órbita verde.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/fortnite-crew-niveis-v-bucks-geometria-propria.webp
+textoAlternativo: "Escada de três níveis com seta"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: "Epic Games — Fortnite Crew: mudanças de dezembro"
     url: https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5
@@ -32,6 +32,8 @@ relacionados:
 O Fortnite Crew mudou em 5 de dezembro de 2026. Agora a quantidade mensal de V-Bucks depende do tempo consecutivo de assinatura. Confira qual nível se aplica antes de reativar ou renovar.
 
 Se você já assina o Xbox Game Pass Ultimate, o Fortnite Crew está incluído. Abra o Fortnite com a conta Epic vinculada ao perfil Xbox e confira a aba Crew antes de comprar outra assinatura. Se você já paga pelo Crew separadamente, confira onde a cobrança é gerenciada antes de alterar a renovação.
+
+Antes de renovar, compare o benefício que sua conta mostra com o que você pretende usar. Registre também a próxima cobrança para decidir antes dela, sem assumir que uma oferta antiga se aplica à sua assinatura.
 
 ## Quanto cada nível entrega
 

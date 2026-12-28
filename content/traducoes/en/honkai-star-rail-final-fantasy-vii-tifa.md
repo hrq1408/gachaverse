@@ -3,14 +3,16 @@ editorialId: honkai-star-rail-final-fantasy-vii-tifa
 slug: honkai-star-rail-final-fantasy-vii-tifa
 status: published
 reviewed: true
-sourceRevision: 3b2b8ab86d10493bb4c432d6f396f597cdaa09c1160f01eeb7804ca9a934ac4b
+sourceRevision: bc4e45dadf2713ccf51b1d0f2e0e52f19a9de14a231c207b6046fa38464a36c9
 title: "Honkai: Star Rail x Final Fantasy VII: Tifa and crossover window"
 description: "See Tifa Lockhart’s announced crossover window in Honkai: Star
   Rail and what remains unknown about obtaining her."
-imageAlt: Geometric banner in a magenta orbit.
+imageAlt: "Timeline with three markers"
 ---
 
 Square Enix confirmed at The Game Awards 2026 that Tifa Lockhart features in the collaboration between Honkai: Star Rail and the Final Fantasy VII Remake series. The crossover is planned for Q3 2027, from July through September.
+
+If you are saving for Tifa, keep that reserve separate from your current-version spending. An announcement, a broadcast and a banner launch are three separate milestones.
 
 ## Separate dates for three releases
 

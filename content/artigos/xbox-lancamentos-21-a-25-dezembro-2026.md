@@ -13,10 +13,10 @@ editorial:
   importance: routine
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-23
-atualizacao: 2026-12-23
-imagem: /images/artigos/xbox-lancamentos-21-a-25-dezembro-2026.webp
-textoAlternativo: Ilustração geométrica de lançamento.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-27
+imagem: /images/artigos/xbox-lancamentos-21-a-25-dezembro-2026-arte-propria.webp
+textoAlternativo: "Calendário estilizado com seis marcações sobre fundo verde."
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Xbox Wire — calendário semanal
     url: https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/
@@ -52,3 +52,7 @@ Warhounds segue pelo combate tático em turnos. Merge Match March combina a prep
 ## O que conferir antes de comprar
 
 O Xbox Wire indica Play Anywhere para Gold Mining Simulator, Infernal Reaper, Merge Match March, Warhounds e Die in the Dungeon. A Microsoft explica que títulos digitais elegíveis podem compartilhar progresso entre Xbox e PC na mesma conta. Abra a ficha, confirme o selo e veja os dispositivos compatíveis. A inclusão na programação semanal também não estabelece disponibilidade no Game Pass. Se você assina, confira o catálogo da sua modalidade antes de comprar e compare a edição incluída com a que aparece na loja.
+
+## Use este calendário como histórico
+
+A semana terminou em 25 de dezembro de 2026. Para retomar a lista, abra a ficha do jogo na loja atual. Por exemplo, se você começou Die in the Dungeon no console e quer continuar no PC, confira o selo Xbox Play Anywhere e entre nos dois dispositivos com a conta que tem acesso à edição digital. Se só quer experimentar um jogo, verifique a presença no Game Pass separadamente. A lista de estreias não informa quanto tempo uma oferta ou uma inclusão no catálogo vai durar.

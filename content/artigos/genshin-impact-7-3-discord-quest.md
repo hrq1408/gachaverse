@@ -14,7 +14,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-17
-atualizacao: 2026-12-17
+atualizacao: 2026-12-28
 imagem: /images/artigos/genshin-impact-7-3-discord-quest.webp
 textoAlternativo: Emblema geométrico de missão em fundo violeta
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -26,6 +26,8 @@ fontes:
 relacionados:
   - genshin-impact-7-3-banners-eventos
 ---
+
+**Qual prazo vale para você?** Se você ainda não tem um código, os 15 minutos precisam ser registrados até 30/12 às 12h59 de Brasília. Se o código já está no Inventário de Presentes, vá direto ao resgate até 26/01 às 12h59min59s de Brasília. Esse prazo de resgate não reabre a missão. A HoYoverse lista os servidores América, Europa, Ásia e TW/HK/MO.
 
 A missão de Genshin Impact 7.3 no Discord oferece 20 Gemas Essenciais, 20.000 Mora, 5 Minérios de Refinamento Místico e 3 EXP do Herói. A HoYoverse anunciou um limite de 900.000 códigos, distribuídos por ordem de solicitação após concluir a missão. Verifique se ela aparece na sua conta antes de contar com o pacote.
 
