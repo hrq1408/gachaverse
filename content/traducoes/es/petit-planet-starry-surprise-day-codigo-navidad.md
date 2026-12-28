@@ -3,12 +3,14 @@ editorialId: petit-planet-starry-surprise-day-natal-2026
 slug: petit-planet-starry-surprise-day-codigo-navidad
 status: published
 reviewed: true
-sourceRevision: f352bb0402cd81604629ff377e6de17065980954e8a3ff8d0076182c2b1e9321
+sourceRevision: cf2227bf29051c0692399ba3355f0e10bac96fb23d17214d71df50d4f60837da
 title: "Petit Planet Starry Surprise Day: cómo desbloquear el código navideño"
 description: Consulta dónde enviar la tarjeta, cómo funciona la meta comunitaria
   y cuándo cierra el evento de Discord.
 imageAlt: Estandarte geométrico sobre un fondo estrellado
 ---
+
+El plazo para enviar tarjetas en Discord **terminó el 25 de diciembre a las 15:59 UTC**. La condición anunciada para desbloquear un código era reunir 2.000 tarjetas de la comunidad. El aviso citado no confirma que se alcanzara la meta ni da un plazo de canje. Para consultar las recompensas disponibles, abre el [centro de códigos de Petit Planet](/es/codigos/petit-planet/). Los pasos de abajo documentan cómo funcionó la campaña.
 
 Starry Surprise Day empezó en Petit Planet el 16 de diciembre a las 06:00, según la hora del servidor. La celebración incluye una actividad comunitaria en el Discord oficial. Si el conjunto de participantes envía 2.000 tarjetas en el canal de la campaña, se desbloqueará un código navideño. Puedes contribuir antes de que se publique el código. El progreso depende de la suma de los envíos de toda la comunidad.
 
