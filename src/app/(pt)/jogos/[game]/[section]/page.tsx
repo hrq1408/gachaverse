@@ -13,7 +13,8 @@ import { codeGameAlternates } from '@/i18n/tools';
 type Props = { params: Promise<{ game: string; section: string }> };
 export const dynamicParams = false;
 export const generateStaticParams = () => games.flatMap((game) =>
-  sections.filter(section => !['petit-planet','arknights-endfield','silver-palace'].includes(game.slug) || sectionHasContent(section, game))
+  // Seções sem conteúdo ("Em preparação") não são publicadas: páginas vazias pesam na avaliação do AdSense.
+  sections.filter(section => sectionHasContent(section, game))
     .map((section) => ({ game: game.slug, section: section.slug })),
 );
 
@@ -21,7 +22,7 @@ async function resolvePage(params: Props['params']) {
   const { game, section } = await params;
   const entry = games.find(({ slug }) => slug === game);
   const category = sections.find(({ slug }) => slug === section);
-  if (!entry || !category || (['petit-planet','arknights-endfield','silver-palace'].includes(entry.slug) && !sectionHasContent(category, entry))) notFound();
+  if (!entry || !category || !sectionHasContent(category, entry)) notFound();
   return { entry, category };
 }
 
