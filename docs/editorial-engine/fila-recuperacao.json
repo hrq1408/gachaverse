@@ -78,20 +78,21 @@
     },
     {
       "id": "petit-planet-starry-surprise-day-natal-2026",
-      "status": "revisao-validada-localmente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-starry-surprise-day-natal-2026/",
         "/en/guides/petit-planet-starry-surprise-day-holiday-code/",
         "/es/guias/petit-planet-starry-surprise-day-codigo-navidad/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "2481067",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.hoyolab.com/article/47798202",
           "https://www.hoyolab.com/article/47812011"
         ],
-        "revisao": "Prazo encerrado indicado na abertura nos três idiomas. Código e validade sem confirmação no aviso."
+        "revisao": "Prazo encerrado indicado na abertura nos três idiomas. Código e validade sem confirmação no aviso.",
+        "deploy": "52271493783"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
