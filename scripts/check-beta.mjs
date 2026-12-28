@@ -25,7 +25,7 @@ function htmlMismatch(url, expected, served, headers) {
   };
   const edge = {};
   for (const [key, pattern] of Object.entries(headerPatterns)) {
-    const value = headers.get(key);
+    const value = headers[key];
     if (value && pattern.test(value)) edge[key] = value;
   }
   // O corpo pode conter dados dinâmicos. Registre somente as assinaturas e os campos de borda conhecidos.
@@ -184,7 +184,7 @@ try {
       const local = await readFile('out' + new URL(url).pathname + 'index.html');
       const served = await response.body();
       if (!matchesPortalHtml(local, served)) {
-        assert.fail(htmlMismatch(url, local, served, new Headers(response.headers())));
+        assert.fail(htmlMismatch(url, local, served, response.headers()));
       }
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
