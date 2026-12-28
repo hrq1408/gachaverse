@@ -1,6 +1,6 @@
 # AdSense em produção durante a análise
 
-A configuração da tag oficial é independente do estado de aprovação do Google. Em produção, o build prepara Auto ads sem consultar `ADSENSE_RELEASE_VERIFIED` ou declarar a CMP validada. O AdSense decide se o site pode veicular. Com Auto ads salvo no painel, a aprovação do Google não exige outro deploy do GachaVerse.
+O workflow usa a variável `ADSENSE_APPROVED` para selecionar o AdSense no build. Essa variável é uma configuração do repositório. A confirmação de aprovação do domínio e de veiculação vem do painel do Google AdSense. Durante uma avaliação, consulte o domínio gachaversehub.com em Sites.
 
 O portal carrega a tag somente na home e em guias publicados. A preferência publicitária fica desmarcada até a autorização em **Preferências de cookies → Personalizar**. A decisão é separada do Analytics. A verificação regional usa os metadados internos do Cloudflare Pages. O navegador recebe só uma decisão booleana sem cache. Falha, região desconhecida, acesso fora do Brasil ou sinal GPC bloqueiam a tag. IndexedDB indisponível ou a existência do banco legado também bloqueiam a tag.
 
@@ -10,6 +10,6 @@ As mensagens europeias e americanas configuradas no AdSense foram preservadas. A
 
 ## Painel AdSense
 
-Abra **Anúncios → Por site → Editar gachaverse.pages.dev → Anúncios automáticos**. Ative a opção e use **Aplicar ao site → Aplicar agora → Salvar**. Confirme também as exclusões da calculadora e da migração. Se a opção já estiver ligada, preserve a configuração. Em caso de incidente, desligue Auto ads no painel. O portal não edita essas configurações remotamente.
+Consulte **Anúncios → Por site → gachaversehub.com → Anúncios automáticos** para conferir a configuração e as exclusões da calculadora e da migração. Preserve a configuração durante a avaliação. Em caso de incidente, desligue Auto ads no painel. O portal não edita essas configurações remotamente.
 
 [Recomendação durante a configuração](https://support.google.com/adsense/answer/7402256) · [Configuração de Auto ads](https://support.google.com/adsense/answer/9261307) · [LGPD e AdSense](https://support.google.com/adsense/answer/9928203?hl=pt-BR) · [Requisitos europeus](https://support.google.com/adsense/answer/13554116) · [API de mensagens](https://developers.google.com/funding-choices/fc-api-docs) · [Rotas do Cloudflare Pages](https://developers.cloudflare.com/pages/functions/routing/)

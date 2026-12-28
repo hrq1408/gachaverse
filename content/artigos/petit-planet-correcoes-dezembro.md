@@ -11,7 +11,7 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-28
 versao: "1.0"
 imagem: "/images/artigos/petit-planet-correcoes-dezembro-editorial.webp"
 textoAlternativo: "Pequeno planeta com uma oficina de brinquedo e ferramentas."
@@ -29,6 +29,8 @@ relacionados:
 ---
 
 As correções de **7 de dezembro** de Petit Planet incluem missões do Memo, câmera e itens. Se seu progresso travou, comece pela tarefa afetada antes de tentar repetir toda a sequência.
+
+Se a missão aparece concluída, mas falta o Building Kit, fotografe o objetivo e o inventário antes de abrir o suporte. Isso ajuda a distinguir a falta do item de uma missão ainda incompleta.
 
 ## Missões corrigidas
 

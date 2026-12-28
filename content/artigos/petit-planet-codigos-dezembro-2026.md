@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
-atualizacao: 2026-12-10
+atualizacao: 2026-12-28
 imagem: /images/artigos/petit-planet-codigos-dezembro-2026-editorial.webp
 textoAlternativo: Bilhete verde de resgate com linhas e uma órbita.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -35,6 +35,8 @@ relacionados:
 ---
 
 Na revisão de **8 de dezembro de 2026**, separamos os códigos anunciados oficialmente dos que ainda precisam de confirmação. Na [Central de Códigos de Petit Planet](/jogos/petit-planet/codigos/), use **Copiar código** ou abra o resgate oficial ao lado de cada registro.
+
+Se recebeu confirmação no site de resgate, abra o correio no mesmo personagem antes de repetir o envio. Uma mensagem já entregue e um código ainda disponível são situações diferentes.
 
 ## Códigos com anúncio oficial
 

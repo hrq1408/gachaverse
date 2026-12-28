@@ -3,11 +3,11 @@ editorialId: zenless-zone-zero-unbelievable-heart
 slug: zenless-zone-zero-unbelievable-heart-guide
 status: published
 reviewed: true
-sourceRevision: c35ba4e6fc443a8007f7ba59f2dc2656e3b3384d23d90f80697ec2cd406d14d3
+sourceRevision: 61409d18247f5a7f3b5f2a78d18007e4fc8df50c731341b67e8bcfa853db961d
 title: "Zenless Zone Zero Unbelievable Heart: how to read all 14 notes"
 description: Check the event dates, requirements, Heart Cards, Battery Charge
   and rewards in Zenless Zone Zero’s Unbelievable Heart event.
-imageAlt: A geometric chest over a star field.
+imageAlt: "An envelope and heart drawn in pink lines."
 ---
 
 Unbelievable Heart! runs from December 16, 2026 at 10:00 to January 4, 2027 at 03:59, server time. HoYoverse describes up to 14 notes and two ways to make progress: daily login and the first Battery Charge spend each day. Check the clock shown for your server before leaving the final notes until January.

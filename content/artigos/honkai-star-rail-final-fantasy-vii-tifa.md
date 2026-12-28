@@ -14,10 +14,10 @@ editorial:
   importance: major
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-11
-atualizacao: 2026-12-11
-imagem: /images/artigos/honkai-star-rail-final-fantasy-vii-tifa.webp
-textoAlternativo: Estandarte geométrico em órbita magenta.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/honkai-star-rail-final-fantasy-vii-tifa-geometria-propria.webp
+textoAlternativo: "Linha do tempo com três marcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Square Enix — colaboración anunciada
     url: https://press.na.square-enix.com/THE-GAME-AWARDS-2026-NEW-FINAL-FANTASY-VII-REVELATION-TRAILER-AND-COLL
@@ -28,6 +28,8 @@ relacionados:
 ---
 
 A Square Enix confirmou durante o The Game Awards 2026 que Tifa Lockhart estará na colaboração entre Honkai: Star Rail e a série Final Fantasy VII Remake. O crossover está previsto para o terceiro trimestre de 2027, entre julho e setembro.
+
+Se você está reservando recursos para Tifa, mantenha o saldo separado das decisões da versão atual. Uma data de anúncio, uma transmissão e o início de um banner são três marcos distintos.
 
 ## Três datas que não devem ser misturadas
 

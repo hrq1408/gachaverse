@@ -3,7 +3,7 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-events
 status: published
 reviewed: true
-sourceRevision: 0cf2e72362b9386d847c32280f5d8a591203f3c14ec5382f83dbbd170822d592
+sourceRevision: d9b87da38564b25f6ebf65d054ccbcf3a1b01f7ce4f5b2e5385099ebd84d053a
 title: "Genshin Impact 7.3 banners: Anastasya, Danica and Phase 1 end date"
 description: "See when Phase 1 ends, which four-stars appear on both banners, and how character banner pity is shared."
 imageAlt: Two banners above a lantern-lit alpine square.
@@ -35,3 +35,9 @@ After the update, use the [official Phase I preview](https://www.hoyolab.com/art
 **Who are the Phase I 4-stars?** Alyosha, Layla and Sucrose have boosted rates on both Anastasya’s and Danica’s Character Event Wishes. If you only want one of them, compare the two featured 5-stars first and choose a banner only if you would be happy to get its headline character. This lineup applies to Phase I. Check the second phase’s own notice before spending for a specific character.
 
 **Which event should you start with?** Winter Nears Its End is a web event open at Adventure Rank 1 and ends on December 29 at 23:59:59 (UTC+8). Select the right character before doing the tasks and claim the rewards before the event ends. A Study in Divergence takes place in-game and requires Rank 20 and completion of Prologue Act III. Change the camera angle and zoom to find the 7 differences in each of the 5 stages. If you can log in only once, check which stages are available before planning that session.
+
+## Before spending in Phase 1
+
+Check your in-game countdown. The notice lists January 5 at 17:59, but the relevant clock is your server's. Keep one pity count for Anastasya's and Danica's wishes. If you are saving for Nicole or Varka, set aside your Fates and check the Phase 2 notice before counting on a particular four-star.
+
+If you have completed a Winter Nears Its End mission, check the selected character and claim the reward. Participation and claiming both close on **December 29 at 15:59:59 UTC**.

@@ -3,15 +3,17 @@ editorialId: jogos-cozy-gratuitos-palia-sky
 slug: juegos-acogedores-gratis-palia-sky
 status: published
 reviewed: true
-sourceRevision: 565f0ae697b8893f5a1b2ddaff41c3f531b18964448f32964e9fa31063f2fef5
+sourceRevision: 9d64b9ffcfd59465544b8ae70eb9f777653926b0eedcec4d043b844110c326d4
 title: "Juegos acogedores gratis como Petit Planet: ¿Palia o Sky?"
 description: Compara Palia y Sky, dos juegos acogedores gratuitos. Elige entre
   decorar una casa y explorar con amigos, y revisa qué incluye el acceso
   gratuito.
-imageAlt: Una brújula abstracta sobre un cielo estrellado.
+imageAlt: "Montañas y sol dibujados con líneas"
 ---
 
 Si te gusta Petit Planet, piensa primero en qué parte quieres encontrar en otro juego. Palia encaja si prefieres crear una casa, recolectar materiales y conocer a los vecinos. Sky: Children of the Light encaja si prefieres recorrer paisajes en compañía y te atrae más volar que decorar. Las fichas oficiales de Steam ofrecen acceso gratuito al juego base de ambos títulos.
+
+Elige según lo que quieras hacer en la próxima sesión: cuidar un espacio propio favorece a Palia; explorar con un amigo favorece a Sky.
 
 ## Palia si te apetece diseñar tu propio espacio
 

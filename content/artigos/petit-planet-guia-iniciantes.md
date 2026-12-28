@@ -8,13 +8,15 @@ jogos: ["petit-planet"]
 categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
-atualizacao: "2026-12-04"
+atualizacao: 2026-12-28
 imagem: "/images/artigos/petit-planet-15-dicas.webp"
 textoAlternativo: "Caderno ilustrado, bússola, mudas e boia de pesca sobre uma mesa na estufa."
 legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
 fontes: [{"titulo":"HoYoverse — FAQ de lançamento","url":"https://planet.hoyoverse.com/en-us/news?detail=167464"},{"titulo":"HoYoverse — evento de check-in","url":"https://planet.hoyoverse.com/en-us/news?detail=167465"},{"titulo":"HoYoverse — trailer oficial de lançamento","url":"https://www.youtube.com/watch?v=ypg1DfW5gOI"},{"titulo":"HoYoverse — atividades por duração","url":"https://planet.hoyoverse.com/en-us/news?detail=167105"}]
 relacionados: ["petit-planet-tentativas-gratuitas","petit-planet-codigos-dezembro-2026","petit-planet-como-baixar","petit-planet-recompensas-lancamento"]
 ---
+
+Se só tiver tempo para uma atividade, abra o Memo e escolha uma etapa com objetivo claro. Deixe cosméticos, organização e outras tarefas para depois, salvo quando houver um prêmio que esteja prestes a vencer.
 
 ## Antes de começar
 

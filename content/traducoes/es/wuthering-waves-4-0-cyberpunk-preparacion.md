@@ -3,15 +3,17 @@ editorialId: wuthering-waves-4-0-cyberpunk-preparacao
 slug: wuthering-waves-4-0-cyberpunk-preparacion
 status: published
 reviewed: true
-sourceRevision: 9776309a728685e0579c6f757be96180882ea55ca3344cbe5eeab3a6966104c9
+sourceRevision: df35683dc604f522297ebaf60b55514341130967caa8aec73e5e56d0e2cdb871
 title: "Wuthering Waves 4.0: cómo prepararte para el regreso de Cyberpunk"
 description: "Consulta lo confirmado sobre el regreso de Cyberpunk: Edgerunners
   en Wuthering Waves 4.0 y decide qué recursos guardar antes de la
   actualización."
-imageAlt: Un estandarte geométrico sobre un fondo estrellado rosa y morado.
+imageAlt: "Onda angular sobre fondo violeta"
 ---
 
 Kuro Games anunció el regreso de la colaboración con Cyberpunk: Edgerunners en Wuthering Waves 4.0. El tráiler oficial fecha la nueva etapa el 22 de diciembre de 2026 en UTC+8. Si estás valorando gastar antes de que termine la versión 3.8, distingue los plazos que ya puedes consultar de las condiciones que todavía debes comprobar en los menús de la colaboración.
+
+Si solo puedes financiar un objetivo, anota la moneda de cada banner antes de comparar saldos. Cuenta una recompensa de la versión cuando puedas recogerla.
 
 ## Qué regresa en la 4.0
 

@@ -3,14 +3,16 @@ editorialId: the-game-awards-2026-vencedores-gta-vi
 slug: the-game-awards-2026-ganadores-gta-vi
 status: published
 reviewed: true
-sourceRevision: d2197a8e3d573cf34a1a4e512b994fe29303a9478af608ec9c4318fc25d60a43
+sourceRevision: f16540203af7aa35c1d1e1a4a2e5530caad444adc62ab76bd564d1d7556579a2
 title: "Ganadores de The Game Awards 2026: GTA VI consigue el GOTY"
 description: Descubre qué ganó GTA VI y consulta los resultados de rol, móviles,
   accesibilidad y las demás categorías.
-imageAlt: Trofeo geométrico en una órbita dorada.
+imageAlt: "Trofeo geométrico sobre fondo ámbar"
 ---
 
 Grand Theft Auto VI ganó el premio al Juego del Año en la ceremonia del 10 de diciembre en Los Ángeles. El recuento de Epic incluye ocho galardones, entre ellos el de interpretación para Manni L. Perez y el voto del público.
+
+Empieza por la categoría al comparar los resultados. Un premio del jurado y una votación popular pueden responder a preguntas distintas aunque aparezcan los mismos juegos.
 
 ## Dónde ganó GTA VI
 
