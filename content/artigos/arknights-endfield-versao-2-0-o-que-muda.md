@@ -14,10 +14,10 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-11
-atualizacao: 2026-12-11
-imagem: /images/artigos/arknights-endfield-versao-2-0-o-que-muda.webp
-textoAlternativo: Estandarte geométrico magenta em órbita.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/arknights-endfield-versao-2-0-o-que-muda-geometria-propria.webp
+textoAlternativo: "Dois módulos ligados por uma seta"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: GRYPHLINE — trailer da versão 2.0
     url: https://www.youtube.com/watch?v=7xexUq5np-8
@@ -30,6 +30,8 @@ relacionados:
 ---
 
 A GRYPHLINE mostrou o próximo capítulo de Arknights: Endfield no The Game Awards. Antes de mudar seu planejamento de recrutamento, separe o que o trailer antecipou das atividades que têm regras publicadas.
+
+Se ainda está progredindo, faça uma lista dos recursos que a versão atual já permite obter. Separe as novidades do trailer até que o jogo ou um comunicado confirme os requisitos.
 
 ## O que o trailer confirmou
 

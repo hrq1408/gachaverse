@@ -15,10 +15,10 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-14
-atualizacao: 2026-12-22
-imagem: /images/artigos/wuthering-waves-4-0-cyberpunk-preparacao.webp
-textoAlternativo: Estandarte geométrico em um fundo estrelado rosa e roxo.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/wuthering-waves-4-0-cyberpunk-preparacao-geometria-propria.webp
+textoAlternativo: "Onda angular sobre fundo violeta"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 versao: "4.0"
 fontes:
   - titulo: "Kuro Games — retorno da colaboração Cyberpunk: Edgerunners"
@@ -34,6 +34,8 @@ relacionados:
 ---
 
 A Kuro Games anunciou o retorno da colaboração com Cyberpunk: Edgerunners em Wuthering Waves 4.0. O trailer oficial marca a estreia da nova etapa para 22 de dezembro de 2026 no fuso UTC+8. Se você já está escolhendo entre gastar na reta final da 3.8 ou guardar recursos, a decisão mais útil agora é separar o que tem prazo conhecido daquilo que ainda depende da tela do evento.
+
+Se você tem recursos para apenas um objetivo, anote a moeda de cada banner antes de comparar o saldo. Recompensa anunciada para a versão não é saldo disponível até que você consiga recolhê-la.
 
 ## O que volta na 4.0
 

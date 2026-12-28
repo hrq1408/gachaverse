@@ -14,10 +14,10 @@ editorial:
   importance: routine
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-17
-atualizacao: 2026-12-17
-imagem: /images/artigos/palworld-epic-games-fortnite-side-by-side.webp
-textoAlternativo: Foguete estilizado em um painel azul
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/palworld-epic-games-fortnite-side-by-side-geometria-propria.webp
+textoAlternativo: "Dois volumes geométricos conectados"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Pocketpair — notas oficiais da versão 1.1
     url: https://store.steampowered.com/news/app/1623730/view/674013973523203753
@@ -28,6 +28,8 @@ relacionados:
 ---
 
 Palworld chegou à Epic Games Store com a versão 1.1, **Side by Side**. A atualização amplia a história dos chefes de torre e adiciona missões para recrutá-los como companheiros. A colaboração com Fortnite é um benefício separado, vinculado à compra elegível de Palworld na Epic Games Store. Antes de decidir onde jogar, confira qual conta receberá os cosméticos e se você pretende aproveitar a atualização no Palworld ou apenas obter os itens de Fortnite.
+
+Antes de decidir pela compra, confira separadamente o preço de Palworld e o benefício cosmético. Se só quer o cosmético, confira também se a conta Epic vinculada é a que usa no Fortnite.
 
 ## O que mudou em Side by Side
 
