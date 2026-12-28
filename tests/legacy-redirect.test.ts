@@ -7,14 +7,23 @@ const routes = JSON.parse(readFileSync(new URL('../public/_routes.json', import.
   include: string[];
   exclude: string[];
 };
+// Mesmas regras do Cloudflare Pages: "/pasta/*" cobre a pasta, e "/*.ext" cobre a extensão em qualquer nível.
 const matches = (rule: string, path: string) =>
-  rule.endsWith('/*') ? path === rule.slice(0, -2) || path.startsWith(rule.slice(0, -1)) : path === rule;
+  rule.startsWith('/*.') ? path.endsWith(rule.slice(2)) :
+    rule.endsWith('/*') ? path === rule.slice(0, -2) || path.startsWith(rule.slice(0, -1)) : path === rule;
 const runsWorker = (path: string) =>
   routes.include.some(rule => matches(rule, path)) && !routes.exclude.some(rule => matches(rule, path));
 
 test('o Worker roda nas páginas que o domínio antigo precisa redirecionar', () => {
   for (const path of ['/', '/contato/', '/artigos/qualquer-materia/', '/en/', '/_publicidade/elegibilidade']) {
     assert.ok(runsWorker(path), path);
+  }
+});
+
+test('arquivos estáticos e pré-carregamentos do Next não gastam a cota do Worker', () => {
+  for (const path of ['/__next._full.txt', '/artigos/qualquer-materia/__next._tree.txt', '/index.txt', '/theme-init.js',
+    '/sitemap.xml', '/robots.txt', '/portal.webp', '/favicon.ico', '/_next/static/chunks/a.js', '/images/capa.webp']) {
+    assert.ok(!runsWorker(path), path);
   }
 });
 

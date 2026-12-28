@@ -1,5 +1,18 @@
 {
   "version": 1,
   "include": ["/*"],
-  "exclude": ["/_next/*", "/images/*"]
+  "exclude": [
+    "/_next/*",
+    "/images/*",
+    "/*.txt",
+    "/*.js",
+    "/*.css",
+    "/*.xml",
+    "/*.json",
+    "/*.webp",
+    "/*.png",
+    "/*.jpg",
+    "/*.svg",
+    "/*.ico"
+  ]
 }
