@@ -12,13 +12,13 @@ import { toolAlternates, toolPath } from '@/i18n/tools';
 
 type Props = { params: Promise<{ section: string }> };
 export const dynamicParams = false;
-export const generateStaticParams = () => [...sections.map(({ slug }) => ({ section: slug })),
+export const generateStaticParams = () => [...sections.filter(section => sectionHasContent(section)).map(({ slug }) => ({ section: slug })),
   ...gamingCategories.filter(category=>category!=='noticias').map(section=>({section}))];
 
 async function resolveSection(params: Props['params']) {
   const { section } = await params;
   const category = sections.find(({ slug }) => slug === section);
-  if (!category) notFound();
+  if (!category || !sectionHasContent(category)) notFound();
   return category;
 }
 
