@@ -11,4 +11,6 @@ const result = spawnSync(process.execPath, [require.resolve('next/dist/bin/next'
   stdio: 'inherit',
   env: { ...process.env, PORTAL_RESPONSIVE_COVERS: 'true' },
 });
-process.exitCode = result.status ?? 1;
+if (result.status !== 0) process.exit(result.status ?? 1);
+const links = spawnSync(process.execPath, ['scripts/check-internal-links.mjs', 'out'], { stdio: 'inherit' });
+process.exitCode = links.status ?? 1;
