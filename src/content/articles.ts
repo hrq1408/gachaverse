@@ -96,8 +96,8 @@ export const articles = loadArticles();
 export function relatedArticles(article: Article, collection = articles) {
   const candidates = collection.filter((item) => item.slug !== article.slug);
   const selected = article.relacionados.flatMap((slug) => candidates.filter((item) => item.slug === slug));
-  const matches = candidates.filter((item) => article.jogos.length
-    ? item.jogos.some((game) => article.jogos.includes(game))
-    : item.jogos.length === 0 && item.categoria === article.categoria);
+  const matches = candidates.filter((item) =>
+    (article.editorial?.subject && item.editorial?.subject === article.editorial.subject) ||
+    item.jogos.some((game) => article.jogos.includes(game)));
   return [...new Set([...selected, ...matches])].slice(0, 3);
 }

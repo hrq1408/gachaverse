@@ -3,19 +3,19 @@ editorialId: marathon-symbiosis-acesso-aberto
 slug: marathon-symbiosis-acceso-abierto
 status: published
 reviewed: true
-sourceRevision: "392aff88365cb2ae0dad24cfcb468bbce23f2597f38b5a8170bb86537d24da14"
-title: "Marathon Symbiosis: acceso gratuito del 8 al 15 de diciembre"
-description: Consulta las plataformas, cómo probar Marathon y qué traen
-  Expedition, Bishop y el mapa Perimeter.
-imageAlt: "Puesto industrial en una llanura naranja, con luces verde azulado."
+sourceRevision: 5364ccefb60e7fc0f3eb20a44e8388cf1f8afe41f37c932ca34a1c42d010df2e
+title: "Marathon Symbiosis: terminó la prueba gratis, qué permanece"
+description: El acceso abierto acabó el 15 de diciembre. Comprueba cómo
+  conservar el progreso y qué añadió la actualización.
+imageAlt: Puesto industrial en una llanura naranja, con luces verde azulado.
 ---
 
-**Symbiosis** y la semana de acceso abierto comienzan el **8 de diciembre de 2026**. La prueba gratuita termina el **15 de diciembre**. Consulta la hora de cierre en tu tienda antes de organizar una sesión.
+La semana de acceso abierto de Marathon terminó el 15 de diciembre de 2026. Symbiosis llegó el 8/12. Bungie confirma que quienes compren Marathon después de la prueba conservan los objetos y el progreso desbloqueados durante ella.
 
-## En qué plataformas jugar y por dónde empezar
+## Si jugaste durante la semana gratuita
 
-Busca Marathon en **Steam para PC**, **PS5** o **Xbox Series X|S**. Empieza por Expedition para practicar movimiento y coordinación contra enemigos controlados por el juego. Prueba luego Perimeter para conocer el mapa actualizado y comparar su ritmo con las partidas de extracción.
+Comprueba la licencia en la tienda de la plataforma que usaste: Steam, PS5 o Xbox Series X|S. El acceso temporal no sustituye una licencia. Verifica la cuenta y la edición antes de comprar. La conservación del progreso no garantiza una transferencia de objetos al comprar en otra cuenta.
 
-## Qué se queda tras la prueba
+## Qué añadió la actualización
 
-Expedition inicia el modo JcE permanente. La actualización incorpora el shell Bishop, cambios en Perimeter y más equipo y recompensas. El acceso sin compra termina con la semana de prueba y Crew Up tiene su propio plazo. Consulta otras ofertas en [Juegos gratis](/es/juegos-gratis/).
+Expedition inicia el JcE permanente y permite practicar la coordinación contra enemigos del juego. También llegaron Bishop, cambios en Perimeter y más equipo. Si vuelves, elige Expedition para practicar el trabajo en equipo o familiarízate con el mapa revisado antes de una partida de extracción. Crew Up era un evento distinto, con desafíos colectivos y cosméticos; consulta sus propias condiciones en el anuncio oficial. La ventana antigua no demuestra que todavía puedas lograr recompensas nuevas. Consulta [Juegos gratis](/es/juegos-gratis/) para otras oportunidades.

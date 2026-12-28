@@ -3,23 +3,19 @@ editorialId: the-game-awards-2026
 slug: the-game-awards-2026
 status: published
 reviewed: true
-sourceRevision: 9f0e7f655308a82219bd819b93d694f2f9a34dae778dac8cab24080158790212
-title: "The Game Awards 2026: horario, nominados y dónde verlo"
-description: Consulta el horario en España y América Latina, el directo gratuito
-  y los seis nominados a Juego del Año.
+sourceRevision: 0e4d716255efc10c3807306075bb79e1ce3cdfe8df7bcf7d4b18a6386accad4f
+title: "The Game Awards 2026: resultados, grabación y reglas de votación"
+description: Terminó la ceremonia. Consulta los resultados oficiales, las
+  grabaciones y las reglas de votación.
 imageAlt: Trofeo geométrico dorado con dos asas
 ---
 
-**The Game Awards 2026** se celebra el **jueves 10 de diciembre** en el Peacock Theater de Los Ángeles. La apertura empieza a las **16:30 PST** y se puede ver gratis en línea.
+The Game Awards 2026 se celebró el 10 de diciembre en el Peacock Theater de Los Ángeles. Terminó la votación. Grand Theft Auto VI figura como ganador del Juego del Año en los [resultados oficiales](https://thegameawards.com/winners/game-of-the-year).
 
-## Horario local y canales
+## Dónde volver a ver la ceremonia
 
-La apertura será a las **18:30 en Ciudad de México**, **21:30 en Buenos Aires** y **01:30 del viernes 11 en Madrid**. La [página oficial de la emisión](https://thegameawards.com/watch) enlaza con YouTube, Twitch y otros canales. Algunas plataformas pueden emitir su propia previa.
+La apertura fue a las 16:30 en Los Ángeles, 18:30 en Ciudad de México, 21:30 en Buenos Aires y 01:30 del 11 de diciembre en Madrid. Consulta la [página oficial de emisión](https://thegameawards.com/watch) y los canales oficiales indicados para buscar la grabación. Son horarios históricos, no una nueva emisión programada.
 
-## Los seis candidatos a Juego del Año
+## Nominados y votación
 
-Compiten **007 First Light**, **Control Resonant**, **Grand Theft Auto VI**, **Phantom Blade Zero**, **Resident Evil Requiem** y **The Legend of Zelda: Ocarina of Time**. La [lista oficial](https://thegameawards.com/nominees) reúne también al resto de nominados.
-
-## Hasta cuándo se puede votar
-
-La votación pública general cierra el **9 de diciembre a las 18:00 en Los Ángeles**. Por norma general, el jurado pesa un 90% y el voto del público un 10%. Players’ Voice sigue su propio proceso. Consulta otras retransmisiones en el [calendario de eventos](/es/eventos/).
+La categoría principal incluyó 007 First Light, Control Resonant, Grand Theft Auto VI, Phantom Blade Zero, Resident Evil Requiem y The Legend of Zelda: Ocarina of Time. La votación general terminó el 9/12 a las 18:00 de Los Ángeles. El FAQ indica que el jurado pesó un 90% y los fans un 10%, con un proceso distinto para Players’ Voice. Consulta el directorio oficial para confirmar cada categoría. Los premios y los anuncios de juegos son distintos; un tráiler no implica que el juego ganara un premio.
