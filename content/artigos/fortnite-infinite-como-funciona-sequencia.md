@@ -25,7 +25,8 @@ fontes:
   - titulo: Epic Games — presentes do Festival Invernal
     url: https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home
 relacionados:
-  - the-game-awards-2026
+  - fortnite-festival-invernal-2026-presentes
+  - fortnite-crew-niveis-v-bucks
 ---
 
 Em Fortnite Infinite, uma vitória no Battle Royale pode iniciar uma sequência. A principal diferença aparece na partida seguinte: um Infinite entra com o equipamento usado na vitória em uma partida que já estava em andamento. Veja o que acontece ao continuar e quando vale pausar.
