@@ -13,10 +13,10 @@ editorial:
   importance: major
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-11
-atualizacao: 2026-12-11
-imagem: /images/artigos/the-game-awards-2026-anuncios-trailers.webp
-textoAlternativo: Foguete geométrico em órbita azul.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/the-game-awards-2026-anuncios-trailers-geometria-propria.webp
+textoAlternativo: "Tela de vídeo desenhada com linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Epic Games Store — seleção oficial
     url: https://store.epicgames.com/events/the-game-awards/?lang=en-US
@@ -33,6 +33,8 @@ relacionados:
 ---
 
 O pós-evento de 10 de dezembro trouxe trailers, estreias de temporada e prévias de jogos. Antes de marcar o calendário, vale separar as datas confirmadas dos títulos que apareceram apenas em vídeo.
+
+Para acompanhar um jogo anunciado, registre o link oficial e classifique o prazo como data, janela ou sem previsão. Uma janela de lançamento pede nova conferência antes de planejar compra ou instalação.
 
 ## Datas para anotar
 

@@ -3,11 +3,13 @@ editorialId: "petit-planet-amizade-presentes"
 slug: "petit-planet-amistad-regalos"
 status: "published"
 reviewed: true
-sourceRevision: "343169e7ec71cb40991d8b4137151fb6bc2e607900f8f94d668ad19d302dfa20"
+sourceRevision: 55b950894491c6cb97b8f8f240c9e3083a7996804e664179df28beab0ea643d6
 title: "Amistad y regalos en Petit Planet: cómo conseguir Keepsakes"
 description: "Entiende Footprints, White Archiboos y los recuerdos de vecinos, y registra tus regalos y actividades compartidas."
 imageAlt: "Un regalo envuelto y dos tazas en un banco bajo las estrellas."
 ---
+
+Antes de regalar un objeto difícil de reponer, anota el nivel de vínculo y guarda el mensaje de la interacción. Si la reacción es ambigua, deja la preferencia sin confirmar.
 
 ## Cómo conseguir un recuerdo de un vecino
 

@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
-atualizacao: 2026-12-10
+atualizacao: 2026-12-28
 imagem: /images/artigos/petit-planet-guia-starsea.webp
 textoAlternativo: Vitrine imaginária de móveis e trajes sob uma cúpula estrelada.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
@@ -33,6 +33,8 @@ relacionados:
 ---
 
 Antes de gastar um apito em **Starsea Call**, confira o nome completo do item e decida o que você procura. Os eventos de lançamento de Petit Planet distribuem dois tipos de apito. Cada um tem uma finalidade diferente.
+
+Se seu objetivo é uma peça específica, abra a troca antes da seleção. Anote o preço em Curio Cloth e compare com seu saldo. A garantia de uma peça de Galactic Dreamseeker não garante o item que você escolheu.
 
 ## Qual apito usar
 

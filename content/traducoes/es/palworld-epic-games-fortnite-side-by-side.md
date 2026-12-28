@@ -3,14 +3,16 @@ editorialId: palworld-epic-games-fortnite-side-by-side
 slug: palworld-epic-games-fortnite-side-by-side
 status: published
 reviewed: true
-sourceRevision: 3afa9d7e54897af418c87f6b02ecfbd4c6c27090300017ce1d48c4b248b21d55
+sourceRevision: df7b446bb3e690fe9f4ceeb347482b2403b1f1e6673965cacc1c98ac66a360b4
 title: "Palworld en Epic Games Store: Side by Side y recompensas de Fortnite"
 description: Descubre las novedades de Palworld 1.1 y qué compras y cuentas
   vinculadas permiten recibir los cosméticos de Fortnite.
-imageAlt: Cohete estilizado sobre un panel azul
+imageAlt: "Dos bloques geométricos conectados"
 ---
 
 Palworld llegó a Epic Games Store con la versión 1.1, **Side by Side**. La actualización amplía la historia de los jefes de torre y añade misiones para reclutarlos como compañeros. La colaboración con Fortnite es un beneficio aparte que depende de una compra elegible de Palworld en Epic Games Store. Antes de elegir tienda, decide si buscas el juego, los cosméticos de Fortnite o ambos y comprueba qué cuenta de Epic utilizas para jugar a Fortnite.
+
+Antes de comprar, comprueba por separado el precio de Palworld y el beneficio cosmético. Si solo te interesa el cosmético, verifica que la cuenta de Epic vinculada sea la que usas en Fortnite.
 
 ## Qué cambia en Side by Side
 

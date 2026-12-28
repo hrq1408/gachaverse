@@ -3,14 +3,16 @@ editorialId: the-game-awards-2026-vencedores-gta-vi
 slug: the-game-awards-2026-winners-gta-vi
 status: published
 reviewed: true
-sourceRevision: d2197a8e3d573cf34a1a4e512b994fe29303a9478af608ec9c4318fc25d60a43
+sourceRevision: f16540203af7aa35c1d1e1a4a2e5530caad444adc62ab76bd564d1d7556579a2
 title: "The Game Awards 2026 winners: GTA VI takes Game of the Year"
 description: See the 2026 Game of the Year result and the winners for RPG,
   mobile, accessibility and other categories.
-imageAlt: Geometric trophy in a golden orbit.
+imageAlt: "Geometric trophy on an amber background"
 ---
 
 Grand Theft Auto VI won Game of the Year at the December 10 ceremony in Los Angeles. Epic’s tally credits the game with eight awards, including Manni L. Perez’s performance prize and the public vote.
+
+Start with the category when comparing results. A jury award and a public vote can answer different questions, even when the same games appear on both lists.
 
 ## Where GTA VI won
 

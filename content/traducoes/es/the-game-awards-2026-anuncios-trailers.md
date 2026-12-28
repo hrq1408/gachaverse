@@ -3,14 +3,16 @@ editorialId: the-game-awards-2026-anuncios-trailers
 slug: the-game-awards-2026-anuncios-trailers
 status: published
 reviewed: true
-sourceRevision: ed5122548e62e78d6e483d7b65f3403d94c36616c06ba61cebe85d553096d3ee
+sourceRevision: 12428a65948111d107288571458f6e762f220e4e8105f119e408ff2ffe4340eb
 title: "The Game Awards 2026: anuncios, tráilers y fechas confirmadas"
 description: Repasa lo mostrado de Kingdom Hearts IV, The Witcher 4, EXODUS,
   Metro 2039, BioShock, Marvel Rivals y Endfield.
-imageAlt: Cohete geométrico en una órbita azul.
+imageAlt: "Pantalla de vídeo dibujada con líneas"
 ---
 
 La gala del 10 de diciembre combinó avances de próximos juegos y actualizaciones que ya se pueden anotar en el calendario. Estas son las novedades de cada anuncio.
+
+Guarda el enlace oficial de cada juego y clasifica el plazo como fecha, ventana o sin anunciar. Vuelve a comprobar una ventana antes de planear una compra o instalación.
 
 ## Fechas para apuntar
 

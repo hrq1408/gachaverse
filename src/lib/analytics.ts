@@ -132,7 +132,7 @@ export function stopAnalytics() {
   ready = false;
   pending = [];
   entry = undefined;
-  lastPath = currentLocation = previousLocation = currentTitle = currentReferrer = currentPageUrl = '';
+  lastPath = lastMeasuredPath = currentLocation = previousLocation = currentTitle = currentReferrer = currentPageUrl = '';
   for (const cookie of document.cookie.split(';')) {
     const name = cookie.trim().split('=')[0];
     if (name === '_ga' || name === '_ga_' + measurementId?.slice(2)) {

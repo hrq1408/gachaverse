@@ -3,19 +3,19 @@ editorialId: epic-jogos-gratis-skull-and-bones-endfield
 slug: epic-free-games-skull-and-bones-endfield
 status: published
 reviewed: true
-sourceRevision: dc504e3161853e572f1a412a2c18384a98d5247872ce0d5b9a5309dc3074fb25
-title: "Epic freebies: Skull and Bones Deluxe and the Endfield bundle"
-description: Check the Skull and Bones Deluxe claim deadline and see how the
-  free Endfield add-on differs from a full-game giveaway.
+sourceRevision: 5fb0c8fa7bdb42a5670d05372a1a9b9a7947d5f5f1061c6a0b015b5a742a1009
+title: "Epic: Skull and Bones giveaway ended; Endfield bundle until January"
+description: The December giveaway ended. Check the Endfield add-on deadline and
+  how to verify your claimed edition.
 imageAlt: Geometric storefront in a green orbit.
 ---
 
-Epic is offering Skull and Bones Deluxe Edition to claim through December 17 at 11 a.m. ET (16:00 UTC). An Arknights: Endfield pack appears in the same promotion, with different terms.
+The Skull and Bones Deluxe Edition giveaway ended on December 17, 2026 at 16:00 UTC. Arknights: Endfield's Epic Special Bundle has a different deadline: **January 10, 2027 at 16:00 UTC (11 a.m. ET)**. An Endfield add-on is not another copy of Skull and Bones.
 
-## Claim the right edition
+## What can still be claimed
 
-Open the Deluxe Edition offer, check that the checkout total is zero in your region, then finish the order before the deadline. Check the edition in your library. The deadline is for claiming your copy, so you can install later.
+The [official add-on listing](https://store.epicgames.com/p/arknightsendfield-holiday-sale-983d83) lists 10,000 T-Creds, 10 Intermediate Combat Records and 10 Arms INSP Sets. Endfield is free to play; this bundle adds resources rather than another game. Sign into the account you play on, open the add-on offer and verify the checkout is still free. The listing specifies Windows; do not assume another platform or account shares the entitlement.
 
-## What the Endfield bundle is for
+## If you claimed Skull and Bones
 
-The Endfield base game is free to play. Its Epic Special Bundle is an add-on listing 10,000 T-Creds, 10 Intermediate Combat Records and 10 Arms INSP Sets. Look in the store’s add-ons section. Use the [free games hub](/en/free-games/) to distinguish giveaways from permanent free games.
+Check the library of the Epic account you used during the promotion. If Deluxe Edition is present, there is no need to buy it again. The official edition page describes a progression boost as well as the base game and warns that activating it permanently replaces an active boost. Check that consequence before activating it. If you missed the deadline, the old offer does not entitle you to a copy now. Check the current edition and checkout rather than assuming a temporary giveaway is a permanently free game. See the [free games hub](/en/free-games/) for other offers.

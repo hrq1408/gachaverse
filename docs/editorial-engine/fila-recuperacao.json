@@ -15,45 +15,49 @@
         "fontes": [
           "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
           "https://www.fortnite.com/@epic/battle-royale"
-        ]
+        ],
+        "revisao": "Verificados os requisitos dos trajes e o total de presentes; acrescentado cálculo prático nas três versões. Publicação e direitos da capa a confirmar."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "xbox-lancamentos-21-a-25-dezembro-2026",
-      "status": "revisao-validada-localmente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/xbox-lancamentos-21-a-25-dezembro-2026/",
         "/en/guides/xbox-releases-december-21-25-2026/",
         "/es/guias/xbox-lanzamientos-21-a-25-diciembre-2026/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "41d7f36",
         "inventarioAnterior": null,
         "fontes": [
           "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
           "https://www.xbox.com/en-us/games/xbox-play-anywhere",
           "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/"
         ],
-        "revisao": "Calendário histórico e distinção entre Play Anywhere e catálogo de Game Pass."
+        "revisao": "Calendário histórico e distinção entre Play Anywhere e catálogo de Game Pass.",
+        "deploy": "52214715523"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "genshin-impact-7-3-discord-quest",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/genshin-impact-7-3-discord-quest/",
         "/en/guides/genshin-7-3-discord-quest/",
         "/es/guias/genshin-7-3-mision-discord/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "a8bf3f7",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.hoyolab.com/article/47832778",
           "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ"
-        ]
+        ],
+        "deploy": "52332681709",
+        "revisao": "Prazos de participação e resgate da missão do Discord e servidores elegíveis, revisados nos três idiomas."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -71,25 +75,34 @@
         "fontes": [
           "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
           "https://store.epicgames.com/p/palworld-faq-90cf12/"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/palworld-epic-games-fortnite-side-by-side.svg",
+          "publico": "/images/artigos/palworld-epic-games-fortnite-side-by-side-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-starry-surprise-day-natal-2026",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-starry-surprise-day-natal-2026/",
         "/en/guides/petit-planet-starry-surprise-day-holiday-code/",
         "/es/guias/petit-planet-starry-surprise-day-codigo-navidad/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "2481067",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.hoyolab.com/article/47798202",
           "https://www.hoyolab.com/article/47812011"
-        ]
+        ],
+        "revisao": "Prazo encerrado indicado na abertura nos três idiomas. Código e validade sem confirmação no aviso.",
+        "deploy": "52271493783"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -164,7 +177,14 @@
         "fontes": [
           "https://store.steampowered.com/app/2707930/Palia/",
           "https://store.steampowered.com/app/2325290/Sky_Children_of_the_Light/"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/jogos-cozy-gratuitos-palia-sky.svg",
+          "publico": "/images/artigos/jogos-cozy-gratuitos-palia-sky-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -184,7 +204,14 @@
           "https://www.youtube.com/watch?v=N5bYI5AH5as",
           "https://wutheringwaves.kurogames.com/pt-BR/main/news/detail/5917",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/5930"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/wuthering-waves-4-0-cyberpunk-preparacao.svg",
+          "publico": "/images/artigos/wuthering-waves-4-0-cyberpunk-preparacao-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -202,7 +229,14 @@
         "fontes": [
           "https://www.marvelrivals.com/gameupdate/20261209/41548_1322474.html",
           "https://thewaltdisneycompany.com/news/game-awards-kingdom-hearts-star-wars/"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/marvel-rivals-dracula-doctor-doom-temporadas.svg",
+          "publico": "/images/artigos/marvel-rivals-dracula-doctor-doom-temporadas-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -221,26 +255,35 @@
           "https://www.youtube.com/watch?v=7xexUq5np-8",
           "https://endfield.gryphline.com/en-us/news/7011",
           "https://endfield.gryphline.com/en-us/news/0740"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/arknights-endfield-versao-2-0-o-que-muda.svg",
+          "publico": "/images/artigos/arknights-endfield-versao-2-0-o-que-muda-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "epic-jogos-gratis-skull-and-bones-endfield",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/epic-jogos-gratis-skull-and-bones-endfield/",
         "/en/guides/epic-free-games-skull-and-bones-endfield/",
         "/es/guias/epic-juegos-gratis-skull-and-bones-endfield/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": null,
         "fontes": [
-          "https://store.epicgames.com/?lang=en-US",
-          "https://www.youtube.com/watch?v=tdUF_o9LLwk",
+          "https://store.epicgames.com/p/skull-and-bones?lang=pt-BR",
+          "https://store.epicgames.com/p/skull-and-bones--deluxe-edition?lang=pt-BR",
           "https://store.epicgames.com/p/arknightsendfield-holiday-sale-983d83"
-        ]
+        ],
+        "revisao": "Oferta encerrada de Skull and Bones; prazo e condições do complemento de Endfield conferidos na loja oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -258,7 +301,14 @@
         "fontes": [
           "https://press.na.square-enix.com/THE-GAME-AWARDS-2026-NEW-FINAL-FANTASY-VII-REVELATION-TRAILER-AND-COLL",
           "https://www.youtube.com/watch?v=T5qF29xPdNY"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/honkai-star-rail-final-fantasy-vii-tifa.svg",
+          "publico": "/images/artigos/honkai-star-rail-final-fantasy-vii-tifa-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -279,7 +329,14 @@
           "https://blog.playstation.com/2026/09/03/metro-2039-launches-february-4-2027-ps5-pro-gameplay-revealed",
           "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
           "https://www.youtube.com/watch?v=7xexUq5np-8"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/the-game-awards-2026-anuncios-trailers.svg",
+          "publico": "/images/artigos/the-game-awards-2026-anuncios-trailers-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -298,7 +355,14 @@
           "https://thegameawards.com/categories/game-of-the-year?nid=cG9zdDoxODA0",
           "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list",
           "https://thegameawards.com/brackets/players-voice?pubDate=20251208"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/the-game-awards-2026-vencedores-gta-vi.svg",
+          "publico": "/images/artigos/the-game-awards-2026-vencedores-gta-vi-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -318,7 +382,14 @@
           "https://www.epicgames.com/help/c-34254770/c-39884448/what-is-changing-in-fortnite-crew-on-december-5-2026-a19484226",
           "https://www.epicgames.com/help/c-34254770/c-39884448/a10258427",
           "https://news.xbox.com/en-us/2025/11/14/fortnite-crew-xbox-game-pass-ultimate-pc-play-anywhere/"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/fortnite-crew-niveis-v-bucks.svg",
+          "publico": "/images/artigos/fortnite-crew-niveis-v-bucks-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -355,7 +426,14 @@
         "fontes": [
           "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
           "https://www.playstation.com/pt-br/ps-plus/"
-        ]
+        ],
+        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/playstation-plus-dezembro-2026-extra-ou-deluxe.svg",
+          "publico": "/images/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe-geometria-propria.webp",
+          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -393,26 +471,29 @@
         "fontes": [
           "https://www.warframe.com/pt-br/tennobaum",
           "https://www.warframe.com/pt-br/tau/events"
-        ]
+        ],
+        "revisao": "Corrigida a entrega por metas e a regra de presentes entre plataformas em PT-BR, EN e ES. Publicação e direitos da capa a confirmar."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "marathon-symbiosis-acesso-aberto",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/marathon-symbiosis-acesso-aberto/",
         "/en/guides/marathon-symbiosis-open-play/",
         "/es/guias/marathon-symbiosis-acceso-abierto/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up",
           "https://www.youtube.com/watch?v=Jnoj3ePnL4s",
           "https://press.bungie.com/en-AU/Future-of-Marathon-Part-2-takes-players-deeper-into-Tau-Ceti-and-shows"
-        ]
+        ],
+        "revisao": "Encerramento da semana gratuita e retenção do progresso na compra confirmados pela Bungie. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -439,19 +520,21 @@
     },
     {
       "id": "warframe-prime-time-505-xenoflora",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/warframe-prime-time-505-xenoflora/",
         "/en/guides/warframe-prime-time-505-xenoflora-badge/",
         "/es/guias/warframe-prime-time-505-insignia-xenoflora/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://forums.warframe.com/topic/1534442-community-stream-schedule-december-7-13-2026/",
-          "https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-starts-december-9/"
-        ]
+          "https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-concluded/"
+        ],
+        "revisao": "Campanha encerrada confirmada no fórum oficial; distinção de emblemas e regras. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -539,14 +622,14 @@
     },
     {
       "id": "genshin-impact-7-3-banners-eventos",
-      "status": "revisao-validada-localmente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/genshin-impact-7-3-banners-eventos/",
         "/en/guides/genshin-impact-7-3-banners-events/",
         "/es/guias/genshin-impact-7-3-banners-eventos/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "94b5bd0",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.youtube.com/watch?v=OCC5F4cqTdc",
@@ -563,7 +646,8 @@
           "https://genshin.hoyoverse.com/en/news/detail/168308",
           "https://genshin.hoyoverse.com/m/en/news/detail/168361"
         ],
-        "revisao": "Horários oficiais das Orações e do resgate web, com decisão prática entre fases nos três idiomas."
+        "revisao": "Horários oficiais das Orações e do resgate web, com decisão prática entre fases nos três idiomas.",
+        "deploy": "52215337378"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -653,19 +737,21 @@
     },
     {
       "id": "petit-planet-archiboo-gratis",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-archiboo-gratis/",
         "/en/guides/petit-planet-free-archiboo/",
         "/es/guias/petit-planet-archiboo-gratis/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47616708",
           "https://www.hoyolab.com/article/47276633"
-        ]
+        ],
+        "revisao": "Prazo encerrado confirmado, retirada tardia sem confirmação oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -684,7 +770,8 @@
           "https://www.hoyolab.com/article/47663555",
           "https://hypewire.fyi/petit-planet/petit-planet-latest-update/",
           "https://www.hoyolab.com/article/47616708"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -828,22 +915,22 @@
     },
     {
       "id": "the-game-awards-2026",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/the-game-awards-2026/",
         "/en/guides/the-game-awards-2026/",
         "/es/guias/the-game-awards-2026/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://thegameawards.com/watch",
           "https://thegameawards.com/faq",
-          "https://www.youtube.com/watch?v=_e0oJSfmIFU",
-          "https://thegameawards.com/nominees",
-          "https://www.nintendo.com/us/whatsnew/congrats-to-the-game-awards-2026-nominees/"
-        ]
+          "https://thegameawards.com/winners/game-of-the-year"
+        ],
+        "revisao": "Cerimônia e votação encerradas, resultado oficial e regras conferidos. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -881,7 +968,8 @@
         "fontes": [
           "https://www.hoyolab.com/article/47586862",
           "https://petitplanethq.com/neighbors/"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -899,7 +987,8 @@
         "fontes": [
           "https://www.hoyolab.com/article/47632239",
           "https://www.hoyolab.com/article/47645520"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -922,7 +1011,8 @@
           "https://www.hoyolab.com/article/47709183",
           "https://petitplanetwiki.net/codes/",
           "https://planet.hoyoverse.com/en-us/?shareCode=CJ73QZ2N"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -963,7 +1053,8 @@
           "https://petitplanethq.com/neighbors/",
           "https://www.hoyolab.com/article/47725262",
           "https://planet.hoyoverse.com/en-us/news/168255"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -985,7 +1076,8 @@
           "https://planet.hoyoverse.com/en-us/?shareCode=CJ73QZ2N",
           "https://planet.hoyoverse.com/en-us/redeem",
           "https://planet.hoyoverse.com/en-us/news/168410"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1024,7 +1116,8 @@
           "https://planet.hoyoverse.com/en-us/news?detail=167465",
           "https://www.youtube.com/watch?v=ypg1DfW5gOI",
           "https://planet.hoyoverse.com/en-us/news?detail=167105"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1066,7 +1159,8 @@
           "https://www.youtube.com/watch?v=ypg1DfW5gOI",
           "https://www.youtube.com/watch?v=APPc11eocMM",
           "https://www.hoyolab.com/article/47653349"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1088,7 +1182,8 @@
           "https://www.hoyolab.com/article/47645566",
           "https://www.hoyolab.com/article/47645561",
           "https://planet.hoyoverse.com/en-us/home?gacha=1"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1126,7 +1221,8 @@
           "https://planet.hoyoverse.com/en-us/home?tab=1",
           "https://www.hoyolab.com/article/42118602",
           "https://petitplanethq.com/neighbors/"
-        ]
+        ],
+        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1149,18 +1245,20 @@
     },
     {
       "id": "hsr-4-7-banners-fase-2",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/hsr-4-7-banners-fase-2/",
         "/en/guides/hsr-4-7-banners-fase-2/",
         "/es/guias/hsr-4-7-banners-fase-2/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47618004?reply=1"
-        ]
+        ],
+        "revisao": "Fase II encerrada, tabela de personagens e Cones validada no aviso oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },

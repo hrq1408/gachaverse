@@ -13,10 +13,10 @@ editorial:
   importance: routine
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
-atualizacao: 2026-12-10
-imagem: /images/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe.webp
-textoAlternativo: Ilustração editorial de um foguete contornado sobre um fundo azul estrelado.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe-geometria-propria.webp
+textoAlternativo: "Dois cartões para comparar planos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: PlayStation.Blog — anúncio do Catálogo de Jogos de dezembro de 2026
     url: https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/
@@ -28,6 +28,8 @@ relacionados:
 ---
 
 Vale mudar de plano para jogar Astro Bot ou os clássicos de dezembro? A Sony anunciou 15 de dezembro de 2026 como data geral de entrada dos jogos, com exceções por mercado. Até a conferência de 10 de dezembro, o anúncio não informava um horário de liberação para Brasília nem uma data de saída para os títulos citados.
+
+Escolha primeiro os jogos que pretende jogar e confira a inclusão de cada um no seu país. Se todos já estiverem no plano Extra, compare o preço do Deluxe apenas com os benefícios adicionais que você usaria.
 
 ## Confira a edição disponível para seu console
 
