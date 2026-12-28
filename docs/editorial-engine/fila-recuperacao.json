@@ -21,7 +21,7 @@
     },
     {
       "id": "xbox-lancamentos-21-a-25-dezembro-2026",
-      "status": "pendente",
+      "status": "revisao-validada-localmente",
       "urls": [
         "/artigos/xbox-lancamentos-21-a-25-dezembro-2026/",
         "/en/guides/xbox-releases-december-21-25-2026/",
@@ -34,7 +34,8 @@
           "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
           "https://www.xbox.com/en-us/games/xbox-play-anywhere",
           "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/"
-        ]
+        ],
+        "revisao": "Calendário histórico e distinção entre Play Anywhere e catálogo de Game Pass."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1700,7 +1701,7 @@
     },
     {
       "id": "honkai-star-rail-evoluir-personagens",
-      "status": "revisao-validada-localmente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/honkai-star-rail-evoluir-personagens/",
         "/en/guides/honkai-star-rail-upgrade-characters/",
@@ -1713,7 +1714,8 @@
           "https://www.prydwen.gg/star-rail/guides/character-progression",
           "https://www.prydwen.gg/star-rail/guides/early-progression/",
           "https://www.icy-veins.com/honkai-star-rail/trailblaze-and-equilibrium-level"
-        ]
+        ],
+        "deploy": "52169529209"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1739,7 +1741,7 @@
     },
     {
       "id": "honkai-star-rail-jades-estelares",
-      "status": "revisao-validada-localmente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/honkai-star-rail-jades-estelares/",
         "/en/guides/honkai-star-rail-stellar-jade/",
@@ -1754,7 +1756,8 @@
           "https://www.prydwen.gg/star-rail/guides/early-progression/",
           "https://www.icy-veins.com/honkai-star-rail/daily-training",
           "https://hsr.hoyoverse.com/gift"
-        ]
+        ],
+        "deploy": "52169529209"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },

@@ -3,10 +3,10 @@ editorialId: silver-palace-30-invocacoes-boas-vindas
 slug: silver-palace-30-tiradas-gratis-bienvenida
 status: published
 reviewed: true
-sourceRevision: d207e9142435ca283a522ceffbdd04c7950360cde60ee296226a1275eaf59f70
+sourceRevision: 00da9dc8ff0ff9fef21c2c7052f524a1a4d9533822c7495321f664ffde050cfa
 title: "Silver Palace: cómo reclamar 30 tiradas gratis por correo"
 description: "Desbloquea el correo antes del mantenimiento del 25 de enero para recibir 20 Judgement Shots y 10 Deduction Shots."
-imageAlt: Ilustración geométrica de los regalos de bienvenida.
+imageAlt: "Una caja de regalo con lazo sobre un fondo ciruela."
 ---
 
 Si empezaste después del 17 de diciembre, aún puedes recibir los tres envíos de bienvenida. Desbloquea el correo antes del 25 de enero de 2027 a las 05:59:59 (UTC+8) y comprueba por separado el vencimiento de cada mensaje.

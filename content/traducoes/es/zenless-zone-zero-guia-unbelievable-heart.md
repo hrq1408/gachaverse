@@ -3,11 +3,11 @@ editorialId: zenless-zone-zero-unbelievable-heart
 slug: zenless-zone-zero-guia-unbelievable-heart
 status: published
 reviewed: true
-sourceRevision: c35ba4e6fc443a8007f7ba59f2dc2656e3b3384d23d90f80697ec2cd406d14d3
+sourceRevision: 61409d18247f5a7f3b5f2a78d18007e4fc8df50c731341b67e8bcfa853db961d
 title: "Unbelievable Heart en Zenless Zone Zero: cómo leer las 14 notas"
 description: Consulta fechas, requisitos, Heart Cards, Battery Charge y
   recompensas del evento Unbelievable Heart de Zenless Zone Zero.
-imageAlt: Un cofre geométrico sobre un fondo estrellado.
+imageAlt: "Un sobre y un corazón dibujados con líneas rosadas."
 ---
 
 Unbelievable Heart! estará disponible desde el 16 de diciembre de 2026 a las 10:00 hasta el 4 de enero de 2027 a las 03:59, en el horario del servidor. HoYoverse confirma hasta 14 notas y dos maneras de avanzar: iniciar sesión y gastar Battery Charge por primera vez en el día. Consulta el reloj de tu servidor antes de dejar las últimas lecturas para enero.

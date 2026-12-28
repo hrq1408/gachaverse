@@ -14,9 +14,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-15
 atualizacao: 2026-12-15
-imagem: /images/artigos/silver-palace-30-invocacoes-boas-vindas.webp
-textoAlternativo: Ilustração geométrica de presentes de boas-vindas.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/silver-palace-30-invocacoes-boas-vindas-arte-propria.webp
+textoAlternativo: "Caixa de presente com laço sobre fundo ameixa."
+legendaImagem: Ilustração vetorial original do GachaVerse.
 versao: "1.0"
 fontes:
   - titulo: Elementa — A Welcome Gift for Detectives
