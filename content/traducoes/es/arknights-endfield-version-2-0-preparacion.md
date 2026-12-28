@@ -3,14 +3,16 @@ editorialId: arknights-endfield-versao-2-0-o-que-muda
 slug: arknights-endfield-version-2-0-preparacion
 status: published
 reviewed: true
-sourceRevision: ebb19867dec225e3e14c04be946406de568744f0293463d99e6b71716d7728cb
+sourceRevision: fbfbed0b5a9ec592870b71d03c40d76952995e62fd0cf748dc85429b90ff8851
 title: "Arknights: Endfield 2.0: cómo prepararte para el próximo capítulo"
 description: Descubre qué confirma el avance de Endfield 2.0 y qué requisitos y
   plazos conviene comprobar en la versión actual.
-imageAlt: Estandarte geométrico magenta en órbita.
+imageAlt: "Dos módulos unidos por una flecha"
 ---
 
 GRYPHLINE mostró el próximo capítulo de Arknights: Endfield en The Game Awards. Antes de cambiar tus planes de reclutamiento, distingue los eventos vigentes de las funciones anunciadas.
+
+Si aún estás avanzando, enumera los recursos que puedes conseguir en la versión actual. Separa las novedades del tráiler hasta que el juego o un comunicado confirme los requisitos.
 
 ## Qué presenta el tráiler
 

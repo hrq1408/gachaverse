@@ -3,14 +3,16 @@ editorialId: wuthering-waves-4-0-cyberpunk-preparacao
 slug: wuthering-waves-4-0-cyberpunk-rerun-preparation
 status: published
 reviewed: true
-sourceRevision: 9776309a728685e0579c6f757be96180882ea55ca3344cbe5eeab3a6966104c9
+sourceRevision: df35683dc604f522297ebaf60b55514341130967caa8aec73e5e56d0e2cdb871
 title: "Wuthering Waves 4.0: how to prepare for the Cyberpunk rerun"
 description: "See what Kuro confirmed for the Cyberpunk: Edgerunners rerun in
   Wuthering Waves 4.0 and decide which resources to save before the update."
-imageAlt: A geometric banner on a pink and purple star field.
+imageAlt: "Angular waveform on a violet background"
 ---
 
 Kuro Games has announced the return of the Cyberpunk: Edgerunners collaboration in Wuthering Waves 4.0. The official trailer sets December 22, 2026 in UTC+8 for the launch of the new chapter. If you are deciding whether to spend before Version 3.8 ends, separate the deadlines you can already act on from the details you will need to check in the collaboration menus.
+
+If you can fund only one target, write down each banner’s currency before comparing balances. Count a version reward in your budget once you can collect it.
 
 ## What is coming back
 

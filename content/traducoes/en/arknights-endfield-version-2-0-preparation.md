@@ -3,14 +3,16 @@ editorialId: arknights-endfield-versao-2-0-o-que-muda
 slug: arknights-endfield-version-2-0-preparation
 status: published
 reviewed: true
-sourceRevision: ebb19867dec225e3e14c04be946406de568744f0293463d99e6b71716d7728cb
+sourceRevision: fbfbed0b5a9ec592870b71d03c40d76952995e62fd0cf748dc85429b90ff8851
 title: "Arknights: Endfield 2.0: how to prepare for the next chapter"
 description: See what the Endfield 2.0 trailer confirmed and which quest and
   event deadlines to check in the current version.
-imageAlt: Geometric magenta banner in orbit.
+imageAlt: "Two modules joined by an arrow"
 ---
 
 GRYPHLINE showed the next Arknights: Endfield chapter at The Game Awards. Before changing your recruitment plans, sort confirmed current events from upcoming features.
+
+If you are still progressing, list the resources you can obtain in the current version. Keep trailer announcements separate until the game or a notice confirms the requirements.
 
 ## What the trailer confirmed
 

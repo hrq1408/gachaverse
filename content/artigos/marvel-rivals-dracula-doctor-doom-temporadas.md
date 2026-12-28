@@ -13,10 +13,10 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-12
-atualizacao: 2026-12-12
-imagem: /images/artigos/marvel-rivals-dracula-doctor-doom-temporadas.webp
-textoAlternativo: Emblema geométrico violeta em órbita.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+atualizacao: 2026-12-28
+imagem: /images/artigos/marvel-rivals-dracula-doctor-doom-temporadas-geometria-propria.webp
+textoAlternativo: "Calendário ilustrado com dois espaços"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Marvel Rivals — notas da temporada 11.5
     url: https://www.marvelrivals.com/gameupdate/20261209/41548_1322474.html
@@ -27,6 +27,8 @@ relacionados:
 ---
 
 Dracula entra no elenco de Marvel Rivals na temporada 11.5, em 11 de dezembro. A temporada 12, The Emperor Returns, começa em 8 de janeiro de 2027 e acompanha Doctor Doom. Eis o que conferir antes da troca de temporada.
+
+No calendário, faça duas entradas: o conteúdo da 11.5 que você consegue usar agora e o anúncio de janeiro que ainda precisa de confirmação no jogo. Assim, a data de uma temporada não vira por engano a data de estreia de um personagem.
 
 ## O que fazer na 11.5
 

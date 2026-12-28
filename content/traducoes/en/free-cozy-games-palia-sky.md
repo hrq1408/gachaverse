@@ -3,15 +3,17 @@ editorialId: jogos-cozy-gratuitos-palia-sky
 slug: free-cozy-games-palia-sky
 status: published
 reviewed: true
-sourceRevision: 565f0ae697b8893f5a1b2ddaff41c3f531b18964448f32964e9fa31063f2fef5
+sourceRevision: 9d64b9ffcfd59465544b8ae70eb9f777653926b0eedcec4d043b844110c326d4
 title: "Free cozy games like Petit Planet: Palia or Sky?"
 description: Compare Palia and Sky, two free-to-play cozy games. Learn which
   suits home decoration or exploring with friends and what the free download
   includes.
-imageAlt: An abstract compass against a starry sky.
+imageAlt: "Mountains and sun drawn with lines"
 ---
 
 If you enjoy Petit Planet, start by deciding what you want from a second game. Pick Palia for a home you can gradually make your own, a gathering routine, and familiar villagers. Consider Sky: Children of the Light for scenic outings with friends where flying takes precedence over decorating. Both publishers offer the base game as a free download on Steam.
+
+Choose by what you want to do next: tending a space of your own points to Palia, while arranging an exploration session with a friend points to Sky.
 
 ## Choose Palia if you want a place of your own
 

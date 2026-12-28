@@ -3,15 +3,17 @@ editorialId: fortnite-crew-niveis-v-bucks
 slug: fortnite-crew-niveles-pavos
 status: published
 reviewed: true
-sourceRevision: 89e8bf61d5f32909db5e31ddcd7c4626fda5481e308415b522df61a5836bfb94
+sourceRevision: 3809790f9602f0ca473ab6606403f6eafac785116e54802e7c7d7a1e68fa0d63
 title: "Club de Fortnite: niveles de paVos y reactivación en diciembre"
 description: "Consulta los paVos mensuales de cada nivel, el plazo de reactivación de diciembre y si Xbox Game Pass Ultimate ya incluye el Club de Fortnite."
-imageAlt: Ilustración geométrica original de un escaparate en una órbita verde.
+imageAlt: "Escalera de tres niveles con flecha"
 ---
 
 El Club de Fortnite cambió el 5 de diciembre de 2026. Ahora los paVos mensuales dependen del tiempo que lleves pagando sin interrupciones. Comprueba tu nivel antes de reactivar o renovar.
 
 Si ya tienes Xbox Game Pass Ultimate, el Club de Fortnite está incluido. Abre Fortnite con la cuenta de Epic vinculada a tu perfil de Xbox y revisa la pestaña Club antes de pagar otra suscripción. Si ya pagas el Club por separado, comprueba qué plataforma gestiona el cobro antes de cambiar la renovación.
+
+Antes de renovar, compara los beneficios de tu cuenta con los que piensas usar. Anota el próximo cobro para decidir a tiempo, sin dar por hecho que una oferta antigua se aplique a tu suscripción.
 
 ## PaVos mensuales por nivel
 
