@@ -18,4 +18,4 @@ Choose an item in the in-game Market, select the gift option next to the purchas
 
 ## When rewards arrive
 
-Gifts count toward community milestones. Digital Extremes plans to send unlocked rewards to the in-game inbox on January 6. The announced items include the Thornbak Solstice Skin and the Community Tennobaum Brysko Glyph.
+Gifts count toward community milestones. Digital Extremes delivers rewards to the in-game inbox as milestones are reached. Check for rewards already delivered and log in again after the event to claim your items. You can send gifts across platforms even if you have not enabled Cross Platform Save. The announced items include the Thornbak Solstice Skin and the Community Tennobaum Brysko Glyph.

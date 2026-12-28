@@ -19,4 +19,4 @@ Elige un artículo en el Mercado del juego, selecciona la opción de regalo junt
 
 ## Cuándo llegan las recompensas
 
-Los regalos cuentan para las metas de la comunidad. Digital Extremes prevé enviar las recompensas desbloqueadas el 6 de enero a la bandeja de entrada del juego. Entre los artículos anunciados figuran el diseño Solsticio de Thornbak y el glifo Brysko Tennobaum de la comunidad.
+Los regalos cuentan para las metas de la comunidad. Digital Extremes envía las recompensas al buzón del juego a medida que se alcanzan las metas. Revisa si ya tienes recompensas en el buzón y vuelve a entrar al terminar el evento para recogerlas. Puedes enviar regalos entre plataformas aunque no hayas activado el guardado multiplataforma. Entre los artículos anunciados figuran el diseño Solsticio de Thornbak y el glifo Brysko Tennobaum de la comunidad.
