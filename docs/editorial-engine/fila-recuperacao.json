@@ -21,21 +21,22 @@
     },
     {
       "id": "xbox-lancamentos-21-a-25-dezembro-2026",
-      "status": "revisao-validada-localmente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/xbox-lancamentos-21-a-25-dezembro-2026/",
         "/en/guides/xbox-releases-december-21-25-2026/",
         "/es/guias/xbox-lanzamientos-21-a-25-diciembre-2026/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "41d7f36",
         "inventarioAnterior": null,
         "fontes": [
           "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
           "https://www.xbox.com/en-us/games/xbox-play-anywhere",
           "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/"
         ],
-        "revisao": "Calendário histórico e distinção entre Play Anywhere e catálogo de Game Pass."
+        "revisao": "Calendário histórico e distinção entre Play Anywhere e catálogo de Game Pass.",
+        "deploy": "52214715523"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -77,7 +78,7 @@
     },
     {
       "id": "petit-planet-starry-surprise-day-natal-2026",
-      "status": "pendente",
+      "status": "revisao-validada-localmente",
       "urls": [
         "/artigos/petit-planet-starry-surprise-day-natal-2026/",
         "/en/guides/petit-planet-starry-surprise-day-holiday-code/",
@@ -89,7 +90,8 @@
         "fontes": [
           "https://www.hoyolab.com/article/47798202",
           "https://www.hoyolab.com/article/47812011"
-        ]
+        ],
+        "revisao": "Prazo encerrado indicado na abertura nos três idiomas. Código e validade sem confirmação no aviso."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -539,14 +541,14 @@
     },
     {
       "id": "genshin-impact-7-3-banners-eventos",
-      "status": "revisao-validada-localmente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/genshin-impact-7-3-banners-eventos/",
         "/en/guides/genshin-impact-7-3-banners-events/",
         "/es/guias/genshin-impact-7-3-banners-eventos/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "94b5bd0",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.youtube.com/watch?v=OCC5F4cqTdc",
@@ -563,7 +565,8 @@
           "https://genshin.hoyoverse.com/en/news/detail/168308",
           "https://genshin.hoyoverse.com/m/en/news/detail/168361"
         ],
-        "revisao": "Horários oficiais das Orações e do resgate web, com decisão prática entre fases nos três idiomas."
+        "revisao": "Horários oficiais das Orações e do resgate web, com decisão prática entre fases nos três idiomas.",
+        "deploy": "52215337378"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
