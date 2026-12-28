@@ -3,13 +3,15 @@ editorialId: petit-planet-starsea-call
 slug: petit-planet-starsea-call
 status: published
 reviewed: true
-sourceRevision: 0bf771050d7f08604038dee10e58655bac3e3df07cdfec9e7006ab2c1e50dd91
+sourceRevision: 8e3ecadc72eb79a37fbfbd80a5aa093e085019a2abc747377d2f233ee9fdc780
 title: "Starsea Call en Petit Planet: silbatos, atuendos y muebles"
 description: Distingue los Sea Whistles de los Curio Sea Whistles, consigue silbatos gratis y consulta los plazos de Starsea Call.
 imageAlt: Exposición imaginaria de muebles y atuendos bajo una cúpula estrellada.
 ---
 
 Antes de gastar un silbato en **Starsea Call**, comprueba el nombre completo del objeto y decide qué quieres conseguir. Los eventos de lanzamiento de Petit Planet reparten dos tipos de silbatos, cada uno con un uso distinto.
+
+Si buscas una pieza concreta, abre el canje antes de tirar. Compara su precio en Curio Cloth con tu saldo. La garantía de una pieza de Galactic Dreamseeker no asegura el objeto que elegiste.
 
 ## Qué silbato usar
 

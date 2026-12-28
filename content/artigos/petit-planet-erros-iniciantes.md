@@ -9,7 +9,7 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
-atualizacao: 2026-12-18
+atualizacao: 2026-12-28
 imagem: /images/artigos/petit-planet-erros-iniciantes.webp
 textoAlternativo: Bolsa de viagem aberta com relógio e envelope num banco de estação.
 legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
@@ -31,6 +31,8 @@ relacionados:
   - petit-planet-starsea-call
   - petit-planet-recompensas-lancamento
 ---
+
+No checklist, separe a ação que habilita uma recompensa da ação que a recolhe. Assim, uma marca de participação não encerra por engano a tarefa de abrir o correio.
 
 ## O planeta parece vazio depois de entrar
 

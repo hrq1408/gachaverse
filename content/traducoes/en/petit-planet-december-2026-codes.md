@@ -3,13 +3,15 @@ editorialId: petit-planet-codigos-dezembro-2026
 slug: petit-planet-december-2026-codes
 status: published
 reviewed: true
-sourceRevision: 0bae42bbf01782586221505c7d409afc2ffd7c8b24ff418e41e87c0ef6e7cec7
+sourceRevision: 9499337fdac77df35166b6f7ff567d7e442651109b7bac9bd61d5f54bb7bea07
 title: Petit Planet codes for December 2026
 description: Check Petit Planet redemption codes, confirmed rewards, deadlines and how to redeem on the HoYoverse site.
 imageAlt: Green redemption ticket with lines and an orbit.
 ---
 
 In our **December 8, 2026** update, we separated officially announced codes from codes we are still checking. Use **Copy code** or open the official redemption page from any entry in the [Petit Planet code tracker](/en/codes/petit-planet/).
+
+If the redemption site confirms success, check the mailbox on the same character before submitting again. Mail already delivered and a code still available are separate situations.
 
 ## Officially announced codes
 
