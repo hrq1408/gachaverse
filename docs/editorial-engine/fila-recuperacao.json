@@ -42,19 +42,21 @@
     },
     {
       "id": "genshin-impact-7-3-discord-quest",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/genshin-impact-7-3-discord-quest/",
         "/en/guides/genshin-7-3-discord-quest/",
         "/es/guias/genshin-7-3-mision-discord/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "a8bf3f7",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.hoyolab.com/article/47832778",
           "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ"
-        ]
+        ],
+        "deploy": "52332681709",
+        "revisao": "Prazos de participação e resgate da missão do Discord e servidores elegíveis, revisados nos três idiomas."
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -230,21 +232,22 @@
     },
     {
       "id": "epic-jogos-gratis-skull-and-bones-endfield",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/epic-jogos-gratis-skull-and-bones-endfield/",
         "/en/guides/epic-free-games-skull-and-bones-endfield/",
         "/es/guias/epic-juegos-gratis-skull-and-bones-endfield/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": null,
         "fontes": [
           "https://store.epicgames.com/p/skull-and-bones?lang=pt-BR",
           "https://store.epicgames.com/p/skull-and-bones--deluxe-edition?lang=pt-BR",
           "https://store.epicgames.com/p/arknightsendfield-holiday-sale-983d83"
         ],
-        "revisao": "Oferta encerrada de Skull and Bones; prazo e condições do complemento de Endfield conferidos na loja oficial. Texto e traduções corrigidos em 28/12; publicação e proveniência documental da capa a confirmar."
+        "revisao": "Oferta encerrada de Skull and Bones; prazo e condições do complemento de Endfield conferidos na loja oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -403,21 +406,22 @@
     },
     {
       "id": "marathon-symbiosis-acesso-aberto",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/marathon-symbiosis-acesso-aberto/",
         "/en/guides/marathon-symbiosis-open-play/",
         "/es/guias/marathon-symbiosis-acceso-abierto/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up",
           "https://www.youtube.com/watch?v=Jnoj3ePnL4s",
           "https://press.bungie.com/en-AU/Future-of-Marathon-Part-2-takes-players-deeper-into-Tau-Ceti-and-shows"
         ],
-        "revisao": "Encerramento da semana gratuita e retenção do progresso na compra confirmados pela Bungie. Texto e traduções corrigidos em 28/12; publicação e proveniência documental da capa a confirmar."
+        "revisao": "Encerramento da semana gratuita e retenção do progresso na compra confirmados pela Bungie. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -444,20 +448,21 @@
     },
     {
       "id": "warframe-prime-time-505-xenoflora",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/warframe-prime-time-505-xenoflora/",
         "/en/guides/warframe-prime-time-505-xenoflora-badge/",
         "/es/guias/warframe-prime-time-505-insignia-xenoflora/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://forums.warframe.com/topic/1534442-community-stream-schedule-december-7-13-2026/",
           "https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-concluded/"
         ],
-        "revisao": "Campanha encerrada confirmada no fórum oficial; distinção de emblemas e regras. Texto e traduções corrigidos em 28/12; publicação e proveniência documental da capa a confirmar."
+        "revisao": "Campanha encerrada confirmada no fórum oficial; distinção de emblemas e regras. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -660,20 +665,21 @@
     },
     {
       "id": "petit-planet-archiboo-gratis",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-archiboo-gratis/",
         "/en/guides/petit-planet-free-archiboo/",
         "/es/guias/petit-planet-archiboo-gratis/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47616708",
           "https://www.hoyolab.com/article/47276633"
         ],
-        "revisao": "Prazo encerrado confirmado, retirada tardia sem confirmação oficial. Texto e traduções corrigidos em 28/12; publicação e proveniência documental da capa a confirmar."
+        "revisao": "Prazo encerrado confirmado, retirada tardia sem confirmação oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -836,21 +842,22 @@
     },
     {
       "id": "the-game-awards-2026",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/the-game-awards-2026/",
         "/en/guides/the-game-awards-2026/",
         "/es/guias/the-game-awards-2026/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://thegameawards.com/watch",
           "https://thegameawards.com/faq",
           "https://thegameawards.com/winners/game-of-the-year"
         ],
-        "revisao": "Cerimônia e votação encerradas, resultado oficial e regras conferidos. Texto e traduções corrigidos em 28/12; publicação e proveniência documental da capa a confirmar."
+        "revisao": "Cerimônia e votação encerradas, resultado oficial e regras conferidos. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1156,19 +1163,20 @@
     },
     {
       "id": "hsr-4-7-banners-fase-2",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/hsr-4-7-banners-fase-2/",
         "/en/guides/hsr-4-7-banners-fase-2/",
         "/es/guias/hsr-4-7-banners-fase-2/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "97bc3f2",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47618004?reply=1"
         ],
-        "revisao": "Fase II encerrada, tabela de personagens e Cones validada no aviso oficial. Texto e traduções corrigidos em 28/12; publicação e proveniência documental da capa a confirmar."
+        "revisao": "Fase II encerrada, tabela de personagens e Cones validada no aviso oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
+        "deploy": "52332681709"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
