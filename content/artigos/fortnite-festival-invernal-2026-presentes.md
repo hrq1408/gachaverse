@@ -14,7 +14,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-23
-atualizacao: 2026-12-23
+atualizacao: 2026-12-28
 imagem: /images/artigos/fortnite-festival-invernal-2026-presentes.webp
 textoAlternativo: Emblema editorial geométrico em órbita violeta.
 legendaImagem: Ilustração geométrica original do GachaVerse.
@@ -29,6 +29,8 @@ relacionados:
 ---
 
 O Festival Invernal 2026 de Fortnite vai de 17 de dezembro a 8 de janeiro de 2027. Os presentes ficam debaixo da árvore no Chalé do Atira-nozes. Se o seu objetivo é conseguir os trajes do evento, acompanhe quantos presentes já abriu: Renael é liberado no quarto, e Minúsculo, no oitavo.
+
+Para saber quantos presentes ainda precisa abrir, subtraia o total já aberto de 4 para Renael ou de 8 para Minúsculo. Se já atingiu o número exigido, confira o Vestiário antes de planejar outra visita. Os 14 presentes são o total da edição, não o requisito para liberar os dois trajes.
 
 ## O que fazer ao entrar no Fortnite
 
