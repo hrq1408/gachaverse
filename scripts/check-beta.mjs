@@ -146,6 +146,24 @@ try {
     await deployed(async()=>assert((await (await request(portal+guide)).text()).includes(tracker+'/')));
     // O sitemap pode chegar à borda alguns segundos depois do HTML; espera como nas outras conferências.
     const sitemap=await deployed(()=>checkSitemaps(portal,page));
+
+    // Estes guias perderam visibilidade em dezembro de 2026. Uma remoção
+    // intencional precisa atualizar esta lista junto com a decisão editorial.
+    const monitoredGuides = [
+      ['/artigos/fortnite-infinite-como-funciona-sequencia/', '/en/guides/fortnite-infinite-how-runs-work/', '/es/guias/fortnite-infinite-como-funcionan-rachas/'],
+      ['/artigos/genshin-anastasya-ou-danica/', '/en/guides/genshin-anastasya-vs-danica/', '/es/guias/genshin-anastasya-o-danica/'],
+      ['/artigos/zenless-zone-zero-unbelievable-heart/', '/en/guides/zenless-zone-zero-unbelievable-heart-guide/', '/es/guias/zenless-zone-zero-guia-unbelievable-heart/'],
+    ];
+    const monitoredAlternates = new Map();
+    for (const group of monitoredGuides) {
+      const urls = group.map(path => portal + path);
+      const alternates = Object.fromEntries(['pt-BR', 'en', 'es', 'x-default']
+        .map((language, index) => [language, urls[index % urls.length]]));
+      for (const url of urls) {
+        assert(sitemap.includes('<loc>' + url + '</loc>'), url + ' saiu do sitemap.');
+        monitoredAlternates.set(url, alternates);
+      }
+    }
     const articles=(await readdir('out/artigos',{withFileTypes:true})).filter(x=>x.isDirectory());
     assert(articles.length>=11);
     for(const a of articles){
@@ -188,6 +206,14 @@ try {
       }
       if (sitemap.includes('<loc>' + url + '</loc>')) {
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
+
+        if (monitoredAlternates.has(url)) {
+          const links = await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(tags =>
+            tags.map(tag => [tag.getAttribute('hreflang'), tag.href]));
+          const expected = monitoredAlternates.get(url);
+          assert.equal(links.length, Object.keys(expected).length, url + ' tem hreflang ausente ou duplicado.');
+          assert.deepEqual(Object.fromEntries(links), expected, url + ' tem hreflang divergente.');
+        }
         const robots = await page.locator('meta[name="robots" i], meta[name="googlebot" i]')
           .evaluateAll(tags => tags.map(tag => tag.getAttribute('content') ?? ''));
         robots.push(response.headers()['x-robots-tag'] ?? '');
