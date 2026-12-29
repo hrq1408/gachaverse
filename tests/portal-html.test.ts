@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { matchesPortalHtml } from '../scripts/portal-html.mjs';
+import { hasDifferentPortalBuild, matchesPortalHtml } from '../scripts/portal-html.mjs';
 
 const html = '<html><head><link rel="canonical" href="https://gachaversehub.com/"></head><body>Conteúdo<script src="/app.js"></script></body></html>';
 const beacon = '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vabc123" integrity="sha512-' +
@@ -20,4 +20,12 @@ test('aceita somente o beacon Cloudflare observado, se o restante coincide byte 
   assert.equal(matches(insert(html, beacon.replace('static.cloudflareinsights.com', 'example.com'))), false);
   assert.equal(matches(insert(html, beacon.replace('><\/script>', '>console.log(1)</script>'))), false);
   assert.equal(matches(html.replace('<body>', '<body>' + beacon)), false);
+});
+
+test('somente IDs de build distintos autorizam retentativa', () => {
+  const build = (id: string) => Buffer.from(String.raw`self.__next_f.push([1,"{\"b\":\"` + id + String.raw`\"}"])`);
+  const expected = build('next_build');
+  assert.equal(hasDifferentPortalBuild(expected, build('previous-build')), true);
+  assert.equal(hasDifferentPortalBuild(expected, Buffer.concat([build('next_build'), Buffer.from('alterado')])), false);
+  assert.equal(hasDifferentPortalBuild(expected, Buffer.from('sem identificador')), false);
 });

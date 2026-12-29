@@ -20,3 +20,13 @@ export function matchesPortalHtml(expected, response) {
   const withoutBeacon = html.slice(0, beacon.index) + html.slice(beacon.index + beacon[0].length);
   return Buffer.from(withoutBeacon).equals(expected);
 }
+
+export function portalBuildId(body) {
+  return /\\"b\\":\\"([A-Za-z0-9_-]{1,80})\\"/.exec(body.toString('utf8'))?.[1] ?? null;
+}
+
+export function hasDifferentPortalBuild(expected, served) {
+  const expectedId = portalBuildId(expected);
+  const servedId = portalBuildId(served);
+  return Boolean(expectedId && servedId && expectedId !== servedId);
+}
