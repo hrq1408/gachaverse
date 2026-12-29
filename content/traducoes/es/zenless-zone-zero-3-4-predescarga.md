@@ -3,11 +3,13 @@ editorialId: "zenless-zone-zero-3-4-pre-download"
 slug: "zenless-zone-zero-3-4-predescarga"
 status: "published"
 reviewed: true
-sourceRevision: "b1873c58a4b00610f4060356f9cce08bc3fd829decf473e5ad4edd6337ccdbe4"
+sourceRevision: 29c9ce517d06ecfed5efd2e6d0ab1f83d8f898841a5829d4348948bd027b1fce
 title: "Zenless Zone Zero 3.4: predescarga, mantenimiento y colaboración"
 description: "Consulta tamaños de predescarga, horarios locales y detalles confirmados de los banners de la Dama del Albor y Robin."
 imageAlt: "Flecha luminosa de descarga sobre una ciudad nocturna."
 ---
+
+La ventana original de predescarga ya terminó. Si vuelves ahora, usa el actualizador habitual de tu plataforma. Los tamaños de abajo corresponden al paquete anticipado y pueden diferir de la descarga actual.
 
 HoYoverse habilitó la predescarga el **30 de noviembre a las 12:00 (UTC+8)**. Termina el 2 de diciembre a las 05:50 (UTC+8), diez minutos antes del mantenimiento previsto. La versión 3.4 se anunció para el **2 de diciembre** y el mantenimiento durará unas cinco horas.
 
@@ -49,4 +51,4 @@ El evento de rodaje con Kafka y Robin ofrece el Bangbú Pom-Pom mediante misione
 
 ## Cómo planear la colaboración
 
-Consulta las guías de [Alvorada](https://gachaversehub.com/es/guias/zzz-alvorada-guia/), [Robin por inicio de sesión](https://gachaversehub.com/es/guias/zzz-robin-guia/) y [lo confirmado sobre Kafka](https://gachaversehub.com/es/guias/zzz-kafka-colaboracao/). Los canales exclusivos de Alvorada y Robin comparten la cuenta de garantía. Los canales de amplificadores llevan su propia cuenta. El mantenimiento está programado para el 1 de diciembre a las 19:00 en Brasilia y Buenos Aires.
+Consulta las guías de [Alvorada](https://gachaversehub.com/es/guias/zzz-alvorada-guia/), [Robin por inicio de sesión](https://gachaversehub.com/es/guias/zzz-robin-guia/) y [lo confirmado sobre Kafka](https://gachaversehub.com/es/guias/zzz-kafka-colaboracao/). Los canales exclusivos de Alvorada y Robin comparten la cuenta de garantía. Los canales de amplificadores llevan su propia cuenta. El horario anunciado para el mantenimiento fue el 1 de diciembre a las 19:00 en Brasilia y Buenos Aires.
