@@ -11,10 +11,10 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
-imagem: "/images/artigos/petit-planet-missao-discord-editorial.webp"
-textoAlternativo: "Pacote laranja entre pequenos asteroides ligados por balões de conversa."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+atualizacao: 2026-12-29
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 versao: "1.0"
 fontes:
   - titulo: HoYoverse — missão de lançamento no Discord
@@ -29,6 +29,8 @@ relacionados:
 ---
 
 A missão de lançamento de **Petit Planet no Discord** vai de **4 a 31 de dezembro de 2026**, segundo a HoYoverse. O comunicado indica Orbes do Discord ou uma decoração de avatar. A oferta que vale para sua conta aparece no cartão da missão.
+
+Se o cartão não aparece na sua conta, consulte o FAQ antes de tentar por outro dispositivo. A data do comunicado é a janela da campanha; o cartão informa o que sua conta pode solicitar.
 
 ## Onde aceitar e resgatar a missão
 

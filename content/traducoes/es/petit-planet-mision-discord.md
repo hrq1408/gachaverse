@@ -3,14 +3,16 @@ editorialId: petit-planet-missao-discord
 slug: petit-planet-mision-discord
 status: published
 reviewed: true
-sourceRevision: "c81cc341801100ef4b177d98e16c5eb46ed22b3a9c677610cc94bf6b34b8ed69"
+sourceRevision: 856e361f01ce312ce82772624c1596c5745af311956e98cfb7e5449a146b187e
 title: "Misión de Petit Planet en Discord: fechas, participación y premios"
 description: Consulta el plazo de la misión de lanzamiento de Petit Planet en
   Discord y cómo recoger la recompensa disponible.
-imageAlt: "Paquete naranja entre asteroides pequeños unidos por burbujas de chat."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 La **misión de lanzamiento de Petit Planet en Discord** está disponible del **4 al 31 de diciembre de 2026**, según HoYoverse. El anuncio menciona Orbes de Discord o una decoración de avatar. Comprueba cuál aparece en la tarjeta de tu cuenta.
+
+Si no aparece la tarjeta, consulta las preguntas frecuentes antes de cambiar de dispositivo. El anuncio indica el periodo de la campaña; la tarjeta muestra qué puede reclamar tu cuenta.
 
 ## Cómo aceptar la misión y reclamar el premio
 

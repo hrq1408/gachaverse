@@ -13,9 +13,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-22
-imagem: /images/artigos/warframe-tau-atualizacao-editorial.webp
-textoAlternativo: Nave e ruínas sob duas luas, cercadas por um mapa estelar luminoso.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Digital Extremes — visão geral do Devstream 199
     url: https://www.warframe.com/en/news/devstream199

@@ -3,11 +3,11 @@ editorialId: warframe-tennobaum-2026
 slug: warframe-tennobaum-2026-gifting-rewards
 status: published
 reviewed: true
-sourceRevision: ca62cde5a3d89c31d9b8f8cf3837b6de743ed118a56819b2351a9f9cf5a3897e
+sourceRevision: 9cd2d5879c8a6e7d3d09112912075be3eaee8953c1efcf297710ff6cc3978bdc
 title: Warframe Tennobaum 2026 gifting event runs through January
 description: Find out how to send gifts during Warframe’s Tennobaum and when
   community rewards arrive in your in-game inbox.
-imageAlt: Illustration of a stylized green storefront against a dark, starry background.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Warframe’s Tennobaum is underway. The campaign began on December 1, 2026, and runs through January 6, 2027. In-game gifts help unlock free rewards for the community and increase Digital Extremes’ donation to Humane Society London & Middlesex.

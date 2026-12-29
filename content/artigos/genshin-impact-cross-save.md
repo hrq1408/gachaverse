@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-26
 atualizacao: 2026-11-26
-imagem: /images/artigos/genshin-impact-cross-save-web.webp
-textoAlternativo: Uma tela e um celular unidos por uma ponte luminosa violeta.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Central de Ajuda HoYoverse — sincronização de dados
     url: https://support.hoyoverse.com/hc/en-us/articles/49686152994457-How-to-synchronize-game-data-across-platforms

@@ -3,10 +3,10 @@ editorialId: "genshin-impact-cross-save"
 slug: "genshin-impact-cross-save"
 status: "published"
 reviewed: true
-sourceRevision: c587c2d537f0fa049dfd2fcb68632c61f1a395ea920b52fa2d5f114845772942
+sourceRevision: c1b1cf9ef2a289b59f93f4ea9c6a4a994eb4f198b89cb3e18a4d9556df8e3e12
 title: "Genshin Impact cross-save: keep your progress on a new device"
 description: "Move your Genshin Impact progress to another device, link your PlayStation account, and check your server if the game starts over."
-imageAlt: "A monitor and a phone connected by a glowing purple bridge."
+imageAlt: "Screen with a download arrow"
 ---
 
 To continue your Genshin Impact playthrough on a new device, use the same HoYoverse Account and server you used before. Open the game on the device that still shows your progress before you link any account. That gives you a reference for the correct settings.

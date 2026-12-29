@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-quebra-fraqueza"
 slug: "honkai-star-rail-weakness-break"
 status: "published"
 reviewed: true
-sourceRevision: 9719cbce029515706be416ae859c206a3e5fba54863c7771cfe81ca0c4de02a7
+sourceRevision: f3c7dde238be073459e905e248070a9d71b4709bda8f50fb485acb2ad4215ac0
 title: "How Weakness Break works in Honkai: Star Rail and how to use it"
 description: "Understand the Toughness bar, the seven elements, and when to reduce an enemy’s Toughness."
-imageAlt: Shield with a central crack.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 In Honkai: Star Rail, dealing damage and reducing an enemy’s Toughness are two related combat mechanics. Knowing when to trigger a Weakness Break can help you control the fight and create better openings to attack.

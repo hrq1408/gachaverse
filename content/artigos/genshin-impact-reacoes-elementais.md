@@ -9,9 +9,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-reacoes-elementais.webp
-textoAlternativo: Faísca geométrica de quatro pontas em fundo verde.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Arquivo e tutoriais
     url: https://genshin.hoyoverse.com/en/news/detail/103753

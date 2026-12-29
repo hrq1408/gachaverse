@@ -12,9 +12,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
 atualizacao: 2026-12-28
 noticia: true
-imagem: "/images/artigos/petit-planet-recompensas-lancamento-editorial.webp"
-textoAlternativo: "Presente de boas-vindas com conchas e fitas acima de um planeta-jardim."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — FAQ de lançamento
     url: https://planet.hoyoverse.com/en-us/news?detail=167464

@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
 atualizacao: 2026-12-28
-imagem: /images/artigos/petit-planet-codigos-dezembro-2026-editorial.webp
-textoAlternativo: Bilhete verde de resgate com linhas e uma órbita.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — programa oficial de pré-lançamento
     url: https://www.youtube.com/watch?v=APPc11eocMM

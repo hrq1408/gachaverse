@@ -15,9 +15,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-11
 atualizacao: 2026-12-28
-imagem: /images/artigos/epic-jogos-gratis-skull-and-bones-endfield.webp
-textoAlternativo: Ilustração geométrica de uma loja em órbita verde.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Epic Games Store — edições de Skull and Bones
     url: https://store.epicgames.com/p/skull-and-bones?lang=pt-BR

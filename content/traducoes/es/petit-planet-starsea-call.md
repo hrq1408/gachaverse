@@ -3,10 +3,10 @@ editorialId: petit-planet-starsea-call
 slug: petit-planet-starsea-call
 status: published
 reviewed: true
-sourceRevision: 8e3ecadc72eb79a37fbfbd80a5aa093e085019a2abc747377d2f233ee9fdc780
+sourceRevision: e57ad9c91cb412779e1daadfc7b8c52ff5c95fda5901120ac1234378017c127e
 title: "Starsea Call en Petit Planet: silbatos, atuendos y muebles"
 description: Distingue los Sea Whistles de los Curio Sea Whistles, consigue silbatos gratis y consulta los plazos de Starsea Call.
-imageAlt: Exposición imaginaria de muebles y atuendos bajo una cúpula estrellada.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Antes de gastar un silbato en **Starsea Call**, comprueba el nombre completo del objeto y decide qué quieres conseguir. Los eventos de lanzamiento de Petit Planet reparten dos tipos de silbatos, cada uno con un uso distinto.

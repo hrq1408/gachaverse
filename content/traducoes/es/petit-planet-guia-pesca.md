@@ -3,11 +3,11 @@ editorialId: petit-planet-guia-pesca
 slug: petit-planet-guia-pesca
 status: published
 reviewed: true
-sourceRevision: 39cf0f93133984cd6726ce7e8c8324abb66ea0d13ad7d7e22085c3f2652a0e3a
+sourceRevision: e6789ae017072ffdc0e012adf9c2704cdf0ecf601d3da56db0b29708e8293d20
 title: "Guía de pesca de Petit Planet: caña, hábitats y Omnidex"
 description: Aprende a pescar por primera vez y a decidir qué capturas conviene
   donar, guardar o cocinar.
-imageAlt: Silueta de pez en turquesa
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Mobai presenta el Omnidex y el tutorial de la caña en el Memo **«New Life on the Planet»**. Completa esa tarea antes de buscar una especie concreta.

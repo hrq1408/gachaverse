@@ -10,9 +10,9 @@ categoria: tendencias
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-10
-imagem: /images/artigos/minecraft-deep-freeze-guia-iniciantes.webp
-textoAlternativo: Estandarte geométrico com estrela
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Mojang — lançamento de Deep Freeze
     url: https://www.minecraft.net/en-us/article/deep-freeze-official-release-date

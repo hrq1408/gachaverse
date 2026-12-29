@@ -9,9 +9,9 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: 2026-12-27
-imagem: "/images/artigos/petit-planet-evoluir-expandir-planeta.webp"
-textoAlternativo: "Árvore luminosa em um pequeno planeta, com caminhos entre uma casa e um jardim."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes: [{"titulo":"HoYoverse — Planet Growth Rewards","url":"https://www.hoyolab.com/article/47645520"},{"titulo":"HoYoverse — visão geral de lançamento","url":"https://www.hoyolab.com/article/47586862"},{"titulo":"HoYoverse — atividades do planeta","url":"https://planet.hoyoverse.com/en-us/news?detail=167105"}]
 relacionados: ["petit-planet-moedas-recursos","petit-planet-convidar-vizinhos","petit-planet-guia-iniciantes","petit-planet-starsea-call"]
 ---

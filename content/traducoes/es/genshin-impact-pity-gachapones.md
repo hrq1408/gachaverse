@@ -3,10 +3,10 @@ editorialId: genshin-impact-pity-oracoes
 slug: genshin-impact-pity-gachapones
 status: published
 reviewed: true
-sourceRevision: dc3726e6d6b2e1adab5d078fda5bb925136debb81894db955c1365e84e5d919d
+sourceRevision: c79d87872685ed8ee36661e1cd8dbb1a287fe601c14b429c6f8c457db7b755dc
 title: ¿Se conserva el pity entre banners de Genshin Impact?
 description: Comprueba qué comparten los Gachapones promocionales de personaje y qué cambia con las armas.
-imageAlt: Dos trayectos geométricos se cruzan dentro de un círculo.
+imageAlt: "Gráfico de planificación trazado con líneas"
 ---
 
 Los dos Gachapones promocionales de personaje comparten el contador y la garantía. El de armas mantiene su propia cuenta. Abre el historial de la categoría correcta y cuenta los intentos después del último resultado de cinco estrellas.

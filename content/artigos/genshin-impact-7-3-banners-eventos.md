@@ -12,9 +12,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-27
 versao: "7.3"
-imagem: /images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp
-textoAlternativo: Dois estandartes sobre uma praça alpina iluminada por lanternas.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-planning.webp
+textoAlternativo: "Gráfico de planejamento em linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — Version 7.3 events overview
     url: https://www.youtube.com/watch?v=OCC5F4cqTdc

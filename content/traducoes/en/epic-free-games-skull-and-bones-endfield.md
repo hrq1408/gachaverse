@@ -3,11 +3,11 @@ editorialId: epic-jogos-gratis-skull-and-bones-endfield
 slug: epic-free-games-skull-and-bones-endfield
 status: published
 reviewed: true
-sourceRevision: 5fb0c8fa7bdb42a5670d05372a1a9b9a7947d5f5f1061c6a0b015b5a742a1009
+sourceRevision: a6a7e7b7f5eca2712f817a8a03bf1b81a0382f79812cd8593a9e04c3f1770700
 title: "Epic: Skull and Bones giveaway ended; Endfield bundle until January"
 description: The December giveaway ended. Check the Endfield add-on deadline and
   how to verify your claimed edition.
-imageAlt: Geometric storefront in a green orbit.
+imageAlt: "Gift box with a bow"
 ---
 
 The Skull and Bones Deluxe Edition giveaway ended on December 17, 2026 at 16:00 UTC. Arknights: Endfield's Epic Special Bundle has a different deadline: **January 10, 2027 at 16:00 UTC (11 a.m. ET)**. An Endfield add-on is not another copy of Skull and Bones.

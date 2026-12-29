@@ -3,14 +3,16 @@ editorialId: zzz-kafka-colaboracao
 slug: zzz-kafka-colaboracao
 status: published
 reviewed: true
-sourceRevision: "203f37886ccd2e4de2f2cd630b5156506e0c746de5b8d877522143ca7c83bebc"
+sourceRevision: a5ec2b9b543d05af6755ccbdb98b08b99f67b796e8c33eb2295c6ff26e61301c
 title: "Kafka en Zenless Zone Zero: cómo prepararte para su canal"
 description: Organiza tus cintas cifradas y distingue la búsqueda de señales de
   Kafka del evento de rodaje con Robin.
-imageAlt: "Hilos violetas y notas musicales unen dos ciudades abstractas de noche."
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 HoYoverse anunció una **búsqueda de señales por tiempo limitado para Kafka después del 1 de enero de 2027**. El comunicado todavía no concreta a qué hora abre o cierra.
+
+Si estás ahorrando para Kafka, apunta solo tu saldo de cintas y el contador confirmado en el historial. Sepáralos de las recompensas del evento de rodaje.
 
 ## Reserva recursos para el canal correcto
 

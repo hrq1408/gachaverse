@@ -3,20 +3,27 @@
   "queue": [
     {
       "id": "fortnite-festival-invernal-2026-presentes",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/fortnite-festival-invernal-2026-presentes/",
         "/en/guides/fortnite-winterfest-2026-gifts/",
         "/es/guias/fortnite-festival-invierno-2026-regalos/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "add41aa",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
           "https://www.fortnite.com/@epic/battle-royale"
         ],
-        "revisao": "Verificados os requisitos dos trajes e o total de presentes; acrescentado cálculo prático nas três versões. Publicação e direitos da capa a confirmar."
+        "revisao": "Requisitos de presentes do Winterfest ou entrega por metas do Tennobaum, revisados nos três idiomas.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/fortnite-festival-invernal-2026-presentes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -37,7 +44,12 @@
           "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/"
         ],
         "revisao": "Calendário histórico e distinção entre Play Anywhere e catálogo de Game Pass.",
-        "deploy": "52214715523"
+        "deploy": "52214715523",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/xbox-lancamentos-21-a-25-dezembro-2026.svg",
+          "publico": "/images/artigos/xbox-lancamentos-21-a-25-dezembro-2026-arte-propria.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -57,32 +69,38 @@
           "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ"
         ],
         "deploy": "52332681709",
-        "revisao": "Prazos de participação e resgate da missão do Discord e servidores elegíveis, revisados nos três idiomas."
+        "revisao": "Prazos de participação e resgate da missão do Discord e servidores elegíveis, revisados nos três idiomas.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/genshin-impact-7-3-discord-quest.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "palworld-epic-games-fortnite-side-by-side",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/palworld-epic-games-fortnite-side-by-side/",
         "/en/guides/palworld-epic-games-fortnite-side-by-side/",
         "/es/guias/palworld-epic-games-fortnite-side-by-side/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
           "https://store.epicgames.com/p/palworld-faq-90cf12/"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/palworld-epic-games-fortnite-side-by-side.svg",
-          "publico": "/images/artigos/palworld-epic-games-fortnite-side-by-side-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/palworld-epic-games-fortnite-side-by-side-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -102,46 +120,67 @@
           "https://www.hoyolab.com/article/47812011"
         ],
         "revisao": "Prazo encerrado indicado na abertura nos três idiomas. Código e validade sem confirmação no aviso.",
-        "deploy": "52271493783"
+        "deploy": "52271493783",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-starry-surprise-day-natal-2026.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "silver-palace-30-invocacoes-boas-vindas",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/silver-palace-30-invocacoes-boas-vindas/",
         "/en/guides/silver-palace-30-free-welcome-pulls/",
         "/es/guias/silver-palace-30-tiradas-gratis-bienvenida/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "235f3b7",
         "inventarioAnterior": null,
         "fontes": [
           "https://silverpalace.elementagames.com/en-us/newsDetail?id=316",
           "https://silverpalace.elementagames.com/en-us/newsDetail?id=256",
           "https://silverpalace.elementagames.com/en-us/newsDetail?id=292"
-        ]
+        ],
+        "revisao": "Exemplo do reinício da garantia corrigido nos três idiomas.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/silver-palace-30-invocacoes-boas-vindas.svg",
+          "publico": "/images/artigos/silver-palace-30-invocacoes-boas-vindas-arte-propria.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "silver-palace-guia-lancamento",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/silver-palace-guia-lancamento/",
         "/en/guides/silver-palace-launch-beginners-guide/",
         "/es/guias/silver-palace-guia-lanzamiento/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "568d0b3",
         "inventarioAnterior": null,
         "fontes": [
           "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=244",
           "https://silverpalace.elementagames.com/en-us/newsDetail?id=292",
           "https://silverpalace.elementagames.com/en-us/newsDetail?id=256",
           "https://silverpalace.elementagames.com/en-us/newsDetail?id=376"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-calendar.svg",
+          "publico": "/images/artigos/recuperacao-editorial-calendar.webp",
+          "substituida": "/images/artigos/silver-palace-guia-lancamento.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -159,45 +198,51 @@
         "fontes": [
           "https://zenless.hoyoverse.com/en-us/news/168282",
           "https://zenless.hoyoverse.com/en-us/news/167559"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/zenless-zone-zero-unbelievable-heart.svg",
+          "publico": "/images/artigos/zenless-zone-zero-unbelievable-heart-arte-propria.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "jogos-cozy-gratuitos-palia-sky",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/jogos-cozy-gratuitos-palia-sky/",
         "/en/guides/free-cozy-games-palia-sky/",
         "/es/guias/juegos-acogedores-gratis-palia-sky/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://store.steampowered.com/app/2707930/Palia/",
           "https://store.steampowered.com/app/2325290/Sky_Children_of_the_Light/"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/jogos-cozy-gratuitos-palia-sky.svg",
-          "publico": "/images/artigos/jogos-cozy-gratuitos-palia-sky-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/jogos-cozy-gratuitos-palia-sky-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "wuthering-waves-4-0-cyberpunk-preparacao",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/wuthering-waves-4-0-cyberpunk-preparacao/",
         "/en/guides/wuthering-waves-4-0-cyberpunk-rerun-preparation/",
         "/es/guias/wuthering-waves-4-0-cyberpunk-preparacion/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://wutheringwaves.kurogames.com/en/main/news/detail/5878",
@@ -205,64 +250,64 @@
           "https://wutheringwaves.kurogames.com/pt-BR/main/news/detail/5917",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/5930"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/wuthering-waves-4-0-cyberpunk-preparacao.svg",
-          "publico": "/images/artigos/wuthering-waves-4-0-cyberpunk-preparacao-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/wuthering-waves-4-0-cyberpunk-preparacao-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "marvel-rivals-dracula-doctor-doom-temporadas",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/marvel-rivals-dracula-doctor-doom-temporadas/",
         "/en/guides/marvel-rivals-dracula-doctor-doom-seasons/",
         "/es/guias/marvel-rivals-dracula-doctor-doom-temporadas/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.marvelrivals.com/gameupdate/20261209/41548_1322474.html",
           "https://thewaltdisneycompany.com/news/game-awards-kingdom-hearts-star-wars/"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/marvel-rivals-dracula-doctor-doom-temporadas.svg",
-          "publico": "/images/artigos/marvel-rivals-dracula-doctor-doom-temporadas-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/marvel-rivals-dracula-doctor-doom-temporadas-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "arknights-endfield-versao-2-0-o-que-muda",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/arknights-endfield-versao-2-0-o-que-muda/",
         "/en/guides/arknights-endfield-version-2-0-preparation/",
         "/es/guias/arknights-endfield-version-2-0-preparacion/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.youtube.com/watch?v=7xexUq5np-8",
           "https://endfield.gryphline.com/en-us/news/7011",
           "https://endfield.gryphline.com/en-us/news/0740"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/arknights-endfield-versao-2-0-o-que-muda.svg",
-          "publico": "/images/artigos/arknights-endfield-versao-2-0-o-que-muda-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/arknights-endfield-versao-2-0-o-que-muda-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -283,45 +328,51 @@
           "https://store.epicgames.com/p/arknightsendfield-holiday-sale-983d83"
         ],
         "revisao": "Oferta encerrada de Skull and Bones; prazo e condições do complemento de Endfield conferidos na loja oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
-        "deploy": "52332681709"
+        "deploy": "52332681709",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/epic-jogos-gratis-skull-and-bones-endfield.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "honkai-star-rail-final-fantasy-vii-tifa",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/honkai-star-rail-final-fantasy-vii-tifa/",
         "/en/guides/honkai-star-rail-final-fantasy-vii-tifa/",
         "/es/guias/honkai-star-rail-final-fantasy-vii-tifa/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://press.na.square-enix.com/THE-GAME-AWARDS-2026-NEW-FINAL-FANTASY-VII-REVELATION-TRAILER-AND-COLL",
           "https://www.youtube.com/watch?v=T5qF29xPdNY"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/honkai-star-rail-final-fantasy-vii-tifa.svg",
-          "publico": "/images/artigos/honkai-star-rail-final-fantasy-vii-tifa-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/honkai-star-rail-final-fantasy-vii-tifa-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "the-game-awards-2026-anuncios-trailers",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/the-game-awards-2026-anuncios-trailers/",
         "/en/guides/the-game-awards-2026-announcements-trailers/",
         "/es/guias/the-game-awards-2026-anuncios-trailers/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://store.epicgames.com/events/the-game-awards/?lang=en-US",
@@ -330,52 +381,52 @@
           "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
           "https://www.youtube.com/watch?v=7xexUq5np-8"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/the-game-awards-2026-anuncios-trailers.svg",
-          "publico": "/images/artigos/the-game-awards-2026-anuncios-trailers-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/the-game-awards-2026-anuncios-trailers-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "the-game-awards-2026-vencedores-gta-vi",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/the-game-awards-2026-vencedores-gta-vi/",
         "/en/guides/the-game-awards-2026-winners-gta-vi/",
         "/es/guias/the-game-awards-2026-ganadores-gta-vi/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://thegameawards.com/categories/game-of-the-year?nid=cG9zdDoxODA0",
           "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list",
           "https://thegameawards.com/brackets/players-voice?pubDate=20251208"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/the-game-awards-2026-vencedores-gta-vi.svg",
-          "publico": "/images/artigos/the-game-awards-2026-vencedores-gta-vi-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/the-game-awards-2026-vencedores-gta-vi-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "fortnite-crew-niveis-v-bucks",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/fortnite-crew-niveis-v-bucks/",
         "/en/guides/fortnite-crew-vbucks-tiers/",
         "/es/guias/fortnite-crew-niveles-pavos/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5",
@@ -383,96 +434,119 @@
           "https://www.epicgames.com/help/c-34254770/c-39884448/a10258427",
           "https://news.xbox.com/en-us/2025/11/14/fortnite-crew-xbox-game-pass-ultimate-pc-play-anywhere/"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/fortnite-crew-niveis-v-bucks.svg",
-          "publico": "/images/artigos/fortnite-crew-niveis-v-bucks-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/fortnite-crew-niveis-v-bucks-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "fortnite-infinite-como-funciona-sequencia",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/fortnite-infinite-como-funciona-sequencia/",
         "/en/guides/fortnite-infinite-how-runs-work/",
         "/es/guias/fortnite-infinite-como-funcionan-rachas/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "0bcd8ea",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
           "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80?lang=en-US",
           "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/fortnite-infinite-como-funciona-sequencia.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "playstation-plus-dezembro-2026-extra-ou-deluxe",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe/",
         "/en/guides/playstation-plus-december-2026-extra-or-deluxe/",
         "/es/guias/playstation-plus-diciembre-2026-extra-o-deluxe/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "66d3315",
         "inventarioAnterior": null,
         "fontes": [
           "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
           "https://www.playstation.com/pt-br/ps-plus/"
         ],
-        "revisao": "Orientação prática atualizada nos três idiomas. Publicação deste lote a confirmar.",
+        "revisao": "Orientações práticas e substituição por arte vetorial própria, publicadas nos três idiomas.",
         "direitosImagem": {
           "status": "arte-propria",
           "fonte": "docs/editorial-engine/capas/fonte/playstation-plus-dezembro-2026-extra-ou-deluxe.svg",
-          "publico": "/images/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe-geometria-propria.webp",
-          "evidencia": "SVG versionado com formas e traços próprios, sem ativos de terceiros."
-        }
+          "publico": "/images/artigos/playstation-plus-dezembro-2026-extra-ou-deluxe-geometria-propria.webp"
+        },
+        "deploy": "52545226541"
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "warframe-kullervo-prime-codigo-captura",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/warframe-kullervo-prime-codigo-captura/",
         "/en/guides/warframe-kullervo-prime-captura-code/",
         "/es/guias/warframe-codigo-kullervo-prime-captura/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "542a48f",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.warframe.com/pt-br/tau/events",
           "https://www.warframe.com/en/news/prime-access-kullervo-prime",
           "https://www.warframe.com/en/tau/events",
           "https://www.warframe.com/es/tau/events"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/warframe-kullervo-prime-codigo-captura.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "warframe-tennobaum-2026",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/warframe-tennobaum-2026/",
         "/en/guides/warframe-tennobaum-2026-gifting-rewards/",
         "/es/guias/warframe-tennobaum-2026-regalos-recompensas/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "add41aa",
         "inventarioAnterior": null,
         "fontes": [
           "https://www.warframe.com/pt-br/tennobaum",
           "https://www.warframe.com/pt-br/tau/events"
         ],
-        "revisao": "Corrigida a entrega por metas e a regra de presentes entre plataformas em PT-BR, EN e ES. Publicação e direitos da capa a confirmar."
+        "revisao": "Requisitos de presentes do Winterfest ou entrega por metas do Tennobaum, revisados nos três idiomas.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/warframe-tennobaum-2026.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -493,20 +567,26 @@
           "https://press.bungie.com/en-AU/Future-of-Marathon-Part-2-takes-players-deeper-into-Tau-Ceti-and-shows"
         ],
         "revisao": "Encerramento da semana gratuita e retenção do progresso na compra confirmados pela Bungie. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
-        "deploy": "52332681709"
+        "deploy": "52332681709",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/marathon-symbiosis-acesso-aberto-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "minecraft-deep-freeze-guia-iniciantes",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/minecraft-deep-freeze-guia-iniciantes/",
         "/en/guides/minecraft-deep-freeze-beginners-guide/",
         "/es/guias/minecraft-deep-freeze-guia-principiantes/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "e1f6052",
         "inventarioAnterior": "revisado",
         "fontes": [
           "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
@@ -514,7 +594,15 @@
           "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1",
           "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
           "https://www.minecraft.net/ja-jp/article/minecraft--bedrock-edition-26-70-changelog"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/minecraft-deep-freeze-guia-iniciantes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -534,20 +622,26 @@
           "https://forums.warframe.com/topic/1534436-tau-twitch-chat-badge-campaign-concluded/"
         ],
         "revisao": "Campanha encerrada confirmada no fórum oficial; distinção de emblemas e regras. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
-        "deploy": "52332681709"
+        "deploy": "52332681709",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/warframe-prime-time-505-xenoflora-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "warframe-tau-atualizacao",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/warframe-tau-atualizacao/",
         "/en/guides/warframe-tau-update/",
         "/es/guias/warframe-tau-actualizacion/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "98b0a51",
         "inventarioAnterior": "revisado",
         "fontes": [
           "https://www.warframe.com/en/news/devstream199",
@@ -557,7 +651,15 @@
           "https://www.warframe.com/en/news/warframe-ai-the-game-awards-2026",
           "https://www.warframe.com/uk/patch-notes/pc/45-0-1",
           "https://forums.warframe.com/topic/1539370-holiday-break-gift-of-the-lotus-alerts/"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/warframe-tau-atualizacao-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -575,40 +677,55 @@
         "fontes": [
           "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
           "https://www.xbox.com/en-US/xbox-game-pass/games"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-calendar.svg",
+          "publico": "/images/artigos/recuperacao-editorial-calendar.webp",
+          "substituida": "/images/artigos/xbox-game-pass-dezembro-2026-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "epic-jogos-gratuitos-semana-2026-12-07",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/epic-jogos-gratuitos-semana-2026-12-07/",
         "/en/guides/epic-free-games-week-2026-12-07/",
         "/es/guias/epic-juegos-gratis-semana-2026-12-07/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "cc6167e",
         "inventarioAnterior": "revisado",
         "fontes": [
           "https://store.epicgames.com/en-US/free-games",
           "https://store.epicgames.com/en-US/faq",
           "https://store.epicgames.com/p/strange-antiquities-e37660",
           "https://store.epicgames.com/news/epic-games-holiday-sale-2026-buyers-guide?lang=en-US"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/epic-jogos-gratuitos-semana-2026-12-07.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "genshin-anastasya-ou-danica",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/genshin-anastasya-ou-danica/",
         "/en/guides/genshin-anastasya-vs-danica/",
         "/es/guias/genshin-anastasya-o-danica/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "4c8f994",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://genshin.hoyoverse.com/pt/news/detail/167566",
@@ -616,7 +733,15 @@
           "https://www.gamespress.com/Genshin-Impact-Version-73-No-Turning-Back-as-Teyvats-Final-Battle-Begi",
           "https://genshin.hoyoverse.com/en/news/detail/168308",
           "https://genshin.hoyoverse.com/en/news/detail/168359"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/genshin-anastasya-ou-danica.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -647,20 +772,26 @@
           "https://genshin.hoyoverse.com/m/en/news/detail/168361"
         ],
         "revisao": "Horários oficiais das Orações e do resgate web, com decisão prática entre fases nos três idiomas.",
-        "deploy": "52215337378"
+        "deploy": "52215337378",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/genshin-impact-7-3-banners-eventos-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "honkai-star-rail-4-8-transmissao",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/honkai-star-rail-4-8-transmissao/",
         "/en/guides/honkai-star-rail-4-8-livestream/",
         "/es/guias/honkai-star-rail-4-8-directo/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "98b0a51",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47713469",
@@ -671,7 +802,15 @@
           "https://www.hoyolab.com/article/47893861",
           "https://www.hoyolab.com/accountcenter/postList?id=172534910",
           "https://www.hoyolab.com/article/47904098"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-calendar.svg",
+          "publico": "/images/artigos/recuperacao-editorial-calendar.webp",
+          "substituida": "/images/artigos/honkai-star-rail-4-8-transmissao-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -689,7 +828,14 @@
         "fontes": [
           "https://www.hoyolab.com/article/47507004",
           "https://www.youtube.com/watch?v=GpykEcVpzGs"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/honkai-star-rail-astra-yao-gratis-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -710,20 +856,27 @@
           "https://zenless.hoyoverse.com/",
           "https://wutheringwaves.kurogames.com/en/",
           "https://planet.hoyoverse.com/en-us/news/detail/167317"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/melhores-jogos-gacha-2027.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "path-of-exile-2-lancamento-gratis",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/path-of-exile-2-lancamento-gratis/",
         "/en/guides/path-of-exile-2-free-release/",
         "/es/guias/path-of-exile-2-lanzamiento-gratis/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "9cab83f",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://store.steampowered.com/news/app/2694490/view/698783137904199598",
@@ -731,7 +884,15 @@
           "https://www.youtube.com/watch?v=GiJ_2QdjoWg",
           "https://pathofexile2.com/en/community/post/93",
           "https://pathofexile2.com/br/news/1425"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/path-of-exile-2-lancamento-gratis.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -751,27 +912,40 @@
           "https://www.hoyolab.com/article/47276633"
         ],
         "revisao": "Prazo encerrado confirmado, retirada tardia sem confirmação oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
-        "deploy": "52332681709"
+        "deploy": "52332681709",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/petit-planet-archiboo-gratis.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-correcoes-dezembro",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-correcoes-dezembro/",
         "/en/guides/petit-planet-december-fixes/",
         "/es/guias/petit-planet-correcciones-diciembre/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47663555",
           "https://hypewire.fyi/petit-planet/petit-planet-latest-update/",
           "https://www.hoyolab.com/article/47616708"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-calendar.svg",
+          "publico": "/images/artigos/recuperacao-editorial-calendar.webp",
+          "substituida": "/images/artigos/petit-planet-correcoes-dezembro-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -791,7 +965,13 @@
           "https://gamewith.ai/petitplanet/en/articles/farming-guide",
           "https://www.hoyolab.com/article/47694070",
           "https://planet.hoyoverse.com/en-us/news/detail/167317"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-guia-agricultura.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -811,7 +991,13 @@
           "https://gamewith.ai/petitplanet/en/articles/cooking-guide",
           "https://gameta.gg/petit-planet/guides/how-to-cook/",
           "https://planet.hoyoverse.com/en-us/news/detail/167317"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-guia-culinaria.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -829,7 +1015,13 @@
         "fontes": [
           "https://www.youtube.com/watch?v=ypg1DfW5gOI",
           "https://gamewith.ai/petitplanet/en/articles/fishing-guide"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-guia-pesca.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -848,27 +1040,42 @@
           "https://www.hoyolab.com/article/47676815",
           "https://discord.com/quests/1570625271126818867",
           "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-missao-discord-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-season-of-snowfall",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-season-of-snowfall/",
         "/en/guides/petit-planet-season-of-snowfall/",
         "/es/guias/petit-planet-season-of-snowfall/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6a58001",
         "inventarioAnterior": "revisado",
         "fontes": [
           "https://www.hoyolab.com/article/47586862",
           "https://www.hoyolab.com/article/47645471",
           "https://www.hoyolab.com/article/47654979",
           "https://planet.hoyoverse.com/en-us/home/news/168255"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-season-of-snowfall-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -887,20 +1094,26 @@
           "https://www.hoyolab.com/article/47694070",
           "https://www.hoyolab.com/article/47586862",
           "https://www.hoyolab.com/article/47938646"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-starmigo-market-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "steam-lancamentos-promocoes-dezembro-2026",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/steam-lancamentos-promocoes-dezembro-2026/",
         "/en/guides/steam-december-2026-releases-sales/",
         "/es/guias/steam-lanzamientos-ofertas-diciembre-2026/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "0bcd8ea",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale",
@@ -909,7 +1122,15 @@
           "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
           "https://store.steampowered.com/specials",
           "https://help.steampowered.com/en/faqs/view/2C02-3563-B72F-F117"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-calendar.svg",
+          "publico": "/images/artigos/recuperacao-editorial-calendar.webp",
+          "substituida": "/images/artigos/steam-lancamentos-promocoes-dezembro-2026-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -930,7 +1151,13 @@
           "https://thegameawards.com/winners/game-of-the-year"
         ],
         "revisao": "Cerimônia e votação encerradas, resultado oficial e regras conferidos. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
-        "deploy": "52332681709"
+        "deploy": "52332681709",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/the-game-awards-2026.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -950,58 +1177,79 @@
           "https://wutheringwaves.kurogames.com/m/en/main/news/detail/5091",
           "https://www.youtube.com/watch?v=NaTVmLivE8U",
           "https://play.google.com/store/apps/eventdetails/4832118334535987604"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/wuthering-waves-yangyang-suisui-hiyuki.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-amizade-presentes",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-amizade-presentes/",
         "/en/guides/petit-planet-friendship-gifts/",
         "/es/guias/petit-planet-amistad-regalos/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47586862",
           "https://petitplanethq.com/neighbors/"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/petit-planet-amizade-presentes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-cloud-waltz-unfallen-rain",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-cloud-waltz-unfallen-rain/",
         "/en/guides/petit-planet-cloud-waltz-unfallen-rain/",
         "/es/guias/petit-planet-cloud-waltz-unfallen-rain/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47632239",
           "https://www.hoyolab.com/article/47645520"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-cloud-waltz-unfallen-rain.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-codigos-dezembro-2026",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-codigos-dezembro-2026/",
         "/en/guides/petit-planet-december-2026-codes/",
         "/es/guias/petit-planet-codigos-diciembre-2026/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "bloqueado",
         "fontes": [
           "https://www.youtube.com/watch?v=APPc11eocMM",
@@ -1012,40 +1260,55 @@
           "https://petitplanetwiki.net/codes/",
           "https://planet.hoyoverse.com/en-us/?shareCode=CJ73QZ2N"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/petit-planet-codigos-dezembro-2026-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-como-baixar",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-como-baixar/",
         "/en/guides/how-to-download-petit-planet/",
         "/es/guias/como-descargar-petit-planet/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "2b42ad1",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://planet.hoyoverse.com/en-us/news?detail=167464",
           "https://planet.hoyoverse.com/en-us/home?detail=167463",
           "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet",
           "https://apps.apple.com/us/app/petit-planet/id6776621908"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/petit-planet-como-baixar-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-convidar-vizinhos",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-convidar-vizinhos/",
         "/en/guides/petit-planet-invite-neighbors/",
         "/es/guias/petit-planet-invitar-vecinos/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://planet.hoyoverse.com/en-us/news?detail=167105",
@@ -1054,20 +1317,27 @@
           "https://www.hoyolab.com/article/47725262",
           "https://planet.hoyoverse.com/en-us/news/168255"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/petit-planet-convidar-vizinhos.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-erros-iniciantes",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-erros-iniciantes/",
         "/en/guides/petit-planet-beginner-mistakes/",
         "/es/guias/petit-planet-errores-principiantes/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://planet.hoyoverse.com/pt-br/news?detail=167465",
@@ -1077,7 +1347,14 @@
           "https://planet.hoyoverse.com/en-us/redeem",
           "https://planet.hoyoverse.com/en-us/news/168410"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-erros-iniciantes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1096,20 +1373,26 @@
           "https://www.hoyolab.com/article/47645520",
           "https://www.hoyolab.com/article/47586862",
           "https://planet.hoyoverse.com/en-us/news?detail=167105"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-evoluir-expandir-planeta.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-guia-iniciantes",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-guia-iniciantes/",
         "/en/guides/petit-planet-beginners-guide/",
         "/es/guias/petit-planet-guia-principiantes/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://planet.hoyoverse.com/en-us/news?detail=167464",
@@ -1117,7 +1400,14 @@
           "https://www.youtube.com/watch?v=ypg1DfW5gOI",
           "https://planet.hoyoverse.com/en-us/news?detail=167105"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/petit-planet-15-dicas.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1137,20 +1427,26 @@
           "https://www.hoyolab.com/article/47645520",
           "https://planet.hoyoverse.com/en-us/news?detail=167464",
           "https://petitplanetwiki.gg/currencies/"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/petit-planet-moedas-recursos.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-recompensas-lancamento",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-recompensas-lancamento/",
         "/en/guides/petit-planet-launch-rewards/",
         "/es/guias/petit-planet-recompensas-lanzamiento/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://planet.hoyoverse.com/en-us/news?detail=167464",
@@ -1160,20 +1456,27 @@
           "https://www.youtube.com/watch?v=APPc11eocMM",
           "https://www.hoyolab.com/article/47653349"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/petit-planet-recompensas-lancamento-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-starsea-call",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-starsea-call/",
         "/en/guides/petit-planet-starsea-call/",
         "/es/guias/petit-planet-starsea-call/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "revisado",
         "fontes": [
           "https://www.hoyolab.com/article/47645520",
@@ -1183,7 +1486,14 @@
           "https://www.hoyolab.com/article/47645561",
           "https://planet.hoyoverse.com/en-us/home?gacha=1"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-guia-starsea.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1202,27 +1512,40 @@
           "https://www.hoyolab.com/article/47645520",
           "https://www.hoyolab.com/article/47645530",
           "https://planet.hoyoverse.com/en-us/?shareCode=CJ73QZ2N"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/petit-planet-tentativas-gratuitas.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "petit-planet-vizinhos-documentados",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/petit-planet-vizinhos-documentados/",
         "/en/guides/petit-planet-documented-neighbors/",
         "/es/guias/petit-planet-vecinos-documentados/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "6f145fb",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://planet.hoyoverse.com/en-us/home?tab=1",
           "https://www.hoyolab.com/article/42118602",
           "https://petitplanethq.com/neighbors/"
         ],
-        "revisao": "Orientação prática em PT-BR, EN e ES, baseada nas condições já documentadas no guia. Publicação deste lote e direitos da capa ainda não confirmados."
+        "revisao": "Orientações práticas nos três idiomas, publicadas com a validação consolidada do portal.",
+        "deploy": "52545226541",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/petit-planet-vizinhos-documentados.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1239,7 +1562,14 @@
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.hoyolab.com/article/47597059?reply=1"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/genshin-starlight-voyage-composicao-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1258,26 +1588,40 @@
           "https://www.hoyolab.com/article/47618004?reply=1"
         ],
         "revisao": "Fase II encerrada, tabela de personagens e Cones validada no aviso oficial. Texto e traduções corrigidos em 28/12; publicação confirmada. A procedência documental da capa segue pendente.",
-        "deploy": "52332681709"
+        "deploy": "52332681709",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/hsr-4-7-banners-fase-2-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "zzz-alvorada-guia",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/zzz-alvorada-guia/",
         "/en/guides/zzz-alvorada-guia/",
         "/es/guias/zzz-alvorada-guia/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "2b42ad1",
         "inventarioAnterior": "revisado",
         "fontes": [
           "https://zenless.hoyoverse.com/m/en-us/news/167503",
           "https://zenless.hoyoverse.com/en-us/news/167458",
           "https://zenless.hoyoverse.com/pt-pt/news/167559"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/zzz-alvorada-guia-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1296,7 +1640,14 @@
           "https://zenless.hoyoverse.com/en-us/news/167400",
           "https://zenless.hoyoverse.com/m/en-us/news/167527",
           "https://zenless.hoyoverse.com/en-us/news/167559"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/zzz-kafka-colaboracao-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1314,7 +1665,14 @@
         "fontes": [
           "https://zenless.hoyoverse.com/m/en-us/news/167509",
           "https://zenless.hoyoverse.com/m/en-us/news/167503"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/zzz-robin-guia-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1332,7 +1690,14 @@
         "fontes": [
           "https://genshin.hoyoverse.com/m/en/news/detail/167477",
           "https://www.hoyolab.com/article/47579095"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/genshin-miliastra-moments-to-treasure-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1353,7 +1718,14 @@
           "https://zenless.hoyoverse.com/m/en-us/news/167503",
           "https://zenless.hoyoverse.com/m/en-us/news/167509",
           "https://zenless.hoyoverse.com/m/en-us/news/167527"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/zenless-zone-zero-3-4-pre-download-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1373,7 +1745,14 @@
           "https://wutheringwaves.kurogames.com/en/main/news/detail/5783",
           "https://wutheringwaves.kurogames.com/es/main/news/detail/5780",
           "https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-calendar.svg",
+          "publico": "/images/artigos/recuperacao-editorial-calendar.webp",
+          "substituida": "/images/artigos/wuthering-waves-3-8-eventos-dezembro-editorial.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1391,27 +1770,41 @@
         "fontes": [
           "https://support.hoyoverse.com/hc/en-us/articles/50333983166233-Information-on-Artifact-Farming",
           "https://genshin.hoyoverse.com/en/news/detail/103753"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-artefatos-iniciantes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "genshin-impact-cross-save",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/genshin-impact-cross-save/",
         "/en/guides/genshin-impact-cross-save/",
         "/es/guias/genshin-impact-guardado-cruzado/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "c20975e",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://support.hoyoverse.com/hc/en-us/articles/49686152994457-How-to-synchronize-game-data-across-platforms",
           "https://support.hoyoverse.com/hc/en-us/articles/48105927061529-Can-I-link-my-PlayStation-Network-account-to-my-HoYoverse-Account",
           "https://support.hoyoverse.com/hc/en-us/articles/48105391827865-What-should-I-do-if-my-game-progress-is-reset-after-logging-in",
           "https://support.hoyoverse.com/hc/en-us/articles/50333913278361-Why-can-t-I-transfer-my-game-account-to-another-server"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/genshin-impact-cross-save-web.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1430,7 +1823,13 @@
           "https://support.hoyoverse.com/hc/en-us/articles/50333964005913-How-can-I-farm-materials-to-upgrade-my-weapons",
           "https://support.hoyoverse.com/hc/en-us/articles/50333927507481-How-do-I-get-materials-for-talent-upgrades",
           "https://genshin.hoyoverse.com/en/news/detail/112690"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-evoluir-armas.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1448,7 +1847,13 @@
         "fontes": [
           "https://support.hoyoverse.com/hc/en-us/articles/50333927507481-How-do-I-get-materials-for-talent-upgrades",
           "https://support.hoyoverse.com/hc/en-us/articles/50333934832537-Effective-Resin-Management"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-evoluir-personagens-talentos.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1466,7 +1871,13 @@
         "fontes": [
           "https://support.hoyoverse.com/hc/en-us/articles/50333936115097-How-can-I-get-more-Primogems",
           "https://support.hoyoverse.com/hc/en-us/articles/50333963592729-Why-is-my-Adventure-Rank-not-increasing"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-gemas-essenciais.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1484,7 +1895,13 @@
         "fontes": [
           "https://support.hoyoverse.com/hc/en-us/articles/50333963592729-Why-is-my-Adventure-Rank-not-increasing",
           "https://support.hoyoverse.com/hc/en-us/articles/50333828133273-Unlocking-Shop-and-Wishing-Features"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-guia-iniciantes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1502,7 +1919,13 @@
         "fontes": [
           "https://support.hoyoverse.com/hc/en-us/articles/50333940684953-How-does-the-Wish-guarantee-system-work",
           "https://genshin.hoyoverse.com/pt/news/detail/167370"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-pity-oracoes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1521,7 +1944,14 @@
           "https://support.hoyoverse.com/hc/en-us/articles/50333940684953-How-does-the-Wish-guarantee-system-work",
           "https://support.hoyoverse.com/hc/en-us/articles/50333936115097-How-can-I-get-more-Primogems",
           "https://genshin.hoyoverse.com/pt/news/detail/167370"
-        ]
+        ],
+        "revisao": "Orientação prática ou aviso de validade revisado em PT-BR, EN e ES. Publicação do lote em verificação.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-planejar-oracoes-f2p.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1539,7 +1969,13 @@
         "fontes": [
           "https://genshin.hoyoverse.com/en/news/detail/103753",
           "https://genshin.hoyoverse.com/en/news/detail/12469"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-primeira-equipe.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1557,7 +1993,13 @@
         "fontes": [
           "https://genshin.hoyoverse.com/en/news/detail/103753",
           "https://genshin.hoyoverse.com/en/news/detail/12469"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-reacoes-elementais.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1575,7 +2017,13 @@
         "fontes": [
           "https://support.hoyoverse.com/hc/en-us/articles/50333934832537-Effective-Resin-Management",
           "https://support.hoyoverse.com/hc/en-us/articles/50333927507481-How-do-I-get-materials-for-talent-upgrades"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/genshin-impact-resina-original.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1593,7 +2041,13 @@
         "fontes": [
           "https://wutheringwaves.kurogames.com/en/main/news/detail/5571",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/3920"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/wuthering-waves-astrites.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1611,7 +2065,13 @@
         "fontes": [
           "https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/2801"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/expansao/wuthering-waves-banners-garantias.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1630,7 +2090,13 @@
           "https://wutheringwaves.kurogames.com/en/main/news/detail/3920",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/1647",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/5783"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/wuthering-waves-escolher-ecos.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1649,7 +2115,13 @@
           "https://wutheringwaves.kurogames.com/en/main/news/detail/2801",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/3920",
           "https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/expansao/wuthering-waves-guia-iniciantes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1667,7 +2139,13 @@
         "fontes": [
           "https://wutheringwaves.kurogames.com/en/main/news/detail/393",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/3920"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/expansao/wuthering-waves-montar-equipe.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1684,7 +2162,13 @@
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://zenless.hoyoverse.com/pt-pt/news/167269"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/expansao/zenless-zone-zero-canais-garantia.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1702,7 +2186,13 @@
         "fontes": [
           "https://zenless.hoyoverse.com/pt-pt/news/165414",
           "https://zenless.hoyoverse.com/en-us/news/166073"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/expansao/zenless-zone-zero-guia-iniciantes.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1721,7 +2211,13 @@
           "https://support.hoyoverse.com/hc/en-us/articles/51005648197017-How-can-I-claim-the-weekly-rewards-from-Hollow-Zero-that-I-forgot-to-claim",
           "https://zenless.hoyoverse.com/en-us/news/162561",
           "https://zenless.hoyoverse.com/en-us/news/127445"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/zenless-zone-zero-hollow-zero-recompensas-web.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1739,7 +2235,13 @@
         "fontes": [
           "https://zenless.hoyoverse.com/pt-pt/news/161728",
           "https://zenless.hoyoverse.com/m/en-us/news/163836"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/expansao/zenless-zone-zero-montar-equipe.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1758,7 +2260,13 @@
           "https://zenless.hoyoverse.com/pt-pt/news/165414",
           "https://zenless.hoyoverse.com/m/en-us/news/163836",
           "https://zenless.hoyoverse.com/en-us/news/166073"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/zenless-zone-zero-policromos.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1776,7 +2284,13 @@
         "fontes": [
           "https://zenless.hoyoverse.com/en-us/news/125313",
           "https://zenless.hoyoverse.com/m/en-us/news/163836"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/expansao/zenless-zone-zero-w-engines-discos.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1796,7 +2310,13 @@
           "https://www.prydwen.gg/star-rail/guides/introduction-to-the-game",
           "https://www.prydwen.gg/star-rail/guides/character-progression",
           "https://www.prydwen.gg/star-rail/guides/early-gearing"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/honkai-star-rail-cones-de-luz-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1816,27 +2336,41 @@
           "https://www.prydwen.gg/star-rail/guides/early-progression/",
           "https://www.icy-veins.com/honkai-star-rail/trailblaze-and-equilibrium-level"
         ],
-        "deploy": "52169529209"
+        "deploy": "52169529209",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/honkai-star-rail-evoluir-personagens-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "honkai-star-rail-guia-iniciantes",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/honkai-star-rail-guia-iniciantes/",
         "/en/guides/honkai-star-rail-beginner-guide/",
         "/es/guias/honkai-star-rail-guia-principiantes/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "c20975e",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://www.prydwen.gg/star-rail/guides/introduction-to-the-game",
           "https://www.prydwen.gg/star-rail/guides/early-progression/",
           "https://hsr.keqingmains.com/misc/beginner-guide/",
           "https://www.icy-veins.com/honkai-star-rail/trailblaze-and-equilibrium-level"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-setup.svg",
+          "publico": "/images/artigos/recuperacao-editorial-setup.webp",
+          "substituida": "/images/artigos/honkai-star-rail-guia-iniciantes-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1858,7 +2392,13 @@
           "https://www.icy-veins.com/honkai-star-rail/daily-training",
           "https://hsr.hoyoverse.com/gift"
         ],
-        "deploy": "52169529209"
+        "deploy": "52169529209",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/honkai-star-rail-jades-estelares-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1879,7 +2419,13 @@
           "https://www.prydwen.gg/star-rail/guides/early-gearing",
           "https://www.prydwen.gg/star-rail/guides/introduction-to-the-game",
           "https://hsr.keqingmains.com/misc/beginner-guide/"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-character.svg",
+          "publico": "/images/artigos/recuperacao-editorial-character.webp",
+          "substituida": "/images/artigos/honkai-star-rail-montar-equipes-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1900,20 +2446,26 @@
           "https://hsr.keqingmains.com/misc/beginner-guide/",
           "https://www.hoyolab.com/article/45275874",
           "https://support.hoyoverse.com/hc/en-us/articles/50913754903577-How-can-I-check-my-Warp-history-and-why-aren-t-my-latest-pulls-showing-up"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/honkai-star-rail-pity-50-50-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "honkai-star-rail-planejar-banners-f2p",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/honkai-star-rail-planejar-banners-f2p/",
         "/en/guides/honkai-star-rail-f2p-banner-planning/",
         "/es/guias/honkai-star-rail-planificar-banners-f2p/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "c20975e",
         "inventarioAnterior": "revisado",
         "fontes": [
           "https://www.prydwen.gg/star-rail/guides/gacha-system",
@@ -1921,7 +2473,15 @@
           "https://www.prydwen.gg/star-rail/guides/game-systems",
           "https://www.prydwen.gg/star-rail/guides/game-modes",
           "https://support.hoyoverse.com/hc/en-us/articles/50913708153625-How-does-the-guarantee-system-work-for-the-Light-Cone-Event-Warp-and-does-my-pity-carry-over"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-planning.svg",
+          "publico": "/images/artigos/recuperacao-editorial-planning.webp",
+          "substituida": "/images/artigos/honkai-star-rail-planejar-banners-f2p-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1940,7 +2500,13 @@
           "https://www.prydwen.gg/star-rail/guides/game-systems",
           "https://www.prydwen.gg/star-rail/guides/early-progression/",
           "https://www.prydwen.gg/star-rail/guides/character-progression"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/honkai-star-rail-poder-desbravamento-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1961,7 +2527,13 @@
           "https://srl.keqingmains.com/combat-mechanics/damage/damage-formula",
           "https://srl.keqingmains.com/combat-mechanics/turn-order/turn-order-mechanics",
           "https://wiki.hoyolab.com/pc/hsr/entry/3084?lang=pt-pt"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/honkai-star-rail-quebra-fraqueza-sem-texto.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
@@ -1984,27 +2556,41 @@
           "https://hsr.hoyoverse.com/en-us/news/158598",
           "https://support.hoyoverse.com/hc/en-us/articles/50913753850905-How-many-Self-Modeling-Resin-are-required-for-Customized-Synthesis",
           "https://www.hoyolab.com/article/47526861?reply=1"
-        ]
+        ],
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-guide.svg",
+          "publico": "/images/artigos/recuperacao-editorial-guide.webp",
+          "substituida": "/images/artigos/honkai-star-rail-reliquias-editorial-web.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     },
     {
       "id": "onde-resgatar-codigos",
-      "status": "pendente",
+      "status": "revisao-publicada",
       "urls": [
         "/artigos/onde-resgatar-codigos/",
         "/en/guides/where-to-redeem-codes/",
         "/es/guias/donde-canjear-codigos/"
       ],
       "evidencia": {
-        "commit": null,
+        "commit": "c20975e",
         "inventarioAnterior": "pendente",
         "fontes": [
           "https://hsr.hoyoverse.com/gift",
           "https://genshin.hoyoverse.com/pt/gift",
           "https://zenless.hoyoverse.com/redemption",
           "https://wutheringwaves.kurogames.com/en/main/news/detail/728"
-        ]
+        ],
+        "deploy": "52545226541",
+        "revisao": "Revisão prévia localizada no histórico nas três versões, presente no build consolidado validado.",
+        "direitosImagem": {
+          "status": "arte-propria",
+          "fonte": "docs/editorial-engine/capas/fonte/editorial-rewards.svg",
+          "publico": "/images/artigos/recuperacao-editorial-rewards.webp",
+          "substituida": "/images/artigos/onde-resgatar-codigos-web.webp"
+        }
       },
       "criterio": "Conferir afirmações e utilidade dos três idiomas; registrar manutenção, correção ou consolidação justificada. Validar URLs e publicação se houver alterações."
     }

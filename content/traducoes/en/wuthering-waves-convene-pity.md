@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-banners-garantias"
 slug: "wuthering-waves-convene-pity"
 status: "published"
 reviewed: true
-sourceRevision: "3a28d867040102a2eadd15b5adce05afa91317a284622dc6909b8b0dacafd6b2"
+sourceRevision: c6d6269af26bfb33b13a5ffe321e10a51374f67983061ad97c6cdd335f8491b3
 title: "Does pity carry over between Wuthering Waves banners?"
 description: "Distinguish Resonator and weapon counters, then check the rules of a specific Convene."
-imageAlt: "Two geometric paths cross inside a blue circle."
+imageAlt: "Planning chart drawn with lines"
 ---
 
 In the announcement we consulted, Kuro says featured Resonator banners share their count with one another. Featured weapon banners share a different count. Check the rules of the event you plan to use before combining histories.

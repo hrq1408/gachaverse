@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-guia-iniciantes"
 slug: "zenless-zone-zero-beginner-guide"
 status: "published"
 reviewed: true
-sourceRevision: "42a48d98a81190b6d568de2e8a0401f441cc2b5582bf829420241230f54579e3"
+sourceRevision: 3c1178ee34be0d7660aa7f332edd2560778985b9c6e80ff2ecc9cc5183251ee7
 title: "Zenless Zone Zero beginner guide: what to do first"
 description: "Use the Beginner Guide to upgrade your first Agents and check Inter-Knot or story requirements."
-imageAlt: "A geometric compass against a purple circle."
+imageAlt: "Screen with a download arrow"
 ---
 
 Follow the main story while its missions are available. When you need a next step, open the Beginner Guide from the right side of the main screen. The feature announcement describes upgrade guidance and handbook missions. Check both to see which Agent upgrade or reward is within reach.

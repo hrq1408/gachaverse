@@ -3,10 +3,10 @@ editorialId: "petit-planet-moedas-recursos"
 slug: "petit-planet-currencies-resources"
 status: "published"
 reviewed: true
-sourceRevision: "16f08b7855ccd7695cbfa2c44ae7ce02fed2ad9c32a7807e5852801ea7b236f7"
+sourceRevision: f8768390e4d5c342f2990f298053f1485fe5ad76d8803b1c7d6f4d75945ef16e
 title: "Petit Planet currencies and resources: what to use each for"
 description: "Keep Dough, Lucasprouts, whistles, Yarn and Curio Cloth separate when planning purchases, redemptions and materials."
-imageAlt: "A market counter with seeds, spools and colorful tokens."
+imageAlt: "Planning chart drawn with lines"
 ---
 
 ## Identify the balance the screen asks for

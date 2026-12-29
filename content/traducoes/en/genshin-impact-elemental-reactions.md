@@ -3,10 +3,10 @@ editorialId: "genshin-impact-reacoes-elementais"
 slug: "genshin-impact-elemental-reactions"
 status: "published"
 reviewed: true
-sourceRevision: "bd1d842690b49cfe03b0d07aea847b7f17fd2081c0aee065bbb5608c1dbd1815"
+sourceRevision: 69091ab5ff69a85b4b6f8aa8234cc80191959d5df8d7293a65bb776d061b86e6
 title: "How to test elemental reactions in Genshin Impact"
 description: "Spot the element already on your target and check which attack triggers a reaction."
-imageAlt: "A four-point geometric spark on a green background."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Look at the element already on the target before your next hit. One skill may apply an aura, while the next one triggers the reaction. In a rotation, check whether that aura survives until the next attack.

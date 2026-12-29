@@ -3,10 +3,10 @@ editorialId: "petit-planet-tentativas-gratuitas"
 slug: "petit-planet-free-starsea-calls"
 status: "published"
 reviewed: true
-sourceRevision: "1ebe1d5f1a7f831c8a6563926803183f55cad9483053f4037f9dfba33555c7f5"
+sourceRevision: 448bcd2d523bbe0dabaec1f40d66318bc39c454d31c99e3287b11c1f4ad648f9
 title: "How to get free Starsea Calls in Petit Planet"
 description: "Earn free Sea Whistles and Curio Sea Whistles through check-ins, Luca Arbor milestones and a redeem code."
-imageAlt: "Two ceramic whistles beside a tin filled with glowing stars."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 ## Keep the two whistle types separate

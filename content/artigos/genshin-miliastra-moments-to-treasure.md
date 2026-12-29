@@ -9,11 +9,11 @@ jogos: [genshin-impact]
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-30
-atualizacao: 2026-11-30
+atualizacao: 2026-12-29
 versao: "7.2"
-imagem: "/images/artigos/genshin-miliastra-moments-to-treasure-editorial.webp"
-textoAlternativo: "Álbum aberto com molduras e estrelas de papel sobre a água."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Genshin Impact — anúncio oficial do evento web
     url: https://genshin.hoyoverse.com/m/en/news/detail/167477
@@ -23,6 +23,8 @@ relacionados: [genshin-impact-guia-iniciantes, genshin-impact-gemas-essenciais]
 ---
 
 O evento web Moments to Treasure aceita jogadores de **Rank de Aventura 1 ou superior**. Começou em 27 de novembro e encerra em **8 de dezembro às 3h59min59s (UTC+8)**. Em Brasília, isso corresponde a **7 de dezembro às 16h59min59s**.
+
+Esta edição já terminou. Se você recolheu uma recompensa na web durante a campanha, confira se a mensagem ainda está no correio do jogo. Leia a validade exibida na própria mensagem.
 
 ## Como participar
 

@@ -3,14 +3,16 @@ editorialId: melhores-jogos-gacha-2027
 slug: best-gacha-games-2027
 status: published
 reviewed: true
-sourceRevision: dacda7d050813251b9e02048c019cc46c4ae18eeabbe229b0b84be836248d7a4
+sourceRevision: 506e1961c245a3354aaebbc39a7043ff8acfa488c3260f6f23c2e8c3e30a9f30
 title: "Best gacha games for 2027: choose by play style"
 description: Compare five games you can already try, from turn-based combat and
   open-world exploration to cozy cosmetic collecting.
-imageAlt: Pink geometric banner with a bright star
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 These five games were available as of December 2026 and offer distinct ways to start playing in 2027. The picks are organized by **what you enjoy doing**. For upcoming versions and rewards, follow the publishers’ announcements.
+
+Use the table to shortlist games by preference. To compare two games, try one core activity in each and see whether its pace fits the time you have.
 
 ## Which game fits your play style?
 

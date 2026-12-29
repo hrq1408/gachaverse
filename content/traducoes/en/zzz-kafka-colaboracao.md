@@ -3,14 +3,16 @@ editorialId: zzz-kafka-colaboracao
 slug: zzz-kafka-colaboracao
 status: published
 reviewed: true
-sourceRevision: "203f37886ccd2e4de2f2cd630b5156506e0c746de5b8d877522143ca7c83bebc"
+sourceRevision: a5ec2b9b543d05af6755ccbdb98b08b99f67b796e8c33eb2295c6ff26e61301c
 title: "Kafka in Zenless Zone Zero: how to prepare for her banner"
 description: Budget Encrypted Master Tapes and distinguish Kafka’s upcoming
   Signal Search from the filming event with Robin.
-imageAlt: "Violet threads and music notes connect two abstract nighttime cities."
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 HoYoverse announced a **limited-time Signal Search for Kafka after January 1, 2027**. The announcement leaves the exact opening and closing times unspecified.
+
+If you are saving for Kafka, record your tape balance and the count confirmed in your history. Keep these separate from the filming event rewards.
 
 ## Budget separately for the limited channel
 

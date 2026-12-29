@@ -9,9 +9,9 @@ categoria: lancamentos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-16
-imagem: /images/artigos/path-of-exile-2-lancamento-gratis.webp
-textoAlternativo: Foguete estilizado em um painel azul
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Grinding Gear Games — perguntas frequentes da versão 1.0
     url: https://store.steampowered.com/news/app/2694490/view/698783137904199598

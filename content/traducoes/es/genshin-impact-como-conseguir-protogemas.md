@@ -3,10 +3,10 @@ editorialId: "genshin-impact-gemas-essenciais"
 slug: "genshin-impact-como-conseguir-protogemas"
 status: "published"
 reviewed: true
-sourceRevision: "1c53b859aa30750f4d905cebb828a7c3d6fc9d0ee2c09c6bc128b07c84296aca"
+sourceRevision: eb41af26b625929963abaaeea04266f368a3b33498dda0938ad7621003beca4e
 title: "Cómo conseguir protogemas y ahorrar para un gachapón en Genshin Impact"
 description: "Separa las protogemas que ya tienes de las recompensas que podrás obtener antes del cierre."
-imageAlt: "Un cristal facetado sobre un fondo verde y azul."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Empieza por las protogemas que ya tienes. Registra las posibles recompensas en otra columna y marca las que puedas reclamar antes de que termine el gachapón.

@@ -14,11 +14,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-28
-imagem: /images/artigos/marathon-symbiosis-acesso-aberto-editorial.webp
-textoAlternativo: Posto industrial isolado numa planície alaranjada, com sinais
-  de luz verde-azulada.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A
-  imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Bungie — Open Play Week e Crew Up
     url: https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up

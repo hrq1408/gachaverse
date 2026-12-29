@@ -3,10 +3,10 @@ editorialId: "genshin-impact-cross-save"
 slug: "genshin-impact-guardado-cruzado"
 status: "published"
 reviewed: true
-sourceRevision: c587c2d537f0fa049dfd2fcb68632c61f1a395ea920b52fa2d5f114845772942
+sourceRevision: c1b1cf9ef2a289b59f93f4ea9c6a4a994eb4f198b89cb3e18a4d9556df8e3e12
 title: "Guardado cruzado en Genshin Impact: conserva tu progreso al cambiar de dispositivo"
 description: "Lleva tu progreso de Genshin Impact a otro dispositivo, vincula tu cuenta de PlayStation y comprueba el servidor si el juego empieza desde cero."
-imageAlt: "Un monitor y un teléfono unidos por un puente luminoso violeta."
+imageAlt: "Pantalla con flecha de descarga"
 ---
 
 Para continuar tu partida de Genshin Impact en otro dispositivo, inicia sesión con la misma cuenta de HoYoverse y selecciona el mismo servidor. Antes de vincular una cuenta, abre el juego en el dispositivo donde todavía aparece tu progreso. Así podrás comprobar los datos correctos.

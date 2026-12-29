@@ -3,10 +3,10 @@ editorialId: "genshin-impact-evoluir-armas"
 slug: "genshin-impact-weapon-upgrades"
 status: "published"
 reviewed: true
-sourceRevision: "ee79987dba78cbebed13019a5000273c198f14bd52dc037cf9645d8662166682"
+sourceRevision: e488c95916d720d1d05f8497117e93203926eb92925e800132d730198e745862
 title: "How to level, ascend, and refine weapons in Genshin Impact"
 description: "Plan weapon XP, Ascension Materials, and Refinement without wasting Mora or an extra copy."
-imageAlt: "A geometric sword tilted inside a green circle."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Choose a weapon whose effect fits what the character does in combat. Before using materials, open its details and decide whether you need more levels, Ascension, or a stronger passive from Refinement.

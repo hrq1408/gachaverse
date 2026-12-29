@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-w-engines-discos"
 slug: "zenless-zone-zero-w-engines-drive-discs"
 status: "published"
 reviewed: true
-sourceRevision: "4e30c0b4c2564b09710205c59a0cfaf38e242d6eb0bb72bade709d0d1652a47d"
+sourceRevision: efcc5b68eee4dc74b0c0454aa4ac7b27f556b8781e39be149be229feae344e85
 title: "Should you upgrade W-Engines or Drive Discs first in Zenless Zone Zero?"
 description: "Compare W-Engine and Drive Disc compatibility, effects, and stats before investing in gear in Zenless Zone Zero."
-imageAlt: "A geometric disc with concentric rings inside a purple circle."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 W-Engines are called Motores-W in Portuguese materials. Start with the gear description and the role you want your Agent to fill. The best first investment is the one that improves your performance in the content you're trying to clear.

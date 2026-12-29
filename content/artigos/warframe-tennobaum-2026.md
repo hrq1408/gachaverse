@@ -14,9 +14,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
 atualizacao: 2026-12-28
-imagem: /images/artigos/warframe-tennobaum-2026.webp
-textoAlternativo: Ilustração de uma loja estilizada em verde sobre um fundo escuro com estrelas.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Digital Extremes — Tennobaum 2026
     url: https://www.warframe.com/pt-br/tennobaum

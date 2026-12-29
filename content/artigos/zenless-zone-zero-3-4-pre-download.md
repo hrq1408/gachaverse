@@ -9,11 +9,11 @@ jogos: [zenless-zone-zero]
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-30
-atualizacao: 2026-12-01
+atualizacao: 2026-12-29
 versao: "3.4"
-imagem: "/images/artigos/zenless-zone-zero-3-4-pre-download-editorial.webp"
-textoAlternativo: "Seta luminosa de download sobre uma cidade noturna."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — pré-download e manutenção
     url: https://www.hoyolab.com/article/47606997
@@ -27,6 +27,8 @@ fontes:
     url: https://zenless.hoyoverse.com/m/en-us/news/167527
 relacionados: [zenless-zone-zero-canais-garantia, zenless-zone-zero-policromos]
 ---
+
+A janela original de pré-download já passou. Se estiver voltando agora, use o atualizador normal da sua plataforma. Os tamanhos abaixo são os anunciados para o pacote antecipado e podem diferir do download oferecido hoje.
 
 A HoYoverse liberou o pré-download em **30 de novembro às 12h (UTC+8)** e anunciou a atualização para **2 de dezembro**. O download antecipado termina em 2 de dezembro às 5h50 (UTC+8), dez minutos antes da manutenção. A previsão é de cinco horas. Nos fusos americanos, ela começa na tarde ou noite do dia 1º.
 
@@ -68,4 +70,4 @@ No evento de filmagem com Kafka e Robin, as missões limitadas incluem o Bangboo
 
 ## Planejamento da colaboração
 
-Há guias separados para [Alvorada](/artigos/zzz-alvorada-guia/), para a [cópia de Robin por login](/artigos/zzz-robin-guia/) e para [o que já foi confirmado sobre Kafka](/artigos/zzz-kafka-colaboracao/). Os canais exclusivos de Alvorada e Robin compartilham a contagem de garantia de personagens. Os canais de equipamentos têm uma contagem independente. A manutenção continua programada para 1º de dezembro às 19h em Brasília e Buenos Aires.
+Há guias separados para [Alvorada](/artigos/zzz-alvorada-guia/), para a [cópia de Robin por login](/artigos/zzz-robin-guia/) e para [o que já foi confirmado sobre Kafka](/artigos/zzz-kafka-colaboracao/). Os canais exclusivos de Alvorada e Robin compartilham a contagem de garantia de personagens. Os canais de equipamentos têm uma contagem independente. O horário anunciado para a manutenção foi 1º de dezembro às 19h em Brasília e Buenos Aires.

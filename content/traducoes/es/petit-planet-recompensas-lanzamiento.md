@@ -3,11 +3,11 @@ editorialId: petit-planet-recompensas-lancamento
 slug: petit-planet-recompensas-lanzamiento
 status: published
 reviewed: true
-sourceRevision: f67c4f98663d16497513dfd4cb886e95e84744d6f1e0156e446f10126c821e90
+sourceRevision: 827955d85bfad0a8c7b8a6a4f459f4277ebd98b905a7f17bc1d0636484d9167c
 title: Cómo recoger las recompensas de lanzamiento de Petit Planet
 description: Consulta los pasos del prerregistro, el evento de siete días y el
   buzón PuffPost para recoger premios.
-imageAlt: "Regalo de bienvenida con conchas y cintas sobre un planeta jardín."
+imageAlt: "Caja de regalo con lazo"
 ---
 
 El **prerregistro**, el **registro diario** y los **códigos de canje** tienen pasos distintos. Antes de empezar, confirma que usas la cuenta del prerregistro y el servidor de tu personaje.

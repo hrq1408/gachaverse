@@ -9,9 +9,9 @@ jogos:
   - zenless-zone-zero
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/zenless-zone-zero-policromos.webp
-textoAlternativo: Cristal facetado dentro de um círculo roxo.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Anúncio do Guia de Iniciantes
     url: https://zenless.hoyoverse.com/pt-pt/news/165414

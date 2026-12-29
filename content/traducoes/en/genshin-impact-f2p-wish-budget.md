@@ -3,13 +3,15 @@ editorialId: "genshin-impact-planejar-oracoes-f2p"
 slug: "genshin-impact-f2p-wish-budget"
 status: "published"
 reviewed: true
-sourceRevision: "62259dce1de601157990bfd630e5669e47b6e6a38edcb2f588782a52da1ad53d"
+sourceRevision: 729cb4f462b9fa188b8644a8e78384b69e1e2a437932a61b3ea1f2a456c9283e
 title: "How to budget free-to-play Wishes in Genshin Impact"
 description: "Track your Fates, pity, and claimable rewards separately before choosing a banner."
-imageAlt: "A calendar with four marks on a green background."
+imageAlt: "Planning chart drawn with lines"
 ---
 
 Start with what you already own. Keep rewards you can still earn in a separate column and leave unannounced income out of the budget.
+
+Budget example: if your target is 20 Intertwined Fates and you have 12, you need 8 more. Keep Acquaint Fates out of that calculation and check your Wish history separately for guarantee progress.
 
 ## Build a three-line budget
 

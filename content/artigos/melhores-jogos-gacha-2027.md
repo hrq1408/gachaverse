@@ -9,10 +9,10 @@ jogos: []
 categoria: tendencias
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
-imagem: /images/artigos/melhores-jogos-gacha-2027.webp
-textoAlternativo: Estandarte geométrico rosa com uma estrela
-legendaImagem: Ilustração editorial original do GachaVerse.
+atualizacao: 2026-12-29
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — Genshin Impact
     url: https://genshin.hoyoverse.com/
@@ -32,6 +32,8 @@ relacionados:
 ---
 
 Entre os jogos disponíveis em dezembro de 2026, estes cinco são bons pontos de partida para quem quer jogar em 2027. A seleção compara **estilos e objetivos**. Datas e recompensas de versões futuras ficam sujeitas aos comunicados das produtoras.
+
+Use a tabela como seleção por preferência. Para comparar dois jogos, teste uma atividade central em cada um e avalie se o ritmo funciona no tempo que você tem.
 
 ## Escolha pelo que você quer fazer
 

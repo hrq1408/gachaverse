@@ -11,11 +11,11 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
-atualizacao: 2026-12-07
+atualizacao: 2026-12-29
 versao: "3.4"
-imagem: "/images/artigos/zzz-kafka-colaboracao-editorial.webp"
-textoAlternativo: "Fios violetas e notas musicais ligam duas cidades abstratas à noite."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — crossover schedule
     url: https://zenless.hoyoverse.com/en-us/news/167400
@@ -29,6 +29,8 @@ relacionados:
 ---
 
 A HoYoverse anunciou uma **Busca de Sinal por Tempo Limitado de Kafka após 1º de janeiro de 2027**. O aviso consultado ainda não dá a hora de abertura ou fechamento.
+
+Se quer guardar recursos para Kafka, registre apenas o saldo de fitas e a contagem confirmada no histórico. Separe esses dados das recompensas do evento de filmagem.
 
 ## Separe canal, evento e orçamento
 

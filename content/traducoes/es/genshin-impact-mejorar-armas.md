@@ -3,10 +3,10 @@ editorialId: "genshin-impact-evoluir-armas"
 slug: "genshin-impact-mejorar-armas"
 status: "published"
 reviewed: true
-sourceRevision: "ee79987dba78cbebed13019a5000273c198f14bd52dc037cf9645d8662166682"
+sourceRevision: e488c95916d720d1d05f8497117e93203926eb92925e800132d730198e745862
 title: "Cómo subir de nivel, ascender y refinar armas en Genshin Impact"
 description: "Planifica los minerales, los materiales de ascensión y el refinamiento sin gastar Mora ni una copia de más."
-imageAlt: "Una espada geométrica inclinada dentro de un círculo verde."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Elige un arma cuyo efecto encaje con la función del personaje. Antes de usar materiales, abre sus detalles para decidir si necesitas subir el nivel, ascender el arma o reforzar su efecto mediante el refinamiento.

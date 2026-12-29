@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-guia-iniciantes"
 slug: "honkai-star-rail-beginner-guide"
 status: "published"
 reviewed: true
-sourceRevision: bf9b6e5eed67eacb9b212183cf3e7c764a62b1d5aa2258b01e12239839ea1ae6
+sourceRevision: 77536f4c3439cd6e602085c6d11285d51373f1881be03d4c85d10812f278d34f
 title: "Honkai: Star Rail beginner guide: what to do first"
 description: "Build your first team, spend upgrade materials wisely, and progress through the story without paying."
-imageAlt: Compass inside a polygon.
+imageAlt: "Screen with a download arrow"
 ---
 
 The first few sessions introduce several currencies, equipment types, and activities. Pick one goal at a time. You can enjoy the main story with the characters and equipment you already have.

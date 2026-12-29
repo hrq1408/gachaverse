@@ -3,10 +3,10 @@ editorialId: "genshin-impact-primeira-equipe"
 slug: "genshin-impact-primer-equipo"
 status: "published"
 reviewed: true
-sourceRevision: "a113c615f6ca9be37ccd912d2276909391734c2c5c886af261b81407265a3f9a"
+sourceRevision: 126a7887e82c4965550ff3115d1f6456ed6abe499967a99e857d6700eecb271f
 title: "Cómo formar tu primer equipo en Genshin Impact"
 description: "Reparte funciones y prueba la rotación con los personajes que ya tienes."
-imageAlt: "Tres círculos unidos por un triángulo alrededor de un punto central."
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Forma el equipo con los personajes de tu cuenta. Necesitas acertar con regularidad y sobrevivir lo bastante para repetir la rotación. Decide quién se queda en campo, quién prepara al objetivo y quién cubre los momentos en los que no puedes atacar.

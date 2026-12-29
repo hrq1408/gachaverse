@@ -9,8 +9,8 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: "2026-12-04"
-imagem: /images/artigos/petit-planet-como-baixar-editorial.webp
-textoAlternativo: "Seta de download sobre um planeta verde com anel."
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
 legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes: [{"titulo":"HoYoverse — FAQ de lançamento","url":"https://planet.hoyoverse.com/en-us/news?detail=167464"},{"titulo":"HoYoverse — aviso de download","url":"https://planet.hoyoverse.com/en-us/home?detail=167463"},{"titulo":"Google Play — Petit Planet","url":"https://play.google.com/store/apps/details?id=com.HoYoverse.Planet"},{"titulo":"App Store — Petit Planet","url":"https://apps.apple.com/us/app/petit-planet/id6776621908"}]
 relacionados: ["petit-planet-codigos-dezembro-2026","petit-planet-guia-iniciantes","petit-planet-recompensas-lancamento"]

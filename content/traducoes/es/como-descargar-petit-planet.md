@@ -3,10 +3,10 @@ editorialId: "petit-planet-como-baixar"
 slug: "como-descargar-petit-planet"
 status: "published"
 reviewed: true
-sourceRevision: d1282bcd609b07e4bbdf4da2bb3b3ab690075dd30054361fc8deaaf8a73d5548
+sourceRevision: d9839392e45e920e17d0dee88bee4925c336dcf277c1b6981404a600fc8cc3ad
 title: "Cómo descargar Petit Planet en PC, Android e iOS"
 description: "Encuentra las descargas oficiales, sustituye el cliente de prueba y elige un servidor antes de empezar."
-imageAlt: "Una flecha de descarga sobre un planeta verde con anillo."
+imageAlt: "Pantalla con flecha de descarga"
 ---
 
 Petit Planet se lanzó el **4 de diciembre de 2026 a las 09:00 UTC+8 (01:00 UTC)**. Las plataformas de lanzamiento son PC, Android e iOS.

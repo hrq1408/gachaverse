@@ -3,10 +3,10 @@ editorialId: fortnite-infinite-como-funciona-sequencia
 slug: fortnite-infinite-how-runs-work
 status: published
 reviewed: true
-sourceRevision: c826da31f7f9e66cdf85b5b0d3440e27e7ab6834c5b59ec0c6d6d55c37b9301c
+sourceRevision: fefe058aa5941950edf3416761da78e47274fc5c9b843c3fe154ec4c126ab4a2
 title: "Fortnite Infinite explained: how to start, pause and resume a run"
 description: Win an eligible match to start an Infinite run. Learn when returning to the lobby saves it and what changes for other players.
-imageAlt: Original geometric emblem in a violet orbit.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 A Battle Royale win can start a Run in Fortnite Infinite. The change becomes obvious in the next match: an Infinite enters a match already underway with the loadout they won with. Here is how to carry on or take a break.

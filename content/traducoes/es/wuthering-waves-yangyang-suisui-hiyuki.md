@@ -3,14 +3,16 @@ editorialId: wuthering-waves-yangyang-suisui-hiyuki
 slug: wuthering-waves-yangyang-suisui-hiyuki
 status: published
 reviewed: true
-sourceRevision: 3354c86a93a48fb4480af1da94324791fbc81d0900fc0c21160c1c8e814df941
+sourceRevision: cf5b763132fa46211e5ec9d2c176cd40a2945f05c4427e3001e63889b3ec3597
 title: "Wuthering Waves: ¿Yangyang Xuanling, Suisui o Hiyuki?"
 description: Compara los regresos de la segunda fase de la 3.8 por función,
   elemento y fecha de cierre.
-imageAlt: Dos hojas estilizadas cruzadas
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Yangyang: Xuanling, Suisui y Hiyuki tienen convocatorias independientes en la segunda fase de Wuthering Waves 3.8. Cierran el **21 de diciembre a las 11:59, hora del servidor**.
+
+Compara una sustitución a la vez. Mantén a los demás integrantes y repite el mismo combate para observar la supervivencia, el tiempo en campo y la aplicación de Glacio Chafe.
 
 ## Qué papel cubre cada resonadora
 

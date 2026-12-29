@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-policromos"
 slug: "zenless-zone-zero-peliculas-gratis"
 status: "published"
 reviewed: true
-sourceRevision: "7760bbfe64bf0aaaee4da309dcf75589d4391066ebf836ef777206426af10c3e"
+sourceRevision: 758b7418eb2bf2919544438a2e51fc567a5da8ea456202da229bc08aa2976306
 title: "Cómo conseguir películas sin pagar en Zenless Zone Zero"
 description: "Ordena las recompensas de películas por progreso, eventos y códigos de canje para saber cuáles puedes reclamar en Zenless Zone Zero."
-imageAlt: "Un cristal facetado dentro de un círculo morado."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Empieza por revisar qué recompensas todavía puedes reclamar. El anuncio de la Guía para principiantes incluye películas entre las recompensas de sus etapas, y la versión 2.8 describe una guía de películas en la pestaña de eventos. Consulta la interfaz actual del juego para comprobar qué está disponible en tu cuenta.

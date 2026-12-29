@@ -3,14 +3,16 @@ editorialId: honkai-star-rail-astra-yao-gratis
 slug: honkai-star-rail-astra-yao-gratis
 status: published
 reviewed: true
-sourceRevision: "3bce041a61bffa64c68f8dd73b4b0bd3b3daf6ecdd9ac2fc026992ac15971eea"
+sourceRevision: f8008133ede92a8cae85879e426aa332f96fe40f4513490083252da2d1eee6fd
 title: "Cómo conseguir a Astra Yao gratis en Honkai: Star Rail"
 description: Consulta el plazo de la recompensa por iniciar sesión y qué
   materiales acompañan a Astra Yao.
-imageAlt: "Micrófono en un escenario futurista iluminado en rosa y violeta."
+imageAlt: "Caja de regalo con lazo"
 ---
 
 HoYoverse anunció **una copia gratuita de Astra Yao, personaje limitado de 5★**, en Honkai: Star Rail. Es de Armonía y elemento Cuántico. La acompañan materiales para subirla al nivel 60. El plazo va desde la actualización 4.8 hasta el final de la 5.0.
+
+Si solo buscas una copia, confirma la recogida en el servidor correcto antes de gastar pases. Separa los materiales recibidos de cualquier plan para superar el nivel 60.
 
 ## Cómo prepararte para reclamarla
 

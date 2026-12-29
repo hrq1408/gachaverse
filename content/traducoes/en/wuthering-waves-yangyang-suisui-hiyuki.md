@@ -3,14 +3,16 @@ editorialId: wuthering-waves-yangyang-suisui-hiyuki
 slug: wuthering-waves-yangyang-suisui-hiyuki
 status: published
 reviewed: true
-sourceRevision: 3354c86a93a48fb4480af1da94324791fbc81d0900fc0c21160c1c8e814df941
+sourceRevision: cf5b763132fa46211e5ec9d2c176cd40a2945f05c4427e3001e63889b3ec3597
 title: "Wuthering Waves: Yangyang Xuanling vs Suisui vs Hiyuki"
 description: Compare the three 3.8 reruns by team role, element and banner
   deadline before spending pulls.
-imageAlt: Two crossing stylized blades
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 Yangyang: Xuanling, Suisui and Hiyuki have separate Convenes in Wuthering Waves 3.8 Phase II. They close **December 21 at 11:59 server time**.
+
+Compare one substitution at a time. Keep the other teammates fixed and repeat the same fight to observe sustain, field time and Glacio Chafe application.
 
 ## Which role do you need?
 

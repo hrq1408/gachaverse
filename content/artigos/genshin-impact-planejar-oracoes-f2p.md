@@ -9,9 +9,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-planejar-oracoes-f2p.webp
-textoAlternativo: Calendário com quatro marcações sobre fundo verde.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-planning.webp
+textoAlternativo: "Gráfico de planejamento em linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Garantia das Orações
     url: https://support.hoyoverse.com/hc/en-us/articles/50333940684953-How-does-the-Wish-guarantee-system-work
@@ -23,10 +23,12 @@ relacionados:
   - genshin-impact-pity-oracoes
   - genshin-impact-gemas-essenciais
 publicacao: 2026-11-26
-atualizacao: 2026-11-26
+atualizacao: 2026-12-29
 ---
 
 Planeje separadamente o que já está garantido na sua conta, o que ainda depende de jogar e o que depende de anúncios futuros. Sua decisão fica mais clara quando o período restante tem datas reais e o pity vem do histórico da categoria certa.
+
+Exemplo de orçamento: se sua meta é guardar 20 Destinos Entrelaçados e você tem 12, faltam 8. Mantenha os Destinos Familiares fora dessa conta e use o histórico da Oração para conferir a garantia separadamente.
 
 ## Monte uma reserva em três linhas
 

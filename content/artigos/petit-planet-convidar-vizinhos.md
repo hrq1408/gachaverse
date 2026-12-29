@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
 atualizacao: 2026-12-28
-imagem: /images/artigos/petit-planet-convidar-vizinhos.webp
-textoAlternativo: Uma passagem iluminada entre duas casas de um pequeno planeta.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — atividades e viagens
     url: https://planet.hoyoverse.com/en-us/news?detail=167105

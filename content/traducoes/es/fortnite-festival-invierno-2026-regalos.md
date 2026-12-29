@@ -3,11 +3,11 @@ editorialId: fortnite-festival-invernal-2026-presentes
 slug: fortnite-festival-invierno-2026-regalos
 status: published
 reviewed: true
-sourceRevision: 303345158bb1b873cc4bf76fdc65af901fff8d7817619da42cf6aa4d074e3167
+sourceRevision: 4f7cd2fe85f13f197318b18b1aaa40d706feb1e6353cabc7536bd6909620ebe7
 title: "Fortnite Festival de Invierno 2026: regalos y cómo desbloquear trajes"
 description: Descubre dónde abrir los regalos del Festival de Invierno, cuántos
   necesitas para Zampabotín y Tanquestivo y qué revisar al volver.
-imageAlt: Emblema editorial geométrico en órbita violeta.
+imageAlt: "Caja de regalo con lazo"
 ---
 
 El Festival de Invierno 2026 de Fortnite va del 17 de diciembre al 8 de enero de 2027. Los regalos están bajo el árbol en la cabaña de Cascanueces. Si buscas los trajes del evento, cuenta los regalos que ya has abierto: con cuatro desbloqueas a Zampabotín y con ocho, a Tanquestivo.

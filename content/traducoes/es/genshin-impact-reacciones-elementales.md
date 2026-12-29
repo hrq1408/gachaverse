@@ -3,10 +3,10 @@ editorialId: "genshin-impact-reacoes-elementais"
 slug: "genshin-impact-reacciones-elementales"
 status: "published"
 reviewed: true
-sourceRevision: "bd1d842690b49cfe03b0d07aea847b7f17fd2081c0aee065bbb5608c1dbd1815"
+sourceRevision: 69091ab5ff69a85b4b6f8aa8234cc80191959d5df8d7293a65bb776d061b86e6
 title: "Cómo probar las reacciones elementales en Genshin Impact"
 description: "Identifica el elemento que ya tiene el enemigo y comprueba qué golpe activa la reacción."
-imageAlt: "Una chispa geométrica de cuatro puntas sobre fondo verde."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Fíjate en el elemento que ya tiene el enemigo antes de que llegue el próximo golpe. Una habilidad puede aplicar un aura y la siguiente activar la reacción. Durante la rotación, comprueba si el aura sigue presente cuando llega el ataque.

@@ -9,9 +9,9 @@ jogos:
   - zenless-zone-zero
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/zenless-zone-zero-montar-equipe.webp
-textoAlternativo: Três posições ligadas por um triângulo em um círculo roxo.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Guia de formação de equipe
     url: https://zenless.hoyoverse.com/pt-pt/news/161728

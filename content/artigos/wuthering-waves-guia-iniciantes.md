@@ -9,9 +9,9 @@ jogos:
   - wuthering-waves
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/wuthering-waves-guia-iniciantes.webp
-textoAlternativo: Bússola geométrica em um círculo azul.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Official Guide Depot
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2801

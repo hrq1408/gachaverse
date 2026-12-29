@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-escolher-ecos"
 slug: "wuthering-waves-elegir-ecos"
 status: "published"
 reviewed: true
-sourceRevision: db951a7c48c064ba349ee5c769b742fbeb650975aab61519ada4563f201be84a
+sourceRevision: 02bd11a3cbd21182a6216bfc7b1d4cb89fb88bc6d4b956bd75b00b8ff479fcb4
 title: "Cómo elegir Ecos en Wuthering Waves por coste, atributos y efecto de Sonata"
 description: "Compara el coste, el atributo principal y el efecto de Sonata antes de usar materiales de mejora en Wuthering Waves."
-imageAlt: "Dos siluetas facetadas dentro de un círculo azul."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Revisa el coste que muestra la ficha del Eco, su atributo principal y la condición del efecto de Sonata. Haz la comparación con el Resonador que llevará la pieza. Un mismo Eco puede encajar bien con un personaje y aportar poco a otro.

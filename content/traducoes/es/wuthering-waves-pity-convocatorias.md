@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-banners-garantias"
 slug: "wuthering-waves-pity-convocatorias"
 status: "published"
 reviewed: true
-sourceRevision: "3a28d867040102a2eadd15b5adce05afa91317a284622dc6909b8b0dacafd6b2"
+sourceRevision: c6d6269af26bfb33b13a5ffe321e10a51374f67983061ad97c6cdd335f8491b3
 title: "¿Se conserva el pity entre banners de Wuthering Waves?"
 description: "Distingue los contadores de Resonadores y armas y consulta las reglas de cada Convocatoria."
-imageAlt: "Dos trayectorias geométricas se cruzan dentro de un círculo azul."
+imageAlt: "Gráfico de planificación trazado con líneas"
 ---
 
 En el anuncio consultado, Kuro indica que los banners promocionales de Resonador comparten el contador entre sí. Los de armas comparten otro contador. Consulta las reglas del evento antes de combinar historiales.

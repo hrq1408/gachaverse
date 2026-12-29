@@ -3,11 +3,11 @@ editorialId: petit-planet-starry-surprise-day-natal-2026
 slug: petit-planet-starry-surprise-day-holiday-code
 status: published
 reviewed: true
-sourceRevision: cf2227bf29051c0692399ba3355f0e10bac96fb23d17214d71df50d4f60837da
+sourceRevision: 364fd638da976ea6e957d077f60b8f290de211ffa84d4e3505ff762cd3e6278d
 title: "Petit Planet Starry Surprise Day: how to unlock the holiday code"
 description: Find the official Discord channel, the community card target and
   the deadline for taking part.
-imageAlt: Geometric banner on a starry background
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 The Discord card submission window **closed on December 25 at 15:59 UTC**. The announced condition for unlocking a code was 2,000 cards from the community. The cited notice does not confirm that the target was reached or state any redemption deadline. For currently available rewards, check the [Petit Planet code hub](/en/codes/petit-planet/). The steps below record how the campaign worked.

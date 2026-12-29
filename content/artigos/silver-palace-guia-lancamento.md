@@ -15,9 +15,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-15
 atualizacao: 2026-12-23
-imagem: /images/artigos/silver-palace-guia-lancamento.webp
-textoAlternativo: Um estandarte geométrico em fundo estrelado.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-calendar.webp
+textoAlternativo: "Calendário com três marcações"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 versao: "1.0"
 fontes:
   - titulo: Elementa — FAQ de lançamento global

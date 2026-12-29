@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-guia-iniciantes"
 slug: "wuthering-waves-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: bcc8ed3668263581df08054b896b9366c0b125eb1c7bf2a914c03ed72ac346ab
+sourceRevision: 6094b66141260071f946392283e698f99be78b6c9d3e2ef355cce4af0681bdbc
 title: "Wuthering Waves para principiantes: qué hacer al empezar"
 description: "Avanza en la historia, comprueba los requisitos de acceso y organiza los primeros materiales del equipo."
-imageAlt: "Una brújula geométrica dentro de un círculo azul."
+imageAlt: "Pantalla con flecha de descarga"
 ---
 
 Sigue la historia principal mientras desbloquea las funciones que necesitas. Usa la guía de regiones y los menús de mejora para elegir la siguiente actividad. Si una función aún no está disponible, lee los requisitos del juego antes de decidir qué hacer.

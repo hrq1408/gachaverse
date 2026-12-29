@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
 atualizacao: 2026-12-28
-imagem: /images/artigos/petit-planet-erros-iniciantes.webp
-textoAlternativo: Bolsa de viagem aberta com relógio e envelope num banco de estação.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Petit Planet — FAQ de lançamento
     url: https://planet.hoyoverse.com/pt-br/news?detail=167465

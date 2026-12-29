@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-poder-desbravamento"
 slug: "honkai-star-rail-poder-trazacaminos"
 status: "published"
 reviewed: true
-sourceRevision: b912b8277e2f1a6cead99d915ad5c881c4048d3f40e3e06e077cda78e015c469
+sourceRevision: d42f23ac788098ca49c9575aa9bfeee152249f9de204c603957a27d0a2effa6d
 title: "Dónde gastar el Poder trazacaminos en Honkai: Star Rail"
 description: "Elige las actividades según los materiales que te faltan y evita desperdiciar energía."
-imageAlt: Rayo estilizado.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 El Poder trazacaminos es la energía que usas para reclamar recompensas en distintas actividades. Dónde te conviene gastarlo depende de qué mejora está frenando el progreso de tu cuenta. Las prioridades varían de un jugador a otro.

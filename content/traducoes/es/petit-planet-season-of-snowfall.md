@@ -3,10 +3,10 @@ editorialId: petit-planet-season-of-snowfall
 slug: petit-planet-season-of-snowfall
 status: published
 reviewed: true
-sourceRevision: 8234973bf5155637ce0dbfce118081f2be300b5fcf251faf42400d3428a95d67
+sourceRevision: a1280fb5afc8caaa40484c9af5a3a2fdbb68d966e3d912bbded030a281506429
 title: "Petit Planet: inicio de Season of Snowfall y cómo abrir el pase"
 description: Consulta el horario de la primera temporada, el requisito del Travel Pass y el plazo para canjear recuerdos.
-imageAlt: Casa nevada en un planeta diminuto bajo un cielo lavanda.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Season of Snowfall comienza el **10 de diciembre a las 22:00 UTC**, es decir, a las 23:00 en Madrid y a las 16:00 en Ciudad de México. El anuncio indica **11 de diciembre a las 06:00 UTC+8**. El concurso de creaciones de HoYoLAB sigue otro calendario.

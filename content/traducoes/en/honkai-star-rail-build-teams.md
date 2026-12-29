@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-montar-equipes"
 slug: "honkai-star-rail-build-teams"
 status: "published"
 reviewed: true
-sourceRevision: 23ff9e2337fada7bd1407091333095c9ed1a4c968030ec4da2e7ad8a5e47ec10
+sourceRevision: 9c50e9ec10a8dc8284ed873a769457d658d591b3fd43dea92f5dd51c2173bd2a
 title: "How to build teams in Honkai: Star Rail with complementary roles"
 description: "Learn how to choose damage, support, and sustain characters and solve Skill Point problems."
-imageAlt: Three positions joined by a triangle.
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 A strong team can take many forms, with or without four rare characters. Your lineup needs to bring individual abilities together into a coherent combat plan. Start with each member's role.

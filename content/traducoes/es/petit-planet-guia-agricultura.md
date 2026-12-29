@@ -3,10 +3,10 @@ editorialId: petit-planet-guia-agricultura
 slug: petit-planet-guia-agricultura
 status: published
 reviewed: true
-sourceRevision: 6c7dc7283cd936907d446a9b3aea82405ec496876024e9a79d53f8149fd2007d
+sourceRevision: 29e407b453c1c3e00109ef88ea5234e8aacb30eb58b4c45c0709555a681db565
 title: "Guía de agricultura de Petit Planet: semillas y cosechas"
 description: Desbloquea la agricultura, recoge la primera cosecha con Yunguo y decide qué guardar o vender.
-imageAlt: Brote verde de dos hojas
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 GameWith documenta el tutorial inicial de agricultura descrito a continuación.

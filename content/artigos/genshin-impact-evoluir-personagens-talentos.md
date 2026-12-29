@@ -9,9 +9,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-evoluir-personagens-talentos.webp
-textoAlternativo: Livro aberto desenhado em linhas claras sobre um círculo verde.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Materiais de talentos
     url: https://support.hoyoverse.com/hc/en-us/articles/50333927507481-How-do-I-get-materials-for-talent-upgrades

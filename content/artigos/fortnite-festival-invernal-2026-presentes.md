@@ -15,9 +15,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-23
 atualizacao: 2026-12-28
-imagem: /images/artigos/fortnite-festival-invernal-2026-presentes.webp
-textoAlternativo: Emblema editorial geométrico em órbita violeta.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Epic Games — Festival Invernal 2026
     url: https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home

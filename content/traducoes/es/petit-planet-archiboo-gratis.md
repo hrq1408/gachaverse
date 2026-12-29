@@ -3,10 +3,10 @@ editorialId: petit-planet-archiboo-gratis
 slug: petit-planet-archiboo-gratis
 status: published
 reviewed: true
-sourceRevision: 4f184ba0a17f5924712fa0727b4b99fce3f67e7f18033e79eb78e47c55a5176c
+sourceRevision: 2bf3989802ddf0cda5c24e408f502746a2910447d4181ed2d70c9906d0bfbe46
 title: "Petit Planet: terminó la campaña Archiboo, comprueba tu premio"
 description: Ya pasó el plazo de grupos; consulta dónde buscar la prenda si participaste.
-imageAlt: Camiseta ilustrada con motivo geométrico
+imageAlt: "Caja de regalo con lazo"
 ---
 
 La campaña para elegir una prenda Archiboo terminó el 25 de diciembre de 2026, según el anuncio de HoYoverse. El plazo de formación de grupos ya pasó. El aviso no confirma un nuevo periodo para participar ni un plazo independiente de recogida posterior.

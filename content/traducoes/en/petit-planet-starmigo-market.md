@@ -3,11 +3,11 @@ editorialId: petit-planet-starmigo-market
 slug: petit-planet-starmigo-market
 status: published
 reviewed: true
-sourceRevision: "d2c6b03c921348d56e03fa42b729c5551976c6f26d77e18d52b23a9fcd572b79"
+sourceRevision: 413ecbff35ab2060e417d8d47b26a9f89725289e9275f18259ae271d4823b733
 title: "Petit Planet Starmigo Market: how to compare crop prices"
 description: Compare Greenmarket prices, visit another planet with a Star Code
   and decide where to sell your harvest.
-imageAlt: "Outdoor market with lanterns and stalls on a tiny planet."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Announced on December 6, **Starmigo Market** is Petit Planet’s official tool for comparing what different Greenmarkets pay for crops. Prices can change, so check an offer before setting aside a batch to sell.

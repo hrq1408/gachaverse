@@ -3,10 +3,10 @@ editorialId: petit-planet-guia-agricultura
 slug: petit-planet-farming-guide
 status: published
 reviewed: true
-sourceRevision: 6c7dc7283cd936907d446a9b3aea82405ec496876024e9a79d53f8149fd2007d
+sourceRevision: 29e407b453c1c3e00109ef88ea5234e8aacb30eb58b4c45c0709555a681db565
 title: "Petit Planet farming guide: plant, water and sell crops"
 description: Unlock farming at Luca Arbor level 2, follow Yunguo’s first harvest and decide what produce to keep or sell.
-imageAlt: Green seedling with two leaves
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 GameWith documents the early farming tutorial described below.

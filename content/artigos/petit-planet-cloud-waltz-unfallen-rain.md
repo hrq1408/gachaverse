@@ -9,9 +9,9 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: 2026-12-28
-imagem: "/images/artigos/petit-planet-cloud-waltz-unfallen-rain.webp"
-textoAlternativo: "Tecidos com motivos de nuvem e chuva ao lado de um carretel."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes: [{"titulo":"Petit Planet — First Sprouts, Changing Skies","url":"https://www.hoyolab.com/article/47632239"},{"titulo":"Petit Planet — Planet Growth Rewards","url":"https://www.hoyolab.com/article/47645520"}]
 relacionados: ["petit-planet-starsea-call","petit-planet-tentativas-gratuitas","petit-planet-guia-iniciantes"]
 ---

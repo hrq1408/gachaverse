@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-jades-estelares"
 slug: "honkai-star-rail-jades-estelares"
 status: "published"
 reviewed: true
-sourceRevision: 9094c7251a44b990ea4926677dbbb2c278b83ac7d9d43a56426d130a1ab8132d
+sourceRevision: b3456b11cc7cc4a8c6a8e2c04ac5456bd54cd7128d0ba87c0f262efd40b8ea26
 title: "Cómo conseguir Jade estelar en Honkai: Star Rail"
 description: "Descubre fuentes gratuitas de Jade estelar y aprende a organizar tus recompensas sin depender de compras."
-imageAlt: Gema luminosa facetada.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 El Jade estelar es un recurso importante si quieres conseguir personajes o conos de luz. Organiza las fuentes según lo que tengas disponible en tu cuenta, ya que la cantidad que puedes conseguir cada mes varía.

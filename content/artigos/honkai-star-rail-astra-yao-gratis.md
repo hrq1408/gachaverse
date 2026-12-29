@@ -11,11 +11,11 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-29
 versao: "4.8"
-imagem: "/images/artigos/honkai-star-rail-astra-yao-gratis-editorial.webp"
-textoAlternativo: "Microfone em um palco futurista iluminado em rosa e violeta."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — Astra Yao login reward
     url: https://www.hoyolab.com/article/47507004
@@ -27,6 +27,8 @@ relacionados:
 ---
 
 A HoYoverse anunciou **uma Astra Yao 5★ limitada de graça em Honkai: Star Rail**, de Harmonia e elemento Quântico, com materiais para evoluí-la até o nível 60. O benefício tem início depois da atualização 4.8 e vai até o fim da 5.0.
+
+Se a primeira cópia é seu único objetivo, confirme a retirada no servidor correto antes de gastar passes. Mantenha os materiais recebidos separados de qualquer plano para evoluir além do nível 60.
 
 ## Como se preparar para resgatar
 

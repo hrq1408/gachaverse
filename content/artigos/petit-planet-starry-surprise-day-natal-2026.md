@@ -16,9 +16,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-17
 atualizacao: 2026-12-28
-imagem: /images/artigos/petit-planet-starry-surprise-day-natal-2026.webp
-textoAlternativo: Estandarte geométrico em fundo estrelado
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Petit Planet — trailer de Starry Surprise Day
     url: https://www.hoyolab.com/article/47798202

@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: '2026-11-25'
-imagem: /images/artigos/honkai-star-rail-guia-iniciantes-sem-texto.webp
-textoAlternativo: Bússola dentro de um polígono.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
 - titulo: Prydwen — introdução
   url: https://www.prydwen.gg/star-rail/guides/introduction-to-the-game

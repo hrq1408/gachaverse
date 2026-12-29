@@ -10,10 +10,10 @@ categoria: noticias
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
-atualizacao: 2026-12-08
-imagem: "/images/artigos/xbox-game-pass-dezembro-2026-editorial.webp"
-textoAlternativo: "Controle verde em forma de presente num cenário de inverno."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+atualizacao: 2026-12-29
+imagem: /images/artigos/recuperacao-editorial-calendar.webp
+textoAlternativo: "Calendário com três marcações"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Xbox Wire — catálogo de dezembro de 2026
     url: https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/
@@ -24,6 +24,8 @@ relacionados:
 ---
 
 A seleção de dezembro do **Xbox Game Pass** inclui **The Grinch 2: Saving Christmas** e **The Precinct** em **8 de dezembro**. O Xbox Wire também lista Hela: of Mice & Magic e The Outlast Trials entre as adições de 1º de dezembro.
+
+Este é o registro da primeira leva anunciada em dezembro, não uma lista do catálogo atual. Se a ficha hoje oferece somente compra, confirme assinante, região e dispositivo antes de decidir.
 
 ## O que jogar em dezembro
 

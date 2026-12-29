@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-25
 atualizacao: 2026-12-27
-imagem: /images/artigos/honkai-star-rail-reliquias-editorial-web.webp
-textoAlternativo: Um cristal lilás suspenso no centro de um anel luminoso de calibração.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Prydwen — relíquias
     url: https://www.prydwen.gg/star-rail/guides/relics

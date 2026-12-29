@@ -9,9 +9,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-artefatos-iniciantes.webp
-textoAlternativo: Dois contornos facetados sobrepostos em um círculo verde.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Obtenção e evolução de artefatos
     url: https://support.hoyoverse.com/hc/en-us/articles/50333983166233-Information-on-Artifact-Farming

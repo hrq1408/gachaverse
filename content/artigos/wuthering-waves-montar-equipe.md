@@ -9,9 +9,9 @@ jogos:
   - wuthering-waves
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/wuthering-waves-montar-equipe.webp
-textoAlternativo: Três posições conectadas em um círculo azul.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Energia de Concerto e habilidades de troca
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/393

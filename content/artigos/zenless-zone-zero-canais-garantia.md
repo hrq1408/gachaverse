@@ -9,9 +9,9 @@ jogos:
   - zenless-zone-zero
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/zenless-zone-zero-canais-garantia.webp
-textoAlternativo: Dois trajetos geométricos se cruzam em um círculo roxo.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-planning.webp
+textoAlternativo: "Gráfico de planejamento em linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Regras oficiais dos canais limitados
     url: https://zenless.hoyoverse.com/pt-pt/news/167269

@@ -3,11 +3,11 @@ editorialId: silver-palace-guia-lancamento
 slug: silver-palace-guia-lanzamiento
 status: published
 reviewed: true
-sourceRevision: e5620dd78c7718553879e649b7a04bf702d3d665565f8fe4143c2545d5c02aed
+sourceRevision: c04e404876cab5dffe91eda64507e78abfe0c9a00acc60b754fbe765e15279ac
 title: "Silver Palace: guía de lanzamiento, recompensas y primeros banners"
 description: Aprende a instalar Silver Palace, elegir servidor, reclamar a
   Cordelia por correo y revisar los banners de estreno.
-imageAlt: Un estandarte geométrico sobre un fondo estrellado.
+imageAlt: "Calendario con tres marcas"
 ---
 
 Silver Palace se estrenó en todo el mundo el 14 de diciembre de 2026 para PC, PlayStation 5, iOS y Android. Antes de descargarlo, comprueba el espacio libre y elige en qué servidor quieres jugar. El FAQ de Elementa confirma que el mismo personaje puede compartir progreso entre plataformas si permaneces en el mismo servidor.

@@ -10,9 +10,9 @@ noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
 atualizacao: 2026-12-18
-imagem: /images/artigos/warframe-kullervo-prime-codigo-captura.webp
-textoAlternativo: Ícone geométrico de câmera em um círculo dourado.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Digital Extremes — eventos de Tau
     url: https://www.warframe.com/pt-br/tau/events

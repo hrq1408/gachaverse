@@ -3,11 +3,11 @@ editorialId: petit-planet-correcoes-dezembro
 slug: petit-planet-correcciones-diciembre
 status: published
 reviewed: true
-sourceRevision: 704de5837fa5741f55313cc1bb1429c28cedf89aedde9cc5f135a4e161487e83
+sourceRevision: 1092fd1eea9707702946959905239ee86cb9de9c90fff17bbb52909ed074a6ba
 title: "Petit Planet: correcciones del 7 de diciembre y misiones atascadas"
 description: Repasa las correcciones del kit de construcción, la fiesta de
   Harpeno y los problemas de cámara y objetos.
-imageAlt: "Planeta diminuto con un taller de juguete y herramientas."
+imageAlt: "Calendario con tres marcas"
 ---
 
 Las correcciones del **7 de diciembre** de Petit Planet afectan al Memo, la cámara, la presentación de muebles y el uso de objetos. Al volver al juego, comprueba primero el objetivo que te bloqueó.

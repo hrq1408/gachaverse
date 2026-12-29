@@ -3,10 +3,10 @@ editorialId: genshin-impact-7-3-banners-eventos
 slug: genshin-impact-7-3-banners-eventos
 status: published
 reviewed: true
-sourceRevision: d9b87da38564b25f6ebf65d054ccbcf3a1b01f7ce4f5b2e5385099ebd84d053a
+sourceRevision: 810686dc37ad6a7c4697e736b747d8fbc33eb6cc5adf1add7c1c6dc67700d10f
 title: "Genshin Impact 7.3: banners de Anastasya y Danica y fin de la fase 1"
 description: "Consulta cuándo acaba la fase 1, qué personajes de cuatro estrellas destacan y cómo se comparte la garantía."
-imageAlt: Dos estandartes sobre una plaza alpina iluminada por faroles.
+imageAlt: "Gráfico de planificación trazado con líneas"
 ---
 
 **Anastasya (Cryo) y Danica (Electro)** coinciden en la fase 1 hasta el **5 de enero de 2027**. Consulta la cuenta atrás en tu servidor. Alyosha, Layla y Sucrose aparecen en ambos gachapones de personaje, que comparten el contador de garantía. El gachapón de armas lleva su propio contador.

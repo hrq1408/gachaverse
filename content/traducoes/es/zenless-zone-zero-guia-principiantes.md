@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-guia-iniciantes"
 slug: "zenless-zone-zero-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: "42a48d98a81190b6d568de2e8a0401f441cc2b5582bf829420241230f54579e3"
+sourceRevision: 3c1178ee34be0d7660aa7f332edd2560778985b9c6e80ff2ecc9cc5183251ee7
 title: "Zenless Zone Zero para principiantes: qué hacer primero"
 description: "Mejora a tus primeros agentes y comprueba los requisitos de nivel de Inter-Knot e historia."
-imageAlt: "Una brújula geométrica sobre un círculo morado."
+imageAlt: "Pantalla con flecha de descarga"
 ---
 
 Sigue las misiones principales mientras estén disponibles. Si necesitas un objetivo para la siguiente sesión, abre la guía para principiantes desde los botones de la derecha de la pantalla principal. El anuncio distingue las orientaciones de mejora de las misiones del manual. Consulta ambas secciones para ver qué mejora o recompensa tienes al alcance.

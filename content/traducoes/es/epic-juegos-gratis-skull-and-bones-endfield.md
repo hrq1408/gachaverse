@@ -3,11 +3,11 @@ editorialId: epic-jogos-gratis-skull-and-bones-endfield
 slug: epic-juegos-gratis-skull-and-bones-endfield
 status: published
 reviewed: true
-sourceRevision: 5fb0c8fa7bdb42a5670d05372a1a9b9a7947d5f5f1061c6a0b015b5a742a1009
+sourceRevision: a6a7e7b7f5eca2712f817a8a03bf1b81a0382f79812cd8593a9e04c3f1770700
 title: "Epic: terminó la oferta de Skull and Bones; pack de Endfield hasta enero"
 description: Terminó la oferta de diciembre. Consulta el plazo del complemento
   de Endfield y comprueba tu biblioteca.
-imageAlt: Escaparate geométrico en una órbita verde.
+imageAlt: "Caja de regalo con lazo"
 ---
 
 La promoción de Skull and Bones Deluxe Edition terminó el 17/12/2026 a las 16:00 UTC. El Epic Special Bundle de Arknights: Endfield tiene otro plazo: **10 de enero de 2027 a las 16:00 UTC**. El complemento de Endfield no equivale a otra copia de Skull and Bones.

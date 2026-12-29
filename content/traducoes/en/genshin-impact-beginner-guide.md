@@ -3,10 +3,10 @@ editorialId: "genshin-impact-guia-iniciantes"
 slug: "genshin-impact-beginner-guide"
 status: "published"
 reviewed: true
-sourceRevision: 915c96e0a066edc47f9a5ff614be353e2ff78a07b7a9787f2f7ef6f8455e2fe8
+sourceRevision: 0b2c57885c4297b013c1184b861c2f7cc28ec5a0ed4323c366adbccba47a8f4f
 title: "What should you do first in Genshin Impact?"
 description: "Follow the main story, unlock Wishes, and find out what to do when your Adventure Rank stops rising."
-imageAlt: "Geometric compass inside a green circle."
+imageAlt: "Screen with a download arrow"
 ---
 
 Start with the main story and build a team that can handle the next quest. When a quest requires a higher Adventure Rank, open your quest log and map to find activities your account can already access.

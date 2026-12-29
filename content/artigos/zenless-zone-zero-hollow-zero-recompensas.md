@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-26
 atualizacao: 2026-12-27
-imagem: /images/artigos/zenless-zone-zero-hollow-zero-recompensas-web.webp
-textoAlternativo: Um scanner portátil e um símbolo de checklist iluminados em uma estação subterrânea.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Central de Ajuda HoYoverse — recompensas semanais esquecidas
     url: https://support.hoyoverse.com/hc/en-us/articles/51005648197017-How-can-I-claim-the-weekly-rewards-from-Hollow-Zero-that-I-forgot-to-claim

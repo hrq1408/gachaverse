@@ -3,10 +3,10 @@ editorialId: "genshin-impact-evoluir-personagens-talentos"
 slug: "genshin-impact-character-and-talent-upgrades"
 status: "published"
 reviewed: true
-sourceRevision: "3ef6b54865dd7a18d86bf515afd2e35c3c497223a7650d46db9a69eb9686391e"
+sourceRevision: b767c29ddbb43089a8db7819bd5157a52f74202ba0a1f6165db0b7b716a459f8
 title: "Which character and Talent upgrades come first in Genshin Impact?"
 description: "Plan Ascension Materials and Talent books around the abilities your character actually uses."
-imageAlt: "An open book outlined over a green circle."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Plan character Ascension and Talent upgrades as separate lists. A character may have the materials for their next level while a particular Talent is held up by a weekly reward.

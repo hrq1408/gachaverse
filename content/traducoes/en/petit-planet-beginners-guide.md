@@ -3,10 +3,10 @@ editorialId: "petit-planet-guia-iniciantes"
 slug: "petit-planet-beginners-guide"
 status: "published"
 reviewed: true
-sourceRevision: 5654c4e3b0586bb3dfa955b7e33026934a22b78bd5fbd88bf23c21bbba5ddda4
+sourceRevision: a0be5fc7e32d022426e2fe32c6d2191453edeac104289dbb288765e038aadee9
 title: "Petit Planet: 15 essential beginner tips"
 description: "Find out what to do first, how to unlock events, and how to track crops, rewards, and Neighbors in Petit Planet."
-imageAlt: "An illustrated journal, compass, seedlings, and fishing float on a greenhouse table."
+imageAlt: "Screen with a download arrow"
 ---
 
 If you have time for one activity, open Memo and pick a step with a clear objective. Save cosmetics and organizing for later unless a reward is about to expire.

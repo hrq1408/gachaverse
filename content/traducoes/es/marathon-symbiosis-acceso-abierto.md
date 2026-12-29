@@ -3,11 +3,11 @@ editorialId: marathon-symbiosis-acesso-aberto
 slug: marathon-symbiosis-acceso-abierto
 status: published
 reviewed: true
-sourceRevision: 5364ccefb60e7fc0f3eb20a44e8388cf1f8afe41f37c932ca34a1c42d010df2e
+sourceRevision: fa0ec4a3d3bd923fc7c73bcbbfad43ad9f131a18bfbe8778e63a3383888dcaeb
 title: "Marathon Symbiosis: terminó la prueba gratis, qué permanece"
 description: El acceso abierto acabó el 15 de diciembre. Comprueba cómo
   conservar el progreso y qué añadió la actualización.
-imageAlt: Puesto industrial en una llanura naranja, con luces verde azulado.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 La semana de acceso abierto de Marathon terminó el 15 de diciembre de 2026. Symbiosis llegó el 8/12. Bungie confirma que quienes compren Marathon después de la prueba conservan los objetos y el progreso desbloqueados durante ella.

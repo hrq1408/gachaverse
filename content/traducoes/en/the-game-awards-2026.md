@@ -3,11 +3,11 @@ editorialId: the-game-awards-2026
 slug: the-game-awards-2026
 status: published
 reviewed: true
-sourceRevision: 0e4d716255efc10c3807306075bb79e1ce3cdfe8df7bcf7d4b18a6386accad4f
+sourceRevision: db07e922b6028430a2c78282738e889d1f0569128ba65cd16c558ebc5339951a
 title: "The Game Awards 2026: results, replay and voting rules"
 description: The ceremony ended. Find official results, recordings and the
   voting rules for this edition.
-imageAlt: Gold geometric trophy with two handles
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 The Game Awards 2026 took place December 10 at the Peacock Theater in Los Angeles. Voting is closed. Grand Theft Auto VI is listed as Game of the Year on the [official results page](https://thegameawards.com/winners/game-of-the-year).

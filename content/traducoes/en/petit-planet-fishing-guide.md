@@ -3,11 +3,11 @@ editorialId: petit-planet-guia-pesca
 slug: petit-planet-fishing-guide
 status: published
 reviewed: true
-sourceRevision: 39cf0f93133984cd6726ce7e8c8324abb66ea0d13ad7d7e22085c3f2652a0e3a
+sourceRevision: e6789ae017072ffdc0e012adf9c2704cdf0ecf601d3da56db0b29708e8293d20
 title: "Petit Planet fishing guide: first catch, habitats and the Omnidex"
 description: Learn how to equip the rod, where to start fishing and how to
   choose between keeping, donating or cooking a catch.
-imageAlt: Fish silhouette in turquoise
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 The **“New Life on the Planet”** Memo introduces the Omnidex and the rod tutorial through Mobai. Complete the tutorial before looking for a specific species.

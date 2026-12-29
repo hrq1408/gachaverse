@@ -3,11 +3,11 @@ editorialId: hsr-4-7-banners-fase-2
 slug: hsr-4-7-banners-fase-2
 status: published
 reviewed: true
-sourceRevision: 1af3a4c84f274d73f52219ea3f0d4eca0d2efc0b02b69ac1456a64250edf76b5
+sourceRevision: faacf8a96fd86ce237c1320210ddde28e81dae14b9abef25a7c3c1243e06e5bf
 title: "Honkai: Star Rail 4.7: ended Acheron, Dan Heng and Jing Yuan banners"
 description: Review the completed Phase II reruns and use your history to plan
   future banners.
-imageAlt: Turquoise and amber banners over a platform in space.
+imageAlt: "Planning chart drawn with lines"
 ---
 
 Honkai: Star Rail 4.7 Phase II ended **December 22, 2026 at 15:00 server time**. Acheron, Dan Heng • Imbibitor Lunae and Jing Yuan returned from December 2 to 22; Aeon ★ Aha's Warp ended at the same time. This is a record of past banners, not a list of currently available Warps.

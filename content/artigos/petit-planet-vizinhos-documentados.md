@@ -9,9 +9,9 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: 2026-12-28
-imagem: "/images/artigos/petit-planet-vizinhos-documentados.webp"
-textoAlternativo: "Uma praça com casas iluminadas e um jardim sob pequenos planetas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes: [{"titulo":"Petit Planet — perfis oficiais","url":"https://planet.hoyoverse.com/en-us/home?tab=1"},{"titulo":"Petit Planet — Planet Neighbor Scoop: Glenn","url":"https://www.hoyolab.com/article/42118602"},{"titulo":"Petit Planet HQ — conferência independente dos perfis","url":"https://petitplanethq.com/neighbors/"}]
 relacionados: ["petit-planet-guia-iniciantes","petit-planet-tentativas-gratuitas","petit-planet-starsea-call"]
 ---

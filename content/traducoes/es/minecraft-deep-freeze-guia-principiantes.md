@@ -3,11 +3,11 @@ editorialId: minecraft-deep-freeze-guia-iniciantes
 slug: minecraft-deep-freeze-guia-principiantes
 status: published
 reviewed: true
-sourceRevision: efca9d5985332f89caaacfead99053ba9ae4384137e2556ecabb739adc73ac17
+sourceRevision: a5bb01091c83ebdb104a646924b5fddfa21cd83009dcaaf529b9a63b6503dfc6
 title: "Minecraft Deep Freeze: guía para sobrevivir a la primera noche"
 description: Aprende a preparar un refugio en Supervivencia y conoce las
   novedades de Deep Freeze del 8 de diciembre.
-imageAlt: Estandarte geométrico con una estrella
+imageAlt: "Pantalla con flecha de descarga"
 ---
 
 Mojang anunció **Deep Freeze para el 8 de diciembre de 2026**. Microsoft informó de **155 millones de usuarios activos mensuales en octubre de 2025**, en los resultados del primer trimestre fiscal de 2026. Es un dato histórico y no mide las búsquedas ni el público actual.

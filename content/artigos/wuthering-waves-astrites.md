@@ -9,9 +9,9 @@ jogos:
   - wuthering-waves
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/wuthering-waves-astrites.webp
-textoAlternativo: Cristal facetado sobre um fundo azul-claro.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Exemplo de evento com Astrites
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571

@@ -9,9 +9,9 @@ categoria: jogos-gratuitos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-10
-imagem: /images/artigos/epic-jogos-gratuitos-semana-2026-12-07.webp
-textoAlternativo: Emblema de presente em fundo violeta
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Epic Games Store — jogos gratuitos
     url: https://store.epicgames.com/en-US/free-games

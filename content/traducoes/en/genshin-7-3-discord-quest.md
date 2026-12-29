@@ -3,11 +3,11 @@ editorialId: genshin-impact-7-3-discord-quest
 slug: genshin-7-3-discord-quest
 status: published
 reviewed: true
-sourceRevision: 453857f4059df11761659ffd7d7ba6f5ce88fcc8a2bd99242589c099504fe314
+sourceRevision: 858f06bd36a805e4e9ab0de89161117cbe2de066318e6eb0b08504931f276899
 title: "Genshin Impact 7.3 Discord Quest: how to claim 20 Primogems"
 description: Learn how to track 15 minutes on PC, check both deadlines and
   redeem your code while supplies last.
-imageAlt: Geometric quest badge on a violet background
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 **Which deadline applies to you?** If you do not have a code yet, finish the 15 tracked minutes by December 30 at 15:59 UTC. If the code is already in your Gift Inventory, go straight to redemption by January 26 at 15:59:59 UTC. The later deadline does not reopen the Quest. HoYoverse lists the America, Europe, Asia and TW/HK/MO servers.

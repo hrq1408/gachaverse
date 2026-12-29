@@ -3,11 +3,11 @@ editorialId: genshin-impact-7-3-discord-quest
 slug: genshin-7-3-mision-discord
 status: published
 reviewed: true
-sourceRevision: 453857f4059df11761659ffd7d7ba6f5ce88fcc8a2bd99242589c099504fe314
+sourceRevision: 858f06bd36a805e4e9ab0de89161117cbe2de066318e6eb0b08504931f276899
 title: "Genshin Impact 7.3: cómo conseguir 20 Protogemas en Discord"
 description: Consulta cómo registrar 15 minutos en PC, distinguir los dos plazos
   y canjear el código si hay existencias.
-imageAlt: Insignia geométrica de misión sobre fondo violeta
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 **¿Qué plazo se aplica en tu caso?** Si aún no tienes un código, registra los 15 minutos antes del cierre del 30 de diciembre a las 15:59 UTC. Si ya tienes el código en el inventario de regalos, ve directamente a canjearlo hasta el 26 de enero a las 15:59:59 UTC. Ese segundo plazo no reabre la misión. HoYoverse indica que el canje está disponible en los servidores de América, Europa, Asia y TW/HK/MO.

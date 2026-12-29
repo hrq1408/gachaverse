@@ -3,10 +3,10 @@ editorialId: "petit-planet-amizade-presentes"
 slug: "petit-planet-amistad-regalos"
 status: "published"
 reviewed: true
-sourceRevision: 55b950894491c6cb97b8f8f240c9e3083a7996804e664179df28beab0ea643d6
+sourceRevision: 391e641247e39b98115fbbdf28af5def579507fc29328f79bc84e62de11b6608
 title: "Amistad y regalos en Petit Planet: cómo conseguir Keepsakes"
 description: "Entiende Footprints, White Archiboos y los recuerdos de vecinos, y registra tus regalos y actividades compartidas."
-imageAlt: "Un regalo envuelto y dos tazas en un banco bajo las estrellas."
+imageAlt: "Caja de regalo con lazo"
 ---
 
 Antes de regalar un objeto difícil de reponer, anota el nivel de vínculo y guarda el mensaje de la interacción. Si la reacción es ambigua, deja la preferencia sin confirmar.

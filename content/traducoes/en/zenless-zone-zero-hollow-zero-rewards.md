@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-hollow-zero-recompensas"
 slug: "zenless-zone-zero-hollow-zero-rewards"
 status: "published"
 reviewed: true
-sourceRevision: 5e9f50fcdc4632f97b54fa2f67ef4312570096919f8f4d22359f1c78e027b68d
+sourceRevision: e7079ab3de3c37027ac3d3ba2374b689044f1b5a4c90f084ecaf8acd381121ed
 title: "Hollow Zero rewards in Zenless Zone Zero: what to claim each week"
 description: "Tell weekly Hollow Zero rewards apart from Polychrome progress and use a checklist to claim what you have already earned."
-imageAlt: "A handheld scanner and glowing check mark on an underground platform."
+imageAlt: "Gift box with a bow"
 ---
 
 Claim Hollow Zero's weekly rewards before the next reset. HoYoverse says expired weekly rewards cannot be reissued. A good time to check for rewards is right after a session in which you finished your tasks.

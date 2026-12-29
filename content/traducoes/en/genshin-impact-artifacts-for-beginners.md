@@ -3,10 +3,10 @@ editorialId: "genshin-impact-artefatos-iniciantes"
 slug: "genshin-impact-artifacts-for-beginners"
 status: "published"
 reviewed: true
-sourceRevision: "ee9d0155250ff4abe4d21d441a2a10947ddbe98cd4a51d95b7492c1cfe7b54c2"
+sourceRevision: e4eb9c1b7d282878346ded3a68cfccde8715160eefd6ef5f0f1ea48b43f0721f
 title: "Genshin Impact Artifacts for beginners: what to upgrade"
 description: "Choose an Artifact by main stat, set effect, and the problem it solves for your team."
-imageAlt: "Two faceted shapes overlap in a green circle."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Start with the Artifacts you already own. Check the main stat and read the set bonus in the game. A piece that helps a character do its job can be worth using while you work toward a better set.

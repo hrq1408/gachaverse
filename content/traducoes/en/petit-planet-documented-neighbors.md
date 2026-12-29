@@ -3,10 +3,10 @@ editorialId: "petit-planet-vizinhos-documentados"
 slug: "petit-planet-documented-neighbors"
 status: "published"
 reviewed: true
-sourceRevision: 853dfbaaab1e3d3b37de89d4319c25d65d97c29877f0f93c00cabab15e0bfb63
+sourceRevision: e2185ef853c34baf5b259886801503b7a1c48e8e5b913f994e4aa5f61d5a7cb2
 title: "Petit Planet Neighbors: 11 profiles and occupations"
 description: "Meet 11 Neighbors introduced by HoYoverse, learn their occupations, and see what to check before planning meetings or gifts."
-imageAlt: "A square with lit houses and a garden beneath small planets."
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 These are **eleven documented Neighbors**. Petit Planet HQ reports ten taken from HoYoverse's profile selector. Glenn has an older official introduction. Their occupations help you identify them in the story. Availability, locations, preferences, and recruitment steps need separate evidence. Each entry uses the name as a temporary visual identifier.

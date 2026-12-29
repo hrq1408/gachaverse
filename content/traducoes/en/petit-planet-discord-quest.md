@@ -3,14 +3,16 @@ editorialId: petit-planet-missao-discord
 slug: petit-planet-discord-quest
 status: published
 reviewed: true
-sourceRevision: "c81cc341801100ef4b177d98e16c5eb46ed22b3a9c677610cc94bf6b34b8ed69"
+sourceRevision: 856e361f01ce312ce82772624c1596c5745af311956e98cfb7e5449a146b187e
 title: "Petit Planet Discord Quest: dates, participation and rewards"
 description: Check the Petit Planet launch Quest dates, how to claim the reward
   and where to find it in Discord.
-imageAlt: "Orange parcel among small asteroids connected by chat bubbles."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 The **Petit Planet launch Quest on Discord** runs from **December 4 to December 31, 2026**, according to HoYoverse. The announcement lists Discord Orbs or an avatar decoration. Check the Quest card for the offer available to your account.
+
+If the card is missing, check the FAQ before switching devices. The announcement gives the campaign window; the card shows what your account can claim.
 
 ## Accept and claim the Quest
 

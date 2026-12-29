@@ -3,11 +3,11 @@ editorialId: petit-planet-archiboo-gratis
 slug: petit-planet-free-archiboo
 status: published
 reviewed: true
-sourceRevision: 4f184ba0a17f5924712fa0727b4b99fce3f67e7f18033e79eb78e47c55a5176c
+sourceRevision: 2bf3989802ddf0cda5c24e408f502746a2910447d4181ed2d70c9906d0bfbe46
 title: "Petit Planet: Archiboo giveaway ended, check your reward"
 description: The group formation deadline passed; check where to look for the
   top if you participated.
-imageAlt: Illustrated top with a geometric emblem
+imageAlt: "Gift box with a bow"
 ---
 
 The Archiboo top choice campaign ended on December 25, 2026, according to HoYoverse's announcement. The group formation period is over. The notice does not confirm a new participation window or a separate post-event collection deadline.

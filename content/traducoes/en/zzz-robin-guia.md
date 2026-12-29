@@ -3,13 +3,15 @@ editorialId: zzz-robin-guia
 slug: zzz-robin-guia
 status: published
 reviewed: true
-sourceRevision: a6f5108d3064b3426451085d9774fd7c33f020fc65134f00285954143c891b92
+sourceRevision: e3013928bed7e76aeb5f5c3116288039f51b8096296e1c835f988dbcddb44bbb
 title: "Zenless Zone Zero Robin: how to claim the free Agent"
 description: "Compare Robin’s login reward, limited channel and announced equipment."
-imageAlt: Geometric purple shield with a stylized sound waveform.
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 Robin is an **S-Rank Ether Defense Agent**. The collaboration offers a copy through login during **Versions 3.4 and 3.5**, alongside materials to reach level 40 and a set of Drive Discs with custom main stats. The offer begins after the update. Check the collaboration screen before spending Signal Searches.
+
+Check the login copy before comparing channels. If you already have the agent, use the trial to decide whether to invest in the W-Engine separately.
 
 ## Login reward versus limited channel
 

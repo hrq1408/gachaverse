@@ -8,9 +8,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-pity-oracoes.webp
-textoAlternativo: Dois trajetos geométricos se cruzam dentro de um círculo.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-planning.webp
+textoAlternativo: "Gráfico de planejamento em linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Garantia das Orações
     url: https://support.hoyoverse.com/hc/en-us/articles/50333940684953-How-does-the-Wish-guarantee-system-work

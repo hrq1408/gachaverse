@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-escolher-ecos"
 slug: "wuthering-waves-choosing-echoes"
 status: "published"
 reviewed: true
-sourceRevision: db951a7c48c064ba349ee5c769b742fbeb650975aab61519ada4563f201be84a
+sourceRevision: 02bd11a3cbd21182a6216bfc7b1d4cb89fb88bc6d4b956bd75b00b8ff479fcb4
 title: "How to choose Echoes in Wuthering Waves: cost, stats, and Sonata Effects"
 description: "Compare Echo Cost, main stats, and Sonata Effects before spending upgrade materials in Wuthering Waves."
-imageAlt: "Two faceted outlines in a blue circle."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Read the Echo's Cost, main stat, and Sonata Effect requirements. Compare them on the Resonator who will equip the piece. The same Echo can suit one character's role while adding little to another.

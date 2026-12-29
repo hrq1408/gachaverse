@@ -3,10 +3,10 @@ editorialId: "petit-planet-cloud-waltz-unfallen-rain"
 slug: "petit-planet-cloud-waltz-unfallen-rain"
 status: "published"
 reviewed: true
-sourceRevision: 9bedc539c3b074c78f84aa739f9f8b1ae38e17a6f398fbd75c7ee66f1c478743
+sourceRevision: 779f6c44730deb95c329ed26f9d9a72f16fa15b44627623f4fef9159dedb414e
 title: "Cloud Waltz or Unfallen Rain in Petit Planet: which outfit to pick?"
 description: "Compare the Seasonal Picks outfits, check their redemption deadline, and plan around the Yarn you have."
-imageAlt: "Cloud-patterned and rain-patterned fabrics beside a spool of yarn."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 If two pieces cost 120 Yarn in total on your screen and you have 90, you are 30 short. If you only want one piece, recalculate using its price before spending whistles.

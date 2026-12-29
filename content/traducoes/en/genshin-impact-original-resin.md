@@ -3,10 +3,10 @@ editorialId: genshin-impact-resina-original
 slug: genshin-impact-original-resin
 status: published
 reviewed: true
-sourceRevision: f54fdbd5d993d76d4f5ad0037d0bb83f7bcc62e4c1deac71228a1737329048ed
+sourceRevision: b925b61b0687b3dc7253cd805ac64a57189decd4a5e38868a3ab6b9d7e081c53
 title: What to spend Original Resin on in Genshin Impact
 description: Use your Resin on the material holding back your next character, weapon, or Talent upgrade.
-imageAlt: A drop outlined inside a green circle.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Spend Original Resin on the activity that removes your team's next bottleneck. Open the missing material on the upgrade screen and check where it comes from before entering a Domain. Some Domains rotate their materials by day.

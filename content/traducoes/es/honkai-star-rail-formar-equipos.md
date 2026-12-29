@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-montar-equipes"
 slug: "honkai-star-rail-formar-equipos"
 status: "published"
 reviewed: true
-sourceRevision: 23ff9e2337fada7bd1407091333095c9ed1a4c968030ec4da2e7ad8a5e47ec10
+sourceRevision: 9c50e9ec10a8dc8284ed873a769457d658d591b3fd43dea92f5dd51c2173bd2a
 title: "Cómo formar equipos en Honkai: Star Rail con funciones que se complementan"
 description: "Aprende a elegir personajes de daño, apoyo y supervivencia y a resolver problemas con los puntos de habilidad básica."
-imageAlt: Tres posiciones unidas por un triángulo.
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Puedes formar un equipo fuerte con distintas combinaciones, con o sin cuatro personajes poco comunes. La composición debe reunir las habilidades de sus integrantes en un plan de combate coherente. Empieza por la función de cada integrante.

@@ -9,9 +9,9 @@ jogos:
   - wuthering-waves
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/wuthering-waves-banners-garantias.webp
-textoAlternativo: Dois trajetos geométricos se cruzam em um círculo azul.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-planning.webp
+textoAlternativo: "Gráfico de planejamento em linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Regras das Convocações promocionais
     url: https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754
