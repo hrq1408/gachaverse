@@ -3,10 +3,10 @@ editorialId: "petit-planet-cloud-waltz-unfallen-rain"
 slug: "petit-planet-cloud-waltz-unfallen-rain"
 status: "published"
 reviewed: true
-sourceRevision: 9bedc539c3b074c78f84aa739f9f8b1ae38e17a6f398fbd75c7ee66f1c478743
+sourceRevision: 779f6c44730deb95c329ed26f9d9a72f16fa15b44627623f4fef9159dedb414e
 title: "Cloud Waltz o Unfallen Rain en Petit Planet: qué atuendo elegir"
 description: "Compara los atuendos de Seasonal Picks, revisa el plazo de canje y organiza tu saldo de Yarn antes de elegir."
-imageAlt: "Telas con motivos de nubes y lluvia junto a un carrete de hilo."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Si dos piezas suman 120 Yarn en tu pantalla y tienes 90, te faltan 30. Si solo quieres una pieza, vuelve a calcular con su precio antes de gastar silbatos.

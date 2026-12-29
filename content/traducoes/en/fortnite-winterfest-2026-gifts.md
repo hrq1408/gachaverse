@@ -3,11 +3,11 @@ editorialId: fortnite-festival-invernal-2026-presentes
 slug: fortnite-winterfest-2026-gifts
 status: published
 reviewed: true
-sourceRevision: 303345158bb1b873cc4bf76fdc65af901fff8d7817619da42cf6aa4d074e3167
+sourceRevision: 4f7cd2fe85f13f197318b18b1aaa40d706feb1e6353cabc7536bd6909620ebe7
 title: "Fortnite Winterfest 2026: how to open presents and unlock outfits"
 description: Find the Winterfest presents, see how many you need for Snaffle and
   Tanker, and check what to do when you return to Fortnite.
-imageAlt: Geometric editorial emblem in a purple orbit.
+imageAlt: "Gift box with a bow"
 ---
 
 Fortnite Winterfest 2026 runs from December 17 to January 8, 2027. The presents are under the tree in Crackshot’s Cabin. If you came back for the event outfits, track the number of presents you have opened: four unlock Snaffle, and eight unlock Tanker.

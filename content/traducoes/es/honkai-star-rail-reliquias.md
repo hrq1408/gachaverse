@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-reliquias"
 status: "published"
 reviewed: true
-sourceRevision: 2011d91d97f7a0fc988e542839fd75aa9e0ef15c131a8d987e55c9b8258934c0
+sourceRevision: 429281d7896df846cb03e2e714867ff876d11fd89e493383d1583e275f9dd128
 title: "Reliquias en Honkai: Star Rail: atributos, conjuntos y síntesis personalizada"
 description: "Compara atributos y conjuntos de Reliquias y decide cuándo usar resina en la síntesis personalizada de Honkai: Star Rail."
-imageAlt: "Un cristal lila suspendido dentro de un anillo luminoso de calibración."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Si tu equipo ya funciona, la síntesis personalizada puede cubrir una carencia concreta de equipamiento. Esta guía explica qué cambió en la versión 3.5 y cómo decidir en qué pieza usar la resina de síntesis.

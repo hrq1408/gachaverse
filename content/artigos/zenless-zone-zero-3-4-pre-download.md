@@ -9,11 +9,11 @@ jogos: [zenless-zone-zero]
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-30
-atualizacao: 2026-12-01
+atualizacao: 2026-12-29
 versao: "3.4"
-imagem: "/images/artigos/zenless-zone-zero-3-4-pre-download-editorial.webp"
-textoAlternativo: "Seta luminosa de download sobre uma cidade noturna."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — pré-download e manutenção
     url: https://www.hoyolab.com/article/47606997

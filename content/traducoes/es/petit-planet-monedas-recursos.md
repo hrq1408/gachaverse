@@ -3,10 +3,10 @@ editorialId: "petit-planet-moedas-recursos"
 slug: "petit-planet-monedas-recursos"
 status: "published"
 reviewed: true
-sourceRevision: "16f08b7855ccd7695cbfa2c44ae7ce02fed2ad9c32a7807e5852801ea7b236f7"
+sourceRevision: f8768390e4d5c342f2990f298053f1485fe5ad76d8803b1c7d6f4d75945ef16e
 title: "Monedas y recursos de Petit Planet: para qué sirve cada saldo"
 description: "Separa Dough, Lucasprouts, silbatos, Yarn y Curio Cloth al planificar compras, canjes y materiales."
-imageAlt: "Un mostrador con semillas, carretes y fichas de colores."
+imageAlt: "Gráfico de planificación trazado con líneas"
 ---
 
 ## Identifica el saldo que pide la pantalla

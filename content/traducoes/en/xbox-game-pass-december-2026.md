@@ -3,14 +3,16 @@ editorialId: xbox-game-pass-dezembro-2026
 slug: xbox-game-pass-december-2026
 status: published
 reviewed: true
-sourceRevision: "659806b7585a4b87f2591691ad1b54d86e5e992953db66152cb989f6e00a4c0f"
+sourceRevision: 0822676cd7b99b1ae03aeb011939c205289600ae4297709c064c3c987b835a9b
 title: "Xbox Game Pass December 2026: games, devices and plans"
 description: See what Xbox confirmed for December 8 and how to check the plan
   and device for each game.
-imageAlt: "Green gift-wrapped controller in a winter landscape."
+imageAlt: "Calendar with three markers"
 ---
 
 The December **Xbox Game Pass** lineup includes **The Grinch 2: Saving Christmas** and **The Precinct** on **December 8**. The publisher’s announcement also lists Hela: of Mice & Magic and The Outlast Trials from December 1.
+
+This is a record of December’s first announced wave. If a game now only shows a purchase option, check your subscription, region and device before deciding.
 
 ## What to play this month
 

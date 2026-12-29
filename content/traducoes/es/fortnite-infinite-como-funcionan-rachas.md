@@ -3,11 +3,11 @@ editorialId: fortnite-infinite-como-funciona-sequencia
 slug: fortnite-infinite-como-funcionan-rachas
 status: published
 reviewed: true
-sourceRevision: c826da31f7f9e66cdf85b5b0d3440e27e7ab6834c5b59ec0c6d6d55c37b9301c
+sourceRevision: fefe058aa5941950edf3416761da78e47274fc5c9b843c3fe154ec4c126ab4a2
 title: "Fortnite Infinite: cómo funcionan las rachas y cómo pausarlas"
 description: Descubre cómo iniciar y pausar una racha en Fortnite Infinite, qué
   pasa con tu equipo y qué cambia al enfrentarte a un Infinite.
-imageAlt: Emblema geométrico original en una órbita violeta.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Una victoria en Battle Royale puede iniciar una racha en Fortnite Infinite. La diferencia se nota en la partida siguiente: un Infinite entra en una partida ya empezada con el equipo que usó para ganar. Estas son las opciones para continuar o hacer una pausa.

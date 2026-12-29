@@ -10,8 +10,8 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
 atualizacao: 2026-12-10
 versao: "3.4"
-imagem: /images/artigos/zzz-alvorada-guia-editorial.webp
-textoAlternativo: "Chama estilizada sobre círculos de calibração."
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
 legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: "Comunicado oficial da HoYoverse"

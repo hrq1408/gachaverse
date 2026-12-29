@@ -3,13 +3,15 @@ editorialId: wuthering-waves-3-8-eventos-dezembro
 slug: wuthering-waves-3-8-december-events
 status: published
 reviewed: true
-sourceRevision: "0d7be538c93210990c9edd6e5cf045e5e2007a3e00a973ad281dba6c31aef3e0"
+sourceRevision: 503c45478420cdd1b03a9825a1b1724d16e2ffdd1317238d459dd27fc5fa91ca
 title: "Wuthering Waves 3.8: December events and the end of Phase I banners"
 description: "Check when Sigrika and Qiuyuan leave Phase I banners and plan December’s Version 3.8 events using server time."
-imageAlt: "Aurora and luminous waves over a rocky coast."
+imageAlt: "Calendar with three markers"
 ---
 
 The first deadline on December 3 is for Sigrika and Qiuyuan. Kuro Games lists **9:59 a.m. server time** as the end of their banners. The Lollo campaign and the combat event begin at **10 a.m.**, but their deadlines are different. Check the in-game countdown before making plans in your local time zone.
+
+Use these dates as a Version 3.8 reference. For a current decision, open the in-game schedule and check both the activity deadline and the reward claim deadline.
 
 ## Dates to keep handy
 

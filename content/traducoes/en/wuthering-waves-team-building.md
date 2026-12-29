@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-montar-equipe"
 slug: "wuthering-waves-team-building"
 status: "published"
 reviewed: true
-sourceRevision: "0c2657a211e464639fa615aeb8382d9a88bf55ab585ebcc1ad4cbc91a16f09a7"
+sourceRevision: 14e1efe03079ba6d913e7547800830c82a88fae61e456503ba0b0b0e9a28cf22
 title: "How to Build a Wuthering Waves Team Around Intro and Outro Skills"
 description: "Build a Wuthering Waves rotation by tracking Concerto Energy, planning Resonator swaps, and checking who receives each buff."
-imageAlt: "Three positions connected within a blue circle."
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 Build your team around the order in which its members benefit from swapping. When you meet the Concerto Energy requirement, a swap can trigger the outgoing Resonator’s Outro Skill and the next Resonator’s Intro Skill. Check who receives the effect and what makes the buff expire.

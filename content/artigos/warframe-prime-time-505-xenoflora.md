@@ -14,10 +14,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-08
 atualizacao: 2026-12-28
-imagem: /images/artigos/warframe-prime-time-505-xenoflora-editorial.webp
-textoAlternativo: Planta alienígena luminosa sob uma cúpula com ondas de transmissão.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A
-  imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Digital Extremes — programação de transmissões
     url: https://forums.warframe.com/topic/1534442-community-stream-schedule-december-7-13-2026/

@@ -12,9 +12,9 @@ noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-27
-imagem: "/images/artigos/petit-planet-starmigo-market-editorial.webp"
-textoAlternativo: "Feira ao ar livre com lanternas e barracas em um planeta pequeno."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 versao: "1.0"
 fontes:
   - titulo: HoYoverse — anúncio do Starmigo Market

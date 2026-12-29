@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-montar-equipe"
 slug: "zenless-zone-zero-team-building"
 status: "published"
 reviewed: true
-sourceRevision: "91f439e7bccf80e5e21fe50eb6716efd443a9603af0782fbe9aa3ae968407244"
+sourceRevision: 2bead96cc553ab02cb0af319c6c850a011a6129bd726f16a808a8385f7fbe39b
 title: "How to Build a Team and Activate Additional Abilities in Zenless Zone Zero"
 description: "Check each Agent’s team requirements and test a Zenless Zone Zero rotation before investing in another Agent."
-imageAlt: "Three positions linked by a triangle inside a purple circle."
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 Build your team around what the Agents can do together. Open each Agent’s Additional Ability description and read the full activation requirement. Sharing an Attribute or Faction can help in some cases. Use the individual description to check what that Agent requires.

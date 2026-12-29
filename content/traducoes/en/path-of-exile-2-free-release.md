@@ -3,10 +3,10 @@ editorialId: path-of-exile-2-lancamento-gratis
 slug: path-of-exile-2-free-release
 status: published
 reviewed: true
-sourceRevision: 990555d05dfa843e0e26f2d90d0bfb61590317498114894039b9926aa749fa02
+sourceRevision: 8b5a13a40a43a52fde330b01753f93fbf4b0eaf65872e40a768a274a9d186980
 title: "Path of Exile 2 free release: December 11 launch time and platforms"
 description: Check when Path of Exile 2 leaves paid Early Access, where to play the free 1.0 release and how to get ready.
-imageAlt: Stylized rocket on a blue panel
+imageAlt: "Gift box with a bow"
 ---
 
 **Path of Exile 2** left Early Access on **December 11, 2026** and became free to play with version **1.0**. Look for the base game on your platform to install it. If the store highlights a paid bundle, check whether it is an optional extra before buying. The announced release time was 11:00 PST, or 19:00 UTC.

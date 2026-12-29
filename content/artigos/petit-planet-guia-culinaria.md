@@ -12,9 +12,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-27
 versao: "1.0"
-imagem: /images/artigos/petit-planet-guia-culinaria.webp
-textoAlternativo: Tigela quente com vapor
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — Petit Planet launch trailer
     url: https://www.youtube.com/watch?v=ypg1DfW5gOI

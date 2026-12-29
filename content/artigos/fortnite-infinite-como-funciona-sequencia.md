@@ -14,9 +14,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-10
 atualizacao: 2026-12-23
-imagem: /images/artigos/fortnite-infinite-como-funciona-sequencia.webp
-textoAlternativo: Emblema geométrico original em uma órbita violeta.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Epic Games — Fortnite Infinite
     url: https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning

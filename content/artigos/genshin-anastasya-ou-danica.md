@@ -11,9 +11,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-17
 versao: "7.3"
-imagem: /images/artigos/genshin-anastasya-ou-danica.webp
-textoAlternativo: Balança roxa com dois pratos
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — Anastasya skill showcase
     url: https://genshin.hoyoverse.com/pt/news/detail/167566

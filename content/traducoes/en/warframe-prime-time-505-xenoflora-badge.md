@@ -3,11 +3,11 @@ editorialId: warframe-prime-time-505-xenoflora
 slug: warframe-prime-time-505-xenoflora-badge
 status: published
 reviewed: true
-sourceRevision: bccd1788077535e518c909f8a3b9f0a93d39bf33bdad16cca872c50773b0f859
+sourceRevision: 7853916f3a3ad8993d304361f3f76fb7be4bd95b09218b62b04f7bd777f617bb
 title: "Warframe Prime Time #505: Xenoflora campaign has ended"
 description: Check the past badge campaign deadline and distinguish Twitch chat
   badges from in-game rewards.
-imageAlt: Glowing alien plant under a dome with broadcast waves.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 The Tau launch Twitch chat badge campaign **ended December 23, 2026 at 17:00 UTC (noon ET)**. Prime Time #505 aired on December 10 at 5:30 p.m. ET. Watching now is outside the original campaign period.

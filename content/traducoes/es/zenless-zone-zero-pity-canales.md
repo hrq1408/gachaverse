@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-canais-garantia"
 slug: "zenless-zone-zero-pity-canales"
 status: "published"
 reviewed: true
-sourceRevision: "633182450f6aec2fbd01d2fcf1a115b656333b2ed04ab08040f2ccbd038c170c"
+sourceRevision: 892da5d8753cb2b430d598dc7e225bcbb48440e9879911e523cb13ebe64bdd20
 title: "¿Se conserva el pity entre canales de Zenless Zone Zero?"
 description: "Compara el Canal Exclusivo y el canal de amplificadores y consulta el historial correspondiente."
-imageAlt: "Dos trayectorias geométricas se cruzan dentro de un círculo violeta."
+imageAlt: "Gráfico de planificación trazado con líneas"
 ---
 
 Los detalles oficiales distinguen los dos canales exclusivos de agentes de los dos canales de amplificadores. Dentro de cada tipo, los canales comparten contador. Cada tipo mantiene su propia cuenta.

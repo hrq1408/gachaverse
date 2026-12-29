@@ -10,9 +10,9 @@ noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-23
-imagem: /images/artigos/steam-lancamentos-promocoes-dezembro-2026-editorial.webp
-textoAlternativo: Loja de jogos futurista iluminada em meio à neve.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-calendar.webp
+textoAlternativo: "Calendário com três marcações"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Valve — calendário oficial do Steam Winter Sale
     url: https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale

@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-astrites"
 slug: "wuthering-waves-astritas-gratis"
 status: "published"
 reviewed: true
-sourceRevision: "608f6d8e2405e3f339cd252a725131160b4b2d8e75582bf604ce95a5087402c9"
+sourceRevision: b5a889b6ff926087e1aeb51549fe74bec7ed87336a494f111d076ba1f6357373
 title: "Cómo ahorrar astritas sin gastar en Wuthering Waves"
 description: "Prioriza las fuentes de astritas según su disponibilidad y plazo. Cuenta solo las recompensas que puedas reclamar antes de la próxima Invocación."
-imageAlt: "Un cristal facetado sobre un fondo azul claro."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Empieza por anotar tu saldo actual y dividir las recompensas en tres grupos: las que ya puedes reclamar, las que requieren completar alguna actividad y las que dependen de un evento o requisito. Los anuncios oficiales describen eventos que dan astritas, pero el contenido y los plazos varían.

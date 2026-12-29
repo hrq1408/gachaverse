@@ -9,9 +9,9 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: 2026-12-27
-imagem: "/images/artigos/petit-planet-tentativas-gratuitas.webp"
-textoAlternativo: "Dois apitos de cerâmica ao lado de uma lata iluminada por estrelas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes: [{"titulo":"Planet Growth Rewards","url":"https://www.hoyolab.com/article/47645520"},{"titulo":"Seven Cups of Tea Beneath the Boughs","url":"https://www.hoyolab.com/article/47645530"},{"titulo":"Campanha oficial de lançamento","url":"https://planet.hoyoverse.com/en-us/?shareCode=CJ73QZ2N"}]
 relacionados: ["petit-planet-starsea-call","petit-planet-recompensas-lancamento","petit-planet-codigos-dezembro-2026"]
 ---

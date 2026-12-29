@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-montar-equipe"
 slug: "wuthering-waves-formar-equipo"
 status: "published"
 reviewed: true
-sourceRevision: "0c2657a211e464639fa615aeb8382d9a88bf55ab585ebcc1ad4cbc91a16f09a7"
+sourceRevision: 14e1efe03079ba6d913e7547800830c82a88fae61e456503ba0b0b0e9a28cf22
 title: "Cómo formar un equipo en Wuthering Waves con habilidades de entrada y salida"
 description: "Prepara una rotación en Wuthering Waves siguiendo la Energía de Concierto, el orden de cambio de resonadores y quién recibe cada bonificación."
-imageAlt: "Tres posiciones conectadas dentro de un círculo azul."
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Forma el equipo según el orden en que sus integrantes se benefician de los cambios. Cuando la Energía de Concierto cumple el requisito, el cambio puede activar la habilidad de salida de un resonador y la habilidad de entrada del siguiente. Revisa quién recibe el efecto y cuándo termina la bonificación.

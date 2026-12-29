@@ -14,7 +14,7 @@ editorial:
   importance: notable
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-15
-atualizacao: 2026-12-21
+atualizacao: 2026-12-29
 imagem: /images/artigos/zenless-zone-zero-unbelievable-heart-arte-propria.webp
 textoAlternativo: "Envelope e coração em traços cor-de-rosa."
 legendaImagem: Ilustração vetorial original do GachaVerse.
@@ -29,6 +29,8 @@ relacionados:
 ---
 
 O evento Unbelievable Heart! começa em 16 de dezembro de 2026 às 10h e termina em 4 de janeiro de 2027 às 03h59, no horário do servidor. A HoYoverse confirma até 14 mensagens e dois modos de avançar: o login diário e o primeiro gasto de Battery Charge do dia. Confira o relógio do seu servidor antes de deixar as últimas leituras para janeiro.
+
+Se o evento já mostra a mensagem como lida, confira o presente correspondente antes de usar outro cartão. Priorize as mensagens ainda fechadas quando faltar tempo.
 
 ## Quem pode participar e onde começar
 

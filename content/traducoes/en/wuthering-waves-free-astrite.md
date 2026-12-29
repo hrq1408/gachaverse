@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-astrites"
 slug: "wuthering-waves-free-astrite"
 status: "published"
 reviewed: true
-sourceRevision: "608f6d8e2405e3f339cd252a725131160b4b2d8e75582bf604ce95a5087402c9"
+sourceRevision: b5a889b6ff926087e1aeb51549fe74bec7ed87336a494f111d076ba1f6357373
 title: "How to Save Up Astrite in Wuthering Waves Without Spending"
 description: "Prioritize Astrite sources by availability and deadline, and count only rewards you can claim before the next Convene."
-imageAlt: "A faceted crystal against a light blue background."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Start by recording your current balance and sorting rewards into three groups: what you can claim now, what you still need to finish, and what depends on an event or requirement. Official announcements describe events that award Astrite, but the content and deadlines vary.

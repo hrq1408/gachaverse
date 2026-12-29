@@ -15,9 +15,9 @@ editorial:
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-17
 atualizacao: 2026-12-28
-imagem: /images/artigos/genshin-impact-7-3-discord-quest.webp
-textoAlternativo: Emblema geométrico de missão em fundo violeta
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — missão oficial
     url: https://www.hoyolab.com/article/47832778

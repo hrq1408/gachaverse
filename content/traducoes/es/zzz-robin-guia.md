@@ -3,13 +3,15 @@ editorialId: zzz-robin-guia
 slug: zzz-robin-guia
 status: published
 reviewed: true
-sourceRevision: a6f5108d3064b3426451085d9774fd7c33f020fc65134f00285954143c891b92
+sourceRevision: e3013928bed7e76aeb5f5c3116288039f51b8096296e1c835f988dbcddb44bbb
 title: "Robin en Zenless Zone Zero: cómo conseguir la agente gratis"
 description: "Compara la recompensa de inicio de sesión, el canal limitado y el equipo anunciado de Robin."
-imageAlt: Escudo violeta geométrico con una onda sonora estilizada.
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Robin es una agente **de grado S, de éter y de defensa**. La colaboración ofrece una copia al iniciar sesión durante las **versiones 3.4 y 3.5**, materiales para alcanzar el nivel 40 y discos con atributos principales personalizados. La recompensa estará disponible después de la actualización. Consulta la pantalla de la colaboración antes de gastar búsquedas.
+
+Comprueba la copia de inicio de sesión antes de comparar canales. Si ya tienes a la agente, usa la prueba para decidir por separado si invertir en el amplificador.
 
 ## Recompensa y canal limitado
 

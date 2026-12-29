@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-policromos"
 slug: "zenless-zone-zero-free-polychrome"
 status: "published"
 reviewed: true
-sourceRevision: "7760bbfe64bf0aaaee4da309dcf75589d4391066ebf836ef777206426af10c3e"
+sourceRevision: 758b7418eb2bf2919544438a2e51fc567a5da8ea456202da229bc08aa2976306
 title: "How to Get Polychrome in Zenless Zone Zero Without Spending"
 description: "Sort Polychrome rewards from progression, events, and redemption codes, and identify which ones your account can claim."
-imageAlt: "A faceted crystal inside a purple circle."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Start by checking which rewards you can still claim. The Beginner’s Guide announcement lists Polychrome among its step rewards, and Version 2.8 describes a Polychrome guide in the Events tab. Check the current in-game interface to see what’s available on your account.

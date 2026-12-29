@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-montar-equipe"
 slug: "zenless-zone-zero-formar-equipo"
 status: "published"
 reviewed: true
-sourceRevision: "91f439e7bccf80e5e21fe50eb6716efd443a9603af0782fbe9aa3ae968407244"
+sourceRevision: 2bead96cc553ab02cb0af319c6c850a011a6129bd726f16a808a8385f7fbe39b
 title: "Cómo formar un equipo y activar técnicas adicionales en Zenless Zone Zero"
 description: "Consulta los requisitos de equipo de cada agente y prueba una rotación en Zenless Zone Zero antes de invertir en otro agente."
-imageAlt: "Tres posiciones unidas por un triángulo dentro de un círculo morado."
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Forma el equipo en torno a lo que los agentes pueden hacer juntos. Abre la descripción de la técnica adicional de cada integrante y lee toda la condición de activación. Compartir atributo o facción puede ayudar en algunos casos. La descripción de cada agente indica qué necesita para activar su técnica.

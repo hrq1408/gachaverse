@@ -3,10 +3,10 @@ editorialId: petit-planet-convidar-vizinhos
 slug: petit-planet-invitar-vecinos
 status: published
 reviewed: true
-sourceRevision: 473aedafc1b205bf4eb435b62e0ec581b0b1131ad4e13948c071d634a19dcebe
+sourceRevision: 9d1e0a5dc57062180a0896cd10ff0f387dff2b3573f7012cb65f83a43760fb5c
 title: Cómo encontrar e invitar vecinos en Petit Planet
 description: Registra encuentros, distingue residentes de visitantes y comprueba los requisitos de invitación en Petit Planet.
-imageAlt: Un sendero iluminado entre dos casas de un pequeño planeta.
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Anota por separado los encuentros y el nivel de vínculo. Si un vecino de temporada ya tiene vínculo 2 pero solo lo has visto una vez, da prioridad al segundo encuentro.

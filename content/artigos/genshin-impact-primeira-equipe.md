@@ -9,9 +9,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-primeira-equipe.webp
-textoAlternativo: Três círculos conectados por um triângulo e um ponto central.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Arquivo e tutoriais
     url: https://genshin.hoyoverse.com/en/news/detail/103753

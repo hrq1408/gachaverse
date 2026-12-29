@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-pity-50-50"
 slug: "honkai-star-rail-pity-and-guarantee"
 status: "published"
 reviewed: true
-sourceRevision: e21f6feff09441096b90e1079b2794107a16a7b2f86d31127e2b4e4b889e3e48
+sourceRevision: d06dbc6cb155de1b1d4f956c6a3db346cc35973336d843fdc9dac7cd33c2a2c7
 title: "Honkai: Star Rail pity and the 50/50 explained"
 description: "Learn how to count Warps, keep banner types separate, and budget for the worst case."
-imageAlt: Rising path with an arrow and a reference line.
+imageAlt: "Planning chart drawn with lines"
 ---
 
 Pity is the community term for the limit on Warps without a 5-star. It helps you budget, although it cannot predict an individual Warp.

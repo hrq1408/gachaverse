@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-reliquias"
 slug: "honkai-star-rail-relics"
 status: "published"
 reviewed: true
-sourceRevision: 2011d91d97f7a0fc988e542839fd75aa9e0ef15c131a8d987e55c9b8258934c0
+sourceRevision: 429281d7896df846cb03e2e714867ff876d11fd89e493383d1583e275f9dd128
 title: "Honkai: Star Rail Relics: stats, sets, and Customized Synthesis"
 description: "Compare Relic stats and set effects, and learn when to spend Self-Modeling Resin on Customized Synthesis in Honkai: Star Rail."
-imageAlt: "A lilac crystal suspended inside a glowing calibration ring."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 If your team already works, Customized Synthesis can help fill a specific gear gap. This guide covers the Version 3.5 change and a practical way to decide where to spend Self-Modeling Resin.

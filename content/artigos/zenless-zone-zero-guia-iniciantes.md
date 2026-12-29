@@ -9,9 +9,9 @@ jogos:
   - zenless-zone-zero
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/zenless-zone-zero-guia-iniciantes.webp
-textoAlternativo: Bússola geométrica sobre um círculo roxo.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Anúncio do Guia de Iniciantes
     url: https://zenless.hoyoverse.com/pt-pt/news/165414

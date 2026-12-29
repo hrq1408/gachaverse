@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: '2026-11-25'
 atualizacao: 2026-12-27
-imagem: /images/artigos/honkai-star-rail-jades-estelares-sem-texto.webp
-textoAlternativo: Gema luminosa facetada.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
 - titulo: Prydwen — sistemas
   url: https://www.prydwen.gg/star-rail/guides/game-systems

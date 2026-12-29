@@ -3,11 +3,11 @@ editorialId: marathon-symbiosis-acesso-aberto
 slug: marathon-symbiosis-open-play
 status: published
 reviewed: true
-sourceRevision: 5364ccefb60e7fc0f3eb20a44e8388cf1f8afe41f37c932ca34a1c42d010df2e
+sourceRevision: fa0ec4a3d3bd923fc7c73bcbbfad43ad9f131a18bfbe8778e63a3383888dcaeb
 title: "Marathon Symbiosis: free trial ended, what remains"
 description: Open Play Week ended December 15. Check how trial progress carries
   over and what the update added.
-imageAlt: Industrial outpost on an orange plain, marked by teal lights.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Marathon's Open Play Week ended on December 15, 2026. Symbiosis arrived December 8. Bungie confirms that players who purchase Marathon afterwards retain the items and progress unlocked during the trial.

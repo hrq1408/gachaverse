@@ -3,10 +3,10 @@ editorialId: genshin-impact-pity-oracoes
 slug: genshin-impact-wish-pity
 status: published
 reviewed: true
-sourceRevision: dc3726e6d6b2e1adab5d078fda5bb925136debb81894db955c1365e84e5d919d
+sourceRevision: c79d87872685ed8ee36661e1cd8dbb1a287fe601c14b429c6f8c457db7b755dc
 title: Does pity carry over between Genshin Impact banners?
 description: See what Character Event Wishes share and how Weapon Event Wish and Epitomized Path differ.
-imageAlt: Two geometric paths crossing inside a circle.
+imageAlt: "Planning chart drawn with lines"
 ---
 
 The two Character Event Wishes share their pity counter and featured guarantee. Weapon Event Wish uses a separate counter. Open the history for the right category and count the Wishes made after the last 5-star.

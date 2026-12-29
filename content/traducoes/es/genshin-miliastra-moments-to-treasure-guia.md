@@ -3,13 +3,15 @@ editorialId: "genshin-miliastra-moments-to-treasure"
 slug: "genshin-miliastra-moments-to-treasure-guia"
 status: "published"
 reviewed: true
-sourceRevision: "cebf21a45b8a900258207c4028155ee2c0e14b232f64453dcd329fcc3bd37bbc"
+sourceRevision: dda2fcf2c856d5ded0acdbd43f2deb869df392087534849f9adbdf9977c41bd2
 title: "Miliastra Wonderland: cómo participar en Moments to Treasure"
 description: "Comprueba el Rango de Aventura requerido, el plazo de canje y las recompensas del evento web de Genshin Impact."
-imageAlt: "Álbum abierto con marcos y estrellas de papel junto al agua."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 El evento web Moments to Treasure está disponible a partir del **Rango de Aventura 1**. Empezó el 27 de noviembre y termina el **8 de diciembre a las 03:59:59 (UTC+8)**, es decir, el **7 de diciembre a las 19:59:59 UTC**.
+
+Esta edición ya terminó. Si reclamaste un premio en la web durante la campaña, comprueba si sigue en el buzón del juego y consulta la caducidad del mensaje.
 
 ## Cómo participar
 

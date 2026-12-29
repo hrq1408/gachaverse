@@ -12,9 +12,9 @@ autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-10
 versao: "1.0"
-imagem: /images/artigos/petit-planet-season-of-snowfall-editorial.webp
-textoAlternativo: Casa nevada em um pequeno planeta sob céu lavanda.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: HoYoverse — Launch Update Overview
     url: https://www.hoyolab.com/article/47586862

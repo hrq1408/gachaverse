@@ -3,10 +3,10 @@ editorialId: genshin-impact-resina-original
 slug: genshin-impact-resina-original
 status: published
 reviewed: true
-sourceRevision: f54fdbd5d993d76d4f5ad0037d0bb83f7bcc62e4c1deac71228a1737329048ed
+sourceRevision: b925b61b0687b3dc7253cd805ac64a57189decd4a5e38868a3ab6b9d7e081c53
 title: En qué gastar la Resina original en Genshin Impact
 description: Dedica la resina al material que necesitas para la próxima mejora de personaje, arma o talento.
-imageAlt: Una gota trazada dentro de un círculo verde.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Gasta la Resina original en la actividad que resuelva el siguiente bloqueo de tu equipo. Abre la ficha del material que te falta y comprueba su origen antes de entrar en un dominio. Los materiales de algunos dominios cambian según el día.

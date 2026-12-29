@@ -3,10 +3,10 @@ editorialId: "genshin-impact-artefatos-iniciantes"
 slug: "genshin-impact-artefactos-para-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: "ee9d0155250ff4abe4d21d441a2a10947ddbe98cd4a51d95b7492c1cfe7b54c2"
+sourceRevision: e4eb9c1b7d282878346ded3a68cfccde8715160eefd6ef5f0f1ea48b43f0721f
 title: "Artefactos de Genshin Impact para principiantes: cuáles mejorar"
 description: "Compara el atributo principal, el efecto del conjunto y lo que necesita tu equipo antes de gastar materiales."
-imageAlt: "Dos figuras facetadas superpuestas dentro de un círculo verde."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Empieza con los artefactos que ya tienes. Comprueba su atributo principal y lee el efecto del conjunto. Una pieza que ayuda a un personaje a cumplir su función puede servir mientras consigues un conjunto mejor.

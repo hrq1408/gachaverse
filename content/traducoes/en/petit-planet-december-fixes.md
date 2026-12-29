@@ -3,11 +3,11 @@ editorialId: petit-planet-correcoes-dezembro
 slug: petit-planet-december-fixes
 status: published
 reviewed: true
-sourceRevision: 704de5837fa5741f55313cc1bb1429c28cedf89aedde9cc5f135a4e161487e83
+sourceRevision: 1092fd1eea9707702946959905239ee86cb9de9c90fff17bbb52909ed074a6ba
 title: "Petit Planet December 7 fixes: building kit, Harpeno and camera"
 description: Check the December 7 fixes and what to try if a Memo or the missing
   Building Kit affected your progress.
-imageAlt: "Tiny planet with a toy workshop and tools."
+imageAlt: "Calendar with three markers"
 ---
 
 Petit Planet’s **December 7** fixes cover Memo tasks, camera behavior, furniture displays and item use. Start by checking the affected task and your inventory when you return.

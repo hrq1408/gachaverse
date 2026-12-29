@@ -3,13 +3,15 @@ editorialId: "genshin-impact-planejar-oracoes-f2p"
 slug: "genshin-impact-planificar-gachapones-gratis"
 status: "published"
 reviewed: true
-sourceRevision: "62259dce1de601157990bfd630e5669e47b6e6a38edcb2f588782a52da1ad53d"
+sourceRevision: 729cb4f462b9fa188b8644a8e78384b69e1e2a437932a61b3ea1f2a456c9283e
 title: "Cómo planificar un gachapón gratis en Genshin Impact"
 description: "Separa tus Destinos, la garantía y las recompensas disponibles antes de elegir un gachapón."
-imageAlt: "Un calendario con cuatro marcas sobre fondo verde."
+imageAlt: "Gráfico de planificación trazado con líneas"
 ---
 
 Empieza con los recursos que ya tienes. Apunta aparte los premios que todavía puedes conseguir y deja fuera los ingresos de eventos sin anunciar.
+
+Ejemplo: si quieres guardar 20 Destinos entrelazados y tienes 12, te faltan 8. Excluye los Encuentros del destino y consulta por separado el historial del gachapón para comprobar la garantía.
 
 ## Prepara un presupuesto en tres líneas
 

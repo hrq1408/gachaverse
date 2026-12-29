@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-3-4-pre-download"
 slug: "zenless-zone-zero-3-4-pre-download"
 status: "published"
 reviewed: true
-sourceRevision: 29c9ce517d06ecfed5efd2e6d0ab1f83d8f898841a5829d4348948bd027b1fce
+sourceRevision: edd691984244db1e42bfc0ef035abcf63afc663dc483928dfb7750bbb6574809
 title: "Zenless Zone Zero 3.4: pre-download, maintenance and crossover"
 description: "Check platform download sizes, local maintenance times and confirmed Sunbringer and Robin banner details."
-imageAlt: "Glowing download arrow over a city at night."
+imageAlt: "Screen with a download arrow"
 ---
 
 The original pre-download window has ended. If you are returning now, use your platform’s regular updater. The sizes below describe the preload package and may differ from the download offered today.

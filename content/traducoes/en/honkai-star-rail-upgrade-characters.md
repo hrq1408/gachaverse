@@ -3,10 +3,10 @@ editorialId: "honkai-star-rail-evoluir-personagens"
 slug: "honkai-star-rail-upgrade-characters"
 status: "published"
 reviewed: true
-sourceRevision: ef9f74a0ac488ad64349fc27aab2a23a806cefdf18588d2a34aaf27a4efa1ef0
+sourceRevision: 95132a36df5eb20f79ec3ad13f6da74f13798ef80f097a35ce06fedbecb1df52
 title: "How to upgrade characters in Honkai: Star Rail without wasting materials"
 description: "Plan levels, Ascension, Traces, and gear around each character's role."
-imageAlt: Steps with a progression arrow.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Upgrading a character involves more than raising their level. Many characters use the same materials, so set upgrade goals and check the results before spending more.

@@ -3,10 +3,10 @@ editorialId: "genshin-impact-guia-iniciantes"
 slug: "genshin-impact-guia-principiantes"
 status: "published"
 reviewed: true
-sourceRevision: 915c96e0a066edc47f9a5ff614be353e2ff78a07b7a9787f2f7ef6f8455e2fe8
+sourceRevision: 0b2c57885c4297b013c1184b861c2f7cc28ec5a0ed4323c366adbccba47a8f4f
 title: "¿Qué hacer primero en Genshin Impact?"
 description: "Sigue la historia, desbloquea los gachapones y descubre qué hacer si tu Rango de Aventura deja de subir."
-imageAlt: "Brújula geométrica dentro de un círculo verde."
+imageAlt: "Pantalla con flecha de descarga"
 ---
 
 Empieza por la historia principal y arma un equipo capaz de superar la siguiente misión. Si la misión exige un Rango de Aventura más alto, consulta el registro de misiones y el mapa para elegir actividades que tu cuenta ya pueda hacer.

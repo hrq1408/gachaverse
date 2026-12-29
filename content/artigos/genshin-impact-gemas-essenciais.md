@@ -9,9 +9,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-gemas-essenciais.webp
-textoAlternativo: Cristal facetado sobre fundo verde e azul.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Fontes de Gemas Essenciais
     url: https://support.hoyoverse.com/hc/en-us/articles/50333936115097-How-can-I-get-more-Primogems

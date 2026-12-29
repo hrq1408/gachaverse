@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-canais-garantia"
 slug: "zenless-zone-zero-signal-search-pity"
 status: "published"
 reviewed: true
-sourceRevision: "633182450f6aec2fbd01d2fcf1a115b656333b2ed04ab08040f2ccbd038c170c"
+sourceRevision: 892da5d8753cb2b430d598dc7e225bcbb48440e9879911e523cb13ebe64bdd20
 title: "Does pity carry over between channels in Zenless Zone Zero?"
 description: "Keep the Exclusive Channel and W-Engine Channel counters separate and find the right Signal Search history."
-imageAlt: "Two geometric paths cross inside a purple circle."
+imageAlt: "Planning chart drawn with lines"
 ---
 
 The official event details distinguish the two exclusive Agent channels from the two W-Engine channels. Channels of the same type share the counter. Each type keeps a separate counter.

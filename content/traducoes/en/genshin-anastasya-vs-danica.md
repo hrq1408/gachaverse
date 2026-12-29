@@ -3,10 +3,10 @@ editorialId: genshin-anastasya-ou-danica
 slug: genshin-anastasya-vs-danica
 status: published
 reviewed: true
-sourceRevision: 08449decb5d2329a2f1c46f013dce01978b17b300aaca66b92241aae6dd95bc1
+sourceRevision: c8825fa7a682df42fe93950f84f1a002a2f69c10829218cc2f86d7d7e49dbb74
 title: "Anastasya vs Danica: damage or support in Genshin Impact 7.3?"
 description: Compare Anastasya and Danica by team role, trial priorities and the shared Phase I wish budget.
-imageAlt: Purple scale with two pans
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 **Anastasya and Danica** debuted in Genshin 7.3 Phase I. Anastasya can deal damage on or off field. Danica provides Electro support. Start with the role your roster needs.

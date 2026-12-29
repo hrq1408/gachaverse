@@ -3,13 +3,15 @@ editorialId: genshin-starlight-voyage-composicao
 slug: genshin-starlight-voyage-composicao
 status: published
 reviewed: true
-sourceRevision: "a8801c6c20882321afefce5106efc2c4b25975689e1d507eea93f8e04e1302c6"
+sourceRevision: e38d0fa26cbc4a1ee55901dc7fad911b22bcff2f47eb091e608a110a602a6d5b
 title: "Genshin Impact: cómo conseguir cristales prismáticos en Starlight Voyage"
 description: "Consulta cómo participar en Spontaneous Composition, el límite de progreso y los plazos."
-imageAlt: "Cuatro cristales dispuestos como una brújula bajo constelaciones doradas."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Despierta a tu Manekin en Miliastra Wonderland para participar en **Starlight Voyage: Spontaneous Composition**. El evento termina el **14 de diciembre de 2026 a las 03:59**, pero las misiones se cierran el **10 de diciembre a las 04:00**. Consulta el reloj del juego.
+
+El periodo de diciembre descrito aquí ya terminó. Usa la guía como referencia histórica y revisa las condiciones de cualquier nueva edición antes de planear tareas o canjes.
 
 ## Cómo conseguir cristales prismáticos
 

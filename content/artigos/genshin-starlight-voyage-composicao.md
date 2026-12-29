@@ -9,11 +9,11 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
-atualizacao: 2026-12-01
+atualizacao: 2026-12-29
 versao: "7.2"
-imagem: "/images/artigos/genshin-starlight-voyage-composicao-editorial.webp"
-textoAlternativo: "Quatro cristais dispostos como uma bússola sob constelações douradas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: "Comunicado oficial da HoYoverse"
     url: https://www.hoyolab.com/article/47597059?reply=1
@@ -21,6 +21,8 @@ relacionados: [genshin-miliastra-moments-to-treasure]
 ---
 
 Para participar de **Starlight Voyage: Spontaneous Composition**, desperte primeiro seu Manekin em Miliastra Wonderland. O anúncio informa dois prazos em dezembro de 2026. O período geral acaba em **14/12 às 3h59**, mas as tarefas encerram em **10/12 às 4h**. Confira a hora exibida no jogo.
+
+A janela de dezembro descrita aqui já encerrou. Use o artigo como referência histórica e confira as condições de qualquer nova edição no jogo antes de planejar tarefas ou trocas.
 
 ## Como ganhar Cristais Prismáticos
 

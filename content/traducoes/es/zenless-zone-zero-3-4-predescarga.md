@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-3-4-pre-download"
 slug: "zenless-zone-zero-3-4-predescarga"
 status: "published"
 reviewed: true
-sourceRevision: 29c9ce517d06ecfed5efd2e6d0ab1f83d8f898841a5829d4348948bd027b1fce
+sourceRevision: edd691984244db1e42bfc0ef035abcf63afc663dc483928dfb7750bbb6574809
 title: "Zenless Zone Zero 3.4: predescarga, mantenimiento y colaboración"
 description: "Consulta tamaños de predescarga, horarios locales y detalles confirmados de los banners de la Dama del Albor y Robin."
-imageAlt: "Flecha luminosa de descarga sobre una ciudad nocturna."
+imageAlt: "Pantalla con flecha de descarga"
 ---
 
 La ventana original de predescarga ya terminó. Si vuelves ahora, usa el actualizador habitual de tu plataforma. Los tamaños de abajo corresponden al paquete anticipado y pueden diferir de la descarga actual.

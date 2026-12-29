@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-w-engines-discos"
 slug: "zenless-zone-zero-amplificadores-discos"
 status: "published"
 reviewed: true
-sourceRevision: "4e30c0b4c2564b09710205c59a0cfaf38e242d6eb0bb72bade709d0d1652a47d"
+sourceRevision: efcc5b68eee4dc74b0c0454aa4ac7b27f556b8781e39be149be229feae344e85
 title: "¿Qué mejorar primero en Zenless Zone Zero, los amplificadores o las pistas de disco?"
 description: "Compara la compatibilidad, los efectos y los atributos de amplificadores y pistas de disco antes de invertir en equipo en Zenless Zone Zero."
-imageAlt: "Disco geométrico con anillos concéntricos dentro de un círculo morado."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Los amplificadores aparecen como W-Engines en los materiales en inglés. Empieza por leer la descripción del equipo y definir qué función esperas que cumpla el agente. La mejor primera inversión es la que mejora tu rendimiento en el contenido que intentas superar.

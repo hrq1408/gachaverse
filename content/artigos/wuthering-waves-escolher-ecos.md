@@ -9,9 +9,9 @@ jogos:
   - wuthering-waves
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/wuthering-waves-escolher-ecos.webp
-textoAlternativo: Dois contornos facetados em um círculo azul.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Custos de Ecos e exemplo de Efeito Sonata
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920

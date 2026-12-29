@@ -10,9 +10,9 @@ categoria: eventos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
 atualizacao: 2026-12-28
-imagem: /images/artigos/the-game-awards-2026.webp
-textoAlternativo: Troféu geométrico dourado com duas alças
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: The Game Awards — transmissão
     url: https://thegameawards.com/watch

@@ -3,10 +3,10 @@ editorialId: zzz-alvorada-guia
 slug: zzz-alvorada-guia
 status: published
 reviewed: true
-sourceRevision: 644f16d18a7bec6a64a81eb6c4f5e8f0b695d5e1982f301f748573ed9b950948
+sourceRevision: 31e22d4cdb4d5962e90e497e80bb085788494dc007433bbd891719669883acb7
 title: "Sunbringer in Zenless Zone Zero: provisional build planning"
 description: "Check the announced W-Engine, specialty and audition before committing build resources."
-imageAlt: "A stylized flame surrounded by calibration circles."
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 Sunbringer is an **S-Rank** Agent. The official notice lists **Genesis Flare** as her attribute and **Armorer** as her specialty. Her channel and the **Dragonfire Mirage** W-Engine channel are scheduled through **January 12, 2027 at 14:59** server time, starting after the 3.4 update.

@@ -3,10 +3,10 @@ editorialId: petit-planet-starsea-call
 slug: petit-planet-starsea-call
 status: published
 reviewed: true
-sourceRevision: 8e3ecadc72eb79a37fbfbd80a5aa093e085019a2abc747377d2f233ee9fdc780
+sourceRevision: e57ad9c91cb412779e1daadfc7b8c52ff5c95fda5901120ac1234378017c127e
 title: "Petit Planet Starsea Call: whistles, outfits, and furniture"
 description: Learn what Sea Whistles and Curio Sea Whistles do, how to earn free whistles, and which Starsea Call deadlines to check.
-imageAlt: Imaginary display of furniture and clothing under a starry dome.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Before spending a whistle in **Starsea Call**, check the full item name and decide what you want to get. Petit Planet's launch events give out two types of whistle, each with its own use.

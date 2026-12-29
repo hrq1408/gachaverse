@@ -10,11 +10,11 @@ jogos:
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-07
-atualizacao: 2026-12-07
+atualizacao: 2026-12-29
 versao: "3.8"
-imagem: /images/artigos/wuthering-waves-yangyang-suisui-hiyuki.webp
-textoAlternativo: Duas lâminas estilizadas cruzadas
-legendaImagem: Ilustração editorial original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Kuro Games — 3.8 Convene lineup
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5830
@@ -30,6 +30,8 @@ relacionados:
 ---
 
 Yangyang: Xuanling, Suisui e Hiyuki estão em Convocações separadas na segunda fase de Wuthering Waves 3.8. Os canais vão até **21 de dezembro às 11h59 no horário do servidor**.
+
+Compare uma troca por vez. Mantenha os outros integrantes e repita a mesma luta para observar se faltou sustentação, tempo de campo ou aplicação de Glacio Chafe.
 
 ## Compare a função antes de escolher
 

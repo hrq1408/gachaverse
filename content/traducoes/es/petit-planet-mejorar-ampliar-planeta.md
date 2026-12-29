@@ -3,10 +3,10 @@ editorialId: "petit-planet-evoluir-expandir-planeta"
 slug: "petit-planet-mejorar-ampliar-planeta"
 status: "published"
 reviewed: true
-sourceRevision: "fc5f3a40bfa0adeeca3d66b1828ecc2f7f9898b1b62448b43abb77af7f5285b5"
+sourceRevision: 7d726ebb01f3db5da3440c63f8e540b90c7b5778d802225b1f7114ac629b4276
 title: "Cómo mejorar el Luca Arbor y ampliar tu planeta en Petit Planet"
 description: "Planifica el próximo hito del Luca Arbor, organiza materiales y reclama los premios de progreso del lanzamiento."
-imageAlt: "Árbol luminoso en un planeta pequeño con senderos entre una casa y un jardín."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 ## Planifica la próxima mejora

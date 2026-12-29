@@ -3,11 +3,11 @@ editorialId: minecraft-deep-freeze-guia-iniciantes
 slug: minecraft-deep-freeze-beginners-guide
 status: published
 reviewed: true
-sourceRevision: efca9d5985332f89caaacfead99053ba9ae4384137e2556ecabb739adc73ac17
+sourceRevision: a5bb01091c83ebdb104a646924b5fddfa21cd83009dcaaf529b9a63b6503dfc6
 title: "Minecraft Deep Freeze: a beginner’s guide to the first night"
 description: Use your first day well, make shelter and see what the December 8
   Deep Freeze game drop adds.
-imageAlt: Geometric banner with a star
+imageAlt: "Screen with a download arrow"
 ---
 
 Mojang announced **December 8, 2026** for **Deep Freeze**. Microsoft reported **155 million monthly active Minecraft users in October 2025**, during its fiscal 2026 first-quarter earnings call. That is a historical audience figure rather than a reading of current searches.

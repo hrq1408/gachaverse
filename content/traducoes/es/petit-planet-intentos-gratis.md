@@ -3,10 +3,10 @@ editorialId: "petit-planet-tentativas-gratuitas"
 slug: "petit-planet-intentos-gratis"
 status: "published"
 reviewed: true
-sourceRevision: "1ebe1d5f1a7f831c8a6563926803183f55cad9483053f4037f9dfba33555c7f5"
+sourceRevision: 448bcd2d523bbe0dabaec1f40d66318bc39c454d31c99e3287b11c1f4ad648f9
 title: "Cómo conseguir intentos gratis en Starsea Call de Petit Planet"
 description: "Consigue Sea Whistles y Curio Sea Whistles gratis con registros diarios, hitos del Luca Arbor y un código."
-imageAlt: "Dos silbatos de cerámica junto a una lata iluminada por estrellas."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 ## Separa los dos tipos de silbato

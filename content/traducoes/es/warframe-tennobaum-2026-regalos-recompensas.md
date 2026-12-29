@@ -3,12 +3,11 @@ editorialId: warframe-tennobaum-2026
 slug: warframe-tennobaum-2026-regalos-recompensas
 status: published
 reviewed: true
-sourceRevision: ca62cde5a3d89c31d9b8f8cf3837b6de743ed118a56819b2351a9f9cf5a3897e
+sourceRevision: 9cd2d5879c8a6e7d3d09112912075be3eaee8953c1efcf297710ff6cc3978bdc
 title: Tennobaum 2026 de Warframe trae regalos y recompensas comunitarias hasta enero
 description: Descubre cómo enviar regalos en el Tennobaum de Warframe y cuándo
   llegarán las recompensas comunitarias a tu bandeja de entrada.
-imageAlt: Ilustración de una tienda estilizada en verde sobre un fondo oscuro
-  con estrellas.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 El Tennobaum de Warframe ya está en marcha. La campaña comenzó el 1 de diciembre de 2026 y se extiende hasta el 6 de enero de 2027. Los regalos dentro del juego ayudan a desbloquear recompensas gratuitas para la comunidad y a aumentar la donación de Digital Extremes a Humane Society London & Middlesex.

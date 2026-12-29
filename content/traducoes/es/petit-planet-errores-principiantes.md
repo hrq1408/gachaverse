@@ -3,10 +3,10 @@ editorialId: petit-planet-erros-iniciantes
 slug: petit-planet-errores-principiantes
 status: published
 reviewed: true
-sourceRevision: bf4cab3921ed6b8d1446cb53c9fe8d8b666abebd0f471479cdca5b2960f5b858
+sourceRevision: aabd1d9e9713dce6b9b8a5a47683ac342b62dd4c19645f805538f1d5a96f99fe
 title: "Errores de principiantes en Petit Planet: servidores, premios y silbatos"
 description: Diagnostica el progreso perdido, los premios pendientes y los silbatos incompatibles antes de gastar recursos.
-imageAlt: Bolsa de viaje abierta con reloj y sobre en el banco de una estación.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Apunta por separado el requisito y la recogida. Así, marcar la participación como completada no ocultará la tarea pendiente en el buzón.

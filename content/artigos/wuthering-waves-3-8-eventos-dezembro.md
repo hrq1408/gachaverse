@@ -9,11 +9,11 @@ categoria: artigos
 noticia: true
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-11-28
-atualizacao: 2026-12-01
+atualizacao: 2026-12-29
 versao: "3.8"
-imagem: "/images/artigos/wuthering-waves-3-8-eventos-dezembro-editorial.webp"
-textoAlternativo: "Aurora e ondas luminosas sobre uma costa rochosa."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse. A imagem é conceitual."
+imagem: /images/artigos/recuperacao-editorial-calendar.webp
+textoAlternativo: "Calendário com três marcações"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Kuro Games — notas da versão 3.8 em português
     url: https://wutheringwaves.kurogames.com/pt-BR/main/news/detail/5781
@@ -27,6 +27,8 @@ relacionados: [wuthering-waves-banners-garantias, wuthering-waves-astrites]
 ---
 
 Em 3 de dezembro, o primeiro prazo é o dos banners de Sigrika e Qiuyuan. O anúncio da Kuro Games marca o encerramento para **9h59**, no horário do servidor. A campanha da Logística Lollo e o evento de combate começam às **10h**, com prazos diferentes. Confira a contagem no jogo antes de planejar pela hora local.
+
+Use estas datas como histórico da 3.8. Para decidir o que fazer agora, abra a agenda atual no jogo e confira tanto o prazo da atividade quanto o da retirada do prêmio.
 
 ## Prazos para guardar
 

@@ -3,10 +3,10 @@ editorialId: "genshin-impact-gemas-essenciais"
 slug: "genshin-impact-primogem-sources"
 status: "published"
 reviewed: true
-sourceRevision: "1c53b859aa30750f4d905cebb828a7c3d6fc9d0ee2c09c6bc128b07c84296aca"
+sourceRevision: eb41af26b625929963abaaeea04266f368a3b33498dda0938ad7621003beca4e
 title: "How to earn Primogems and plan for a banner in Genshin Impact"
 description: "Separate Primogems you have from rewards you can earn before the banner ends."
-imageAlt: "A faceted crystal against a green and blue background."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Start with the Primogems in your account. Keep possible rewards in another column, and mark the ones you can reasonably claim before a banner closes.

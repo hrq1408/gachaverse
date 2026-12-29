@@ -3,10 +3,10 @@ editorialId: "petit-planet-vizinhos-documentados"
 slug: "petit-planet-vecinos-documentados"
 status: "published"
 reviewed: true
-sourceRevision: 853dfbaaab1e3d3b37de89d4319c25d65d97c29877f0f93c00cabab15e0bfb63
+sourceRevision: e2185ef853c34baf5b259886801503b7a1c48e8e5b913f994e4aa5f61d5a7cb2
 title: "Vecinos de Petit Planet: 11 perfiles y ocupaciones"
 description: "Conoce a 11 vecinos presentados por HoYoverse, descubre sus ocupaciones y comprueba qué se sabe sobre encuentros y regalos."
-imageAlt: "Una plaza con casas iluminadas y un jardín bajo pequeños planetas."
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 Estos son **once vecinos documentados**. Petit Planet HQ recoge diez del selector de perfiles de HoYoverse. Glenn tiene una presentación oficial anterior. La ocupación ayuda a reconocerlos en la historia. La disponibilidad, la ubicación, las preferencias y los requisitos de invitación necesitan evidencias propias. Cada ficha usa el nombre como identificación visual provisional.

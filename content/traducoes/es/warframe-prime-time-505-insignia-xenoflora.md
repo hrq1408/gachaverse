@@ -3,11 +3,11 @@ editorialId: warframe-prime-time-505-xenoflora
 slug: warframe-prime-time-505-insignia-xenoflora
 status: published
 reviewed: true
-sourceRevision: bccd1788077535e518c909f8a3b9f0a93d39bf33bdad16cca872c50773b0f859
+sourceRevision: 7853916f3a3ad8993d304361f3f76fb7be4bd95b09218b62b04f7bd777f617bb
 title: "Warframe Prime Time #505: terminó la campaña de Xenoflora"
 description: Consulta el plazo ya vencido y distingue las insignias de Twitch de
   las recompensas del juego.
-imageAlt: Planta alienígena luminosa bajo una cúpula con ondas de emisión.
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 La campaña de insignias del chat de Twitch por el lanzamiento de Tau **terminó el 23 de diciembre de 2026 a las 17:00 UTC**. Prime Time #505 se emitió el 10/12 a las 22:30 UTC. Verlo ahora queda fuera del periodo original.

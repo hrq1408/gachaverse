@@ -10,9 +10,9 @@ jogos:
   - genshin-impact
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/genshin-impact-guia-iniciantes.webp
-textoAlternativo: Bússola geométrica em um círculo verde.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-setup.webp
+textoAlternativo: "Tela com seta indicando download"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Rank de Aventura e Missão de Ascensão
     url: https://support.hoyoverse.com/hc/en-us/articles/50333963592729-Why-is-my-Adventure-Rank-not-increasing

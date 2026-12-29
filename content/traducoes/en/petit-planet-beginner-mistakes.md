@@ -3,10 +3,10 @@ editorialId: petit-planet-erros-iniciantes
 slug: petit-planet-beginner-mistakes
 status: published
 reviewed: true
-sourceRevision: bf4cab3921ed6b8d1446cb53c9fe8d8b666abebd0f471479cdca5b2960f5b858
+sourceRevision: aabd1d9e9713dce6b9b8a5a47683ac342b62dd4c19645f805538f1d5a96f99fe
 title: "Petit Planet beginner mistakes: servers, rewards and whistles"
 description: Diagnose missing progress, unclaimed rewards and mismatched whistles before spending resources in Petit Planet.
-imageAlt: An open travel bag with a watch and envelope on a station bench.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Use separate checklist entries for qualifying and collecting. Marking participation complete should not hide the remaining mailbox task.

@@ -9,9 +9,9 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: 2026-12-28
-imagem: "/images/artigos/petit-planet-amizade-presentes.webp"
-textoAlternativo: "Presente embrulhado e duas canecas em um banco sob as estrelas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
+imagem: /images/artigos/recuperacao-editorial-rewards.webp
+textoAlternativo: "Caixa de presente com laço"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes: [{"titulo":"HoYoverse — visão geral de lançamento","url":"https://www.hoyolab.com/article/47586862"},{"titulo":"Petit Planet HQ — descrição das interações","url":"https://petitplanethq.com/neighbors/"}]
 relacionados: ["petit-planet-evoluir-expandir-planeta","petit-planet-moedas-recursos","petit-planet-guia-iniciantes","petit-planet-starsea-call"]
 ---

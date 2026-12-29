@@ -8,11 +8,11 @@ jogos: [zenless-zone-zero]
 categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-01
-atualizacao: 2026-12-10
+atualizacao: 2026-12-29
 versao: "3.4"
-imagem: /images/artigos/zzz-robin-guia-editorial.webp
-textoAlternativo: Escudo roxo geométrico com uma linha sonora estilizada.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-character.webp
+textoAlternativo: "Dois perfis desenhados com círculos e arcos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: "Comunicado oficial da HoYoverse"
     url: https://zenless.hoyoverse.com/m/en-us/news/167509
@@ -22,6 +22,8 @@ relacionados: [zenless-zone-zero-3-4-pre-download]
 ---
 
 Robin é uma agente de **Classe S, Éter e Defesa**. A colaboração prevê uma cópia por login durante as versões **3.4 e 3.5**, além de materiais para o nível 40 e um conjunto de Discos com atributos principais personalizados. A obtenção começa após a atualização. Confira a interface da colaboração antes de gastar recursos.
+
+Confira a cópia de login antes de comparar canais. Se já recebeu a agente, use a audição para decidir se o equipamento vale o investimento em vez de tratar agente e equipamento como um único objetivo.
 
 ## Recompensa de login e canal limitado
 

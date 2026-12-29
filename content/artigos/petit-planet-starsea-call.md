@@ -10,9 +10,9 @@ categoria: artigos
 autor: Equipe editorial do GachaVerse
 publicacao: 2026-12-04
 atualizacao: 2026-12-28
-imagem: /images/artigos/petit-planet-guia-starsea.webp
-textoAlternativo: Vitrine imaginária de móveis e trajes sob uma cúpula estrelada.
-legendaImagem: Ilustração editorial original gerada por IA para o GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Petit Planet — Planet Growth Rewards
     url: https://www.hoyolab.com/article/47645520

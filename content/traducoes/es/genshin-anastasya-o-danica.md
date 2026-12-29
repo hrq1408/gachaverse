@@ -3,10 +3,10 @@ editorialId: genshin-anastasya-ou-danica
 slug: genshin-anastasya-o-danica
 status: published
 reviewed: true
-sourceRevision: 08449decb5d2329a2f1c46f013dce01978b17b300aaca66b92241aae6dd95bc1
+sourceRevision: c8825fa7a682df42fe93950f84f1a002a2f69c10829218cc2f86d7d7e49dbb74
 title: "Anastasya o Danica: daño o apoyo en Genshin Impact 7.3"
 description: Compara las funciones de Anastasya y Danica, qué observar en sus pruebas y cómo planificar los deseos de la fase I.
-imageAlt: Balanza morada de dos platillos
+imageAlt: "Dos perfiles dibujados con círculos y arcos"
 ---
 
 **Anastasya y Danica** debutaron en la fase I de Genshin 7.3. Anastasya puede infligir daño dentro y fuera del campo. Danica aporta apoyo Electro. Empieza por la función que necesita tu equipo.

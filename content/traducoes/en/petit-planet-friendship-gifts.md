@@ -3,10 +3,10 @@ editorialId: "petit-planet-amizade-presentes"
 slug: "petit-planet-friendship-gifts"
 status: "published"
 reviewed: true
-sourceRevision: 55b950894491c6cb97b8f8f240c9e3083a7996804e664179df28beab0ea643d6
+sourceRevision: 391e641247e39b98115fbbdf28af5def579507fc29328f79bc84e62de11b6608
 title: "Petit Planet friendship and gifts: how to get Keepsakes"
 description: "Learn how Footprints, White Archiboos and Neighbor Keepsakes fit together, and how to track gifts and shared activities."
-imageAlt: "A wrapped gift and two mugs on a bench under the stars."
+imageAlt: "Gift box with a bow"
 ---
 
 Before giving away an item that is hard to replace, note the bond level and save the interaction message. Leave the preference unconfirmed if the reaction is ambiguous.

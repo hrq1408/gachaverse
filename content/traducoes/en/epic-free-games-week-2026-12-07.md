@@ -3,10 +3,10 @@ editorialId: epic-jogos-gratuitos-semana-2026-12-07
 slug: epic-free-games-week-2026-12-07
 status: published
 reviewed: true
-sourceRevision: c82e3ffda8f79eba87a7d12b56129cf9d20d9f5b6d7753767c670a118accb357
+sourceRevision: e4202f578a0e035c0c0b9b18f3f591fcd19870eb44dbb71fe4c5950d197cba28
 title: "Strange Antiquities on Epic: giveaway ended December 10"
 description: Find Strange Antiquities in your Epic library if you claimed it, and learn how to check upcoming giveaways.
-imageAlt: Gift emblem against a violet background
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 The **Strange Antiquities** giveaway ran **December 3–10, 2026** and ended at **11 a.m. ET** (16:00 UTC). If you completed the order during the giveaway, check the library of the account you used to claim it. There is no need to order it again.

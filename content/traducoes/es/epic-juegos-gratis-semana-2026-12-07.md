@@ -3,10 +3,10 @@ editorialId: epic-jogos-gratuitos-semana-2026-12-07
 slug: epic-juegos-gratis-semana-2026-12-07
 status: published
 reviewed: true
-sourceRevision: c82e3ffda8f79eba87a7d12b56129cf9d20d9f5b6d7753767c670a118accb357
+sourceRevision: e4202f578a0e035c0c0b9b18f3f591fcd19870eb44dbb71fe4c5950d197cba28
 title: "Strange Antiquities en Epic: el canje terminó el 10 de diciembre"
 description: Comprueba cómo encontrar Strange Antiquities en tu biblioteca y verificar las próximas promociones de Epic.
-imageAlt: Emblema de regalo sobre fondo violeta
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 El canje gratuito de **Strange Antiquities** estuvo disponible **del 3 al 10 de diciembre de 2026**, hasta las **16:00 UTC**. Si completaste el pedido durante la promoción, busca el juego en la biblioteca de la cuenta con la que lo canjeaste. No necesitas repetir el pedido.

@@ -3,11 +3,11 @@ editorialId: petit-planet-guia-culinaria
 slug: petit-planet-cooking-guide
 status: published
 reviewed: true
-sourceRevision: 4d285336875cb59038eb0e0522ea29c21ebf35d2821df3ad1c53139d7ca5f9d2
+sourceRevision: 0fadd1413cc916bac9150260061e40a04c9302aea919aad312c4786fab9bfc3f
 title: "Petit Planet cooking guide: make dishes and learn recipes"
 description: Use the Cooking Counter, make Mushroom Soup and check ingredient
   requirements before experimenting.
-imageAlt: Steaming bowl
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 The tutorial details below follow the GameWith and Gameta guides.

@@ -3,10 +3,10 @@ editorialId: "genshin-impact-evoluir-personagens-talentos"
 slug: "genshin-impact-mejorar-personajes-talentos"
 status: "published"
 reviewed: true
-sourceRevision: "3ef6b54865dd7a18d86bf515afd2e35c3c497223a7650d46db9a69eb9686391e"
+sourceRevision: b767c29ddbb43089a8db7819bd5157a52f74202ba0a1f6165db0b7b716a459f8
 title: "Qué personajes y talentos mejorar primero en Genshin Impact"
 description: "Organiza la ascensión y los libros de talento según las habilidades que realmente utilizas."
-imageAlt: "Un libro abierto trazado con líneas claras sobre un círculo verde."
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 Haz una lista para la ascensión del personaje y otra para sus talentos. Puedes tener los materiales para subir de nivel al personaje y, aun así, depender de una recompensa semanal para un talento concreto.

@@ -9,9 +9,9 @@ categoria: "artigos"
 autor: "Equipe editorial do GachaVerse"
 publicacao: "2026-12-04"
 atualizacao: 2026-12-27
-imagem: "/images/artigos/petit-planet-moedas-recursos.webp"
-textoAlternativo: "Balcão de mercado com sementes, carretéis e fichas coloridas."
-legendaImagem: "Ilustração editorial original gerada por IA para o GachaVerse."
+imagem: /images/artigos/recuperacao-editorial-planning.webp
+textoAlternativo: "Gráfico de planejamento em linhas"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes: [{"titulo":"HoYoverse — regras Dreamseeker","url":"https://www.hoyolab.com/article/47645566"},{"titulo":"HoYoverse — Planet Growth Rewards","url":"https://www.hoyolab.com/article/47645520"},{"titulo":"HoYoverse — FAQ de lançamento","url":"https://planet.hoyoverse.com/en-us/news?detail=167464"},{"titulo":"Petit Planet Wiki — moedas e lojas","url":"https://petitplanetwiki.gg/currencies/"}]
 relacionados: ["petit-planet-convidar-vizinhos","petit-planet-amizade-presentes","petit-planet-guia-iniciantes","petit-planet-starsea-call"]
 ---

@@ -3,11 +3,11 @@ editorialId: petit-planet-guia-culinaria
 slug: petit-planet-guia-cocina
 status: published
 reviewed: true
-sourceRevision: 4d285336875cb59038eb0e0522ea29c21ebf35d2821df3ad1c53139d7ca5f9d2
+sourceRevision: 0fadd1413cc916bac9150260061e40a04c9302aea919aad312c4786fab9bfc3f
 title: "Guía de cocina de Petit Planet: cómo aprender recetas"
 description: Usa la mesa de cocina, prepara tu primera sopa de setas y comprueba
   los ingredientes antes de probar recetas nuevas.
-imageAlt: Cuenco humeante
+imageAlt: "Libro abierto trazado con líneas geométricas"
 ---
 
 La descripción del tutorial se basa en las guías de GameWith y Gameta.

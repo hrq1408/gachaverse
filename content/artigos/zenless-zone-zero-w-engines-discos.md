@@ -9,9 +9,9 @@ jogos:
   - zenless-zone-zero
 categoria: artigos
 autor: Equipe editorial do GachaVerse
-imagem: /images/artigos/expansao/zenless-zone-zero-w-engines-discos.webp
-textoAlternativo: Disco geométrico com anéis concêntricos num círculo roxo.
-legendaImagem: Ilustração geométrica original do GachaVerse.
+imagem: /images/artigos/recuperacao-editorial-guide.webp
+textoAlternativo: "Livro aberto em traços geométricos"
+legendaImagem: Ilustração vetorial original do GachaVerse.
 fontes:
   - titulo: Ferramenta oficial de equipamentos
     url: https://zenless.hoyoverse.com/en-us/news/125313

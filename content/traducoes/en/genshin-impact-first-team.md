@@ -3,10 +3,10 @@ editorialId: "genshin-impact-primeira-equipe"
 slug: "genshin-impact-first-team"
 status: "published"
 reviewed: true
-sourceRevision: "a113c615f6ca9be37ccd912d2276909391734c2c5c886af261b81407265a3f9a"
+sourceRevision: 126a7887e82c4965550ff3115d1f6456ed6abe499967a99e857d6700eecb271f
 title: "How to build your first Genshin Impact team"
 description: "Assign team roles and test your rotation with the characters you already have."
-imageAlt: "Three circles connected by a triangle around a central dot."
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 Use characters you already own to build a team that can land hits reliably and survive long enough to repeat its rotation. Decide who stays on the field, who prepares the target, and who covers the gaps.

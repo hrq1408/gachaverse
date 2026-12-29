@@ -3,10 +3,10 @@ editorialId: "petit-planet-evoluir-expandir-planeta"
 slug: "petit-planet-grow-expand-planet"
 status: "published"
 reviewed: true
-sourceRevision: "fc5f3a40bfa0adeeca3d66b1828ecc2f7f9898b1b62448b43abb77af7f5285b5"
+sourceRevision: 7d726ebb01f3db5da3440c63f8e540b90c7b5778d802225b1f7114ac629b4276
 title: "How to grow the Luca Arbor and expand your Petit Planet"
 description: "Plan your next Luca Arbor milestone, organize materials, and claim launch progression rewards."
-imageAlt: "A luminous tree on a small planet with paths between a cottage and a garden."
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 ## Plan the next upgrade

@@ -3,10 +3,10 @@ editorialId: "zenless-zone-zero-hollow-zero-recompensas"
 slug: "zenless-zone-zero-recompensas-cavidad-cero"
 status: "published"
 reviewed: true
-sourceRevision: 5e9f50fcdc4632f97b54fa2f67ef4312570096919f8f4d22359f1c78e027b68d
+sourceRevision: e7079ab3de3c37027ac3d3ba2374b689044f1b5a4c90f084ecaf8acd381121ed
 title: "Recompensas de Cavidad Cero en Zenless Zone Zero: qué reclamar cada semana"
 description: "Distingue las recompensas semanales de Cavidad Cero del progreso de Películas y revisa qué te falta reclamar con esta lista."
-imageAlt: "Un escáner portátil y una marca luminosa de verificación en un andén subterráneo."
+imageAlt: "Caja de regalo con lazo"
 ---
 
 Reclama las recompensas semanales de Cavidad Cero antes del próximo reinicio. HoYoverse indica que las que caducan no pueden volver a emitirse. Un buen momento para comprobarlas es justo después de la sesión en que terminaste las tareas.

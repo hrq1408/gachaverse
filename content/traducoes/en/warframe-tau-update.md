@@ -3,10 +3,10 @@ editorialId: warframe-tau-atualizacao
 slug: warframe-tau-update
 status: published
 reviewed: true
-sourceRevision: 60e11779194592c39ca577fd45a0c6e1c1fab52e84de1c7adcd9b978af5856f2
+sourceRevision: 0424a138532a55aa9002a083429a5c6e68572a066940662d41c59ddbdfae37c7
 title: "Warframe Tau update: December 9 and what’s confirmed"
 description: Check the Tau release date, Fornax, Perita, Brysko, Kullervo Prime and the Steel Path prerequisite.
-imageAlt: Ship and ruins beneath twin moons and a luminous star map.
+imageAlt: "Open book drawn with geometric lines"
 ---
 
 Digital Extremes confirmed **December 9, 2026 on all platforms** for Warframe: Tau. Devstream 199 showed areas of the new star system. Check your client for the release time on your platform.

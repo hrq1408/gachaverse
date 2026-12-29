@@ -3,10 +3,10 @@ editorialId: petit-planet-convidar-vizinhos
 slug: petit-planet-invite-neighbors
 status: published
 reviewed: true
-sourceRevision: 473aedafc1b205bf4eb435b62e0ec581b0b1131ad4e13948c071d634a19dcebe
+sourceRevision: 9d1e0a5dc57062180a0896cd10ff0f387dff2b3573f7012cb65f83a43760fb5c
 title: How to find and invite Neighbors in Petit Planet
 description: Track encounters, tell residents from visitors, and check the requirements for inviting a Neighbor in Petit Planet.
-imageAlt: A lit path between two cottages on a small planet.
+imageAlt: "Two profiles drawn with circles and arcs"
 ---
 
 Track encounters and bond level separately. If a seasonal neighbor has reached bond level 2 but you have met them just once, make the second encounter your next priority.

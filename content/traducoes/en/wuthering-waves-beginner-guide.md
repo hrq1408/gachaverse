@@ -3,10 +3,10 @@ editorialId: "wuthering-waves-guia-iniciantes"
 slug: "wuthering-waves-beginner-guide"
 status: "published"
 reviewed: true
-sourceRevision: bcc8ed3668263581df08054b896b9366c0b125eb1c7bf2a914c03ed72ac346ab
+sourceRevision: 6094b66141260071f946392283e698f99be78b6c9d3e2ef355cce4af0681bdbc
 title: "Wuthering Waves beginner guide: what to do first"
 description: "Follow the story, identify unlock requirements, and spend your first Resonator upgrade materials with a plan."
-imageAlt: "A geometric compass inside a blue circle."
+imageAlt: "Screen with a download arrow"
 ---
 
 Follow the main story while it unlocks the features you need. Use the region guide and upgrade menus to choose your next activity. When an activity is unavailable, read the conditions in the game before deciding how to proceed.
