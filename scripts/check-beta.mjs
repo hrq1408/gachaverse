@@ -5,7 +5,7 @@ import { relative, sep } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { chromium } from 'playwright-core';
 import { checkSitemaps } from './check-sitemaps.mjs';
-import { matchesPortalHtml } from './portal-html.mjs';
+import { hasDifferentPortalBuild, matchesPortalHtml, portalBuildId } from './portal-html.mjs';
 
 const tracker = 'https://gachaverse-tracker.pages.dev';
 const portal = 'https://gachaversehub.com';
@@ -15,7 +15,7 @@ function htmlMismatch(url, expected, served, headers) {
   const describe = body => ({
     sha256: createHash('sha256').update(body).digest('hex'),
     bytes: body.length,
-    nextBuildId: /\\"b\\":\\"([A-Za-z0-9_-]{1,80})\\"/.exec(body.toString('utf8'))?.[1] ?? null,
+    nextBuildId: portalBuildId(body),
   });
   const headerPatterns = {
     'cf-ray': /^[a-f0-9]+-[a-z0-9]+$/i,
@@ -196,43 +196,56 @@ try {
     // Falhas de transporte entre o runner e o Cloudflare (HTTP/2 reiniciado, conexão fechada) não são erros do site:
     // a página é carregada de novo uma vez. Qualquer outro erro, ou o mesmo erro na segunda vez, reprova o deploy.
     const transport = /net::ERR_(HTTP2_PROTOCOL_ERROR|CONNECTION_CLOSED|CONNECTION_RESET|EMPTY_RESPONSE|TIMED_OUT)\b/;
-    for (const url of routes) for (let attempt = 1; ; attempt++) {
-      const response = await page.goto(url);
-      assert.equal(response.status(), 200, url);
-      const local = await readFile('out' + new URL(url).pathname + 'index.html');
-      const served = await response.body();
-      if (!matchesPortalHtml(local, served)) {
-        assert.fail(htmlMismatch(url, local, served, response.headers()));
-      }
-      if (sitemap.includes('<loc>' + url + '</loc>')) {
-        assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
-
-        if (monitoredAlternates.has(url)) {
-          const links = await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(tags =>
-            tags.map(tag => [tag.getAttribute('hreflang'), tag.href]));
-          const expected = monitoredAlternates.get(url);
-          assert.equal(links.length, Object.keys(expected).length, url + ' tem hreflang ausente ou duplicado.');
-          assert.deepEqual(Object.fromEntries(links), expected, url + ' tem hreflang divergente.');
+    let propagationRetries = 0;
+    for (const url of routes) {
+      let transportRetried = false;
+      for (let attempt = 1; ; attempt++) {
+        const response = await page.goto(url);
+        assert.equal(response.status(), 200, url);
+        const local = await readFile('out' + new URL(url).pathname + 'index.html');
+        const served = await response.body();
+        if (!matchesPortalHtml(local, served)) {
+          const mismatch = htmlMismatch(url, local, served, response.headers());
+          if (attempt < 4 && propagationRetries < 12 && hasDifferentPortalBuild(local, served)) {
+            propagationRetries++;
+            console.warn('A borda serviu outro build. Nova tentativa em 4 segundos. ' + mismatch);
+            assetErrors.length = 0;
+            await page.waitForTimeout(4000);
+            continue;
+          }
+          assert.fail(mismatch);
         }
-        const robots = await page.locator('meta[name="robots" i], meta[name="googlebot" i]')
-          .evaluateAll(tags => tags.map(tag => tag.getAttribute('content') ?? ''));
-        robots.push(response.headers()['x-robots-tag'] ?? '');
-        assert(!robots.some(value => /\b(?:noindex|none)\b/i.test(value)),
-          url + ' está no sitemap mas tem uma diretiva que impede a indexação.');
+        if (sitemap.includes('<loc>' + url + '</loc>')) {
+          assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
+
+          if (monitoredAlternates.has(url)) {
+            const links = await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(tags =>
+              tags.map(tag => [tag.getAttribute('hreflang'), tag.href]));
+            const expected = monitoredAlternates.get(url);
+            assert.equal(links.length, Object.keys(expected).length, url + ' tem hreflang ausente ou duplicado.');
+            assert.deepEqual(Object.fromEntries(links), expected, url + ' tem hreflang divergente.');
+          }
+          const robots = await page.locator('meta[name="robots" i], meta[name="googlebot" i]')
+            .evaluateAll(tags => tags.map(tag => tag.getAttribute('content') ?? ''));
+          robots.push(response.headers()['x-robots-tag'] ?? '');
+          assert(!robots.some(value => /\b(?:noindex|none)\b/i.test(value)),
+            url + ' está no sitemap mas tem uma diretiva que impede a indexação.');
+        }
+        // goto waits for the document load. Verify rendered content and assets, independent of background prefetches.
+        await page.locator('main').waitFor({ state:'visible' });
+        const brokenImages = await page.locator('main img').evaluateAll(images =>
+          images.filter(image => image.complete && image.currentSrc && !image.naturalWidth).map(image => image.currentSrc));
+        if (!transportRetried && assetErrors.length && assetErrors.every(error => transport.test(error))) {
+          transportRetried = true;
+          console.warn('Falha de rede em ' + url + ', carregando de novo:\n  ' + assetErrors.join('\n  '));
+          assetErrors.length = 0;
+          await page.waitForTimeout(2000);
+          continue;
+        }
+        assert.deepEqual(brokenImages, [], 'Imagens quebradas em ' + url);
+        assert.deepEqual(assetErrors, [], 'Erros no console ou nos assets em ' + url);
+        break;
       }
-      // goto waits for the document load. Verify rendered content and assets, independent of background prefetches.
-      await page.locator('main').waitFor({ state:'visible' });
-      const brokenImages = await page.locator('main img').evaluateAll(images =>
-        images.filter(image => image.complete && image.currentSrc && !image.naturalWidth).map(image => image.currentSrc));
-      if (attempt === 1 && assetErrors.length && assetErrors.every(error => transport.test(error))) {
-        console.warn('Falha de rede em ' + url + ', carregando de novo:\n  ' + assetErrors.join('\n  '));
-        assetErrors.length = 0;
-        await page.waitForTimeout(2000);
-        continue;
-      }
-      assert.deepEqual(brokenImages, [], 'Imagens quebradas em ' + url);
-      assert.deepEqual(assetErrors, [], 'Erros no console ou nos assets em ' + url);
-      break;
     }
     await page.goto(portal);
     await page.getByRole('button',{name:'Preferências de cookies'}).click();
