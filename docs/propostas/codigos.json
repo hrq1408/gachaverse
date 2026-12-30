@@ -1,5 +1,39 @@
 {
-  "candidates": [],
+  "candidates": [
+    {
+      "game": "genshin-impact",
+      "code": "TSARITSA",
+      "source": "https://www.youtube.com/watch?v=M0zSvKh2HHs",
+      "reward": 30,
+      "notes": [
+        "Novo candidato"
+      ]
+    },
+    {
+      "game": "zenless-zone-zero",
+      "code": "WITHCECILIA",
+      "source": "https://www.youtube.com/watch?v=R6bvG2oz7cw",
+      "notes": [
+        "Novo candidato"
+      ]
+    },
+    {
+      "game": "zenless-zone-zero",
+      "code": "WITHCECILIA",
+      "source": "https://www.youtube.com/watch?v=sD7jE7j_qaY",
+      "notes": [
+        "Novo candidato"
+      ]
+    },
+    {
+      "game": "zenless-zone-zero",
+      "code": "WITHCECILIA",
+      "source": "https://www.youtube.com/watch?v=U7wQSxyWg4k",
+      "notes": [
+        "Novo candidato"
+      ]
+    }
+  ],
   "recentlyExpired": [
     {
       "game": "genshin-impact",
@@ -47,9 +81,31 @@
       {
         "game": "arknights-endfield",
         "version": "2.0",
+        "event": "previa-da-versao",
+        "sources": [
+          "https://www.youtube.com/watch?v=ZZ2E3z8cFGo",
+          "https://www.youtube.com/watch?v=id0oo3u2RY0",
+          "https://www.youtube.com/watch?v=lLqa_fiXK8U"
+        ]
+      },
+      {
+        "game": "arknights-endfield",
+        "version": "2.0",
         "event": "programa-especial",
         "sources": [
-          "https://www.youtube.com/watch?v=-VuvS4nX5qs"
+          "https://www.youtube.com/watch?v=-VuvS4nX5qs",
+          "https://www.youtube.com/watch?v=czUJrJdy9K8"
+        ]
+      },
+      {
+        "game": "zenless-zone-zero",
+        "version": "3.5",
+        "event": "programa-especial",
+        "sources": [
+          "https://www.youtube.com/watch?v=9PElQn6_M6U",
+          "https://www.youtube.com/watch?v=R6bvG2oz7cw",
+          "https://www.youtube.com/watch?v=U7wQSxyWg4k",
+          "https://www.youtube.com/watch?v=sD7jE7j_qaY"
         ]
       }
     ],
